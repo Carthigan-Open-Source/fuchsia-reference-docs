@@ -19,23 +19,16 @@ Controller exists, the virtual keyboard is unowned (and hidden).</p>
 When the owning Controller loses focus, the implementer of this protocol
 will automatically dismiss the virtual keyboard.</p>
 <h1>Roles</h1>
-<p>This protocol will typically be:</p>
-<ul>
-<li>Implemented by platform components which control keyboard visibility.</li>
-<li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
-</ul>
+<p>This protocol will typically be:
+&#42; Implemented by platform components which control keyboard visibility.
+&#42; Consumed by application runtimes. For example, Flutter, Chromium.</p>
 <h1>Related protocols</h1>
-<ul>
-<li>This protocol does not provide access to the output of the virtual
+<p>&#42; This protocol does not provide access to the output of the virtual
 keyboard. For that, see one of the following protocols:
-<ul>
-<li><code>fuchsia.ui.input3.Keyboard</code> (for keystrokes)</li>
-<li><code>fuchsia.ui.input.InputMethodEditor</code> (for text editing)</li>
-</ul>
-</li>
-<li>This protocol is tended for the consumer/user of a virtual keyboard.
-The implementer/owner of the keyboard should use <code>Manager</code> below.</li>
-</ul>
+&#42; <code>fuchsia.ui.input3.Keyboard</code> (for keystrokes)
+&#42; <code>fuchsia.ui.input.InputMethodEditor</code> (for text editing)
+&#42; This protocol is tended for the consumer/user of a virtual keyboard.
+The implementer/owner of the keyboard should use <code>Manager</code> below.</p>
 <h1>Note for implementers</h1>
 <p>Calls to this protocol's methods would, ideally, only be allowed when the
 associated <code>View</code> has focus. However, the implementer and consumer of this

@@ -140,8 +140,8 @@ keep up with new events. An unresponsive client may be categorized as
 <p>Responses. The gesture disambiguation scheme relies on the server
 receiving a |TouchResponse| for each |TouchEvent|.|TouchPointerSample|;
 non-sample events should return an empty |TouchResponse| table to the
-server. Responses for <em>previous</em> events are fed to the server on the
-<em>next</em> call of |Watch| [1]. Each element in the |responses| vector is
+server. Responses for &#42;previous&#42; events are fed to the server on the
+&#42;next&#42; call of |Watch| [1]. Each element in the |responses| vector is
 interpreted as the pairwise response to the event in the previous
 |events| vector; the vector lengths must match. Note that the client's
 contract to respond to events starts as soon as it registers its

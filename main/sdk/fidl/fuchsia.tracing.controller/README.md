@@ -1137,8 +1137,8 @@ trace and start a new one.</p>
             <td>
                 <code><a class='link' href='../fuchsia.tracing/'>fuchsia.tracing</a>/<a class='link' href='../fuchsia.tracing/#EnabledCategoryList'>EnabledCategoryList</a></code>
             </td>
-            <td><p>The trace categories to record. Prefix wildcards, such as 'kernel:<em>' and
-'</em>' are supported.</p>
+            <td><p>The trace categories to record. Prefix wildcards, such as 'kernel:&#42;' and
+'&#42;' are supported.</p>
 </td>
         </tr>
         <tr id="TraceConfig.buffer_size_megabytes_hint">

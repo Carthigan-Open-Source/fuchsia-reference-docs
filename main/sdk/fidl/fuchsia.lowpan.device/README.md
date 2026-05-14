@@ -150,8 +150,8 @@ will be offline.</p>
 observable effects:</p>
 <ul>
 <li><code>DeviceState.connectivity_state</code> will transition
-to <code>State::OFFLINE</code>, assuming it wasn't in that state already.</li>
-<li><code>DeviceExtra::WatchIdentity</code> will emit an empty <code>Identity</code>,
+to <code>State::OFFLINE</code>, assuming it wasn't in that state already.
+&#42; <code>DeviceExtra::WatchIdentity</code> will emit an empty <code>Identity</code>,
 assuming it wasn't already empty.</li>
 </ul>
 <p>If the interface was not previously provisioned,

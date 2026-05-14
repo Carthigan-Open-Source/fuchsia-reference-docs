@@ -87,7 +87,7 @@ whatever it wants to the clients it can reach.</p>
 <p>This protocol defines the context and target for an injector |Device|,
 places a viewport in spatial relation to the target, and connects the
 |Device| to the viewport. These parameters are set up in the |Config|. A
-|Device| may <em>inject</em> pointer events on the viewport, but the <em>dispatch</em> of
+|Device| may &#42;inject&#42; pointer events on the viewport, but the &#42;dispatch&#42; of
 pointer events to UI clients in the target will depend on the dispatch
 policy and the scene topology.</p>
 <p>A |Device| operates within a context, and it serves two purposes:

@@ -7,22 +7,18 @@
 <p>Fuchsia's Keyboard service provides a mechanism for delivering physical keyboard
 events to all interested clients.</p>
 <h2>Rendered Docs</h2>
-<ul>
-<li><a href="https://fuchsia.dev/reference/fidl/fuchsia.ui.input3">FIDL</a></li>
-<li><a href="https://fuchsia-docs.firebaseapp.com/rust/fidl_fuchsia_ui_input3/index.html">Rust</a></li>
-</ul>
+<p>&#42; <a href="https://fuchsia.dev/reference/fidl/fuchsia.ui.input3">FIDL</a>
+&#42; <a href="https://fuchsia-docs.firebaseapp.com/rust/fidl_fuchsia_ui_input3/index.html">Rust</a></p>
 <h2>Overview</h2>
 <p>Key events are delivered only to the components subscribed via <code>Keyboard</code> FIDL
 protocol. Components interested in the service, should list FIDL service in the
 components manifest, and it will be injected when the component is started.</p>
 <p>Typical use-cases:</p>
-<ul>
-<li>TAB navigation between form fields.</li>
-<li>Arrow keys navigation in menus, lists.</li>
-<li>Pressing “f” to open a <strong>F</strong>ile from a menu.</li>
-<li>Closing popups on ESC.</li>
-<li>WASD navigation in games.</li>
-</ul>
+<p>&#42; TAB navigation between form fields.
+&#42; Arrow keys navigation in menus, lists.
+&#42; Pressing “f” to open a &#42;&#42;F&#42;&#42;ile from a menu.
+&#42; Closing popups on ESC.
+&#42; WASD navigation in games.</p>
 <p>Media buttons, shortcuts, and text entry (IME) related events are delivered
 separately via specialized interfaces.</p>
 <p>Key events are only delivered to components in the Scenic focus chain.

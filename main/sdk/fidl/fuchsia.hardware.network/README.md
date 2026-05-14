@@ -246,7 +246,7 @@ multicast address.</li>
 
 <p>Gets the Device's current unicast MAC address.</p>
 <p>Implementers of this API do not need to return a uniquely identifiable
-MAC; the unicast address returned is the one that is <em>currently</em> in use
+MAC; the unicast address returned is the one that is &#42;currently&#42; in use
 to filter unicast frames, or that identifies the device on a link it's
 <em>currently</em> on. Users of this API must not rely on the stability or
 uniqueness of the returned value to identify or disambiguate device

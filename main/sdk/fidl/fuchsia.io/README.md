@@ -1110,24 +1110,20 @@ between operations.</p>
 Although the link will be removed from the containing directory,
 objects with multiple references (such as files which are still open)
 will not actually be destroyed until all references are closed.</p>
-<ul>
-<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
-<a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
-<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
-support writing.</li>
-<li>error <code>ZX_ERR_BAD_PATH</code> if <code>name</code> is invalid.</li>
-<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.</li>
-<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
-containing a remote channel.</li>
-<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but
-something other than a directory was found.</li>
-</ul>
+<p>&#42; error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
+<a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.
+&#42; error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
+support writing.
+&#42; error <code>ZX_ERR_BAD_PATH</code> if <code>name</code> is invalid.
+&#42; error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.
+&#42; error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
+containing a remote channel.
+&#42; error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but
+something other than a directory was found.</p>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires the following rights:</p>
-<ul>
-<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
-<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
-</ul>
+<p>&#42; <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>
+&#42; <a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
 
 
 
@@ -6212,7 +6208,7 @@ to POSIX <code>O_CREAT</code>.</p>
 <td><h3 id="Flags.FLAG_MUST_CREATE" class="add-link hide-from-toc">FLAG_MUST_CREATE</h3></td>
             <td>131072</td>
             <td><p>Create a new object if one doesn't exist, otherwise fail the request with
-<code>ZX_ERR_ALREADY_EXISTS</code>. If set, a single <code>PROTOCOL_&#42;</code> flag must be set indicating the type
+<code>ZX_ERR_ALREADY_EXISTS</code>. If set, a single <code>PROTOCOL_\&#42;</code> flag must be set indicating the type
 of object to create. Takes precedence over <a class='link' href='#FLAG_MAYBE_CREATE'>FLAG_MAYBE_CREATE</a>. Equivalent to POSIX
 <code>O_EXCL</code>.</p>
 </td>

@@ -2354,8 +2354,8 @@ no two ranges match exactly.</p>
 !dynamic_protection_ranges.  Adding a heap that would cause overall
 heap count to exceed max_protected_range_count.</li>
 <li>ZX_ERR_INVALID_ARGS - unexpected heap, or range that doesn't conform
-to protected_range_granularity.</li>
-<li>ZX_ERR_INTERNAL - generic internal error (such as in communication
+to protected_range_granularity.
+&#42; ZX_ERR_INTERNAL - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures.</li>
@@ -2412,11 +2412,11 @@ any portion of the range being deleted, unless the caller has other
 active ranges covering every block of the range being deleted.  Ongoing
 DMA to/from blocks outside the range being deleted is never impacted by
 the deletion.</p>
-<p>Errors:</p>
+<p>Errors:
+&#42; ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.
+&#42; ZX_ERR_INVALID_ARGS - unexpected heap, or range that doesn't conform
+to protected_range_granularity.</p>
 <ul>
-<li>ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.</li>
-<li>ZX_ERR_INVALID_ARGS - unexpected heap, or range that doesn't conform
-to protected_range_granularity.</li>
 <li>ZX_ERR_INTERNAL - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>ZX_ERR_NOT_FOUND - the specified range is not found.</li>
@@ -2502,11 +2502,11 @@ required.</p>
 securemem driver responds to this request with success.</p>
 <p>Sysmem should only call this once.  Returning zero heaps is not a
 failure.</p>
-<p>Errors:</p>
+<p>Errors:
+&#42; ZX_ERR_BAD_STATE - called more than once.
+&#42; ZX_ERR_INTERNAL - generic internal error (such as in communication
+with TEE which doesn't generate zx_status_t errors).</p>
 <ul>
-<li>ZX_ERR_BAD_STATE - called more than once.</li>
-<li>ZX_ERR_INTERNAL - generic internal error (such as in communication
-with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are allowed; any other errors should be treated the same
 as ZX_ERR_INTERNAL.</li>
 </ul>
@@ -2555,12 +2555,12 @@ blocks being un-covered by the modification to this range are all
 covered by other active ranges, in which case no disruption to ongoing
 DMA will occur.</p>
 <p>If a range is modified to become &lt;= zero length, the range is deleted.</p>
-<p>Errors:</p>
-<ul>
-<li>ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.</li>
-<li>ZX_ERR_INVALID_ARGS - unexpected heap, or old_range or new_range
+<p>Errors:
+&#42; ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.
+&#42; ZX_ERR_INVALID_ARGS - unexpected heap, or old_range or new_range
 that doesn't conform to protected_range_granularity, or old_range
-and new_range differ in both begin and end (disallowed).</li>
+and new_range differ in both begin and end (disallowed).</p>
+<ul>
 <li>ZX_ERR_INTERNAL - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>ZX_ERR_NOT_FOUND - the specified range is not found.</li>

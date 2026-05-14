@@ -167,7 +167,7 @@ device based on value passed for the loopback flag.</p>
 CreateAudioCapturer method, which may be used by clients to capture audio
 from either the current default audio input device, or the current default
 audio output device depending on the flags passed during creation.</p>
-<p><strong>Format support</strong></p>
+<p>&#42;&#42;Format support&#42;&#42;</p>
 <p>See (Get|Set)StreamType below. By default, the captured stream type will be
 initially determined by the currently configured stream type of the source
 that the AudioCapturer was bound to at creation time. Users may either fetch
@@ -176,7 +176,7 @@ resampled or converted to a type of their choosing by calling SetStreamType.
 Note: the stream type may only be set while the system is not running,
 meaning that there are no pending capture regions (specified using CaptureAt)
 and that the system is not currently running in 'async' capture mode.</p>
-<p><strong>Buffers and memory management</strong></p>
+<p>&#42;&#42;Buffers and memory management&#42;&#42;</p>
 <p>Audio data is captured into a shared memory buffer (a VMO) supplied by the
 user to the AudioCapturer during the AddPayloadBuffer call. Please note the
 following requirements related to the management of the payload buffer.</p>
@@ -197,11 +197,11 @@ StartAsyncCapture.</li>
 writable, mappable and transferable.</li>
 <li>Users should always treat the payload buffer as read-only.</li>
 </ul>
-<p><strong>Synchronous vs. Asynchronous capture mode</strong></p>
+<p>&#42;&#42;Synchronous vs. Asynchronous capture mode&#42;&#42;</p>
 <p>The AudioCapturer interface can be used in one of two mutually exclusive
 modes: Synchronous and Asynchronous. A description of each mode and their
 tradeoffs is given below.</p>
-<p><strong>Synchronous mode</strong></p>
+<p>&#42;&#42;Synchronous mode&#42;&#42;</p>
 <p>By default, AudioCapturer instances are running in 'sync' mode. They will
 only capture data when a user supplies at least one region to capture into
 using the CaptureAt method. Regions supplied in this way will be filled in
@@ -272,7 +272,7 @@ synthesize an empty packet with no timestamp, and offset/length set to zero,
 in order to deliver a packet with the end-of-stream flag set on it. Once
 users have seen the end-of-stream flag after calling stop, the AudioCapturer
 has finished the stop operation and returned to synchronous operating mode.</p>
-<p><strong>Timing and Overflows</strong></p>
+<p>&#42;&#42;Timing and Overflows&#42;&#42;</p>
 <p>All media packets produced by an AudioCapturer instance will have their PTS
 field filled out with the capture time of the audio expressed as a timestamp
 given by the reference clock timeline. Note: this timestamp is actually a
@@ -322,7 +322,7 @@ error, but in general it is something which should never normally happen.
 In practice, however, if it does, the next produced packet will be flagged
 as being discontinuous.</li>
 </ol>
-<p><strong>Synchronous vs. Asynchronous Trade-offs</strong></p>
+<p>&#42;&#42;Synchronous vs. Asynchronous Trade-offs&#42;&#42;</p>
 <p>The choice of operating in synchronous vs. asynchronous mode is up to the
 user, and depending on the user's requirements, there are some advantages and
 disadvantages to each choice.</p>
@@ -2761,25 +2761,19 @@ the client, even if the underlying processor behind the StreamProcessor
 doesn't fundamentally need any input data to determine its output
 constraints.  This server behavior prevents clients taking an incorrect
 dependency on the output constraints showing up before input is
-delivered.</li>
-<li>A client must tolerate this arriving as late as after substantial input
+delivered.
+&#42; A client must tolerate this arriving as late as after substantial input
 data has been delivered, including lots of input packet recycling via
-OnFreeInputPacket().</li>
-<li>This message can arrive more than once before the first output data.</li>
+OnFreeInputPacket().
+&#42; This message can arrive more than once before the first output data.</li>
 </ul>
 <ol start="6">
-<li>Provide output buffers</li>
-</ol>
-<ul>
-<li>SetOutputBufferPartialSettings() / CompleteOutputBufferPartialSettings()</li>
-</ul>
-<ol start="7">
-<li>Data flows, with optional EndOfStream</li>
-</ol>
-<ul>
-<li>OnOutputPacket() / RecycleOutputPacket() / QueueInputPacket() /
+<li>Provide output buffers
+&#42; SetOutputBufferPartialSettings() / CompleteOutputBufferPartialSettings()</li>
+<li>Data flows, with optional EndOfStream
+&#42; OnOutputPacket() / RecycleOutputPacket() / QueueInputPacket() /
 OnFreeInputPacket() / QueueInputEndOfStream() / OnOutputEndOfStream()</li>
-</ul>
+</ol>
 <p>Semi-trusted StreamProcessor server - SW decoders run in an isolate (with
 very few capabilities) just in case the decoding SW has a vulnerability
 which could be used to take over the StreamProcessor server.  Clients of the

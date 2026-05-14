@@ -178,10 +178,10 @@ before the GetVmoInfo response arrives at the client).</li>
 <li>error <code>[fuchsia.sysmem2/Error.HANDLE_ACCESS_DENIED]</code> The vmo isn't
 capable of being used with GetVmoInfo due to rights/capability
 attenuation. The VMO needs to be usable with <a class='link' href='#zx_vmo_get_info'>zx_vmo_get_info</a> with
-topic <a class='link' href='#ZX_INFO_HANDLE_BASIC'>ZX_INFO_HANDLE_BASIC</a>.</li>
-<li>error <code>[fuchsia.sysmem2/Error.UNSPECIFIED]</code> The request failed for an
-unspecified reason. See the log for more info.</li>
-<li>error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION]</code> The vmo field
+topic <a class='link' href='#ZX_INFO_HANDLE_BASIC'>ZX_INFO_HANDLE_BASIC</a>.
+&#42; error <code>[fuchsia.sysmem2/Error.UNSPECIFIED]</code> The request failed for an
+unspecified reason. See the log for more info.
+&#42; error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION]</code> The vmo field
 wasn't set, or there was some other problem with the request field(s).</li>
 </ul>
 
@@ -1049,12 +1049,10 @@ sufficient to keep allocated VMOs alive.</p>
 <p>All VMOs obtained from weak <code>Node</code>(s) are weak sysmem VMOs. See also
 <code>close_weak_asap</code>.</p>
 <p>This message is only permitted before the <code>Node</code> becomes ready for
-allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):</p>
-<ul>
-<li><code>BufferCollectionToken</code>: any time</li>
-<li><code>BufferCollection</code>: before <code>SetConstraints</code></li>
-<li><code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></li>
-</ul>
+allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):
+&#42; <code>BufferCollectionToken</code>: any time
+&#42; <code>BufferCollection</code>: before <code>SetConstraints</code>
+&#42; <code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></p>
 <p>Currently, no conversion from strong <code>Node</code> to weak <code>Node</code> after ready
 for allocation is provided, but a client can simulate that by creating
 an additional <code>Node</code> before allocation and setting that additional
@@ -1209,22 +1207,20 @@ collection must be turned in via <code>BindSharedCollection</code> to get a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> (for brevity, this is assuming
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachToken'>BufferCollection.AttachToken</a> isn't being used),
 or have had <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken.Release'>BufferCollectionToken.Release</a> sent
-to them.</li>
-<li>All <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>(s) of the buffer collection
+to them.
+&#42; All <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>(s) of the buffer collection
 must have had <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'>BufferCollection.SetConstraints</a>
 sent to them, or had <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'>BufferCollection.Release</a>
 sent to them.</li>
 </ul>
 <ul>
 <li>result <code>buffer_collection_info</code> The VMO handles and other related
-info.</li>
-</ul>
-<ul>
-<li>error <code>[fuchsia.sysmem2/Error.NO_MEMORY]</code> The request is valid but
-cannot be fulfilled due to resource exhaustion.</li>
-<li>error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION</code>] The request is
-malformed.</li>
-<li>error <code>[fuchsia.sysmem2/Error.CONSTRAINTS_INTERSECTION_EMPTY</code>] The
+info.
+&#42; error <code>[fuchsia.sysmem2/Error.NO_MEMORY]</code> The request is valid but
+cannot be fulfilled due to resource exhaustion.
+&#42; error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION</code>] The request is
+malformed.
+&#42; error <code>[fuchsia.sysmem2/Error.CONSTRAINTS_INTERSECTION_EMPTY</code>] The
 request is valid but cannot be satisfied, perhaps due to hardware
 limitations. This can happen if participants have incompatible
 constraints (empty intersection, roughly speaking). See the log for
@@ -1954,12 +1950,10 @@ sufficient to keep allocated VMOs alive.</p>
 <p>All VMOs obtained from weak <code>Node</code>(s) are weak sysmem VMOs. See also
 <code>close_weak_asap</code>.</p>
 <p>This message is only permitted before the <code>Node</code> becomes ready for
-allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):</p>
-<ul>
-<li><code>BufferCollectionToken</code>: any time</li>
-<li><code>BufferCollection</code>: before <code>SetConstraints</code></li>
-<li><code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></li>
-</ul>
+allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):
+&#42; <code>BufferCollectionToken</code>: any time
+&#42; <code>BufferCollection</code>: before <code>SetConstraints</code>
+&#42; <code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></p>
 <p>Currently, no conversion from strong <code>Node</code> to weak <code>Node</code> after ready
 for allocation is provided, but a client can simulate that by creating
 an additional <code>Node</code> before allocation and setting that additional
@@ -2728,12 +2722,10 @@ sufficient to keep allocated VMOs alive.</p>
 <p>All VMOs obtained from weak <code>Node</code>(s) are weak sysmem VMOs. See also
 <code>close_weak_asap</code>.</p>
 <p>This message is only permitted before the <code>Node</code> becomes ready for
-allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):</p>
-<ul>
-<li><code>BufferCollectionToken</code>: any time</li>
-<li><code>BufferCollection</code>: before <code>SetConstraints</code></li>
-<li><code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></li>
-</ul>
+allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):
+&#42; <code>BufferCollectionToken</code>: any time
+&#42; <code>BufferCollection</code>: before <code>SetConstraints</code>
+&#42; <code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></p>
 <p>Currently, no conversion from strong <code>Node</code> to weak <code>Node</code> after ready
 for allocation is provided, but a client can simulate that by creating
 an additional <code>Node</code> before allocation and setting that additional
@@ -3310,12 +3302,10 @@ sufficient to keep allocated VMOs alive.</p>
 <p>All VMOs obtained from weak <code>Node</code>(s) are weak sysmem VMOs. See also
 <code>close_weak_asap</code>.</p>
 <p>This message is only permitted before the <code>Node</code> becomes ready for
-allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):</p>
-<ul>
-<li><code>BufferCollectionToken</code>: any time</li>
-<li><code>BufferCollection</code>: before <code>SetConstraints</code></li>
-<li><code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></li>
-</ul>
+allocation (else the server closes the channel with <code>ZX_ERR_BAD_STATE</code>):
+&#42; <code>BufferCollectionToken</code>: any time
+&#42; <code>BufferCollection</code>: before <code>SetConstraints</code>
+&#42; <code>BufferCollectionTokenGroup</code>: before <code>AllChildrenPresent</code></p>
 <p>Currently, no conversion from strong <code>Node</code> to weak <code>Node</code> after ready
 for allocation is provided, but a client can simulate that by creating
 an additional <code>Node</code> before allocation and setting that additional
@@ -3501,8 +3491,8 @@ no two ranges match exactly.</p>
 <li>PROTOCOL_DEVIATION - called more than once when
 !dynamic_protection_ranges.  Adding a heap that would cause overall
 heap count to exceed max_protected_range_count. Unexpected heap, or
-range that doesn't conform to protected_range_granularity. See log.</li>
-<li>UNSPECIFIED - generic internal error (such as in communication
+range that doesn't conform to protected_range_granularity. See log.
+&#42; UNSPECIFIED - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of failures.</li>
@@ -3559,11 +3549,11 @@ any portion of the range being deleted, unless the caller has other
 active ranges covering every block of the range being deleted.  Ongoing
 DMA to/from blocks outside the range being deleted is never impacted by
 the deletion.</p>
-<p>Errors:</p>
-<ul>
-<li>PROTOCOL_DEVIATION - called when !dynamic_protection_ranges.
+<p>Errors:
+&#42; PROTOCOL_DEVIATION - called when !dynamic_protection_ranges.
 Unexpected heap, or range that doesn't conform to
-protected_range_granularity.</li>
+protected_range_granularity.</p>
+<ul>
 <li>UNSPECIFIED - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>NOT_FOUND - the specified range is not found.</li>
@@ -3641,10 +3631,10 @@ a protected/secure heap.</p>
 some physical space to auto-detect how many ranges are REE-usable.  Any
 temporary HW protection ranges will be deleted before this request
 completes.</p>
-<p>Errors:</p>
+<p>Errors:
+&#42; UNSPECIFIED - generic internal error (such as in communication
+with TEE which doesn't generate zx_status_t errors).</p>
 <ul>
-<li>UNSPECIFIED - generic internal error (such as in communication
-with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are allowed; any other errors should be treated the same
 as UNSPECIFIED.</li>
 </ul>
@@ -3689,11 +3679,11 @@ required.</p>
 securemem driver responds to this request with success.</p>
 <p>Sysmem should only call this once.  Returning zero heaps is not a
 failure.</p>
-<p>Errors:</p>
+<p>Errors:
+&#42; PROTOCOL_DEVIATION - called more than once.
+&#42; UNSPECIFIED - generic internal error (such as in communication
+with TEE which doesn't generate zx_status_t errors).</p>
 <ul>
-<li>PROTOCOL_DEVIATION - called more than once.</li>
-<li>UNSPECIFIED - generic internal error (such as in communication
-with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are allowed; any other errors should be treated the same
 as UNSPECIFIED.</li>
 </ul>
@@ -3742,12 +3732,12 @@ blocks being un-covered by the modification to this range are all
 covered by other active ranges, in which case no disruption to ongoing
 DMA will occur.</p>
 <p>If a range is modified to become &lt;= zero length, the range is deleted.</p>
-<p>Errors:</p>
-<ul>
-<li>PROTOCOL_DEVIATION - called when !dynamic_protection_ranges.
+<p>Errors:
+&#42; PROTOCOL_DEVIATION - called when !dynamic_protection_ranges.
 Unexpected heap, or old_range or new_range that doesn't conform to
 protected_range_granularity, or old_range and new_range differ in
-both begin and end (disallowed).</li>
+both begin and end (disallowed).</p>
+<ul>
 <li>UNSPECIFIED - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
 <li>NOT_FOUND - the specified range is not found.</li>
@@ -5328,8 +5318,7 @@ treated by the server as one additional <code>pixel_format_and_modifiers</code>
 entry.</p>
 <p>A participant may have more than one
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#PixelFormatAndModifier'>PixelFormatAndModifier</a> that's supported.</p>
-<ul>
-<li>If image constraints are the same for different
+<p>&#42; If image constraints are the same for different
 <code>PixelFormatAndModifier</code>s, the participant may list additional
 <code>PixelFormatAndModifier</code>s for which the constraints apply in the
 <code>pixel_format_and_modifiers</code> field. This reduces the overall number of
@@ -5337,18 +5326,17 @@ entry.</p>
 meaning (vs for example sending a bunch of separate
 <code>ImageFormatConstraints</code> that only differ by the <code>pixel_format</code> and
 <code>pixel_format_modifier</code> which overall specify the same list of
-<code>PixelFormatAndModifier</code>s).</li>
-<li>If image constraints differ for different <code>PixelFormatAndModifier</code>s,
+<code>PixelFormatAndModifier</code>s).
+&#42; If image constraints differ for different <code>PixelFormatAndModifier</code>s,
 the participant can convey this using a separate
 <code>ImageFormatConstraints</code> entry in <code>image_format_constraints</code> for each
 set of <code>PixelFormatAndModifier</code>s that have different image
-constraints.</li>
-<li>It's ok for a participant to have two <code>image_format_constraints</code>
+constraints.
+&#42; It's ok for a participant to have two <code>image_format_constraints</code>
 entries that only differ in their pixel_format_and_modifiers, but this
 is isn't the most compact way to represent that situation since the
 two entries could be combined by specifying two
-<code>PixelFormatAndModifier</code>s within a single <code>ImageFormatConstraints</code>.</li>
-</ul>
+<code>PixelFormatAndModifier</code>s within a single <code>ImageFormatConstraints</code>.</p>
 <p>It's not uncommon for the other fields of <code>ImageFormatConstraints</code> to
 vary by <code>pixel_format</code> or by <code>pixel_format_modifier</code> - for example for a
 linear format to support smaller max size than a tiled format.</p>
@@ -5379,13 +5367,13 @@ the participant in combination with the <code>pixel_format</code>.</p>
 <p>See also <code>pixel_format_and_modifiers</code>.</p>
 <p>If <code>pixel_format</code> is set but <code>pixel_format_modifier</code> is un-set, the
 default depends on other fields:</p>
-<ul>
-<li>If <code>pixel_format</code> is <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a>, the
+<p>&#42; If <code>pixel_format</code> is <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat.DO_NOT_CARE'>PixelFormat.DO_NOT_CARE</a>, the
 pixel format modifier is implicitly
-<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a>.</li>
-<li>else if <code>BufferCollectionConstraints.usage</code> isn't <code>NONE</code>, the pixel
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a>.
+&#42; else if <code>BufferCollectionConstraints.usage</code> isn't <code>NONE</code>, the pixel
 format modifier is implicitly
-<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.LINEAR'>PixelFormatModifier.LINEAR</a>.</li>
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.LINEAR'>PixelFormatModifier.LINEAR</a>.</p>
+<ul>
 <li>else the pixel format modifier is implicitly
 <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a>.</li>
 </ul>
