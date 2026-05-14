@@ -3,7 +3,14 @@
 attach to a serial console
 
 ```none
-usage: fx serial [device-path]
+usage: fx serial [--output-file file] [--baud rate] [device-path]
+
+Options:
+  --output-file file      Record the serial output to the specified file.
+  --baud rate             Set the baud rate for the serial connection.
+                          Default is 115200.
+
+Note: Options above only work with physical devices, not supported for emulators.
 
 If no device path is given, a list of options will be presented.
 
