@@ -45,8 +45,14 @@ toc:
   path: /reference/tools/fx/cmd/bisect-rustc.md
 - title: "clippy"
   path: /reference/tools/fx/cmd/clippy.md
+- title: "download-baseline"
+  path: /reference/tools/fx/cmd/download-baseline.md
+- title: "download-metrics"
+  path: /reference/tools/fx/cmd/download-metrics.md
 - title: "enable-ffx-usb"
   path: /reference/tools/fx/cmd/enable-ffx-usb.md
+- title: "extract-metrics"
+  path: /reference/tools/fx/cmd/extract-metrics.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "ffx"

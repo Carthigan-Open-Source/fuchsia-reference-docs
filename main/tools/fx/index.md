@@ -153,11 +153,14 @@ Command | Category | Description
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of CPU stats from a snapshot
 [crosvm](cmd/crosvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run crosvm
 [dis](cmd/dis.md) | [Build](build/README.md) | Disassembles a given binary in the build.
+[download-baseline](cmd/download-baseline.md) | [Other](other/README.md) | Finds the most recent successful sample build for a given builder and downloads its metrics.
+[download-metrics](cmd/download-metrics.md) | [Other](other/README.md) | Downloads metrics artifacts from CAS.
 [download-rust-toolchain](cmd/download-rust-toolchain.md) | [Toolchain](toolchain/README.md) | Download the Rust toolchain to the latest green build from toolchain.ci
 [dtsfmt](cmd/dtsfmt.md) | [Source tree](source_tree/README.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [dupefinder](cmd/dupefinder.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Report on duplicate allocations from a heap dump.
 [enable-ffx-usb](cmd/enable-ffx-usb.md) | [Other](other/README.md) | Enable support for ffx's USB protocol
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test/README.md) | 
+[extract-metrics](cmd/extract-metrics.md) | [Other](other/README.md) | Extracts metrics from Fuchsia performance results.
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other/README.md) | 
 [fastboot](cmd/fastboot.md) | [Device management](device_management/README.md) | interact directly with a device's bootloader via the fastboot protocol
