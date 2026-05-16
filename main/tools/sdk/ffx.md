@@ -4365,6 +4365,7 @@ __Subcommands__ | &nbsp;
 | [disable](#ffx_driver_disable) | Disables the given driver, and restart its nodes with rematching.
 | [doctor](#ffx_driver_doctor) | Diagnose driver binding issues
 | [dump](#ffx_driver_dump) | Dump device tree
+| [enable](#ffx_driver_enable) | Enables the given driver, reverting a disable action.
 | [host](#ffx_driver_host) | Commands to interact with driver framework driver hosts.
 | [list](#ffx_driver_list) | List drivers
 | [list-composite-node-specs](#ffx_driver_list-composite-node-specs) | List composite node specs.
@@ -4598,6 +4599,43 @@ __Examples__
 
 
 
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
+
+
+### enable {#ffx_driver_enable}
+
+Enables the given driver, reverting a disable action.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver enable [-s] url
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To enable a driver
+
+    $ driver enable 'fuchsia-pkg://fuchsia.com/example_driver#meta/example_driver.cm'</pre>
+
+
+
+__Notes__
+
+* <pre>This is only meant to revert a DisableDriver action. After this call, the driver will be considered for matching to nodes again.</pre>
 
 
 __Errors__ | &nbsp;
