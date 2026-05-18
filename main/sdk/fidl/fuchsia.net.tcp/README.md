@@ -158,6 +158,26 @@ Type: <code>uint32</code>
             <td><p>The current RTO value in microseconds.</p>
 </td>
         </tr>
+        <tr id="Info.tcpi_snd_mss">
+<td><h3 id="Info.tcpi_snd_mss" class="add-link hide-from-toc">13</h3></td>
+            <td><code>tcpi_snd_mss</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The maximum segment size (MSS) this endpoint can send.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Info.tcpi_rcv_mss">
+<td><h3 id="Info.tcpi_rcv_mss" class="add-link hide-from-toc">14</h3></td>
+            <td><code>tcpi_rcv_mss</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The maximum segment size (MSS) this endpoint can receive.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="Info.tcpi_last_data_sent_msec">
 <td><h3 id="Info.tcpi_last_data_sent_msec" class="add-link hide-from-toc">20</h3></td>
             <td><code>tcpi_last_data_sent_msec</code></td>
