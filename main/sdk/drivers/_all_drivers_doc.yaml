@@ -1964,17 +1964,6 @@ drivers_documentation:
   short_description: Driver Framework topology test driver
   supported_system_configurations: []
 - areas:
-  - Test
-  families:
-  - test
-  manufacturer: Fuchsia
-  models:
-  - test
-  name: fake-board
-  path: //src/devices/tests/devicetree
-  short_description: Fake board driver for devicetree evaluation
-  supported_system_configurations: []
-- areas:
   - DriverFramework
   - Test
   families: []
@@ -2033,6 +2022,17 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/driver-transport
   short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Fuchsia
+  models:
+  - test
+  name: fake-board
+  path: //src/devices/tests/eval/devicetree/fake-board
+  short_description: Fake board driver for devicetree evaluation
   supported_system_configurations: []
 - areas:
   - DriverFramework
