@@ -48,7 +48,7 @@ of nodes in the system so that the driver bind rules are more generic and reusab
 </table>
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=17)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=18)*
 <p>This protocol is used by the Driver Framework's Driver Host to communicate various messages and
 lifecycle hooks to the driver. The connection for this protocol is established through the
 |DriverRegistration| defined in the <code>driver_symbols</code> library.</p>
@@ -56,6 +56,47 @@ lifecycle hooks to the driver. The connection for this protocol is established t
 of all dispatchers belonging to this driver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
+
+### Resume {#Driver.Resume}
+
+<p>Returns when the driver has resumed the hardware.
+This is called when the power framework requests the power element move to the on power state.
+The driver should turn the hardware back on as a response to this call.</p>
+<p>|power_element_lease| is the lease associated with the current wake if the
+wake was from a wake vector. Otherwise it is None.</p>
+<p>Note on execution order after a resume is requested by the power element:</p>
+<ul>
+<li>This method is called (the dispatcher does not accept any other work at this point)</li>
+<li>Once this method completes, dispatchers start accepting new work in the work queue</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Driver.Resume_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>power_element_lease</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#LeaseToken'>LeaseToken</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Driver.Resume_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Resume_Result'>Driver_Resume_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### Start {#Driver.Start}
 
@@ -110,6 +151,40 @@ the server end.</p>
 
 &lt;EMPTY&gt;
 
+
+### Suspend {#Driver.Suspend}
+
+<p>Returns when the driver has suspended the hardware.
+This is called when the power element requests the off power state.
+The driver should turn off the hardware as a response to this call.</p>
+<p>Note on execution order after a suspend is requested by the power element:</p>
+<ul>
+<li>dispatchers stop accepting new work in the work queue</li>
+<li>dispatcher drains previously queued work</li>
+<li>Once all work is drained, this method is called</li>
+</ul>
+<p>The driver will not immediately |Stop| after it has been suspended.
+It will first go through |Resume| before it is told to |Stop|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Driver.Suspend_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Driver.Suspend_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Suspend_Result'>Driver_Suspend_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ## Node {#Node}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=362)*
@@ -357,8 +432,18 @@ values must be the same type.</p>
 
 &lt;EMPTY&gt;
 
+### Driver_Resume_Response  {#Driver_Resume_Response data-text="Driver_Resume_Response"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=69)*
+
+&lt;EMPTY&gt;
+
 ### Driver_Start_Response  {#Driver_Start_Response data-text="Driver_Start_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=34)*
+
+&lt;EMPTY&gt;
+
+### Driver_Suspend_Response  {#Driver_Suspend_Response data-text="Driver_Suspend_Response"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=54)*
 
 &lt;EMPTY&gt;
 
@@ -1829,8 +1914,38 @@ Will not be provided when the symbol originates from the primary parent.</p>
         </tr>
 </table>
 
+### Driver_Resume_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Resume_Result data-text="Driver_Resume_Result"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=69)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Driver_Resume_Result.response">
+<td><h3 id="Driver_Resume_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Resume_Response'>Driver_Resume_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Resume_Result.err">
+<td><h3 id="Driver_Resume_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Resume_Result.framework_err">
+<td><h3 id="Driver_Resume_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Driver_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Start_Result data-text="Driver_Start_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=34)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Start_Result.response">
@@ -1851,6 +1966,36 @@ Will not be provided when the symbol originates from the primary parent.</p>
         </tr>
         <tr id="Driver_Start_Result.framework_err">
 <td><h3 id="Driver_Start_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Driver_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Suspend_Result data-text="Driver_Suspend_Result"}
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=54)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Driver_Suspend_Result.response">
+<td><h3 id="Driver_Suspend_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Driver_Suspend_Response'>Driver_Suspend_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Suspend_Result.err">
+<td><h3 id="Driver_Suspend_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Driver_Suspend_Result.framework_err">
+<td><h3 id="Driver_Suspend_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
