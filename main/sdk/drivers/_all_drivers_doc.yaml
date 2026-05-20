@@ -2966,6 +2966,15 @@ drivers_documentation:
 - areas:
   - Graphics
   families: []
+  manufacturer: ''
+  models: []
+  name: virtio-gpu-display-rust
+  path: //src/graphics/display/drivers/virtio-gpu-display
+  short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
   manufacturer: AMLogic
   models:
   - S912
