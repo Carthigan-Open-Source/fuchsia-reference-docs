@@ -1737,6 +1737,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - SPI
+  families: []
+  manufacturer: Synopsys
+  models: []
+  name: dw-spi
+  path: //src/devices/spi/drivers/dw-spi
+  short_description: Synopsys DesignWare SPI driver
+  supported_system_configurations: []
+- areas:
+  - SPI
   families:
   - generic
   manufacturer: ''
