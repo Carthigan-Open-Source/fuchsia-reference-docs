@@ -2039,6 +2039,17 @@ drivers_documentation:
   manufacturer: Fuchsia
   models:
   - test
+  name: dt-eval-driver
+  path: //src/devices/tests/eval/devicetree/dt-eval-driver
+  short_description: Devicetree evaluation test driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Fuchsia
+  models:
+  - test
   name: fake-board
   path: //src/devices/tests/eval/devicetree/fake-board
   short_description: Fake board driver for devicetree evaluation
