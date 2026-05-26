@@ -4933,10 +4933,10 @@ the capability to read.</p>
                 <code>handle&lt;stream&gt;</code>
             </td>
             <td><p>An optional stream object, which can be used to read to and write from
-the file.</p>
-<p>Reading and writing the file using the stream object can be up to 20x
-faster than reading and writing the file using the Read and Write
-operations in the <a class='link' href='#File'>File</a> protocol.</p>
+the file more quickly than with fidl.</p>
+<p>The channel for the file <em>must</em> be held open while the stream is in use.
+Using a stream object that has outlived the channel it came from may
+result in failures or unexpected results.</p>
 </td>
         </tr>
         <tr id="FileInfo.attributes">
