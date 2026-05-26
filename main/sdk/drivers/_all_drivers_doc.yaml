@@ -2056,6 +2056,24 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: eval_driver_serve_fidl
+  path: //src/devices/tests/eval/serve-fidl/cpp
+  short_description: Driver to serve FIDL for testing
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: eval_driver_serve_fidl
+  path: //src/devices/tests/eval/serve-fidl/rust
+  short_description: Driver to serve FIDL for testing
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
