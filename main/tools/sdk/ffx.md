@@ -17871,9 +17871,9 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [compact](#ffx_storage_fxfs_compact) | Forces a (blocking) compaction of all layer files.
-| [delete_profile](#ffx_storage_fxfs_delete_profile) | Deletes a profile from a named unlocked volume. Fails during active profile record or replay.
-| [record_replay_profile](#ffx_storage_fxfs_record_replay_profile) | Starts recording a for a named unlocked volume to run for a limited number of time. If a profile exists on the volume with the given name, then it will begin replaying it. If no volume is given, then all unlocked volumes are activated for recording and replay. Fails during active profile record or replay.
-| [stop_profile](#ffx_storage_fxfs_stop_profile) | Blocks while stopping all profile recording and replay activity.
+| [delete_profile](#ffx_storage_fxfs_delete_profile) | Deletes a profile from a named unlocked volume. Fails during active profile record and/or replay.
+| [record_and_replay_profile](#ffx_storage_fxfs_record_and_replay_profile) | Starts recording a for a named unlocked volume to run for a limited number of time. If a profile exists on the volume with the given name, then it will also begin replaying it. If no volume is given, then all unlocked volumes are activated for recording and replay. Fails during active profile recording and/or replay.
+| [stop_profile](#ffx_storage_fxfs_stop_profile) | Blocks while stopping all profile recording and/or replay activity.
 
 
 
@@ -17912,7 +17912,7 @@ __Examples__
 
 #### delete_profile {#ffx_storage_fxfs_delete_profile}
 
-Deletes a profile from a named unlocked volume. Fails during active profile record or replay.
+Deletes a profile from a named unlocked volume. Fails during active profile record and/or replay.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -17938,13 +17938,13 @@ __Examples__
 
 
 
-#### record_replay_profile {#ffx_storage_fxfs_record_replay_profile}
+#### record_and_replay_profile {#ffx_storage_fxfs_record_and_replay_profile}
 
-Starts recording a for a named unlocked volume to run for a limited number of time. If a profile exists on the volume with the given name, then it will begin replaying it. If no volume is given, then all unlocked volumes are activated for recording and replay. Fails during active profile record or replay.
+Starts recording a for a named unlocked volume to run for a limited number of time. If a profile exists on the volume with the given name, then it will also begin replaying it. If no volume is given, then all unlocked volumes are activated for recording and replay. Fails during active profile recording and/or replay.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx storage fxfs record_replay_profile [-v <volume>] profile duration_secs
+Usage:  ffx storage fxfs record_and_replay_profile [-v <volume>] profile duration_secs
 
 ```
 
@@ -17959,7 +17959,7 @@ __Options__ | &nbsp;
 __Examples__
 
 
-<pre>ffx storage fxfs record_replay_profile --volume data startup 60 </pre>
+<pre>ffx storage fxfs record_and_replay_profile --volume data startup 60 </pre>
 
 
 
@@ -17969,7 +17969,7 @@ __Examples__
 
 #### stop_profile {#ffx_storage_fxfs_stop_profile}
 
-Blocks while stopping all profile recording and replay activity.
+Blocks while stopping all profile recording and/or replay activity.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
