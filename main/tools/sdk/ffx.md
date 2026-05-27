@@ -13826,6 +13826,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [create-old](#ffx_product_create-old) | Create a Product Bundle using the outputs of Product Assembly.
 | [download](#ffx_product_download) | Download Product Bundle from GCS.
+| [extract-blobs](#ffx_product_extract-blobs) | Extract all blobs from a product bundle to a target directory.
 | [get-artifacts](#ffx_product_get-artifacts) | Get the paths of a group of artifacts inside a Product Bundle.
 | [get-image-path](#ffx_product_get-image-path) | Get the path of an image inside a Product Bundle based on type and slot.
 | [get-repository](#ffx_product_get-repository) | Get the info of repository inside a Product Bundle.
@@ -13926,6 +13927,33 @@ __Examples__
         token to stdout and exit 0.
       `--auth default` let the tool decide which auth flow to use.
     </pre>
+
+
+
+
+
+
+
+### extract-blobs {#ffx_product_extract-blobs}
+
+Extract all blobs from a product bundle to a target directory.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx product extract-blobs [-p <product-bundle>] -o <out-dir> [-s <slot>] [-d <delivery-blob-type>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-p, --product-bundle</nobr> | path to the product bundle directory (optional, queries configuration if not set).
+| <nobr>-o, --out-dir</nobr> | path to the output directory where the blobs will be extracted.
+| <nobr>-s, --slot</nobr> | slot to extract from (defaults to A).
+| <nobr>-d, --delivery-blob-type</nobr> | specify the delivery blob type to compress extracted blobs to. If not specified, raw uncompressed blobs are returned.
+
+
+
 
 
 
