@@ -901,12 +901,22 @@ considered as a synonym to Role::ROUTER.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
+        <tr id="AllCounters.mle">
+<td><h3 id="AllCounters.mle" class="add-link hide-from-toc">9</h3></td>
+            <td><code>mle</code></td>
+            <td>
+                <code><a class='link' href='#MleCounters'>MleCounters</a></code>
+            </td>
+            <td><p>MLE counters.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### BorderAgentCounters  {#BorderAgentCounters data-text="BorderAgentCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=228)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=232)*
 <p>Counters associated with border agent functionality.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
@@ -1061,7 +1071,7 @@ considered as a synonym to Role::ROUTER.</p>
 ### CoexCounters  {#CoexCounters data-text="CoexCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=183)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=187)*
 <p>Counters associated with RF Coexistance.</p>
 <p>Some counters are only valid for RX or TX. See <a href="https://github.com/openthread/wpantund/blob/4ae4619/third_party/openthread/src/ncp/spinel.h#L1738-L1775">this</a> for more info.</p>
 
@@ -1356,7 +1366,7 @@ must be ignored when read and zero when set.</p>
 ### IpCounters  {#IpCounters data-text="IpCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=218)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=222)*
 <p>Counters associated with the IP layer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
 
@@ -1385,7 +1395,7 @@ must be ignored when read and zero when set.</p>
 ### MacCounters  {#MacCounters data-text="MacCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=84)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=88)*
 <p>Counters associated with the MAC layer.</p>
 <p>Some counters are only valid for RX or TX.</p>
 
@@ -1637,6 +1647,161 @@ TX only.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of frames that encountered some other error.</p>
+</td>
+        </tr>
+</table>
+
+### MleCounters  {#MleCounters data-text="MleCounters"}
+
+
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=284)*
+<p>Counters associated with the MLE.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MleCounters.disabled_role">
+<td><h3 id="MleCounters.disabled_role" class="add-link hide-from-toc">1</h3></td>
+            <td><code>disabled_role</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device entered OT_DEVICE_ROLE_DISABLED role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.detached_role">
+<td><h3 id="MleCounters.detached_role" class="add-link hide-from-toc">2</h3></td>
+            <td><code>detached_role</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device entered OT_DEVICE_ROLE_DETACHED role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.child_role">
+<td><h3 id="MleCounters.child_role" class="add-link hide-from-toc">3</h3></td>
+            <td><code>child_role</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device entered OT_DEVICE_ROLE_CHILD role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.router_role">
+<td><h3 id="MleCounters.router_role" class="add-link hide-from-toc">4</h3></td>
+            <td><code>router_role</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device entered OT_DEVICE_ROLE_ROUTER role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.leader_role">
+<td><h3 id="MleCounters.leader_role" class="add-link hide-from-toc">5</h3></td>
+            <td><code>leader_role</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device entered OT_DEVICE_ROLE_LEADER role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.attach_attempts">
+<td><h3 id="MleCounters.attach_attempts" class="add-link hide-from-toc">6</h3></td>
+            <td><code>attach_attempts</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of attach attempts while device was detached.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.partition_id_changes">
+<td><h3 id="MleCounters.partition_id_changes" class="add-link hide-from-toc">7</h3></td>
+            <td><code>partition_id_changes</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of changes to partition ID.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.better_partition_attach_attempts">
+<td><h3 id="MleCounters.better_partition_attach_attempts" class="add-link hide-from-toc">8</h3></td>
+            <td><code>better_partition_attach_attempts</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of attempts to attach to a better partition.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.better_parent_attach_attempts">
+<td><h3 id="MleCounters.better_parent_attach_attempts" class="add-link hide-from-toc">9</h3></td>
+            <td><code>better_parent_attach_attempts</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of attempts to attach to find a better parent (parent search).</p>
+</td>
+        </tr>
+        <tr id="MleCounters.disabled_time">
+<td><h3 id="MleCounters.disabled_time" class="add-link hide-from-toc">10</h3></td>
+            <td><code>disabled_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds device has been in OT_DEVICE_ROLE_DISABLED role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.detached_time">
+<td><h3 id="MleCounters.detached_time" class="add-link hide-from-toc">11</h3></td>
+            <td><code>detached_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds device has been in OT_DEVICE_ROLE_DETACHED role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.child_time">
+<td><h3 id="MleCounters.child_time" class="add-link hide-from-toc">12</h3></td>
+            <td><code>child_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds device has been in OT_DEVICE_ROLE_CHILD role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.router_time">
+<td><h3 id="MleCounters.router_time" class="add-link hide-from-toc">13</h3></td>
+            <td><code>router_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds device has been in OT_DEVICE_ROLE_ROUTER role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.leader_time">
+<td><h3 id="MleCounters.leader_time" class="add-link hide-from-toc">14</h3></td>
+            <td><code>leader_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds device has been in OT_DEVICE_ROLE_LEADER role.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.tracked_time">
+<td><h3 id="MleCounters.tracked_time" class="add-link hide-from-toc">15</h3></td>
+            <td><code>tracked_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of milliseconds tracked by previous counters.</p>
+</td>
+        </tr>
+        <tr id="MleCounters.parent_changes">
+<td><h3 id="MleCounters.parent_changes" class="add-link hide-from-toc">16</h3></td>
+            <td><code>parent_changes</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Number of times device changed its parent.</p>
 </td>
         </tr>
 </table>
