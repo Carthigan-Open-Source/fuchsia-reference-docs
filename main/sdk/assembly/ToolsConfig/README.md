@@ -10,6 +10,12 @@ Platform-provided tools for development and debugging.
             <td>Tools for storage.</td>
             <td></td>
         </tr>
+        <tr id="display">
+            <td><code>display</code></td>
+            <td><code><a class='link' href="../DisplayToolsConfig">DisplayToolsConfig</code></td>
+            <td>Tools for display.</td>
+            <td></td>
+        </tr>
         <tr id="connectivity">
             <td><code>connectivity</code></td>
             <td><code><a class='link' href="../ConnectivityToolsConfig">ConnectivityToolsConfig</code></td>

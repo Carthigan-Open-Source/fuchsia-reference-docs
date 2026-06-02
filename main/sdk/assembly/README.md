@@ -189,6 +189,10 @@ The data format to use inside the fvm.</td>
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/DisplayToolsConfig">DisplayToolsConfig</a></td>
+    <td>Platform-provided tools for development and debugging of display.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DriverDetails">DriverDetails</a></td>
     <td>Details about a package that contains drivers.</td>
 </tr>
