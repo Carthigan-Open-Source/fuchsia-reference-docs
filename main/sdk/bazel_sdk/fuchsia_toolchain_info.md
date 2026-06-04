@@ -42,7 +42,6 @@ included in the Fuchsia IDK.
 | ffx_test | ffx-test tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | ffx_test_fho_meta | ffx-test tool metadata. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | ffx_test_manifest | ffx-test tool metadata. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
-| fssh | fssh tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | fidlc | fidlc tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | fidl_format | fidl-format tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
 | fidlgen_hlcpp | fidlgen_hlcpp tool executable. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | required | - |
