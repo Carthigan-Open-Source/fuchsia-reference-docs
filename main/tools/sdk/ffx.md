@@ -1208,6 +1208,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [start](#ffx_bluetooth_connectable_start) | Make this device connectable.
+| [stop](#ffx_bluetooth_connectable_stop) | Revoke this device's connectability.
 
 
 __Examples__
@@ -1242,6 +1243,34 @@ __Examples__
 
 
 <pre>ffx bluetooth connectable start</pre>
+
+
+
+
+
+
+
+#### stop {#ffx_bluetooth_connectable_stop}
+
+Revoke this device's connectability.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx bluetooth connectable stop
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>ffx bluetooth connectable stop</pre>
 
 
 
@@ -1537,7 +1566,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [start](#ffx_bluetooth_discoverable_start) | Make this device discoverable.
-| [stop](#ffx_bluetooth_discoverable_stop) | Revoking this device's discoverability.
+| [stop](#ffx_bluetooth_discoverable_stop) | Revoke this device's discoverability.
 
 
 __Examples__
@@ -1581,7 +1610,7 @@ __Examples__
 
 #### stop {#ffx_bluetooth_discoverable_stop}
 
-Revoking this device's discoverability.
+Revoke this device's discoverability.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
