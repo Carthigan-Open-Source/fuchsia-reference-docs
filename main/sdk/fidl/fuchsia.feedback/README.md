@@ -402,7 +402,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### FilingError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FilingError data-text="FilingError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=187)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=195)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
@@ -437,7 +437,7 @@ Type: <code>uint32</code>
 ### FilingSuccess [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FilingSuccess data-text="FilingSuccess"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=177)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=185)*
 <p>&quot;Memory&quot; refers to a non-persistent location, e.g. a memory-backed
 filesystem.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -791,6 +791,15 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code>string:1024</code>
             </td>
             <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
+<p>Internally, the program name is used to persist the report in case it can't be uploaded
+immediately. As a result, it's sanitized when used as a filesystem path, e.g., stripped of
+any fuchsia-pkg:// prefix. ZX_ERR_INVALID_ARGS will be returned if the sanitized program
+name is any of the following:</p>
+<ul>
+<li>&quot;&quot;</li>
+<li>&quot;.&quot;</li>
+<li>&quot;..&quot;</li>
+</ul>
 </td>
         </tr>
         <tr id="CrashReport.specific_report">
@@ -962,7 +971,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 ### FileReportResults  {#FileReportResults data-text="FileReportResults"}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=166)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=174)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
@@ -1130,7 +1139,7 @@ excluding any time spent in suspend-to-idle.</p>
 ### NativeCrashReport [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NativeCrashReport data-text="NativeCrashReport"}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=130)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=138)*
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
 <table>
@@ -1185,7 +1194,7 @@ excluding any time spent in suspend-to-idle.</p>
 ### RuntimeCrashReport [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RuntimeCrashReport data-text="RuntimeCrashReport"}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=154)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=162)*
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
 <table>
@@ -1282,7 +1291,7 @@ separately to index or augment them so we provide them separately as well.</p>
 </table>
 
 ### SpecificCrashReport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpecificCrashReport data-text="SpecificCrashReport"}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=118)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=126)*
 <p>Represents a specific crash report.</p>
 <p>Add a new member when the server needs to special case how it handles certain annotations and
 attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
@@ -1351,7 +1360,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
         <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=151">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=159">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -1360,7 +1369,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 </td>
         </tr>
         <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=147">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=155">MAX_EXCEPTION_TYPE_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -1409,7 +1418,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
         <tr id="MAX_PROCESS_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=126">MAX_PROCESS_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=134">MAX_PROCESS_NAME_LENGTH</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -1434,7 +1443,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 </td>
         </tr>
         <tr id="MAX_THREAD_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=127">MAX_THREAD_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=135">MAX_THREAD_NAME_LENGTH</a></td>
                 <td>
                     <code>64</code>
                 </td>
