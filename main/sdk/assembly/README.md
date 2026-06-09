@@ -159,6 +159,10 @@ Platform configuration options for the component id index which describes consis
     <td>Platform-provided tools for development and debugging connectivity.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ControllerCodecs">ControllerCodecs</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/CprngConfig">CprngConfig</a></td>
     <td>Options for cprng behaviors</td>
 </tr>

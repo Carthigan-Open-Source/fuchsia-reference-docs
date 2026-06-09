@@ -12,7 +12,7 @@ Configuration options for Bluetooth hands free calling.
         </tr>
         <tr id="controller_encodes">
             <td><code>controller_encodes</code></td>
-            <td><code>vector</code></td>
+            <td><code><a class='link' href="../ControllerCodecs">ControllerCodecs</code></td>
             <td>Set of codec ids that the Bluetooth controller can encode. Codecs not supported will be ignored. Codecs not in this list but in codecs_supported will be encoded locally and sent inband.</td>
             <td></td>
         </tr>
