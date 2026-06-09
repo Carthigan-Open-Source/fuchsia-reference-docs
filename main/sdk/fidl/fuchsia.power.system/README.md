@@ -65,20 +65,20 @@ function (clock trees, power domains, etc.).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 
-### AcquireLongWakeLease {#ActivityGovernor.AcquireLongWakeLease}
+### AcquireUnmonitoredWakeLease {#ActivityGovernor.AcquireUnmonitoredWakeLease}
 
-<p>Creates a long-term lease that blocks suspension of the hardware platform.</p>
+<p>Creates an unmonitored lease that blocks suspension of the hardware platform.</p>
 <p>The hardware platform will not suspend as long as a valid
 <a class='link' href='#LeaseToken'>LeaseToken</a> exists.</p>
 <p>This is intended for leases expected to be held for extended periods.
 Unlike normal wake leases, the server does not monitor the duration
-of a long wake lease and will not log a runtime error if it exceeds
+of an unmonitored wake lease and will not file a crash report if it exceeds
 preconfigured alert thresholds.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
-#### Request {#ActivityGovernor.AcquireLongWakeLease_Request}
+#### Request {#ActivityGovernor.AcquireUnmonitoredWakeLease_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -91,14 +91,14 @@ preconfigured alert thresholds.</p>
 </table>
 
 
-#### Response {#ActivityGovernor.AcquireLongWakeLease_Response}
+#### Response {#ActivityGovernor.AcquireUnmonitoredWakeLease_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#ActivityGovernor_AcquireLongWakeLease_Result'>ActivityGovernor_AcquireLongWakeLease_Result</a></code>
+                <code><a class='link' href='#ActivityGovernor_AcquireUnmonitoredWakeLease_Result'>ActivityGovernor_AcquireUnmonitoredWakeLease_Result</a></code>
             </td>
         </tr>
 </table>
@@ -467,12 +467,12 @@ does <em>not</em> block in this way and is safe to call.)</p>
 
 ## **STRUCTS**
 
-### ActivityGovernor_AcquireLongWakeLease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireLongWakeLease_Response data-text="ActivityGovernor_AcquireLongWakeLease_Response"}
+### ActivityGovernor_AcquireUnmonitoredWakeLease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireUnmonitoredWakeLease_Response data-text="ActivityGovernor_AcquireUnmonitoredWakeLease_Response"}
 *Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=256)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ActivityGovernor_AcquireLongWakeLease_Response.token">
+        <tr id="ActivityGovernor_AcquireUnmonitoredWakeLease_Response.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#LeaseToken'>LeaseToken</a></code>
@@ -838,28 +838,28 @@ Required.</p>
 
 ## **UNIONS**
 
-### ActivityGovernor_AcquireLongWakeLease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireLongWakeLease_Result data-text="ActivityGovernor_AcquireLongWakeLease_Result"}
+### ActivityGovernor_AcquireUnmonitoredWakeLease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireUnmonitoredWakeLease_Result data-text="ActivityGovernor_AcquireUnmonitoredWakeLease_Result"}
 *Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ActivityGovernor_AcquireLongWakeLease_Result.response">
-<td><h3 id="ActivityGovernor_AcquireLongWakeLease_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.response">
+<td><h3 id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ActivityGovernor_AcquireLongWakeLease_Response'>ActivityGovernor_AcquireLongWakeLease_Response</a></code>
+                <code><a class='link' href='#ActivityGovernor_AcquireUnmonitoredWakeLease_Response'>ActivityGovernor_AcquireUnmonitoredWakeLease_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="ActivityGovernor_AcquireLongWakeLease_Result.err">
-<td><h3 id="ActivityGovernor_AcquireLongWakeLease_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.err">
+<td><h3 id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AcquireWakeLeaseError'>AcquireWakeLeaseError</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="ActivityGovernor_AcquireLongWakeLease_Result.framework_err">
-<td><h3 id="ActivityGovernor_AcquireLongWakeLease_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.framework_err">
+<td><h3 id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
