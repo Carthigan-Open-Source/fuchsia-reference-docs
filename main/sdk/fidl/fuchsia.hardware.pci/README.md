@@ -10,8 +10,8 @@
 
 ## Bus {#Bus}
 *Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=67)*
-<p>The Bus protocol provides information about PCI device children on the PCI
-providing the service.</p>
+<p>The Bus service provides information about devices on a particular bus. It
+is used by clients like lspci, not drivers.</p>
 
 
 ### GetDevices {#Bus.GetDevices}
@@ -2476,6 +2476,19 @@ Type: <code>uint16</code>
 
 ## **SERVICES**
 
+### BusService {#BusService data-text="BusService"}
+
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=566)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="bus">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=567">bus</a></td>
+            <td>
+                <code>fuchsia.hardware.pci/Bus</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=561)*
