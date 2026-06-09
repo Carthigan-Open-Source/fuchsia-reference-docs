@@ -278,6 +278,9 @@ toc:
   - title: fuchsia.hardware.mailbox
     path: /reference/fidl/fuchsia.hardware.mailbox
     version_added: "HEAD"
+  - title: fuchsia.hardware.mediacodec
+    path: /reference/fidl/fuchsia.hardware.mediacodec
+    version_added: "HEAD"
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
     version_added: "7"

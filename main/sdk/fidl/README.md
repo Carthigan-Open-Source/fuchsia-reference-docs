@@ -374,6 +374,10 @@ and aims to be an exact translation of an existing API.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.mediacodec/index">fuchsia.hardware.mediacodec</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.network/index">fuchsia.hardware.network</a></td>
     <td></td>
 </tr>
