@@ -3495,9 +3495,10 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2  {#ImageFormat_2 data-text="ImageFormat_2"}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=443)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=444)*
 <p>Describes how an image is represented.</p>
-<p>This type is deprecated for new code, but is still used by some camera code.</p>
+<p>This type is deprecated for new code, but is still used by some camera code
+and by StreamProcessor (for now).</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

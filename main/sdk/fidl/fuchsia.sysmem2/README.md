@@ -139,6 +139,9 @@ this call.</p>
 child VMO isn't considered a &quot;sysmem VMO&quot; for purposes of this call.</p>
 <ul>
 <li>request <code>vmo</code> A handle to a sysmem-provided VMO (or see errors).</li>
+<li>request <code>need_weak</code> Iff set to true, the response will have weak_vmo
+set to a weak VMO for the buffer, regardless of whether <code>vmo</code> in the
+request was weak or strong.</li>
 </ul>
 <ul>
 <li>response <code>buffer_collection_id</code> The buffer collection ID, which is
@@ -151,21 +154,36 @@ logical buffer, even if the VMO koids differ. The <code>buffer_index</code> is
 only unique across buffers of a buffer collection. For a given buffer,
 the combination of <code>buffer_collection_id</code> and <code>buffer_index</code> is unique
 per boot.</li>
-<li>response <code>close_weak_asap</code> Iff <code>vmo</code> is a handle to a weak sysmem VMO,
-the <code>close_weak_asap</code> field will be set in the response. This handle
-will signal <code>ZX_EVENTPAIR_PEER_CLOSED</code> when all weak VMO handles to
-the buffer should be closed as soon as possible. This is signalled
-shortly after all strong sysmem VMOs to the buffer are closed
-(including any held indirectly via strong <code>BufferCollectionToken</code> or
-strong <code>BufferCollection</code>). Failure to close all weak sysmem VMO
-handles to the buffer quickly upon <code>ZX_EVENTPAIR_PEER_CLOSED</code> is
-considered a VMO leak caused by the client still holding a weak sysmem
-VMO handle and results in loud complaints to the log by sysmem. The
-buffers of a collection can be freed independently of each other. The
+<li>response <code>close_weak_asap</code> Iff <code>vmo</code> is a handle to a weak sysmem VMO
+OR need_weak is set to true, the <code>close_weak_asap</code> field will be set
+in the response. This handle will signal <code>ZX_EVENTPAIR_PEER_CLOSED</code>
+when all weak VMO handles to the buffer should be closed as soon as
+possible. This is signalled shortly after all strong sysmem VMOs to
+the buffer are closed (including any held indirectly via strong
+<code>BufferCollectionToken</code> or strong <code>BufferCollection</code>). Failure to
+close all weak sysmem VMO handles to the buffer quickly upon
+<code>ZX_EVENTPAIR_PEER_CLOSED</code> is considered a VMO leak caused by the
+client still holding a weak sysmem VMO handle and results in loud
+complaints to the log by sysmem (after a delay). The buffers of a
+collection can be freed independently of each other. The
 <code>ZX_EVENTPAIR_PEER_CLOSED</code> may already be signalled before the
-response arrives at the client. A client that isn't prepared to handle
-weak sysmem VMOs, on seeing this field set, can close all handles to
-the buffer and fail any associated request.</li>
+response arrives at the client. A client that isn't prepared to
+directly handle weak sysmem VMOs and waiting on close_weak_asap, on
+seeing this field set in response to a request that had need_weak
+un-set, typically should ignore the fact that the vmo handle was a
+weak vmo handle; typically another participant that's also a client of
+this participant via some other protocol has taken responsibility for
+ensuring that this participant will close all handles to the buffer,
+typically by shutting down this participant's context holding a vmo
+handle in some other way. That said, it is not harmful for both
+participants to directly handle close_weak_asap, even if one
+participant can take responsibility for handling close_weak_asap. See
+also <code>[fuchsia.sysmem2/Node.SetWeakOk]</code> for_child_nodes_also.</li>
+<li>response <code>weak_vmo</code> This field is set in the response iff the request
+had <code>need_weak</code> set to true. When set, this is a weak VMO handle to
+the same buffer as <code>vmo</code> in the request, but may not have the same
+koid as <code>vmo</code> had (this applies regardless of whether <code>vmo</code> was strong
+or weak).</li>
 </ul>
 <ul>
 <li>error <code>[fuchsia.sysmem2/Error.NOT_FOUND]</code> - the vmo isn't a sysmem
@@ -175,14 +193,11 @@ alive for purposes of responding to this call. Because of this,
 ZX_ERR_NOT_FOUND errors are unambiguous (even if there are no other
 handles to the VMO when calling; even if other handles are closed
 before the GetVmoInfo response arrives at the client).</li>
-<li>error <code>[fuchsia.sysmem2/Error.HANDLE_ACCESS_DENIED]</code> The vmo isn't
-capable of being used with GetVmoInfo due to rights/capability
-attenuation. The VMO needs to be usable with <a class='link' href='#zx_vmo_get_info'>zx_vmo_get_info</a> with
-topic <a class='link' href='#ZX_INFO_HANDLE_BASIC'>ZX_INFO_HANDLE_BASIC</a>.
-&#42; error <code>[fuchsia.sysmem2/Error.UNSPECIFIED]</code> The request failed for an
-unspecified reason. See the log for more info.
-&#42; error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION]</code> The vmo field
-wasn't set, or there was some other problem with the request field(s).</li>
+<li>error <code>[fuchsia.sysmem2/Error.UNSPECIFIED]</code> The request failed for an
+unspecified reason. See the log for more info.</li>
+<li>error <code>[fuchsia.sysmem2/Error.PROTOCOL_DEVIATION]</code> The vmo field
+wasn't set, or there was some other problem with the request field(s).
+See the log.</li>
 </ul>
 
 
@@ -872,16 +887,6 @@ collection.</p>
 <p>For buffer allocation to be attempted, all holders of a
 <code>BufferCollection</code> client end need to call <code>SetConstraints</code> before
 sysmem will attempt to allocate buffers.</p>
-<ul>
-<li>request <code>constraints</code> These are the constraints on the buffer
-collection imposed by the sending client/participant.  The
-<code>constraints</code> field is not required to be set. If not set, the client
-is not setting any actual constraints, but is indicating that the
-client has no constraints to set. A client that doesn't set the
-<code>constraints</code> field won't receive any VMO handles, but can still find
-out how many buffers were allocated and can still refer to buffers by
-their <code>buffer_index</code>.</li>
-</ul>
 
 
 
@@ -2097,7 +2102,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1106)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1151)*
 <p>The sysmem implementation is consistent with a logical / conceptual model of
 allocation / logical allocation as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -3829,7 +3834,7 @@ server propagation of failures.</li>
 ## **STRUCTS**
 
 ### BufferCollection_CheckAllBuffersAllocated_Response  {#BufferCollection_CheckAllBuffersAllocated_Response data-text="BufferCollection_CheckAllBuffersAllocated_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=817)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=862)*
 
 &lt;EMPTY&gt;
 
@@ -3839,7 +3844,7 @@ server propagation of failures.</li>
 &lt;EMPTY&gt;
 
 ### PixelFormatAndModifier  {#PixelFormatAndModifier data-text="PixelFormatAndModifier"}
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=323)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=335)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3897,7 +3902,7 @@ needs to specify <code>ImageFormatConstraints</code> without constraining the
 ### CoherencyDomain [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain data-text="CoherencyDomain"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=317)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=329)*
 <p><code>INACCESSIBLE</code> is only for cases where there is no CPU access to the
 buffers.</p>
 <p>Device-local memory that isn't reachable from the CPU is <code>CoherencyDomain</code>
@@ -4042,6 +4047,14 @@ exist and were considered, causing sysmem to give up on allocating
 rather than enumerate the rest.</p>
 </td>
         </tr>
+        <tr id="Error.NO_MORE_STRONG_VMO_HANDLES">
+<td><h3 id="Error.NO_MORE_STRONG_VMO_HANDLES" class="add-link hide-from-toc">NO_MORE_STRONG_VMO_HANDLES</h3></td>
+            <td><code>9</code></td>
+            <td><p><code>GetVmoInfo</code> can fail with this error if <code>need_weak</code> is set to true and
+no more strong vmo handles remain to the logical buffer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
@@ -4109,7 +4122,7 @@ rather than enumerate the rest.</p>
 ### AllocatorGetVmoInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AllocatorGetVmoInfoRequest data-text="AllocatorGetVmoInfoRequest"}
 
 
-*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=223)*
+*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=238)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4122,6 +4135,115 @@ rather than enumerate the rest.</p>
             <td><p><code>vmo</code> is required to be set; ownership is transferred to the server
 so in most cases a client will duplicate a handle and transfer the
 duplicate via this field.</p>
+<p>The GetVmoInfo call will fail with <code>NOT_FOUND</code> if this VMO isn't a
+sysmem-provided VMO. Children of sysmem-provided VMOs don't count as
+sysmem-provided VMOs.</p>
+<p>Assuming this is a sysmem-provided VMO, the handle can be a sysmem
+strong VMO handle or a sysmem weak VMO handle.</p>
+<p>If this field is sysmem weak VMO handle, <code>close_weak_asap</code> will be
+set in the response (not the only reason for close_weak_asap to be
+set).</p>
+<p>This field is required.</p>
+</td>
+        </tr>
+        <tr id="AllocatorGetVmoInfoRequest.need_weak">
+<td><h3 id="AllocatorGetVmoInfoRequest.need_weak" class="add-link hide-from-toc">2</h3></td>
+            <td><code>need_weak</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Iff set to true, a successful response will have weak_vmo set to a
+sysmem weak VMO handle for the buffer, regardless of whether the vmo
+handle in the request was weak or not.</p>
+<p>Also, when <code>weak_vmo</code> is set in the response, <code>close_weak_asap</code> will
+also be set in the response, whether <code>vmo</code> was sysmem strong or
+sysmem weak (not the only reason for close_weak_asap to be set).</p>
+<p>If set to true and <code>vmo</code> is a weak vmo and there aren't any
+remaining strong vmo handles for the logical buffer (and the sysmem
+server has had a chance to notice that), the request will fail with
+<code>Error.NO_MORE_STRONG_VMO_HANDLES</code>.</p>
+<p>This field is optional. The default is false.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="AllocatorGetVmoInfoRequest.need_single_buffer_settings">
+<td><h3 id="AllocatorGetVmoInfoRequest.need_single_buffer_settings" class="add-link hide-from-toc">3</h3></td>
+            <td><code>need_single_buffer_settings</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Iff set to true, a successful response will have
+single_buffer_settings set to the SingleBufferSettings for the
+buffer's buffer collection.</p>
+<p>The fields in SingleBufferSettings can be thought of as similar in
+nature to the information available from zx_object_get_info with
+topic ZX_INFO_VMO, which doesn't require any rights on the VMO
+handle to succeed. This information can be needed by the caller to
+know how to correctly handle / use the VMO. Similarly, this call
+doesn't require any particular rights in order to get
+single_buffer_settings - just ZX_RIGHT_TRANSFER for the client's
+message to send successfully, and of course the <code>vmo</code> field must be
+a handle to a sysmem-provided VMO.</p>
+<p>Clients should avoid manually checking whether
+<code>single_buffer_settings</code> is consistent with the client's
+BufferCollectionConstraints (or at least, shouldn't only rely on
+that checking in the client). To have sysmem check, see
+<code>constraints_to_check</code>.</p>
+<p>This field is optional. The default is false.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="AllocatorGetVmoInfoRequest.constraints_to_check">
+<td><h3 id="AllocatorGetVmoInfoRequest.constraints_to_check" class="add-link hide-from-toc">4</h3></td>
+            <td><code>constraints_to_check</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
+            </td>
+            <td><p>Iff set, <code>constraints_ok</code> will be set in the response indicating
+whether the sent constraints are compatible with the parent buffer
+collection as allocated.</p>
+<p>Buffer counts are not checked for consistency, as there's no way for
+sysmem to know whether the passed-in <code>vmo</code> was originally handed out
+to the same logical participant that's now checking the vmo against
+its constraints, and we also want to avoid adding things that might
+lock sysmem into a static number of buffers per collection.</p>
+<p>This can be thought of as checking <code>constraints_to_check</code> against
+the <code>single_buffer_settings</code> (if that is/were requested), but sysmem
+is free to check against additional info as well (such as a
+hypothetical future sysmem3's buffer collection info, or modified
+semantics for sysmem2 fields that this client hasn't opted into, or
+similar). In other words, clients should let sysmem do this check,
+regardless of whether the client also does some checking of its own.</p>
+<p>This field is optional. If un-set, no constraints checking occurs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="AllocatorGetVmoInfoRequest.vmo_settings_to_check">
+<td><h3 id="AllocatorGetVmoInfoRequest.vmo_settings_to_check" class="add-link hide-from-toc">5</h3></td>
+            <td><code>vmo_settings_to_check</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>If set, <code>vmo_settings_match</code> will be set to indicate whether the
+parent collection of <code>vmo</code> and <code>vmo_settings_to_check</code> have the same
+SingleBufferSettings. This will be true if both are the same VMO,
+will be true if both VMOs are from the same collection, and can also
+be true if two VMOs from different collections have the same
+SingleBufferSettings.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="AllocatorGetVmoInfoRequest.vmo_settings_to_check_ignore_size">
+<td><h3 id="AllocatorGetVmoInfoRequest.vmo_settings_to_check_ignore_size" class="add-link hide-from-toc">6</h3></td>
+            <td><code>vmo_settings_to_check_ignore_size</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When vmo_settings_to_check is set to a VMO and
+vmo_settings_to_check_ignore_size is set to true, the buffer size
+is ignored when comparing the two buffer's settings. This can be
+useful to set when checking video decoder input buffers.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -4171,7 +4293,7 @@ duplicate via this field.</p>
 ### Allocator_GetVmoInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Allocator_GetVmoInfo_Response data-text="Allocator_GetVmoInfo_Response"}
 
 
-*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=228)*
+*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=331)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4181,7 +4303,9 @@ duplicate via this field.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The buffer_collection_id and buffer_index together uniquely identify
+a buffer per boot.</p>
+</td>
         </tr>
         <tr id="Allocator_GetVmoInfo_Response.buffer_index">
 <td><h3 id="Allocator_GetVmoInfo_Response.buffer_index" class="add-link hide-from-toc">2</h3></td>
@@ -4189,7 +4313,19 @@ duplicate via this field.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The buffer_collection_id and buffer_index together uniquely identify
+a buffer per boot.</p>
+<p>This buffer_index is in the same space as specified/implied by
+<code>BufferCollectionInfo</code> from collection allocation.</p>
+<p>Clients that don't have direct control over the provenance of <code>vmo</code>
+should assume that buffer_index could be any uint64. Such clients
+may wish to check the buffer_collection_id against client-known
+buffer collections before looking at buffer_index, and/or ensure
+that looking up a client-known buffer by buffer_collection_id and
+buffer_index doesn't rely on buffer_index(s) being packed near 0, at
+least until a client-known buffer is found that the client knows
+will have buffer_index packed near 0.</p>
+</td>
         </tr>
         <tr id="Allocator_GetVmoInfo_Response.close_weak_asap">
 <td><h3 id="Allocator_GetVmoInfo_Response.close_weak_asap" class="add-link hide-from-toc">3</h3></td>
@@ -4197,7 +4333,76 @@ duplicate via this field.</p>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td><p>If vmo was a sysmem weak VMO handle or need_weak was set to true (or
+both), this field will be set. Later when ZX_EVENTPAIR_PEER_CLOSED
+is signalled on this eventpair endpoint, all weak VMO handles to
+this buffer should be closed asap (all strong VMO handles were
+already closed by this point). In some cases, a client may be able
+to rely on a different participant to notice and inform the client,
+so this field being set is potentially ignore-able by some clients.</p>
+<p>Client authors should ensure that when the buffer's close_weak_asap
+server_end closes, the client will close all handles to the buffer
+as soon as possible. This can be achieved directly or indirectly.
+Client authors should not assume that this is achieved indirectly.</p>
+</td>
+        </tr>
+        <tr id="Allocator_GetVmoInfo_Response.weak_vmo">
+<td><h3 id="Allocator_GetVmoInfo_Response.weak_vmo" class="add-link hide-from-toc">4</h3></td>
+            <td><code>weak_vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>Iff <code>need_weak</code> was set to true, this field is set to a sysmem weak
+VMO handle to the same sysmem buffer (assuming no Error). The koid
+may be different than the koid of the <code>vmo</code> in the request,
+regardless of whether <code>vmo</code> in the request was a strong or weak VMO
+handle. The <code>weak_vmo</code> will have no more rights than the <code>vmo</code>
+handle had. In most cases, the client should also retain
+<code>close_weak_asap</code> and notice when ZX_EVENTPAIR_PEER_CLOSED is
+signalled and close the <code>weak_vmo</code> (and any handles to child VMOs)
+ASAP.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Allocator_GetVmoInfo_Response.single_buffer_settings">
+<td><h3 id="Allocator_GetVmoInfo_Response.single_buffer_settings" class="add-link hide-from-toc">5</h3></td>
+            <td><code>single_buffer_settings</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
+            </td>
+            <td><p>Iff <code>need_single_buffer_settings</code> is set, this field will be set to
+the SingleBufferSettings of the vmo's collection. See also
+<code>[fuchsia.sysmem2/Allocator.GetVmoInfo]</code>
+<code>need_single_buffer_settings</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Allocator_GetVmoInfo_Response.constraints_ok">
+<td><h3 id="Allocator_GetVmoInfo_Response.constraints_ok" class="add-link hide-from-toc">6</h3></td>
+            <td><code>constraints_ok</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Iff <code>constraints_to_check</code> was set, this field will be set. If true,
+the vmo conforms to <code>constraints_to_check</code>. If false, the vmo does
+not conform to <code>constraints_to_check</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Allocator_GetVmoInfo_Response.vmo_settings_match">
+<td><h3 id="Allocator_GetVmoInfo_Response.vmo_settings_match" class="add-link hide-from-toc">7</h3></td>
+            <td><code>vmo_settings_match</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Iff <code>vmo_settings_to_check</code> was set, this field will be set. If
+true, <code>vmo</code> and <code>vmo_settings_to_check</code> have the same
+SingleBufferSettings. If false, <code>vmo</code> and <code>vmo_settings_to_check</code>
+have different SingleBufferSettings. The reason for not matching may
+not be visible to the client if SingleBufferSettings has a new field
+or similar.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 
@@ -4221,7 +4426,7 @@ duplicate via this field.</p>
 ### BufferCollectionAttachLifetimeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachLifetimeTrackingRequest data-text="BufferCollectionAttachLifetimeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1010)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1055)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4246,7 +4451,7 @@ duplicate via this field.</p>
 ### BufferCollectionAttachTokenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachTokenRequest data-text="BufferCollectionAttachTokenRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=918)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=963)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4446,8 +4651,20 @@ specify any <code>image_format_constraints</code> entries.</p>
 ### BufferCollectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo data-text="BufferCollectionInfo"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=59)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=72)*
 <p>Information about a buffer collection and its buffers.</p>
+<p>When adding fields to this table, see also
+fuchsia.sysmem2/Allocator.GetVmoInfo, redacted_buffer_collection_info, and
+RedactBufferCollectionInfo. Consider whether a client with only
+ZX_RIGHT_TRANSFER right on a sysmem vmo handle, calling GetVmoInfo, should
+be given the information in the new field, or whether it should be un-set
+during redaction. GetVmoInfo is analogous to zx_object_get_info with topic
+ZX_INFO_VMO, which doesn't require the VMO handle to have any rights - just
+needs to be a handle to a VMO. Fields that are necessary to correctly use a
+single sysmem VMO in isolation are generally ok (but still think about it
+field by field). Fields that are not necessary to correctly use a single
+sysmem VMO in isolation should probably be redacted for GetVmoInfo
+redacted_buffer_collection_info.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
@@ -4487,6 +4704,8 @@ use to the participant.</p>
 <p>This field will always be set by sysmem, even if the participant doesn't
 specify any buffer usage (but the <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#VmoBuffer.vmo'>VmoBuffer.vmo</a>
 sub-field within this field won't be set in that case).</p>
+<p>In the response from <code>[fuchsia.sysmem2/Allocator.GetVmoInfo]</code>, in the
+redacted_buffer_collection_info, this field is un-set.</p>
 </td>
         </tr>
         <tr id="BufferCollectionInfo.buffer_collection_id">
@@ -4512,7 +4731,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionSetConstraintsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionSetConstraintsRequest data-text="BufferCollectionSetConstraintsRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=764)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=755)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4522,7 +4741,59 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
             <td>
                 <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
             </td>
-            <td></td>
+            <td><p>These are the constraints on the buffer collection imposed by the
+sending client/participant.  The <code>constraints</code> field is not required
+to be set. If not set, the client is not setting any actual
+constraints, but is indicating that the client has no constraints to
+set. A client that doesn't set the <code>constraints</code> field won't receive
+any VMO handles, but can still find out how many buffers were
+allocated and can still refer to buffers by their <code>buffer_index</code>.</p>
+</td>
+        </tr>
+        <tr id="BufferCollectionSetConstraintsRequest.must_match_vmo">
+<td><h3 id="BufferCollectionSetConstraintsRequest.must_match_vmo" class="add-link hide-from-toc">2</h3></td>
+            <td><code>must_match_vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>This field should only be set if a client must force the new buffer
+collection to have exactly identical SingleBufferSettings as a
+previously-allocated collection, else the allocation must fail.</p>
+<p>Setting this field nails down all the constraints except the buffer
+count, so clients shouldn't expect this to work unless the overall
+set of participants on this logical buffer collection is the same as
+for the previous allocation (though this isn't strictly required to
+be true). Even then, if any participant indicates different
+constraints than for this VMO's collection, the allocation is fairly
+likely to fail. For these reasons, clients will want to avoid
+setting this field unless it's really needed.</p>
+<p>The <code>must_match_vmo</code> handle must be a handle to a sysmem-provided
+VMO, else the logical buffer collection will fail. To check whether
+a VMO handle refers to a sysmem-provided VMO before setting this
+field (if not already known), see
+<code>[fuchsia.sysmem2/Allocator.GetVmoInfo]</code>.</p>
+<p>This still ensures that constraints of other participants are
+satisfied as well, else the allocation will fail.</p>
+<p>This field is a VMO rather than SingleBufferSettings so that adding
+a new field to SingleBufferSettings remains compatible with this
+mechanism without needing to update/rebuild all clients using this
+mechanism to copy the new field.</p>
+<p>This field is a VMO rather than a &quot;handle to a SingleBufferSettings&quot;
+(or similar) to avoid this field causing allocation failure when
+there are zero actual still-existing buffers to match (in which case
+not setting this field is better than letting an already-gone buffer
+dictate the settings for new buffers).</p>
+<p>Clients should avoid keeping a buffer alive just to use it with this
+field; instead drop the old buffer when appropriate, and allocate
+new buffer(s) like it's the first allocation after boot again.</p>
+<p>See also <code>[fuchsia.sysmem2/BufferCollection.AttachToken]</code> which is a
+substantially different mechanism, but might be a workable
+alternative to setting this feild in a few (but not all) situations
+that would otherwise need to set this field.</p>
+<p>In most cases the constraints field should specify all the necessary
+constraints known to the client, and this field should not be set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 
@@ -4588,7 +4859,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1134)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1179)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4615,7 +4886,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroupCreateChildrenSyncRequest  {#BufferCollectionTokenGroupCreateChildrenSyncRequest data-text="BufferCollectionTokenGroupCreateChildrenSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1172)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1217)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4632,7 +4903,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionTokenGroup_CreateChildrenSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Response data-text="BufferCollectionTokenGroup_CreateChildrenSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1174)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1219)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4666,7 +4937,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollection_WaitForAllBuffersAllocated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Response data-text="BufferCollection_WaitForAllBuffersAllocated_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=801)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=846)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4683,7 +4954,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=208)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=209)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
@@ -4813,12 +5084,27 @@ that the secure heap is acceptable via <code>heap_permitted</code>, or specify
 <code>NONE_USAGE</code>.</p>
 </td>
         </tr>
+        <tr id="BufferMemoryConstraints.min_physical_base_alignment">
+<td><h3 id="BufferMemoryConstraints.min_physical_base_alignment" class="add-link hide-from-toc">9</h3></td>
+            <td><code>min_physical_base_alignment</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>If physically_contiguous_required is false or un-set, this field must
+also be un-set.</p>
+<p>When set, this field must be non-zero and must be a power of 2 (only 1
+bit set to 1, rest all 0).</p>
+<p>When set, this is the minimum alignment of the base physical address of
+each buffer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### BufferMemorySettings  {#BufferMemorySettings data-text="BufferMemorySettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=126)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=147)*
 <p>These are memory-related settings for all buffers of a buffer collection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -5249,7 +5535,7 @@ during aggregation by the assembly tool).</p>
 ### Heap  {#Heap data-text="Heap"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=177)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=178)*
 <p>A reference to a heap instance.</p>
 <p>A given heap instance can have more than one <code>Heap</code> which can be used to
 refer to the heap instance. Comparing <code>Heap</code> tables without knowledge of
@@ -5300,7 +5586,7 @@ field for the heap indicated in
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=340)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=352)*
 <p>Describes constraints on layout of image data in buffers.</p>
 
 <table>
@@ -6438,7 +6724,7 @@ may ZX_PANIC().</p>
 ### SingleBufferSettings  {#SingleBufferSettings data-text="SingleBufferSettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=109)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=130)*
 <p>These settings and constraints apply to all the buffers in the collection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 
@@ -6538,7 +6824,7 @@ loudly via syslog (currently 5s later).</p>
 ## **UNIONS**
 
 ### Allocator_GetVmoInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Allocator_GetVmoInfo_Result data-text="Allocator_GetVmoInfo_Result"}
-*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=228)*
+*Defined in [fuchsia.sysmem2/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/allocator.fidl;l=331)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Allocator_GetVmoInfo_Result.response">
@@ -6590,7 +6876,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollectionTokenGroup_CreateChildrenSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Result data-text="BufferCollectionTokenGroup_CreateChildrenSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1174)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1219)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.response">
@@ -6634,7 +6920,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_CheckAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BufferCollection_CheckAllBuffersAllocated_Result data-text="BufferCollection_CheckAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=817)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=862)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_CheckAllBuffersAllocated_Result.response">
@@ -6664,7 +6950,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_WaitForAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Result data-text="BufferCollection_WaitForAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=801)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=846)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_WaitForAllBuffersAllocated_Result.response">
