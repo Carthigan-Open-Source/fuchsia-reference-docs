@@ -53,7 +53,7 @@ returns. Non-compliance results in channel closure.</p>
 <p>Batching: The caller is expected to batch-inject all events that share the
 same timestamp (e.g., multiple finger samples). There may be multiple such
 batches per injection call.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
