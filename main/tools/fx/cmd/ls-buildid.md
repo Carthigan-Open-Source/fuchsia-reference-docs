@@ -10,9 +10,9 @@ directories, prebuilt .build-id directories, and (optionally) within
 Google Cloud Storage (GCS).
 
 Search includes GCS by default, but this can be overridden to be strictly
-local with `--local`. Remote search takes a dependency on `gcloud` and
-`gsutil` both being on one's $PATH, as well as users having authenticated
-with GCS via `gcloud auth login`.
+local with `--local`. Remote search takes a dependency on `gcloud` being on
+one's $PATH, as well as users having authenticated with GCS via
+`gcloud auth login`.
 
 It is assumed that build directories are of all of the form
 $FUCHSIA_DIR/out/foo.
