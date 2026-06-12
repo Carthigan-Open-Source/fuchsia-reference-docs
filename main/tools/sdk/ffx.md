@@ -18594,13 +18594,14 @@ Authorize subcommand.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target fastboot authorize
+Usage:  ffx target fastboot authorize [-p <product-bundle>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>-p, --product-bundle</nobr> | path to a product bundle to extract SSH key upload method from
 
 
 
