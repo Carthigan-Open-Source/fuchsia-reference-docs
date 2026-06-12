@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=112)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=85)*
 <p>A Network Device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -594,7 +594,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=175)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=148)*
 <p>Provides iteration over and updates for ports attached to a device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -936,7 +936,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 ## **STRUCTS**
 
 ### Device_OpenSession_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Response data-text="Device_OpenSession_Response"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=136)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=109)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -959,7 +959,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=197)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=170)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 &lt;EMPTY&gt;
@@ -1112,7 +1112,7 @@ Type: <code>uint8</code>
 ### InfoType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InfoType data-text="InfoType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=73)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=75)*
 <p>The type of metadata information appended to a frame.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1206,84 +1206,6 @@ available.</p>
         </tr>
 </table>
 
-### RxAcceleration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RxAcceleration data-text="RxAcceleration"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=83)*
-<p>Available rx acceleration features.</p>
-<p>Features are mapped to the <code>RX_ACCEL_&#42;</code> bits in descriptors by the available
-values reported in <a class='link' href='#Info.rx_accel'>Info.rx_accel</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RxAcceleration.VALIDATED_ETHERNET_FCS">
-<td><h3 id="RxAcceleration.VALIDATED_ETHERNET_FCS" class="add-link hide-from-toc">VALIDATED_ETHERNET_FCS</h3></td>
-            <td><code>0</code></td>
-            <td><p>Inbound rx frame validated the Ethernet Frame Check Sequence.</p>
-</td>
-        </tr>
-        <tr id="RxAcceleration.VALIDATED_IPV4_CHECKSUM">
-<td><h3 id="RxAcceleration.VALIDATED_IPV4_CHECKSUM" class="add-link hide-from-toc">VALIDATED_IPV4_CHECKSUM</h3></td>
-            <td><code>1</code></td>
-            <td><p>Inbound rx frame validated the IPv4 checksum.</p>
-</td>
-        </tr>
-        <tr id="RxAcceleration.VALIDATED_TCP_CHECKSUM">
-<td><h3 id="RxAcceleration.VALIDATED_TCP_CHECKSUM" class="add-link hide-from-toc">VALIDATED_TCP_CHECKSUM</h3></td>
-            <td><code>2</code></td>
-            <td><p>Inbound rx frame validated the TCP checksum.</p>
-</td>
-        </tr>
-        <tr id="RxAcceleration.VALIDATED_UDP_CHECKSUM">
-<td><h3 id="RxAcceleration.VALIDATED_UDP_CHECKSUM" class="add-link hide-from-toc">VALIDATED_UDP_CHECKSUM</h3></td>
-            <td><code>3</code></td>
-            <td><p>Inbound rx frame validated the UDP checksum.</p>
-</td>
-        </tr>
-</table>
-
-### TxAcceleration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxAcceleration data-text="TxAcceleration"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=99)*
-<p>Available tx acceleration features.</p>
-<p>Features are mapped to the <code>TX_ACCEL_&#42;</code> bits in descriptors by the available
-values reported in <a class='link' href='#Info.tx_accel'>Info.tx_accel</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="TxAcceleration.COMPUTE_ETHERNET_FCS">
-<td><h3 id="TxAcceleration.COMPUTE_ETHERNET_FCS" class="add-link hide-from-toc">COMPUTE_ETHERNET_FCS</h3></td>
-            <td><code>0</code></td>
-            <td><p>Request that device calculate the Ethernet Frame Check Sequence and
-write it in place.</p>
-</td>
-        </tr>
-        <tr id="TxAcceleration.COMPUTE_IPV4_CHECKSUM">
-<td><h3 id="TxAcceleration.COMPUTE_IPV4_CHECKSUM" class="add-link hide-from-toc">COMPUTE_IPV4_CHECKSUM</h3></td>
-            <td><code>1</code></td>
-            <td><p>Request that the device calculate the IPv4 checksum and write it in
-place.</p>
-</td>
-        </tr>
-        <tr id="TxAcceleration.COMPUTE_TCP_CHECKSUM">
-<td><h3 id="TxAcceleration.COMPUTE_TCP_CHECKSUM" class="add-link hide-from-toc">COMPUTE_TCP_CHECKSUM</h3></td>
-            <td><code>2</code></td>
-            <td><p>Request that the device calculate the TCP checksum and write it in
-place.</p>
-</td>
-        </tr>
-        <tr id="TxAcceleration.COMPUTE_UDP_CHECKSUM">
-<td><h3 id="TxAcceleration.COMPUTE_UDP_CHECKSUM" class="add-link hide-from-toc">COMPUTE_UDP_CHECKSUM</h3></td>
-            <td><code>3</code></td>
-            <td><p>Request that the device calculate the UDP checksum and write it in
-place.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **TABLES**
 
@@ -1367,7 +1289,7 @@ processed.</p>
 ### DeviceBaseInfo  {#DeviceBaseInfo data-text="DeviceBaseInfo"}
 
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=33)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=22)*
 <p>Network device base info.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1468,32 +1390,6 @@ buffer. Required.</p>
             <td><p>Maximum descriptor chain length accepted by the device. Required.</p>
 </td>
         </tr>
-        <tr id="DeviceBaseInfo.rx_accel">
-<td><h3 id="DeviceBaseInfo.rx_accel" class="add-link hide-from-toc">10</h3></td>
-            <td><code>rx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;:16</code>
-            </td>
-            <td><p>Available rx acceleration flags for this device.</p>
-<p><code>rx_accel</code> maps the <code>RX_ACCEL_&#42;</code> flags in the frame descriptors with
-semantic acceleration features described by <a class='link' href='#RxAcceleration'>RxAcceleration</a>. Position
-<code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.</p>
-<p>Interpreted as empty if not provided.</p>
-</td>
-        </tr>
-        <tr id="DeviceBaseInfo.tx_accel">
-<td><h3 id="DeviceBaseInfo.tx_accel" class="add-link hide-from-toc">11</h3></td>
-            <td><code>tx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;:16</code>
-            </td>
-            <td><p>Available tx acceleration flags for this device.</p>
-<p><code>tx_accel</code> maps the <code>TX_ACCEL_&#42;</code> flags in the frame descriptors with
-semantic acceleration features described by <a class='link' href='#TxAcceleration'>TxAcceleration</a>. Position
-<code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.</p>
-<p>Interpreted as empty if not provided.</p>
-</td>
-        </tr>
         <tr id="DeviceBaseInfo.min_rx_buffers">
 <td><h3 id="DeviceBaseInfo.min_rx_buffers" class="add-link hide-from-toc">12</h3></td>
             <td><code>min_rx_buffers</code></td>
@@ -1510,7 +1406,7 @@ VMO sizes if using multi-VMO support.</p>
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=96)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=69)*
 <p>Network device information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1807,7 +1703,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 </table>
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=203)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=176)*
 <p>Port creation and destruction events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -1851,7 +1747,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 </table>
 
 ### Device_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Result data-text="Device_OpenSession_Result"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=136)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_OpenSession_Result.response">
@@ -1966,96 +1862,19 @@ or parse outbound traffic.</p>
 ### RxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RxFlags data-text="RxFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=119)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=84)*
 <p>Flags set by a Device when handing a buffer to a client on the rx path.</p>
 <p>Set by devices on the <code>inbound_flags</code> field of an rx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RxFlags.RX_ACCEL_0">
-<td><h3 id="RxFlags.RX_ACCEL_0" class="add-link hide-from-toc">RX_ACCEL_0</h3></td>
+        <tr id="RxFlags.FULL_CHECKSUMS_VERIFIED">
+<td><h3 id="RxFlags.FULL_CHECKSUMS_VERIFIED" class="add-link hide-from-toc">FULL_CHECKSUMS_VERIFIED</h3></td>
             <td>1</td>
-            <td><p>Acceleration flag 0.</p>
-<p>Acceleration flags are mapped to the acceleration features reported by
-the <a class='link' href='#Device'>Device</a> in <a class='link' href='#Info.rx_accel'>Info.rx_accel</a>. The n-th feature in <code>rx_accel</code> maps
-to the <code>RX_ACCEL_n</code> <code>RxFlag</code>.</p>
+            <td><p>The device verified one or more &quot;full&quot; checksums (meaning an Internet
+Checksum over the full contents of e.g. a UDP or TCP packet).</p>
 </td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_1">
-<td><h3 id="RxFlags.RX_ACCEL_1" class="add-link hide-from-toc">RX_ACCEL_1</h3></td>
-            <td>2</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_2">
-<td><h3 id="RxFlags.RX_ACCEL_2" class="add-link hide-from-toc">RX_ACCEL_2</h3></td>
-            <td>4</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_3">
-<td><h3 id="RxFlags.RX_ACCEL_3" class="add-link hide-from-toc">RX_ACCEL_3</h3></td>
-            <td>8</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_4">
-<td><h3 id="RxFlags.RX_ACCEL_4" class="add-link hide-from-toc">RX_ACCEL_4</h3></td>
-            <td>16</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_5">
-<td><h3 id="RxFlags.RX_ACCEL_5" class="add-link hide-from-toc">RX_ACCEL_5</h3></td>
-            <td>32</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_6">
-<td><h3 id="RxFlags.RX_ACCEL_6" class="add-link hide-from-toc">RX_ACCEL_6</h3></td>
-            <td>64</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_7">
-<td><h3 id="RxFlags.RX_ACCEL_7" class="add-link hide-from-toc">RX_ACCEL_7</h3></td>
-            <td>128</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_8">
-<td><h3 id="RxFlags.RX_ACCEL_8" class="add-link hide-from-toc">RX_ACCEL_8</h3></td>
-            <td>256</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_9">
-<td><h3 id="RxFlags.RX_ACCEL_9" class="add-link hide-from-toc">RX_ACCEL_9</h3></td>
-            <td>512</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_10">
-<td><h3 id="RxFlags.RX_ACCEL_10" class="add-link hide-from-toc">RX_ACCEL_10</h3></td>
-            <td>1024</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_11">
-<td><h3 id="RxFlags.RX_ACCEL_11" class="add-link hide-from-toc">RX_ACCEL_11</h3></td>
-            <td>2048</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_12">
-<td><h3 id="RxFlags.RX_ACCEL_12" class="add-link hide-from-toc">RX_ACCEL_12</h3></td>
-            <td>4096</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_13">
-<td><h3 id="RxFlags.RX_ACCEL_13" class="add-link hide-from-toc">RX_ACCEL_13</h3></td>
-            <td>8192</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_14">
-<td><h3 id="RxFlags.RX_ACCEL_14" class="add-link hide-from-toc">RX_ACCEL_14</h3></td>
-            <td>16384</td>
-            <td></td>
-        </tr>
-        <tr id="RxFlags.RX_ACCEL_15">
-<td><h3 id="RxFlags.RX_ACCEL_15" class="add-link hide-from-toc">RX_ACCEL_15</h3></td>
-            <td>32768</td>
-            <td></td>
         </tr>
         <tr id="RxFlags.RX_OVERRUN">
 <td><h3 id="RxFlags.RX_OVERRUN" class="add-link hide-from-toc">RX_OVERRUN</h3></td>
@@ -2135,103 +1954,28 @@ send and receive frames.</p>
 ### TxFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxFlags data-text="TxFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=166)*
-<p>Flags set by a Client when handing a buffer to a client on the tx path.</p>
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=113)*
+<p>Flags set by a Client when handing a buffer to a device on the tx path.</p>
 <p>Set by Clients on the <code>inbound_flags</code> field of a tx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="TxFlags.TX_ACCEL_0">
-<td><h3 id="TxFlags.TX_ACCEL_0" class="add-link hide-from-toc">TX_ACCEL_0</h3></td>
+        <tr id="TxFlags.COMPUTE_GENERIC_CHECKSUM">
+<td><h3 id="TxFlags.COMPUTE_GENERIC_CHECKSUM" class="add-link hide-from-toc">COMPUTE_GENERIC_CHECKSUM</h3></td>
             <td>1</td>
-            <td><p>Acceleration flag 0.</p>
-<p>Acceleration flags are mapped to the acceleration features reported by
-the <a class='link' href='#Device'>Device</a> in <a class='link' href='#Info.tx_accel'>Info.tx_accel</a>. The n-th feature in <code>tx_accel</code> maps
-to the <code>TX_ACCEL_n</code> <code>TxFlag</code>.</p>
+            <td><p>Requests that the device compute a generic Internet Checksum based on a
+starting byte index relative to the start of the frame and a byte offset
+indicating the the offset from the starting index to the checksum field
+where the result must be placed.</p>
 </td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_1">
-<td><h3 id="TxFlags.TX_ACCEL_1" class="add-link hide-from-toc">TX_ACCEL_1</h3></td>
-            <td>2</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_2">
-<td><h3 id="TxFlags.TX_ACCEL_2" class="add-link hide-from-toc">TX_ACCEL_2</h3></td>
-            <td>4</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_3">
-<td><h3 id="TxFlags.TX_ACCEL_3" class="add-link hide-from-toc">TX_ACCEL_3</h3></td>
-            <td>8</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_4">
-<td><h3 id="TxFlags.TX_ACCEL_4" class="add-link hide-from-toc">TX_ACCEL_4</h3></td>
-            <td>16</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_5">
-<td><h3 id="TxFlags.TX_ACCEL_5" class="add-link hide-from-toc">TX_ACCEL_5</h3></td>
-            <td>32</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_6">
-<td><h3 id="TxFlags.TX_ACCEL_6" class="add-link hide-from-toc">TX_ACCEL_6</h3></td>
-            <td>64</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_7">
-<td><h3 id="TxFlags.TX_ACCEL_7" class="add-link hide-from-toc">TX_ACCEL_7</h3></td>
-            <td>128</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_8">
-<td><h3 id="TxFlags.TX_ACCEL_8" class="add-link hide-from-toc">TX_ACCEL_8</h3></td>
-            <td>256</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_9">
-<td><h3 id="TxFlags.TX_ACCEL_9" class="add-link hide-from-toc">TX_ACCEL_9</h3></td>
-            <td>512</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_10">
-<td><h3 id="TxFlags.TX_ACCEL_10" class="add-link hide-from-toc">TX_ACCEL_10</h3></td>
-            <td>1024</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_11">
-<td><h3 id="TxFlags.TX_ACCEL_11" class="add-link hide-from-toc">TX_ACCEL_11</h3></td>
-            <td>2048</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_12">
-<td><h3 id="TxFlags.TX_ACCEL_12" class="add-link hide-from-toc">TX_ACCEL_12</h3></td>
-            <td>4096</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_13">
-<td><h3 id="TxFlags.TX_ACCEL_13" class="add-link hide-from-toc">TX_ACCEL_13</h3></td>
-            <td>8192</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_14">
-<td><h3 id="TxFlags.TX_ACCEL_14" class="add-link hide-from-toc">TX_ACCEL_14</h3></td>
-            <td>16384</td>
-            <td></td>
-        </tr>
-        <tr id="TxFlags.TX_ACCEL_15">
-<td><h3 id="TxFlags.TX_ACCEL_15" class="add-link hide-from-toc">TX_ACCEL_15</h3></td>
-            <td>32768</td>
-            <td></td>
         </tr>
 </table>
 
 ### TxReturnFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxReturnFlags data-text="TxReturnFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=194)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=127)*
 <p>Flags set by a Device when returning a tx buffer back to a client.</p>
 <p>Set by Devices on the <code>return_flags</code> field of a tx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -2264,7 +2008,8 @@ sent.</p>
         <tr id="TxReturnFlags.TX_RET_ERROR">
 <td><h3 id="TxReturnFlags.TX_RET_ERROR" class="add-link hide-from-toc">TX_RET_ERROR</h3></td>
             <td>2147483648</td>
-            <td></td>
+            <td><p>An error occurred sending this frame.</p>
+</td>
         </tr>
 </table>
 
@@ -2285,22 +2030,6 @@ define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSu
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
-        <tr id="MAX_ACCEL_FLAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=29">MAX_ACCEL_FLAGS</a></td>
-                <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum number of acceleration flags.</p>
-<p>Each descriptor has 16 bits of space for acceleration flags (<a class='link' href='#RxFlags'>RxFlags</a> and
-<a class='link' href='#TxFlags'>TxFlags</a>) thus the maximum number of reported accelerations is 16. Each
-descriptor reports which accelerations were applied (<code>RxFlags</code>) or are
-requested (<code>TxFlags</code>) by mapping indexes in the vector of supported
-accelerations (<a class='link' href='#Info.rx_accel'>Info.rx_accel</a> and (<a class='link' href='#Info.tx_accel'>Info.tx_accel</a>) to bits in the
-respective acceleration flags bitfield.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
         <tr id="MAX_DATA_VMOS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=163">MAX_DATA_VMOS</a></td>
                 <td>
@@ -2312,7 +2041,7 @@ respective acceleration flags bitfield.</p>
 </td>
         </tr>
         <tr id="MAX_DESCRIPTOR_CHAIN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=66">MAX_DESCRIPTOR_CHAIN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=68">MAX_DESCRIPTOR_CHAIN</a></td>
                 <td>
                     <code>4</code>
                 </td>
@@ -2394,18 +2123,18 @@ buffers.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=166)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=139)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=167">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=140">device</a></td>
             <td>
                 <code>fuchsia.hardware.network/Device</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="device_topology">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=170">device_topology</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=143">device_topology</a></td>
             <td>
                 <code>fuchsia.device.fs/TopologicalPath</code>
             </td>

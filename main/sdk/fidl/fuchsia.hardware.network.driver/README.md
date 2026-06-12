@@ -424,7 +424,7 @@ buffer management.</p>
 </table>
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=553)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=537)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -1301,36 +1301,8 @@ be informed.
 Required.</p>
 </td>
         </tr>
-        <tr id="DeviceImplInfo.rx_accel">
-<td><h3 id="DeviceImplInfo.rx_accel" class="add-link hide-from-toc">12</h3></td>
-            <td><code>rx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#RxAcceleration'>RxAcceleration</a>&gt;</code>
-            </td>
-            <td><p>Available Rx acceleration flags for this device, as defined in
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#RxAcceleration'>RxAcceleration</a>.</p>
-<p><code>rx_accel</code> maps the <code>RX_ACCEL_&#42;</code> flags in the frame descriptors with
-semantic acceleration features described by <code>RxAcceleration</code>. Position
-<code>n</code> of <code>rx_accel</code> conveys the meaning of the <code>RX_ACCEL_n</code> flag.
-Required.</p>
-</td>
-        </tr>
-        <tr id="DeviceImplInfo.tx_accel">
-<td><h3 id="DeviceImplInfo.tx_accel" class="add-link hide-from-toc">13</h3></td>
-            <td><code>tx_accel</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxAcceleration'>TxAcceleration</a>&gt;</code>
-            </td>
-            <td><p>Available tx acceleration flags for this device, as defined in
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxAcceleration'>TxAcceleration</a>.</p>
-<p><code>tx_accel</code> maps the <code>TX_ACCEL_&#42;</code> flags in the frame descriptors with
-semantic acceleration features described by <code>TxAcceleration</code>. Position
-<code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.
-Required.</p>
-</td>
-        </tr>
         <tr id="DeviceImplInfo.min_rx_buffers">
-<td><h3 id="DeviceImplInfo.min_rx_buffers" class="add-link hide-from-toc">14</h3></td>
+<td><h3 id="DeviceImplInfo.min_rx_buffers" class="add-link hide-from-toc">12</h3></td>
             <td><code>min_rx_buffers</code></td>
             <td>
                 <code>uint16</code>
@@ -1340,7 +1312,7 @@ is assumed to be the minimum.</p>
 </td>
         </tr>
         <tr id="DeviceImplInfo.rx_buffer_management">
-<td><h3 id="DeviceImplInfo.rx_buffer_management" class="add-link hide-from-toc">15</h3></td>
+<td><h3 id="DeviceImplInfo.rx_buffer_management" class="add-link hide-from-toc">13</h3></td>
             <td><code>rx_buffer_management</code></td>
             <td>
                 <code><a class='link' href='#RxBufferManagement'>RxBufferManagement</a></code>
@@ -1522,7 +1494,7 @@ header + 16 for the vector), so we selected the maximum N where 32</p>
 </td>
         </tr>
         <tr id="MAX_RX_SPACE_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=549">MAX_RX_SPACE_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=533">MAX_RX_SPACE_BUFFERS</a></td>
                 <td>
                     <code>2047</code>
                 </td>
@@ -1538,7 +1510,7 @@ FIDL message header + 16 for the vector), so we selected the maximum N where
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=538">MAX_TX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=522">MAX_TX_BUFFERS</a></td>
                 <td>
                     <code>481</code>
                 </td>
@@ -1590,11 +1562,11 @@ between interface and implementation.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=684)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=668)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="network_device_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=685">network_device_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=669">network_device_impl</a></td>
             <td>
                 <code>fuchsia.hardware.network.driver/NetworkDeviceImpl</code>
             </td>
