@@ -1498,7 +1498,7 @@ Type: <code>uint32</code>
 <td><h3 id="ThemeType.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>0</code></td>
             <td><p>When <code>ThemeType</code> is set to <code>DEFAULT</code> it is up to the specific
-<a href="https://fuchsia.dev/fuchsia-src/concepts/build_system/boards_and_products#products">product</a>
+<a href="https://fuchsia.dev/fuchsia-src/development/build/software_assembly/build_configuration#products">product</a>
 to determine what that actually means.</p>
 </td>
         </tr>
