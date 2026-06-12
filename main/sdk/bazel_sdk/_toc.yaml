@@ -145,6 +145,10 @@ toc:
       path: /reference/bazel_sdk/fuchsia_scrutiny_config.md
     - title: fuchsia_size_report_aggregator
       path: /reference/bazel_sdk/fuchsia_size_report_aggregator.md
+    - title: fuchsia_ssh_key_upload_method_inline
+      path: /reference/bazel_sdk/fuchsia_ssh_key_upload_method_inline.md
+    - title: fuchsia_ssh_key_upload_method_staged
+      path: /reference/bazel_sdk/fuchsia_ssh_key_upload_method_staged.md
     - title: fuchsia_starnix_container
       path: /reference/bazel_sdk/fuchsia_starnix_container.md
     - title: fuchsia_starnix_file_create
