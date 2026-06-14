@@ -458,6 +458,19 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlan-virtio-hwsim
+  path: //src/connectivity/wlan/drivers/wlan-virtio-hwsim
+  short_description: WLAN Virtio Hwsim Driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
   - Wlan
   families:
   - generic
