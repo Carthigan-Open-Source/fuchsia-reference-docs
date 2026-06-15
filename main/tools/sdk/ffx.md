@@ -6395,7 +6395,7 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
+Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--exclude-regex <exclude-regex...>] [--exclude-regex-file <exclude-regex-file>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
 
 ```
 
@@ -6406,6 +6406,8 @@ __Options__ | &nbsp;
 | <nobr>--moniker</nobr> | DEPRECATED: use --component
 | <nobr>--component</nobr> | fuzzy search for a component by moniker or url. May be repeated.
 | <nobr>--exclude</nobr> | exclude a string in either the message, component or url. May be repeated.
+| <nobr>--exclude-regex</nobr> | exclude logs matching a regular expression. May be repeated.
+| <nobr>--exclude-regex-file</nobr> | path to a file containing regular expressions, one per line, to exclude.
 | <nobr>--tag</nobr> | filter for only logs with a given tag. May be repeated.
 | <nobr>--exclude-tags</nobr> | exclude logs with a given tag. May be repeated.
 | <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
@@ -6495,13 +6497,14 @@ Dumps all log from a given target's session.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log dump
+Usage:  ffx log dump [--tail <tail>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--tail</nobr> | return only the last N log lines.
 
 
 
