@@ -6640,10 +6640,10 @@ It is invalid to pass any of the <code>RIGHT_&#42;</code> flags together with <c
         </tr>
 </table>
 
-### Operations [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Operations data-text="Operations"}
+### Operations [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Operations data-text="Operations"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/rights-abilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=10)*
+*Defined in [fuchsia.io/rights-abilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=9)*
 <p>The common members definition behind <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>. Some operations may apply
 only to certain node types (e.g. <a class='link' href='#Operations.MODIFY_DIRECTORY'>Operations.MODIFY_DIRECTORY</a> only applies to directories).</p>
 
@@ -7032,17 +7032,17 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="RW_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=47">RW_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=46">RW_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias rw&#42;</p>
 </td>
         </tr>
         <tr id="RX_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=51">RX_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=50">RX_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias rx&#42;</p>
 </td>
         </tr>
         <tr id="R_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=43">R_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=42">R_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias r&#42;</p>
 </td>
         </tr>
@@ -7062,12 +7062,12 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=55">W_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=54">W_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias w&#42;</p>
 </td>
         </tr>
         <tr id="X_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=59">X_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=58">X_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias x&#42;</p>
 </td>
         </tr>
@@ -7078,7 +7078,7 @@ byte vectors.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Abilities">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=73">Abilities</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=72">Abilities</a></td>
             <td>
                 <code>fuchsia.io/Operations</code></td>
             <td><p>Abilities are properties intrinsic to a node. They specify which operations are supported by it.</p>
@@ -7154,7 +7154,7 @@ before using it as a path.</p>
 </td>
         </tr>
         <tr id="Rights">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=67">Rights</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=66">Rights</a></td>
             <td>
                 <code>fuchsia.io/Operations</code></td>
             <td><p>Rights are properties specific to a connection. They limit which operations are allowed on a
