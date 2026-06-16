@@ -484,7 +484,7 @@ should not return more than necessary.</li>
 <p>Get the value associated with the given attribute <code>name</code> for this node.</p>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -640,7 +640,7 @@ with this node. If an error occurs it is returned as an epitaph on the
 iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -868,7 +868,7 @@ directory contents by triggering name conflicts during file creation.</p>
 
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -992,7 +992,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
 <p>The attribute name may exist, in which case the attribute is updated.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -1760,7 +1760,7 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <p>Get the value associated with the given attribute <code>name</code> for this node.</p>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -1882,7 +1882,7 @@ with this node. If an error occurs it is returned as an epitaph on the
 iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2106,7 +2106,7 @@ read access without actually reading anything, and return an empty
 
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2225,7 +2225,7 @@ of the file.</li>
 <p>The attribute name may exist, in which case the attribute is updated.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2800,7 +2800,7 @@ should not return more than necessary.</li>
 <p>Get the value associated with the given attribute <code>name</code> for this node.</p>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2869,7 +2869,7 @@ with this node. If an error occurs it is returned as an epitaph on the
 iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2996,7 +2996,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
 
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -3032,7 +3032,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
 <p>The attribute name may exist, in which case the attribute is updated.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -3559,7 +3559,7 @@ should not return more than necessary.</li>
 <p>Get the value associated with the given attribute <code>name</code> for this node.</p>
 <p>Attribute names have a maximum length of MAX_ATTRIBUTE_NAME. No
 particular structure is imposed on them.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -3681,7 +3681,7 @@ with this node. If an error occurs it is returned as an epitaph on the
 iterator request channel, and then the channel is closed.</p>
 <p>GetExtendedAttributes can be used with any of these names to retrieve
 the associated value.</p>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -3851,7 +3851,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
 
 <p>Remove the specified extended attribute.</p>
 <p>If the attribute doesn't exist, ZX_ERR_NOT_FOUND is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -3887,7 +3887,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
 <p>The attribute name may exist, in which case the attribute is updated.
 If the attribute doesn't exist, it is created. The name should have no
 null bytes in it. If it does, ZX_ERR_INVALID_ARGS is returned.</p>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
