@@ -235,7 +235,7 @@ caller.</p>
 ## **STRUCTS**
 
 ### Call  {#Call data-text="Call"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=31)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=34)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -255,6 +255,54 @@ caller.</p>
             </td>
             <td><p>The call to make and the arguments to pass to it.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DevicePinStates  {#DevicePinStates data-text="DevicePinStates"}
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=58)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DevicePinStates.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DevicePinStates.states">
+            <td><code>states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PinState'>PinState</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PinConfiguration  {#PinConfiguration data-text="PinConfiguration"}
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=46)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PinConfiguration.pin">
+            <td><code>pin</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="PinConfiguration.call">
+            <td><code>call</code></td>
+            <td>
+                <code><a class='link' href='#InitCall'>InitCall</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -319,6 +367,30 @@ caller.</p>
 
 &lt;EMPTY&gt;
 
+### PinState  {#PinState data-text="PinState"}
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=52)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="PinState.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="PinState.pins">
+            <td><code>pins</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PinConfiguration'>PinConfiguration</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **TABLES**
@@ -326,7 +398,7 @@ caller.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=43)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=64)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -356,12 +428,21 @@ Processing occurs once during the GPIO core driver's start hook.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Metadata.device_pin_states">
+<td><h3 id="Metadata.device_pin_states" class="add-link hide-from-toc">4</h3></td>
+            <td><code>device_pin_states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DevicePinStates'>DevicePinStates</a>&gt;</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### Pin  {#Pin data-text="Pin"}
 
 
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=14)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=17)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -387,7 +468,7 @@ Processing occurs once during the GPIO core driver's start hook.</p>
 ## **UNIONS**
 
 ### InitCall [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InitCall data-text="InitCall"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=20)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=23)*
 <p>Arguments to a fuchsia.hardware.pinimpl.PinImpl call to make as part of an <code>InitStep</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -412,7 +493,7 @@ Processing occurs once during the GPIO core driver's start hook.</p>
 </table>
 
 ### InitStep [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InitStep data-text="InitStep"}
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=28)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=31)*
 <p>A single init step to be performed by the GPIO core driver.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -575,6 +656,15 @@ arguments.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_DEVICE_NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=15">MAX_DEVICE_NAME_LEN</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="METADATA_TYPE_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=12">METADATA_TYPE_NAME</a></td>
                     <td><code>fuchsia.hardware.pinimpl.Metadata</code></td>
