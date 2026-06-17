@@ -54,7 +54,7 @@ power level of <code>ExecutionState</code> decreases.</p>
 ## **PROTOCOLS**
 
 ## ActivityGovernor {#ActivityGovernor}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=212)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=230)*
 <p>A service for exposing events and power elements managed by the system
 activity governor (SAG).</p>
 <p>SAG is responsible for managing the execution state of the hardware
@@ -291,7 +291,7 @@ response will be returned.</p>
 </table>
 
 ## BootControl {#BootControl}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=339)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=382)*
 <p>A service that processes notification about the system boot state.</p>
 
 
@@ -320,7 +320,7 @@ hardware platform until this method is called at least once per boot.</p>
 </table>
 
 ## CpuElementManager {#CpuElementManager}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=348)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=391)*
 <p>A service that provides access to CPU-related power elements.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -385,8 +385,77 @@ return <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/
         </tr>
 </table>
 
+## ExecutionStateManager {#ExecutionStateManager}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=358)*
+<p>A service for exposing execution state management capabilities.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### AddApplicationActivityDependency {#ExecutionStateManager.AddApplicationActivityDependency}
+
+<p>Adds a dependency from the Application Activity power element to the target
+power element identified by <a class='link' href='#dependency_token'>dependency_token</a> at <a class='link' href='#power_level'>power_level</a>.
+Be aware of the following client-side conditions:</p>
+<ul>
+<li>If SAG is not fully initialized, the call blocks until initialization is complete.</li>
+<li>The call may block as required by <code>fuchsia.power.broker/ElementControl.AddDependency</code>,
+which at time of writing may call <code>fuchsia.power.ElementControl.SetLevel</code> on the
+associated power element.</li>
+</ul>
+
+
+
+#### Request {#ExecutionStateManager.AddApplicationActivityDependency_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ExecutionStateManagerAddApplicationActivityDependencyRequest'>ExecutionStateManagerAddApplicationActivityDependencyRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ExecutionStateManager.AddApplicationActivityDependency_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ExecutionStateManager_AddApplicationActivityDependency_Result'>ExecutionStateManager_AddApplicationActivityDependency_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetExecutionStateDependencyToken {#ExecutionStateManager.GetExecutionStateDependencyToken}
+
+<p>Gets the dependency token for the execution state power element. This will block if SAG
+is not fully initialized.</p>
+
+
+
+#### Request {#ExecutionStateManager.GetExecutionStateDependencyToken_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ExecutionStateManager.GetExecutionStateDependencyToken_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ExecutionStateManager_GetExecutionStateDependencyToken_Result'>ExecutionStateManager_GetExecutionStateDependencyToken_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## SuspendBlocker {#SuspendBlocker}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=163)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=181)*
 <p>An entity that blocks suspend until it handles transitions across hardware
 platform suspend and resume.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
@@ -468,7 +537,7 @@ does <em>not</em> block in this way and is safe to call.)</p>
 ## **STRUCTS**
 
 ### ActivityGovernor_AcquireUnmonitoredWakeLease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireUnmonitoredWakeLease_Response data-text="ActivityGovernor_AcquireUnmonitoredWakeLease_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=256)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=274)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -484,12 +553,12 @@ does <em>not</em> block in this way and is safe to call.)</p>
 </table>
 
 ### ActivityGovernor_AcquireWakeLeaseWithToken_Response  {#ActivityGovernor_AcquireWakeLeaseWithToken_Response data-text="ActivityGovernor_AcquireWakeLeaseWithToken_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=281)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=299)*
 
 &lt;EMPTY&gt;
 
 ### ActivityGovernor_AcquireWakeLease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireWakeLease_Response data-text="ActivityGovernor_AcquireWakeLease_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=235)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=253)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -505,7 +574,7 @@ does <em>not</em> block in this way and is safe to call.)</p>
 </table>
 
 ### ActivityGovernor_RegisterSuspendBlocker_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_RegisterSuspendBlocker_Response data-text="ActivityGovernor_RegisterSuspendBlocker_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=331)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=349)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -521,7 +590,7 @@ does <em>not</em> block in this way and is safe to call.)</p>
 </table>
 
 ### ActivityGovernor_TakeApplicationActivityLease_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_TakeApplicationActivityLease_Response data-text="ActivityGovernor_TakeApplicationActivityLease_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=298)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=316)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -538,22 +607,27 @@ does <em>not</em> block in this way and is safe to call.)</p>
 </table>
 
 ### BootControl_SetBootComplete_Response  {#BootControl_SetBootComplete_Response data-text="BootControl_SetBootComplete_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=342)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=385)*
 
 &lt;EMPTY&gt;
 
 ### CpuElementManager_AddExecutionStateDependency_Response  {#CpuElementManager_AddExecutionStateDependency_Response data-text="CpuElementManager_AddExecutionStateDependency_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=369)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=412)*
+
+&lt;EMPTY&gt;
+
+### ExecutionStateManager_AddApplicationActivityDependency_Response  {#ExecutionStateManager_AddApplicationActivityDependency_Response data-text="ExecutionStateManager_AddApplicationActivityDependency_Response"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=377)*
 
 &lt;EMPTY&gt;
 
 ### SuspendBlocker_AfterResume_Response  {#SuspendBlocker_AfterResume_Response data-text="SuspendBlocker_AfterResume_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=199)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=217)*
 
 &lt;EMPTY&gt;
 
 ### SuspendBlocker_BeforeSuspend_Response  {#SuspendBlocker_BeforeSuspend_Response data-text="SuspendBlocker_BeforeSuspend_Response"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=185)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=203)*
 
 &lt;EMPTY&gt;
 
@@ -583,10 +657,40 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### AddApplicationActivityDependencyError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddApplicationActivityDependencyError data-text="AddApplicationActivityDependencyError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=159)*
+<p>Error codes for responses from <code>AddApplicationActivityDependency</code> in
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor'>ActivityGovernor</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AddApplicationActivityDependencyError.ALREADY_EXISTS">
+<td><h3 id="AddApplicationActivityDependencyError.ALREADY_EXISTS" class="add-link hide-from-toc">ALREADY_EXISTS</h3></td>
+            <td><code>1</code></td>
+            <td><p>The dependency already exists.</p>
+</td>
+        </tr>
+        <tr id="AddApplicationActivityDependencyError.INVALID">
+<td><h3 id="AddApplicationActivityDependencyError.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
+            <td><code>2</code></td>
+            <td><p>Required arguments are either not given or are not valid.</p>
+</td>
+        </tr>
+        <tr id="AddApplicationActivityDependencyError.INTERNAL">
+<td><h3 id="AddApplicationActivityDependencyError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+            <td><code>3</code></td>
+            <td><p>The service encountered an error while attempting to add the dependency.</p>
+</td>
+        </tr>
+</table>
+
 ### AddExecutionStateDependencyError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddExecutionStateDependencyError data-text="AddExecutionStateDependencyError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=143)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=149)*
 <p>Error codes for responses from <code>AddExecutionStateDependency</code> in
 <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#CpuElementManager'>CpuElementManager</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -610,7 +714,7 @@ Type: <code>uint32</code>
 ### ApplicationActivityLevel [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ApplicationActivityLevel data-text="ApplicationActivityLevel"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=129)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=135)*
 <p>Application activity power levels</p>
 <p>Elements that need to keep the system from suspending should take an assertive
 dependency on <code>ApplicationActivityLevel::ACTIVE</code>. When these components are
@@ -635,7 +739,7 @@ active, and drop the lease when they are done.</p>
 ### CpuLevel [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CpuLevel data-text="CpuLevel"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=109)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=115)*
 <p>CPU power levels</p>
 <p>Elements should take an assertive dependency on <code>CpuLevel::ACTIVE</code>
 to ensure that the element will be suspended before the CPU suspends.</p>
@@ -692,7 +796,7 @@ state.</p>
 ### RegisterSuspendBlockerError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterSuspendBlockerError data-text="RegisterSuspendBlockerError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=153)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=171)*
 <p>Error codes for responses from <code>RegisterSuspendBlocker</code> in
 <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor'>ActivityGovernor</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
@@ -719,7 +823,7 @@ Type: <code>uint32</code>
 ### ActivityGovernorRegisterSuspendBlockerRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernorRegisterSuspendBlockerRequest data-text="ActivityGovernorRegisterSuspendBlockerRequest"}
 
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=320)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=338)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -749,7 +853,7 @@ Type: <code>uint32</code>
 ### ApplicationActivity [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ApplicationActivity data-text="ApplicationActivity"}
 
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=118)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=124)*
 <p>Holds tokens to the application activity power element.</p>
 <p><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ApplicationActivityLevel'>ApplicationActivityLevel</a> defines the power levels supported by this power element.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -789,7 +893,7 @@ Type: <code>uint32</code>
 ### CpuElementManagerAddExecutionStateDependencyRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CpuElementManagerAddExecutionStateDependencyRequest data-text="CpuElementManagerAddExecutionStateDependencyRequest"}
 
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=361)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=404)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -816,10 +920,58 @@ Required.</p>
         </tr>
 </table>
 
+### ExecutionState [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExecutionState data-text="ExecutionState"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=106)*
+<p>Holds the dependency token for the Execution State power element.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExecutionState.dependency_token">
+<td><h3 id="ExecutionState.dependency_token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>dependency_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#DependencyToken'>DependencyToken</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ExecutionStateManagerAddApplicationActivityDependencyRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExecutionStateManagerAddApplicationActivityDependencyRequest data-text="ExecutionStateManagerAddApplicationActivityDependencyRequest"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=370)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExecutionStateManagerAddApplicationActivityDependencyRequest.dependency_token">
+<td><h3 id="ExecutionStateManagerAddApplicationActivityDependencyRequest.dependency_token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>dependency_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#DependencyToken'>DependencyToken</a></code>
+            </td>
+            <td><p>The dependency token representing the target power element of this dependency.
+Required.</p>
+</td>
+        </tr>
+        <tr id="ExecutionStateManagerAddApplicationActivityDependencyRequest.power_level">
+<td><h3 id="ExecutionStateManagerAddApplicationActivityDependencyRequest.power_level" class="add-link hide-from-toc">2</h3></td>
+            <td><code>power_level</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#PowerLevel'>PowerLevel</a></code>
+            </td>
+            <td><p>The power level of the target power element.
+Required.</p>
+</td>
+        </tr>
+</table>
+
 ### PowerElements [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElements data-text="PowerElements"}
 
 
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=136)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=142)*
 <p>A collection of power elements that are managed by the activity governor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -839,7 +991,7 @@ Required.</p>
 ## **UNIONS**
 
 ### ActivityGovernor_AcquireUnmonitoredWakeLease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireUnmonitoredWakeLease_Result data-text="ActivityGovernor_AcquireUnmonitoredWakeLease_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=256)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=274)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_AcquireUnmonitoredWakeLease_Result.response">
@@ -869,7 +1021,7 @@ Required.</p>
 </table>
 
 ### ActivityGovernor_AcquireWakeLeaseWithToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ActivityGovernor_AcquireWakeLeaseWithToken_Result data-text="ActivityGovernor_AcquireWakeLeaseWithToken_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=281)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=299)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_AcquireWakeLeaseWithToken_Result.response">
@@ -899,7 +1051,7 @@ Required.</p>
 </table>
 
 ### ActivityGovernor_AcquireWakeLease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_AcquireWakeLease_Result data-text="ActivityGovernor_AcquireWakeLease_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=235)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=253)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_AcquireWakeLease_Result.response">
@@ -929,7 +1081,7 @@ Required.</p>
 </table>
 
 ### ActivityGovernor_GetPowerElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_GetPowerElements_Result data-text="ActivityGovernor_GetPowerElements_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=223)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=241)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_GetPowerElements_Result.response">
@@ -951,7 +1103,7 @@ Required.</p>
 </table>
 
 ### ActivityGovernor_RegisterSuspendBlocker_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_RegisterSuspendBlocker_Result data-text="ActivityGovernor_RegisterSuspendBlocker_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=331)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=349)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_RegisterSuspendBlocker_Result.response">
@@ -981,7 +1133,7 @@ Required.</p>
 </table>
 
 ### ActivityGovernor_TakeApplicationActivityLease_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernor_TakeApplicationActivityLease_Result data-text="ActivityGovernor_TakeApplicationActivityLease_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=298)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=316)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ActivityGovernor_TakeApplicationActivityLease_Result.response">
@@ -1003,7 +1155,7 @@ Required.</p>
 </table>
 
 ### BootControl_SetBootComplete_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BootControl_SetBootComplete_Result data-text="BootControl_SetBootComplete_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=342)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=385)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BootControl_SetBootComplete_Result.response">
@@ -1025,7 +1177,7 @@ Required.</p>
 </table>
 
 ### CpuElementManager_AddExecutionStateDependency_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CpuElementManager_AddExecutionStateDependency_Result data-text="CpuElementManager_AddExecutionStateDependency_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=369)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=412)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CpuElementManager_AddExecutionStateDependency_Result.response">
@@ -1055,7 +1207,7 @@ Required.</p>
 </table>
 
 ### CpuElementManager_GetCpuDependencyToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CpuElementManager_GetCpuDependencyToken_Result data-text="CpuElementManager_GetCpuDependencyToken_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=350)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=393)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CpuElementManager_GetCpuDependencyToken_Result.response">
@@ -1076,8 +1228,60 @@ Required.</p>
         </tr>
 </table>
 
+### ExecutionStateManager_AddApplicationActivityDependency_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExecutionStateManager_AddApplicationActivityDependency_Result data-text="ExecutionStateManager_AddApplicationActivityDependency_Result"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=377)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExecutionStateManager_AddApplicationActivityDependency_Result.response">
+<td><h3 id="ExecutionStateManager_AddApplicationActivityDependency_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ExecutionStateManager_AddApplicationActivityDependency_Response'>ExecutionStateManager_AddApplicationActivityDependency_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ExecutionStateManager_AddApplicationActivityDependency_Result.err">
+<td><h3 id="ExecutionStateManager_AddApplicationActivityDependency_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#AddApplicationActivityDependencyError'>AddApplicationActivityDependencyError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ExecutionStateManager_AddApplicationActivityDependency_Result.framework_err">
+<td><h3 id="ExecutionStateManager_AddApplicationActivityDependency_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ExecutionStateManager_GetExecutionStateDependencyToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExecutionStateManager_GetExecutionStateDependencyToken_Result data-text="ExecutionStateManager_GetExecutionStateDependencyToken_Result"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=361)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExecutionStateManager_GetExecutionStateDependencyToken_Result.response">
+<td><h3 id="ExecutionStateManager_GetExecutionStateDependencyToken_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ExecutionState'>ExecutionState</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ExecutionStateManager_GetExecutionStateDependencyToken_Result.framework_err">
+<td><h3 id="ExecutionStateManager_GetExecutionStateDependencyToken_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SuspendBlocker_AfterResume_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SuspendBlocker_AfterResume_Result data-text="SuspendBlocker_AfterResume_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=199)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=217)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SuspendBlocker_AfterResume_Result.response">
@@ -1099,7 +1303,7 @@ Required.</p>
 </table>
 
 ### SuspendBlocker_BeforeSuspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SuspendBlocker_BeforeSuspend_Result data-text="SuspendBlocker_BeforeSuspend_Result"}
-*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=185)*
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=203)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SuspendBlocker_BeforeSuspend_Result.response">
