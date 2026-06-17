@@ -119,6 +119,7 @@ Command | Category | Description
 [use](cmd/use.md) | [Build](build/README.md) | re-use a previous build directory set up by `fx set`
 [vendor](cmd/vendor.md) | [Other](other/README.md) | forward commands to vendor/\*/scripts/devshell
 [wait](cmd/wait.md) | [Device management](device_management/README.md) | wait for a shell to become available
+[worktree](cmd/worktree.md) | [Source tree](source_tree/README.md) | Manage Fuchsia worktrees
 
 ## Contrib subcommands
 

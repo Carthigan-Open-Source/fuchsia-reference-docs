@@ -11,6 +11,8 @@ toc:
   path: /reference/tools/fx/cmd/rfc.md
 - title: "sync-to"
   path: /reference/tools/fx/cmd/sync-to.md
+- title: "worktree"
+  path: /reference/tools/fx/cmd/worktree.md
 - title: "bazel2gn"
   path: /reference/tools/fx/cmd/bazel2gn.md
 - title: "check-goldens"
