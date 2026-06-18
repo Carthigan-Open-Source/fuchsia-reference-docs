@@ -1109,23 +1109,6 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
-### InfoType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InfoType data-text="InfoType"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=75)*
-<p>The type of metadata information appended to a frame.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="InfoType.NO_INFO">
-<td><h3 id="InfoType.NO_INFO" class="add-link hide-from-toc">NO_INFO</h3></td>
-            <td><code>0</code></td>
-            <td><p>No extra information is available.</p>
-</td>
-        </tr>
-</table>
-
 ### MacFilterMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MacFilterMode data-text="MacFilterMode"}
 Type: <code>uint32</code>
 
@@ -1862,7 +1845,7 @@ or parse outbound traffic.</p>
 ### RxFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RxFlags data-text="RxFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=84)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=74)*
 <p>Flags set by a Device when handing a buffer to a client on the rx path.</p>
 <p>Set by devices on the <code>inbound_flags</code> field of an rx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1874,6 +1857,9 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><p>The device verified one or more &quot;full&quot; checksums (meaning an Internet
 Checksum over the full contents of e.g. a UDP or TCP packet).</p>
+<p>The number of verified checksums, minus one, is indicated by the
+<code>rx_full_csums_verified</code> field of the <code>accel_metadata</code> field of the rx
+descriptor.</p>
 </td>
         </tr>
         <tr id="RxFlags.RX_OVERRUN">
@@ -1954,7 +1940,7 @@ send and receive frames.</p>
 ### TxFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxFlags data-text="TxFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=113)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=105)*
 <p>Flags set by a Client when handing a buffer to a device on the tx path.</p>
 <p>Set by Clients on the <code>inbound_flags</code> field of a tx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1968,6 +1954,9 @@ Type: <code>uint32</code>
 starting byte index relative to the start of the frame and a byte offset
 indicating the the offset from the starting index to the checksum field
 where the result must be placed.</p>
+<p>The starting offset and the offset to the checksum field are indicated
+by the <code>tx_partial_csum</code> field of the <code>accel_metadata</code> field of the tx
+descriptor.</p>
 </td>
         </tr>
 </table>
@@ -1975,7 +1964,7 @@ where the result must be placed.</p>
 ### TxReturnFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TxReturnFlags data-text="TxReturnFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=127)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=121)*
 <p>Flags set by a Device when returning a tx buffer back to a client.</p>
 <p>Set by Devices on the <code>return_flags</code> field of a tx descriptor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
