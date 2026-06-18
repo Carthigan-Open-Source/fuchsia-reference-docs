@@ -15914,7 +15914,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#ffx_repository_server_list) | Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
+| [list](#ffx_repository_server_list) | Retrieves the status of the running repository servers, including their socket addresses.
 | [start](#ffx_repository_server_start) | Starts the package repository server.
 | [stop](#ffx_repository_server_stop) | Stops the repository server
 
@@ -15927,7 +15927,7 @@ __Subcommands__ | &nbsp;
 
 #### list {#ffx_repository_server_list}
 
-Retrieves the status of the repository server. If server is running will also return socket address. Note that all repositories under `ffx repository list` will be running as subpaths at the returned address.
+Retrieves the status of the running repository servers, including their socket addresses.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
