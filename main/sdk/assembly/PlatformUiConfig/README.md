@@ -46,6 +46,12 @@ Platform configuration options for the UI area.
             <td>The renderer Scenic should use.</td>
             <td></td>
         </tr>
+        <tr id="prefetch">
+            <td><code>prefetch</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to prefetch binary VMOs.</td>
+            <td></td>
+        </tr>
         <tr id="pointer_auto_focus">
             <td><code>pointer_auto_focus</code></td>
             <td><code>bool</code></td>
