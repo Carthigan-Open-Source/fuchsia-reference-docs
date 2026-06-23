@@ -22,6 +22,12 @@ Platform configuration options for the UI area.
             <td>The expected viewing distance for the display.</td>
             <td></td>
         </tr>
+        <tr id="use_separate_input_thread">
+            <td><code>use_separate_input_thread</code></td>
+            <td><code>bool</code></td>
+            <td>Only use a dedicated input loop/dispatcher/thread if configured to do so. Otherwise, use the same dispatcher for rendering and input.</td>
+            <td></td>
+        </tr>
         <tr id="supported_input_devices">
             <td><code>supported_input_devices</code></td>
             <td><code>vector</code></td>
