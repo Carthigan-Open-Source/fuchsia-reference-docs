@@ -11,8 +11,9 @@ Creates a Fuchsia component that can be added to a package.
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
 | name | The target name. | - |
-| manifest | The component manifest file.<br>This attribute can be a fuchsia_component_manifest target or a cml<br>file. If a cml file is provided it will be compiled into a cm file.<br>If component_name is provided the cm file will inherit that name,<br>otherwise it will keep the same basename.<br><br>If you need to have more control over the compilation of the .cm file<br>we suggest you create a fuchsia_component_manifest target. | - |
+| manifest | The component manifest file.<br>This attribute can be a `fuchsia_component_manifest` target or a `.cml`<br>file. If a `.cml` file is provided it will be compiled into a `.cm` file.<br>If `component_name` is provided, the generated `.cm` file will<br>inherit that name. Otherwise, it will keep the same basename.<br>TODO(http://b/525461025): Implement the `component_name` behavior for the `.cm` file.<br><br>If you need to have more control over the compilation of the `.cm` file<br>we suggest you create a `fuchsia_component_manifest` target and pass<br>it to this rule. | - |
 | moniker | The moniker to run the component under.<br>Defaults to "/core/ffx-laboratory:{COMPONENT_NAME}". | `"/core/ffx-laboratory:{COMPONENT_NAME}"` |
+| component_name | The name of the component.<br>Defaults to the component manifest file's basename. | `None` |
 | deps | A list of targets that this component depends on. | `[]` |
 | tags | Typical meaning in Bazel. By default this target is manual. | `["manual"]` |
 | kwargs | Extra attributes to forward to the build rule. | - |
