@@ -32,7 +32,7 @@ __Options__ | &nbsp;
 | <nobr>-o, --log-output</nobr> | log destination: stdout/stderr. Overrides log.dir.
 | <nobr>--no-environment</nobr> | disable file config; use CLI/defaults only (hermetic).
 | <nobr>--strict</nobr> | strict mode: no daemon/discovery, direct connect, RO config.
-| <nobr>-d, --direct</nobr> | connect directly to the target.
+| <nobr>-d, --direct</nobr> | connect directly to the target. Unnecessary, as this is now the default.
 
 
 __Subcommands__ | &nbsp;
