@@ -24,4 +24,5 @@ Creates a fuchsia virtual device for running in an emulator.
 | vsock_cid | The context id the guest vsock should. Only used if vsock_enable = true and a value of zero indicates that a value should be generated | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `0` |
 | audio_model | The audio device model that should be emulated. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"hda"` |
 | input_device | The input device type that should be emulated. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"touch"` |
+| ports | Dictionary of port names to port numbers which should be exposed to the host. | <a href="https://bazel.build/rules/lib/toplevel/attr#string_dict">String Dict</a> | optional | `{"ssh": "22", "mdns": "5353", "debug": "2345", "adb": "5555"}` |
 
