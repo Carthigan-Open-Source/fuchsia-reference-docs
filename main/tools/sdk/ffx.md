@@ -156,7 +156,7 @@ construct an UpdatePackage using images and package.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx assembly create-update --partitions <partitions> [--system-a <system-a>] [--system-r <system-r>] --board-name <board-name> --version-file <version-file> --epoch <epoch> [--rewrite-default-repo <rewrite-default-repo>] [--subpackage-blobs-package-name <subpackage-blobs-package-name>] [--update-package-name <update-package-name>] --outdir <outdir> [--gendir <gendir>]
+Usage:  ffx assembly create-update --partitions <partitions> [--system-a <system-a>] [--system-r <system-r>] --version-file <version-file> --epoch <epoch> [--rewrite-default-repo <rewrite-default-repo>] [--subpackage-blobs-package-name <subpackage-blobs-package-name>] [--update-package-name <update-package-name>] --outdir <outdir> [--gendir <gendir>]
 
 ```
 
@@ -166,7 +166,6 @@ __Options__ | &nbsp;
 | <nobr>--partitions</nobr> | path to a partitions config, which specifies where in the partition table the images are put.
 | <nobr>--system-a</nobr> | path to an images manifest, which specifies images to put in slot A.
 | <nobr>--system-r</nobr> | path to an images manifest, which specifies images to put in slot R.
-| <nobr>--board-name</nobr> | name of the board. Fuchsia will reject an Update Package with a different board name.
 | <nobr>--version-file</nobr> | file containing the version of the Fuchsia system.
 | <nobr>--epoch</nobr> | backstop OTA version. Fuchsia will reject updates with a lower epoch.
 | <nobr>--rewrite-default-repo</nobr> | rewrite package repository URLs to use this package URL hostname.
