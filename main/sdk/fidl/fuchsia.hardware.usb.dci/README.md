@@ -297,7 +297,7 @@ a function is cleared.</p>
 </table>
 
 ## UsbDciInterface {#UsbDciInterface}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=72)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=75)*
 <p>Interface for parent (typically DCI driver) to call into its child
 (currently usb-peripheral driver). UsbDci::Use SetInterface() to bind
 client_end in the parent driver.</p>
@@ -323,7 +323,7 @@ client_end in the parent driver.</p>
         <tr>
             <td><code>write</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;uint8&gt;:65508</code>
             </td>
         </tr>
 </table>
@@ -407,7 +407,7 @@ client_end in the parent driver.</p>
 ## **STRUCTS**
 
 ### UsbDciInterface_Control_Response  {#UsbDciInterface_Control_Response data-text="UsbDciInterface_Control_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=79)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -422,12 +422,12 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDciInterface_SetConnected_Response  {#UsbDciInterface_SetConnected_Response data-text="UsbDciInterface_SetConnected_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=86)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=89)*
 
 &lt;EMPTY&gt;
 
 ### UsbDciInterface_SetSpeed_Response  {#UsbDciInterface_SetSpeed_Response data-text="UsbDciInterface_SetSpeed_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=91)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=94)*
 
 &lt;EMPTY&gt;
 
@@ -482,7 +482,7 @@ client_end in the parent driver.</p>
 ## **UNIONS**
 
 ### UsbDciInterface_Control_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_Control_Result data-text="UsbDciInterface_Control_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=79)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_Control_Result.response">
@@ -512,7 +512,7 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDciInterface_SetConnected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetConnected_Result data-text="UsbDciInterface_SetConnected_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=86)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=89)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetConnected_Result.response">
@@ -542,7 +542,7 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDciInterface_SetSpeed_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetSpeed_Result data-text="UsbDciInterface_SetSpeed_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=91)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=94)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetSpeed_Result.response">
@@ -843,16 +843,29 @@ client_end in the parent driver.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_CONTROL_REQUEST_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=70">MAX_CONTROL_REQUEST_LEN</a></td>
+                <td>
+                    <code>65508</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
 ### UsbDciService {#UsbDciService data-text="UsbDciService"}
 
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=94)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=97)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=95">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=98">device</a></td>
             <td>
                 <code>fuchsia.hardware.usb.dci/UsbDci</code>
             </td>
