@@ -203,7 +203,7 @@ domain.</p>
 if known. The highest performance domain should return 255, while others
 should return N/255 fractional values relative to that domain.
 Returns ZX_ERR_NOT_SUPPORTED if the performance level is unknown.</p>
-
+<p><b>DEPRECATED </b>- Use GetRelativePerformance2 instead</p>
 
 
 #### Request {#Device.GetRelativePerformance_Request}
@@ -219,6 +219,35 @@ Returns ZX_ERR_NOT_SUPPORTED if the performance level is unknown.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Device_GetRelativePerformance_Result'>Device_GetRelativePerformance_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetRelativePerformance2 {#Device.GetRelativePerformance2}
+
+<p>The relative performance of this domain as configured by the platform,
+if known.</p>
+<p>The relative performance is a unitless value. To calculate normalized
+performance rates from the relative rates, a user would need to query
+each performance domain to determine the maximum performance value
+before calculating normalized values.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if the performance level is unknown.</p>
+
+
+
+#### Request {#Device.GetRelativePerformance2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetRelativePerformance2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetRelativePerformance2_Result'>Device_GetRelativePerformance2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -489,8 +518,23 @@ returned by GetOperatingPointCount().</p>
         </tr>
 </table>
 
+### Device_GetRelativePerformance2_Response  {#Device_GetRelativePerformance2_Response data-text="Device_GetRelativePerformance2_Response"}
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=194)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Device_GetRelativePerformance2_Response.relative_performance">
+            <td><code>relative_performance</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_GetRelativePerformance_Response  {#Device_GetRelativePerformance_Response data-text="Device_GetRelativePerformance_Response"}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=180)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=181)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -605,8 +649,38 @@ returned by GetOperatingPointCount().</p>
         </tr>
 </table>
 
+### Device_GetRelativePerformance2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetRelativePerformance2_Result data-text="Device_GetRelativePerformance2_Result"}
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=194)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Device_GetRelativePerformance2_Result.response">
+<td><h3 id="Device_GetRelativePerformance2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetRelativePerformance2_Response'>Device_GetRelativePerformance2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetRelativePerformance2_Result.err">
+<td><h3 id="Device_GetRelativePerformance2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Device_GetRelativePerformance2_Result.framework_err">
+<td><h3 id="Device_GetRelativePerformance2_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Device_GetRelativePerformance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetRelativePerformance_Result data-text="Device_GetRelativePerformance_Result"}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=180)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=181)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetRelativePerformance_Result.response">
@@ -754,11 +828,11 @@ are unknown respectively.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=185)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=199)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=186">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=200">device</a></td>
             <td>
                 <code>fuchsia.hardware.cpu.ctrl/Device</code>
             </td>
