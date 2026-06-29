@@ -3515,6 +3515,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: dispatcher-power-test-driver
+  path: //src/power/testing/system-integration/dispatcher-power/test-driver
+  short_description: Test driver for power managed dispatchers integration test.
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: power-system-integration-example-test-driver
   path: //src/power/testing/system-integration/example/test-driver
   short_description: Test driver for power framework system integration test example.
