@@ -762,6 +762,8 @@ Returns ZX_ERR_INTERNAL for all other failures.</p>
 <p>Connect one or more Isochronous streams. Each CIS is established with the peer specified
 in the parameters. On successful initiation of the operation, an OnEstablished() event will
 be sent on the IsochronousStream.</p>
+<p>Only one <code>EstablishStreams</code> call may be active at a time. Calling <code>EstablishStreams</code> while
+another is pending will result in the channel being closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 <p>On error, no CISes are established and an appropriate <code>EstablishStreamsError</code> code will be
 returned.</p>
 <p>Otherwise, this call returns once each CIS specified has connected.</p>
@@ -2246,7 +2248,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### ConnectedIsochronousGroup_EstablishStreams_Response  {#ConnectedIsochronousGroup_EstablishStreams_Response data-text="ConnectedIsochronousGroup_EstablishStreams_Response"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=315)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=318)*
 
 &lt;EMPTY&gt;
 
@@ -3764,7 +3766,7 @@ Always provided on success.</p>
 ### ConnectedIsochronousGroupEstablishStreamsRequest  {#ConnectedIsochronousGroupEstablishStreamsRequest data-text="ConnectedIsochronousGroupEstablishStreamsRequest"}
 
 
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=312)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=315)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4815,7 +4817,7 @@ and not supported.</p>
 </table>
 
 ### ConnectedIsochronousGroup_EstablishStreams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectedIsochronousGroup_EstablishStreams_Result data-text="ConnectedIsochronousGroup_EstablishStreams_Result"}
-*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=315)*
+*Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=318)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectedIsochronousGroup_EstablishStreams_Result.response">
