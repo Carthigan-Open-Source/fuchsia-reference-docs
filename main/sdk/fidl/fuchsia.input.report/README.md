@@ -1428,7 +1428,7 @@ Omitted if the device has no more than one descriptor for each type.</p>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td><p>Optional wake lease for power baton passing.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
