@@ -939,7 +939,7 @@ will be rejected.</p>
 ### CrashReportingProduct  {#CrashReportingProduct data-text="CrashReportingProduct"}
 
 
-*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=40)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=42)*
 <p>Product information to report to the crash server.</p>
 
 <table>
