@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=551)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=698)*
 <p>The purpose of the media::CodecFactory interface is to create
 media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
@@ -200,7 +200,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 ## **STRUCTS**
 
 ### CodecDescription  {#CodecDescription data-text="CodecDescription"}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=282)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=371)*
 <p>Deprecated.</p>
 <p>Rather than listening for OnCodecList, clients needing codec information prior to just
 requesting a codec with CodecFactory.CreateDecoder or CodecFactory.CreateEncoder should instead
@@ -300,7 +300,7 @@ must override the default.</p>
 ### CodecType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecType data-text="CodecType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=242)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=326)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -346,7 +346,7 @@ warnings/errors when a new value is added.</p>
 ### CodecFactoryGetDetailedCodecDescriptionsResponse  {#CodecFactoryGetDetailedCodecDescriptionsResponse data-text="CodecFactoryGetDetailedCodecDescriptionsResponse"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=572)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=719)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -580,12 +580,94 @@ builds may lack a SW-based decoder for some formats.  See also
 <p>If not set, interpreted as false.</p>
 </td>
         </tr>
+        <tr id="CreateDecoder_Params.require_supports_dynamic_buffers">
+<td><h3 id="CreateDecoder_Params.require_supports_dynamic_buffers" class="add-link hide-from-toc">12</h3></td>
+            <td><code>require_supports_dynamic_buffers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If set to true, require that the created codec supports dynamic buffers.
+See also
+<code>[fuchsia.mediacodec/DetailedCodecDescription.supports_dynamic_buffers]</code>.</p>
+<p>Support for dynamic buffers doesn't imply support for non-sysmem
+buffers.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="CreateDecoder_Params.force_new_buffers_for_new_dimensions">
+<td><h3 id="CreateDecoder_Params.force_new_buffers_for_new_dimensions" class="add-link hide-from-toc">13</h3></td>
+            <td><code>force_new_buffers_for_new_dimensions</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>This field is only meaningful for video decoders. If this is set to
+true, require_supports_dynamic_buffers must also be set to true.</p>
+<p>The default when this field isn't set is false, which avoids buffer
+reallocation on mid-stream dimensions changes as long as (a) the decoder
+implements re-use of existing buffers and (b) the new image size in
+bytes still fits within the existing buffer size in bytes.</p>
+<p>Dimensions changes, both up and down, are extremely common in practice
+for nearly all streaming scenarios (RTC or not). It's quite common for a
+stream to lower dimensions to help ride out network conditions and/or an
+image complexity spike, then raise the dimensions back up once
+conditions improve. By keeping the larger buffers (only allocating new
+buffers when the image size in bytes (or in width and height considered
+separately) exceeds the high-water mark seen so far), this lowers the
+risk of jank for most mid-stream dimension switches.</p>
+<p>When this is set to true, <em>some</em> HW video decoders may be able to avoid
+buffer reallocation in some cases by using the same ImageFormat.size
+with a compensating ImageFormat.display_rect. However, not all HW video
+decoders can do this (not all allow specifying a large stride for a
+narrow image for HW video decoder output).</p>
+<p>A video decoder may use force_new_buffers_for_new_dimensions as part of
+determining how the video decoder sets sysmem constraints, and this in
+turn may impact how a small frame in a larger buffer is formatted and
+how its ImageFormat.size is reported to the client. Video decoders are
+strongly encouraged to fill out ImageFormat.valid_size to be the
+bitstream-specified coded size, regardless of how the ImageFormat.size
+is determined. Video decoders must report a consistent (with the
+bitstream) and correct ImageFormat.display_rect regardless of how
+ImageFormat.size is determined.</p>
+<p>true: a given buffer has fixed dimensions (ImageFormat.size) and stride
+(ImageFormat.bytes_per_row) for lifetime of the buffer; if current
+buffers don't have sufficient dimensions (width and height considered
+separately) and sufficient bytes_per_row, new buffers will be requested
+by the video decoder.</p>
+<p>false: a given buffer can be re-used to hold any image dimensions (any
+ImageFormat.size) that are small enough to fit in the buffer (and
+consistent with aggregated sysmem constraints); the bytes_per_row can
+also change when the buffer is re-used (consistent with aggregated
+sysmem constraints) - if current buffers are too small (in bytes), new
+buffers will be requested</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="CreateDecoder_Params.codec_specifier">
+<td><h3 id="CreateDecoder_Params.codec_specifier" class="add-link hide-from-toc">14</h3></td>
+            <td><code>codec_specifier</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>If set to a value obtained from
+<code>[fuchsia.mediacodec/DetailedCodecDescription.codec_specifier]</code>, the
+create request will create the specified codec or fail. The client
+should still set other fields in this table as appropriate, so that the
+codec factory can ensure that the codec will meet the client's
+requirements (and to convey oob_bytes as needed). More than one codec
+reported by from <code>[fuchsia.mediacodec/DetailedCodecDescription]</code> can
+have the same codec_specifier iff the underlying implementation is the
+same. A codec implementation may change its codec_specifier(s) each
+boot, whether updated to a new implementation version or not. A
+codec_specifier value is unique per boot and codec implementation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### CreateEncoder_Params  {#CreateEncoder_Params data-text="CreateEncoder_Params"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=226)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=297)*
 <p>Parameters used to request an encoder.</p>
 
 <table>
@@ -612,12 +694,31 @@ format details for the encoder to use when reading buffers.</p>
 <p>If not set, interpreted as false.</p>
 </td>
         </tr>
+        <tr id="CreateEncoder_Params.codec_specifier">
+<td><h3 id="CreateEncoder_Params.codec_specifier" class="add-link hide-from-toc">3</h3></td>
+            <td><code>codec_specifier</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>If set to a value obtained from
+<code>[fuchsia.mediacodec/DetailedCodecDescription.codec_specifier]</code>, the
+create request will create the specified codec or fail. The client
+should still set other fields in this table as appropriate, so that the
+codec factory can ensure that the codec will meet the client's
+requirements (and to convey oob_bytes as needed). More than one codec
+reported by from <code>[fuchsia.mediacodec/DetailedCodecDescription]</code> can
+have the same codec_specifier iff the underlying implementation is the
+same. A codec implementation may change its codec_specifier(s) each
+boot, whether updated to a new implementation version or not.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### DecoderProfileDescription  {#DecoderProfileDescription data-text="DecoderProfileDescription"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=324)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=413)*
 <p>Specification of the supported parameters of a given video decoder.</p>
 <p>Fields in this table with the same name as fields in CodecDescription have the same meaning as
 the fields in the CodecDescription struct when the corresponding field in this table is set.</p>
@@ -839,8 +940,8 @@ header can be in yet another packet.</p>
 <p>It is always permissible regardless of the setting of this field for &quot;context&quot; headers (such
 as h264 SPS and PPS headers) to be delivered in the same packet as the subsequent chunk
 which conveys compressed image data (such as an h264 slice).</p>
-<p>Splitting a single header between codec_oob_bytes and the stream data is never supported (as
-in, never to be relied on by clients), not even when this field is set to true.</p>
+<p>Splitting a single header between oob_bytes and the stream data is never supported (as in,
+never to be relied on by clients), not even when this field is set to true.</p>
 <p>See also can_stream_bytes_input.</p>
 <p>Video decoders with can_stream_bytes_input true but split_header_handling false can handle
 continuing an chunk in the next packet when split between header and payload or between
@@ -860,7 +961,7 @@ is meaningless (for audio decoders) unless also allowing splitting an input chun
 ### DetailedCodecDescription  {#DetailedCodecDescription data-text="DetailedCodecDescription"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=527)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=616)*
 <p>Clients needing codec information prior to just requesting a codec with
 CodecFactory.CreateDecoder or CodecFactory.CreateEncoder should use GetDetailedCodecDescriptions
 to get this table, which has details re. the codec and the profile entries supported by the
@@ -911,12 +1012,99 @@ type of the input.  For encoders, this is the mime type of the output.</p>
 encoder/decoder supports along with requirements for using each profile.</p>
 </td>
         </tr>
+        <tr id="DetailedCodecDescription.supports_dynamic_buffers">
+<td><h3 id="DetailedCodecDescription.supports_dynamic_buffers" class="add-link hide-from-toc">5</h3></td>
+            <td><code>supports_dynamic_buffers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If set to true, dynamic buffers are supported by the codec. See also
+<code>[fuchsia.mediacodec/StreamProcessor.AddBuffer]</code> and
+<code>[fuchsia.mediacodec/StreamProcessor.RemoveBuffer]</code> which are required
+to use dynamic buffers.</p>
+<p>Regardless of whether <code>AddBuffer</code> and <code>RemoveBuffer</code> are used (vs.
+<code>SetInputBufferPartialSettings</code> / <code>SetOutputBufferPartialSettings</code>), see
+<code>[fuchsia.mediacodec/StreamProcessor.EnableOldOutputBuffers]</code> and
+<code>[fuchsia.mediacodec/StreamProcessor.EnableSameOutputBufferConcurrentlyInFlight]</code>
+which are only permitted when <code>supports_dynamic_buffers</code> is true. Both
+of those are required to achieve full bitstream spec compliance with
+some video bitstream formats such as VP9 (when show_existing_frame is
+used in unusual ways).</p>
+<p>This does not imply support for non-sysmem-provided VMOs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="DetailedCodecDescription.dynamic_buffers_input_max">
+<td><h3 id="DetailedCodecDescription.dynamic_buffers_input_max" class="add-link hide-from-toc">6</h3></td>
+            <td><code>dynamic_buffers_input_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Having more than this many input buffers added and not yet completely
+removed under the latest buffer_lifetime_ordinal will result in async
+StreamProcessor channel closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="DetailedCodecDescription.dynamic_buffers_output_max">
+<td><h3 id="DetailedCodecDescription.dynamic_buffers_output_max" class="add-link hide-from-toc">7</h3></td>
+            <td><code>dynamic_buffers_output_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Having more than this many output buffers added and not yet completely
+removed under the latest buffer_lifetime_ordinal will result in async
+StreamProcessor channel closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe">
+<td><h3 id="DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe" class="add-link hide-from-toc">8</h3></td>
+            <td><code>dynamic_buffers_video_decoder_output_safe</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>This field is set when a codec both supports dynamic buffers and is a
+video decoder. Adding this many buffers to a video decoder's output, and
+ensuring that the buffers will be usable by the decoder prior to the
+whole pipeline blocking on lack of availability of usable output buffers
+in the decoder, will ensure that the decoder doesn't get stuck waiting
+for an available output buffer. See also
+<code>[fuchsia.mediacodec/StreamBufferConstraints.buffer_count_for_server_current]</code>
+which may occasionally indicate a lower number of output buffers needed,
+based on headers of the bitstream. However, implementers of clients may
+wish to first check if the relevant headers in relevant streams are
+actually set, since this can be rare in practice unfortunately, making
+paying attention to buffer_count_for_server_current potentially not
+actually worthwhile, depending on the expected streams' headers.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="DetailedCodecDescription.codec_specifier">
+<td><h3 id="DetailedCodecDescription.codec_specifier" class="add-link hide-from-toc">9</h3></td>
+            <td><code>codec_specifier</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Optionally set
+<code>[fuchsia.mediacodec/CreateDecoder_Params.codec_specifier]</code> to this
+string to require an instance of this specific codec. The created codec
+will still be checked against other requirements specified there for the
+codec to be created successfully.</p>
+<p>This is only valid and specific per boot, not across boots. This allows
+a discovered codec to be requested without any ambiguity, but is
+intentionally not a way for clients to hard code which specific codec
+implementation they want to connect to, as codec selection is by
+properties / capabilities, not by specific codec implementation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### EncoderProfileDescription  {#EncoderProfileDescription data-text="EncoderProfileDescription"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=496)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=585)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
 <table>
@@ -935,7 +1123,7 @@ encoder/decoder supports along with requirements for using each profile.</p>
 ## **UNIONS**
 
 ### ProfileDescriptions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProfileDescriptions data-text="ProfileDescriptions"}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=505)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=594)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -969,7 +1157,7 @@ unique |profile|.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CODEC_FACTORY_CODEC_LIST_SIZE_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=259">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=348">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -981,7 +1169,7 @@ max size could otherwise exceed the max channel message size.</p>
 </td>
         </tr>
         <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=253">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=342">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -991,13 +1179,24 @@ without a Create{X}() call will result in CodecFactory channel closing from
 the server end.</p>
 </td>
         </tr>
-        <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=248">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
+        <tr id="CODEC_FACTORY_MAX_CODEC_SPECIFIER_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=337">CODEC_FACTORY_MAX_CODEC_SPECIFIER_LENGTH</a></td>
                 <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Constrain the mime_type to a size that won't cause problems.</p>
+            <td><p>Constrain the codec_specifier to a size that won't cause problems. Most will be substantially
+shorter.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=332">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Constrain the mime_type to a size that won't cause problems. Most will be substantially shorter.</p>
 </td>
         </tr>
 </table>

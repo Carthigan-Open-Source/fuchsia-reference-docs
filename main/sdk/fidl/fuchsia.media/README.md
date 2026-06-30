@@ -2722,7 +2722,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=514)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=866)*
 <p>Overview of operation:</p>
 <ol>
 <li>Create</li>
@@ -2735,14 +2735,18 @@ invoked, otherwise the service will will close the connection.</p>
 <li>Get input constraints</li>
 </ol>
 <ul>
-<li>OnInputConstraints() - sent unsolicited by stream processor shortly after
-stream processor creation.</li>
+<li>OnInputConstraints() - sent unsolicited by stream processor shortly
+after stream processor creation.</li>
 </ul>
 <ol start="3">
-<li>Provide input buffers</li>
+<li>Provide input buffers ()</li>
 </ol>
 <ul>
 <li>SetInputBufferPartialSettings()</li>
+<li>or AddBuffer, if StreamProcessor reported support for dynamic buffers
+via CodecFactory - in this case, QueueInputFormatDetails and
+QueueInputEndOfStream do not require a prior AddBuffer, but
+QueueInputPacket still does.</li>
 </ul>
 <ol start="4">
 <li>Deliver input data</li>
@@ -2815,11 +2819,107 @@ useful thing to do for cases like seeking to a new location - at the
 StreamProcessor interface that can look like switching to a new stream.</p>
 
 
+### AddBuffer {#StreamProcessor.AddBuffer}
+
+<p>Add buffers previously created with the help of
+ParticipateInBufferAllocation.</p>
+<p>For input buffers, the client can send QueueInputFormatDetails or
+QueueInputEndOfStream before any AddBuffer messages. At least one input
+buffer must be added before a valid QueueInputPacket can be sent. Most
+clients will want to continue quickly adding buffers up to at least
+buffer_count_for_server_current to avoid the codec potentially stalling,
+and typically a low number of buffers beyond that to keep the pipeline
+running smoothly. Input buffers beyond the first input buffer can be
+added after the first QueueInputPacket.</p>
+<p>Even if buffer_constraints_version_ordinal is current, the server must
+not close the channel if the buffer isn't consistent with the current
+buffer_constraints_version_ordinal (per sysmem GetVmoInfo given
+consistent StreamProcessor constraints). Instead, the server must send a
+new OnOutputConstraints. This simplifies some edge cases for some
+clients, particularly when a client can't reliably detect whether a
+newly-obtained buffer was actually allocated after
+buffer_constraints_version_ordinal changed, or may have been cached from
+before.</p>
+<p>The client can add additional buffers to the same port and
+buffer_lifetime_ordinal at any time using this message. If the
+buffer_lifetime_ordinal is no longer the most recent, the message will
+be ignored, the handle to the buffer dropped, and any later RemoveBuffer
+message re. the same buffer will complete immediately.</p>
+<p>If dynamic_buffers_input_max or dynamic_buffers_output_max is exceeded
+by the sum of buffers added by all AddBuffer calls with the same
+buffer_lifetime_ordinal, the server may close the channel. Servers are
+required to close the channel in this case if performance degradation or
+un-tested behavior would result from adding too many buffers.</p>
+<p>Switching to a new buffer_lifetime_ordinal starts the process of
+removing buffers associated with an old buffer_lifetime_ordinal.
+However, until the remove is complete, those buffers can still be used
+by the codec as normal. See also RemoveBuffer, which can be used to
+detect when removal is complete, regardless of whether the RemoveBuffer
+started the removal (including when not using dynamic buffers).</p>
+<p>The buffer stays added until removal later completes. The buffer remains
+added across potentially multiple buffer re-uses. Removal can be
+initiated (and/or confirmed/fenced) by the client using RemoveBuffer.
+The codec server can unilaterally initiate buffer removal; if the server
+does this, it must send a new buffer_constraints_version_ordinal with
+action_required true. Some other client-initiated messages can also
+begin buffer removal, such as CloseCurrentStream with
+release_input_buffers and/or release_output_buffers. The buffers are
+also automatically removed and released if the client closes the
+StreamProcessor client_end or the server closes the StreamProcessor
+server_end.</p>
+<p>Mixing of AddBuffer and SetInputBufferPartialSettings /
+SetOutputBufferPartialSettings is not allowed while there are any
+buffers still active on the port. To successfully switch modes for a
+port, most clients will want to just start over with a new
+StreamProcessor instance. This can also be done reliably by first
+ensuring that every added buffer under the port up to &quot;now&quot; (including
+those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
+request. Only then is it known ok to switch modes for that port under
+the same StreamProcessor. Most clients will just use one way or the
+other to add buffers and never need to switch to the other way,
+especially within the same StreamProcessor.</p>
+<p>If a client might plausibly &quot;spam&quot; creation of many new
+buffer_lifetime_ordinal values without the buffers seeing any actual
+usage in between, the client should consider starting a Sync every few
+buffer_lifetime_ordinal(s) to fence cleanup of old
+buffer_lifetime_ordinal values, and avoid getting ahead of Sync
+completions by more than 16 buffer_lifetime_ordinal values. Else the
+channel may close from a backlog of new buffer_lifetime_ordinal(s)
+getting too far ahead of closing out old ones. The threshold of 16 is
+well below the enforcement threshold. Clients don't need to Sync if they
+won't be spamming new buffer_lifetime_ordinal values, or if added
+buffers will see at least some actual usage visible to the client before
+being replaced again.</p>
+<p>All buffers of the same port and buffer_lifetime_ordinal must share the
+same <code>[fuchsia.sysmem2/SingleBufferSetttings]</code>. The client can ensure
+this in various ways. One way is to use ParticipateInBufferAllocation
+then AddBuffer for at least the first buffer, before
+ParticipateInBufferAllocation for any subsequent buffers. Another way is
+to observe a mismatch in <code>SingleBufferSettings</code> before sending AddBuffer
+and bump to the next odd buffer_lifetime_ordinal value for the
+AddBuffer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.AddBuffer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessorAddBufferRequest'>StreamProcessorAddBufferRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### CloseCurrentStream {#StreamProcessor.CloseCurrentStream}
 
 <p>This &quot;closes&quot; the current stream, leaving no current stream.  In
-addition, this message can optionally release input buffers or output
-buffers.</p>
+addition, this message can optionally release (and unregister) input
+buffers or output buffers.</p>
 <p>If there has never been any active stream, the stream_lifetime_ordinal
 must be zero or the server will close the channel.  If there has been an
 active stream, the stream_lifetime_ordinal must be the most recent
@@ -2827,11 +2927,11 @@ active stream whether that stream is still active or not.  Else the
 server will close the channel.</p>
 <p>Multiple of this message without any new active stream in between is not
 to be considered an error, which allows a client to use this message to
-close the current stream to stop wasting processing power on a stream the
-user no longer cares about, then later decide that buffers should be
+close the current stream to stop wasting processing power on a stream
+the user no longer cares about, then later decide that buffers should be
 released and send this message again with release_input_buffers and/or
-release_output_buffers true to get the buffers released, if the client is
-interested in trying to avoid overlap in resource usage between old
+release_output_buffers true to get the buffers released, if the client
+is interested in trying to avoid overlap in resource usage between old
 buffers and new buffers (not all clients are).</p>
 <p>See also Sync().</p>
 
@@ -2868,13 +2968,18 @@ buffers and new buffers (not all clients are).</p>
 OnOutputConstraints(), OnOutputFormat(), OnOutputPacket(), or
 OnOutputEndOfStream() until after the client sends
 CompleteOutputBufferPartialSettings().</p>
-<p>Some clients may be able to send
-CompleteOutputBufferPartialSettings() immediately after
-SetOutputBufferPartialSettings() - in that case the client needs to be
-prepared to receive output without knowing the buffer count or packet
-count yet - such clients may internally delay processing the received
-output until the client has heard from sysmem (which is when the client
-will learn the buffer count and packet count).</p>
+<p>This message isn't permitted after AddBuffer. When using dynamic buffers
+the server can send OnOutputConstraints, OnOutputFormat, OnOutputPacket,
+or OnOutputEndOfStream at any time after the first QueueInputPacket. In
+the case of OnOutputPacket there must also be at least one output buffer
+that's been added but not yet fully removed (RemoveBuffer not yet
+complete).</p>
+<p>Some clients may be able to send CompleteOutputBufferPartialSettings()
+immediately after SetOutputBufferPartialSettings() - in that case the
+client needs to be prepared to receive output without knowing the buffer
+count or packet count yet - such clients may internally delay processing
+the received output until the client has heard from sysmem (which is
+when the client will learn the buffer count and packet count).</p>
 <p>Other clients may first wait for sysmem to allocate, prepare to receive
 output, and then send CompleteOutputBufferPartialSettings().</p>
 
@@ -2893,6 +2998,96 @@ output, and then send CompleteOutputBufferPartialSettings().</p>
 </table>
 
 
+### EnableForceOutputBuffersFixedImageSize {#StreamProcessor.EnableForceOutputBuffersFixedImageSize}
+
+<p>For video decoders, this forces the output buffers to be reallocated if
+the image size needs to change. This is wasteful as it forces extra
+buffer reallocations given typical video bitrate control strategies
+(applicable to both streaming and RTC) involving shifting the image
+dimensions up and down repeatedly as a logical video/stream plays,
+sometimes even if network conditions remain fairly stable. This extra
+buffer reallocation cost is incurred vs. baseline whether the dimension
+switching is achieved within a single StreamProcessor stream or by using
+a new StreamProcessor stream for new dimensions.</p>
+<p>A client should not send this message unless the client really must
+force the output buffers to be reallocated every time the output image
+size changes.</p>
+<p>Sending this message more than once closes the channel. If sent, this
+message must be sent prior to any SetInputBufferPartialSettings,
+SetOutputBufferPartialSettings, ParticipateInBufferAllocation, or
+AddBuffer.</p>
+<p>This message is only permitted if this StreamProcessor is a video
+decoder.</p>
+<p>This message is only permitted when
+<code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
+is true.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.EnableForceOutputBuffersFixedImageSize_Request}
+
+&lt;EMPTY&gt;
+
+
+### EnableOldOutputBuffers {#StreamProcessor.EnableOldOutputBuffers}
+
+<p>This informs the StreamProcessor that the client is prepared to handle
+output packets that specify a buffer with buffer_lifetime_ordinal older
+than the most recent buffer_lifetime_ordinal.</p>
+<p>If the client doesn't send this message, the StreamProcessor will omit
+any such output, even if
+DetailedCodecDescription.supports_dynamic_buffers is true. For relevant
+decoders such as VP9 decoders, not sending this message can result in
+output that isn't bistream spec compliant, and the output can be
+visually different than intended by the bitstream.</p>
+<p>Such streams are only possible with some bitstream formats (such as
+VP9), and are rare, but can happen and can be valid per the bitstream
+spec. For example, this can be specified by a VP9 bitstream using
+show_existing_frame to output an old-dimensions buffer after having
+already output a new-dimensions buffer.</p>
+<p>Most clients that send this message will also want to use RemoveBuffer
+to know when it becomes safe to stop tracking an old buffer.</p>
+<p>Most of the time this makes no difference as most bitstreams don't
+actually emit old buffers, even if the bitstream spec would allow it.
+Old output buffers are especially rare for RTC streams which typically
+don't have any frame reordering in the first place.</p>
+<p>In most video streaming scenarios that use dimension switching as part
+of their bitrate control strategy (among those that I've observed), at
+the StreamProcessor layer the new dimensions are part of a new stream
+instead of being spliced together as a continuation of the old stream.
+That said, using a continuation of the old stream is also a completely
+valid way to implement dimension switching. When a stream switch occurs
+as part of dimension switching, the decoder state is not retained and
+there won't be any old buffer(s) emitted after new buffer(s), since the
+new stream doesn't know anything about old buffers filled by the old
+stream.</p>
+<p>Clients which haven't tested their ability to handle old output buffers
+should not send this message. Clients decoding bitstreams like VP9 for
+decoder compliance testing purposes should send this message (and use a
+VP9 decoder with DetailedCodecDescrption.supports_dynamic_buffers true).
+Clients which are required to support old output frames and/or fully
+comply with a relevant bitstream spec should/must send this message, and
+should test using a test stream that outputs packets referencing an old
+output buffer.</p>
+<p>Sending this message more than once closes the channel. If sent, this
+message must be sent prior to the client establishing the first output
+buffer_lifetime_ordinal. This requirement avoids ambiguity re. free/busy
+status of packets of old buffer_lifetime_ordinal(s), as the server can
+auto-recycle packets with old buffer_lifetime_ordinal on behalf of the
+client when this message was not sent by the client.</p>
+<p>This message is only permitted when
+<code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
+is true.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.EnableOldOutputBuffers_Request}
+
+&lt;EMPTY&gt;
+
+
 ### EnableOnStreamFailed {#StreamProcessor.EnableOnStreamFailed}
 
 <p>Permit the server to use OnStreamFailed() instead of the server just
@@ -2908,18 +3103,57 @@ OnStreamFailed().</p>
 &lt;EMPTY&gt;
 
 
+### EnableSameOutputBufferConcurrentlyInFlight {#StreamProcessor.EnableSameOutputBufferConcurrentlyInFlight}
+
+<p>This informs the StreamProcessor that the client is prepared to handle
+output packets that specify the same buffer as another packet that's
+also concurrently in flight to the client (not yet recycled).</p>
+<p>Most bitstream formats don't do this. In formats that can do this such
+as VP9, most actual bitstreams don't do this.</p>
+<p>As an example, in VP9, a stream can cause the same output buffer to be
+used by another emitted output packet/frame by using show_existing_frame
+on the same VP9 reference/held frame slot more than once without
+decoding a new frame into that slot in between.</p>
+<p>Clients that need to achieve full bitstream spec compliance for such a
+bitstream format must send this message.</p>
+<p>If this message is not in effect, the server will omit any such output,
+which can result in output that is not compliant to the relevant
+bitstream spec, and which can be visually different than the stream
+intended.</p>
+<p>Sending this message more than once closes the channel. If sent, this
+message must be sent prior to the client establishing the first output
+buffer_lifetime_ordinal.</p>
+<p>This message is only permitted when
+<code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
+is true.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.EnableSameOutputBufferConcurrentlyInFlight_Request}
+
+&lt;EMPTY&gt;
+
+
 ### FlushEndOfStreamAndCloseStream {#StreamProcessor.FlushEndOfStreamAndCloseStream}
 
-<p>This message is optional.</p>
-<p>This message is only valid after QueueInputEndOfStream() for this stream.
-The stream_lifetime_ordinal input parameter must match the
+<p>This message is optional; a client isn't required to send this ever.</p>
+<p>Terminology note: In the name of this message, &quot;flush&quot; means flush
+through, sometimes called &quot;drain&quot;. This messge does not discard. To
+discard, just QueueInputPacket with a new stream_lifetime_ordinal
+without first waiting for OnOutputEndOfStream of the old stream and
+without sending FlushEndOfStreamAndCloseStream.</p>
+<p>There is currently no way to cancel the flush effect of this message
+short of the client closing the StreamProcessor channel.</p>
+<p>This message is only valid after QueueInputEndOfStream() for this
+stream. The stream_lifetime_ordinal input parameter must match the
 stream_lifetime_ordinal of the QueueInputEndOfStream(), else the server
 will close the channel.</p>
-<p>A client can use this message to flush through (not discard) the last
-input data of a stream so that the stream processor server generates
-corresponding output data for all the input data before the server moves
-on to the next stream, without forcing the client to wait for
-OnOutputEndOfStream() before queueing data of another stream.</p>
+<p>A client can use this message to flush through (drain, not discard) the
+last input data of a stream so that the stream processor server
+generates corresponding output data for all the input data before the
+server moves on to the next stream, without forcing the client to wait
+for OnOutputEndOfStream() before queueing data of another stream.</p>
 <p>The difference between QueueInputEndOfStream() and
 FlushEndOfStreamAndCloseStream():  QueueInputEndOfStream() is a promise
 from the client that there will not be any more input data for the
@@ -2963,46 +3197,34 @@ closes.</p>
 
 ### OnFreeInputPacket {#StreamProcessor.OnFreeInputPacket}
 
-<p>The server sends this message when the stream processor is done
-consuming the data in this packet (but not necessarily done processing
-the data) and the packet can be re-filled by the client.</p>
-<p>This is not sent for all packets when a new buffer_lifetime_ordinal
-starts as in that case all the packets are initially free with the
-client.</p>
-<p>After receiving the available input buffer via this event, the stream
-processor client can call later call QueueInputBuffer with appropriate
-offset and length set, with the same packet_index, to re-use the
-packet_index.</p>
+<p>The server sends this message when the stream processor is done reading
+the data in this packet (but not necessarily done processing its own
+copy of the data). This message is sent regardless of any changes to
+stream_lifetime_ordinal, stream closure, buffer_lifetime_ordinal changes
+(as/when supported), etc.</p>
+<p>When a new input buffer_lifetime_ordinal is created, all input packets
+start with the client, and there is no initial OnFreeInputPacket.</p>
+<p>On receiving this event, the client can determine which input buffer is
+becoming free for re-use based on a packet_index to buffer_index
+correspondence maintained by the client. This correspondence can be
+fixed or dynamic, depending on client preference.</p>
+<p>For video decoders, an OnFreeInputPacket can be relied on to indicate
+that all prior packets are done reading from their input buffers as
+well. However, the client isn't required to track this, as all
+OnFreeInputPacket(s) will be sent by the server (just not necessarily in
+the same order as QueueInputPacket, even for video decoders).</p>
+<p>Re-use of input buffer buffer_index values is independent from re-use of
+input packet packet_index values in general, but some clients may choose
+to always set packet_index to the same value as buffer_index.</p>
 <p>OnFreeInputPacket() does <em>not</em> imply that the data in the input packet
-has been processed successfully, only that the input data is no longer
-needed by the StreamProcessor.  If a client needs to know which input
-data has generated corresponding output, using timestamp_ish values for
-that is recommended.</p>
-<p>Any reliance on the relative order of OnFreeInputPacket() and
-OnStreamFailed() is discouraged and deprecated.  Instead, use
-timstamp_ish values to establish which input packets generated
-corresponding output packets.  Note that even using timestamp_ish values
-doesn't necessarily imply that the processing of input data with a given
-timestamp_ish value is fully complete, as in some StreamProcessor(s) the
-data derived from an input packet can be kept for reference purposes for
-a long time (in general indefinitely) after the input data has generated
-its primary output data (the output data to which the timestamp_ish
-value is attached).  The StreamProcessor interface currently does not
-provide any way to determine when all data derived from an input packet
-has been discarded by the StreamProcessor, and if such a mechanism is
-ever added to the StreamProcessor protocol, it would be an optional
-StreamProcessor capability, since it would be infeasible to implement
-for some StreamProcessor implementations that rely on external means to
-process data, where the external means won't necessarily provide info
-regarding when an input packet's derived data is fully discarded.  An
-input packet's derived data will never generate or contribute to any
-output data for a different stream.</p>
-<p>The order of OnFreeInputPacket() is not guaranteed to be the same as the
-order of QueueInputPacket().  Any reliance on the order being the same
-is strongly discouraged and deprecated.  Clients are expected to work
-properly even if the order of OnFreeInputPacket() messages is
-intentionally scrambled with respect to each other (but not scrambled
-across OnStreamFailed(), for now).</p>
+has been processed successfully or that processing of the input bytes
+has been attempted yet, only that the input data in the associated input
+buffer is no longer needed by the StreamProcessor. If a client needs to
+know which input data has generated corresponding output, using
+timestamp_ish values for that is recommended.</p>
+<p>The order of OnFreeInputPacket is not guaranteed to be the same as the
+order of QueueInputPacket, and OnFreeInputPacket can occur after an
+OnStreamFailed.</p>
 
 
 
@@ -3043,6 +3265,8 @@ effectively change when the server processes QueueInputFormatDetails().
 There is not any way in the protocol short of creating a new
 StreamProcessor instance for the client to get those new &quot;recommended&quot;
 values.</p>
+<p>The first buffer_constraints_version_ordinal from the server (for input)
+will always be 1.</p>
 
 
 
@@ -3064,68 +3288,24 @@ values.</p>
 <p>This event informs the client of new output constraints.</p>
 <p>This message is ordered with respect to other output (such as output
 packets, output format, output end-of-stream).</p>
-<p>Before the first OnOutputPacket() of a stream, the server guarantees that
-at least one OnOutputConstraints() and exactly one OnOutputFormat() will
-be sent.  The server may not set buffer_constraints_action_required true
-in OnOutputConstraints() if the buffer config is already suitable for the
-stream (buffer_constraints_action_required false means the buffer config
-is already fine).  The client must tolerate multiple
-OnOutputConstraints() (and 1 OnOutputFormat() message) before the first
-output packet.  As long as the client hasn't moved to a new stream, the
-server won't send another OnOutputConstraints() until after the client
-has configured output buffers.</p>
-<p>This message can be sent mid-stream by a server.  If
-buffer_constraints_action_required false, the message is safe to
-ignore, but a client may choose to stash the new constraints for
-later use the next time the client wants to unilaterally re-configure
-buffers (when allowed).  If later the server needs the output config to
-change, the server may send a new OnOutputConstraints() with
-buffer_constraints_action_required true.</p>
-<p>On buffer_constraints_action_required true, a client that does not wish
-to fully handle mid-stream output buffer config changes should either
-give up completely on the processing, or at least re-config the output
-as specified before starting a new stream (and possibly re-delivering
-input data, if the client wants).  This avoids useless retry with a new
-stream starting from just before the output buffer config change which
-would hit the same mid-stream output config change again.</p>
-<p>Similarly, some servers may only partly support mid-stream format
-changes, or only support a mid-stream format change if the buffers are
-already large enough to handle both before and after the format change.
-Such servers should still indicate buffer_constraints_action_required
-true, but then send OnStreamFailed() after the client has re-configured
-output buffers (seamlessly dealing with the mid-stream output config
-change is even better of course, but is not always feasible depending on
-format).  When the client retries with a new stream starting from a
-nearby location in the client's logical overall media timeline, the
-output buffers will already be suitable for the larger size output, so
-the new stream will not need any mid-stream output buffer re-config,
-only a mid-stream OnOutputFormat().  This strategy avoids the problem
-that would otherwise occur if a client were to retry with a new stream
-starting just before the mid-stream output buffer config change (the
-retry wouldn't be effective since the same need for an output buffer
-config change would be hit again).  Servers are discouraged from sending
-OnStreamFailed() solely due to a mid-stream need for different output
-buffer config without first sending OnOutputConstraints() with
-buffer_constraints_action_required true and waiting for the client to
-re-configure output buffers (to avoid the useless client retry with a
-new stream from a logical location before the config change).</p>
-<p>When buffer_constraints_action_required true, the server will not send
-any OnOutputPacket() for this stream until after the client has
-configured/re-configured output buffers.</p>
-<p>A client that gives up on processing a stream on any mid-stream
-OnOutputConstraints() or mid-stream OnOutputFormat() should completely
-ignore any OnOutputConstraints() with buffer_constraints_action_required
-false.  Otherwise the client may needlessly fail processing, or server
-implementations might not be able to use
-buffer_constraints_action_required false for fear of simpler clients
-just disconnecting.</p>
+<p>Before the first OnOutputPacket() of a stream, the server guarantees
+that at least one OnOutputConstraints() and exactly one OnOutputFormat()
+will be sent. The client must tolerate multiple OnOutputConstraints()
+(and 1 OnOutputFormat() message) before the first output packet.  As
+long as the client hasn't moved to a new stream, the server won't send
+another OnOutputConstraints() until after the client has configured
+output buffers.</p>
+<p>This message can be sent mid-stream by a server, when the server needs
+new output buffers. The server won't generate more output until the
+client has added new output buffers via SetOutputBufferPartialSettings
+or AddBuffer.</p>
+<p>The server will not send any OnOutputPacket() for this stream until
+after the client has configured/re-configured output buffers.</p>
 <p>All clients, even those which don't want to support any mid-stream
 output buffer re-config or mid-stream OnOutputFormat() are required to
 deal with 1..multiple OnOutputConstraints() messages before the first
-output packet, and 1 OnOutputFormat() messages before the first output
+output packet, and one OnOutputFormat() messages before the first output
 packet.</p>
-<p>This message is ordered with respect to output packets, and with respect
-to OnOutputFormat().</p>
 
 
 
@@ -3199,41 +3379,41 @@ OnOutputConstraints().</p>
 <p>The server guarantees that the first packet of every stream will be
 preceeded by an OnOutputFormat().</p>
 <p>The server guarantees that there will be an OnOutputFormat() between an
-OnOutputConstraints() with buffer_constraints_action_required true and an
-OnOutputPacket().  In other words, the client is essentially allowed to
-forget what the output format is on any OnOutputConstraints() with
-buffer_constraints_action_required true, because the server promises a
-subsequent OnOutputFormat() before any OnOutputPacket().</p>
-<p>If the server sets buffer_constraints_action_required true in
-OnOutputConstraints(), the server won't send OnOutputFormat() (and
-therefore also won't send OnOutputPacket()) until the client has
-re-configured output buffers.</p>
+OnOutputConstraints() and an OnOutputPacket().  In other words, the
+client is essentially allowed to forget what the output format is on any
+OnOutputConstraints(), because the server promises a subsequent
+OnOutputFormat() before any OnOutputPacket().</p>
+<p>The server won't send OnOutputFormat() (and therefore also won't send
+OnOutputPacket()) until the client has re-configured output buffers.</p>
 <p>The server is allowed to send an OnOutputFormat() mid-stream between two
 output packets.</p>
-<p>A server won't send two adjacent OnOutputFormat() messages without any
-output packet in between.  However an OnOutputFormat() message doesn't
+<p>A server won't send two adjacent OnOutputFormat messages without any
+output packet in between.  However an OnOutputFormat message doesn't
 guarantee a subsequent packet, because for example the server could send
-OnOutputEndOfStream() or OnStreamFailed() instead.</p>
-<p>A client that does not wish to seamlessly handle mid-stream output format
-changes should either ensure that no stream processed by the client
-ever has any mid-stream format change, or the client should ensure that
-any retry of processing starts the new attempt at a point logically at or
-after the point where the old format has ended and the new format starts,
-else the client could just hit the same mid-stream format change again.</p>
-<p>An example of this message being sent mid-stream is mid-stream change
-of dimensions of video frames output from a video decoder.</p>
+OnOutputEndOfStream or OnStreamFailed instead, or the client can move on
+to a new stream and the server may not send a packet from the old stream
+despite having sent OnOutputFormat.</p>
+<p>A client that does not wish to seamlessly handle mid-stream output
+format changes should either ensure that no stream processed by the
+client ever has any mid-stream format change, or the client should
+ensure that any retry of processing starts the new attempt at a point
+logically at or after the point where the old format has ended and the
+new format starts, else the client could just hit the same mid-stream
+format change again.</p>
+<p>An example of this message being sent mid-stream is mid-stream change of
+dimensions of video frames output from a video decoder.</p>
 <p>Not all servers will support seamless handling of format change.  Those
 that do support seamless handling of format change may require that the
 format change not also require output buffer re-config, in order for the
-handling to be seamless.  See the comment block for OnOutputConstraints()
-for more discussion of how servers and clients should behave - in
-particular when they don't seamlessly handle output constraint change
-and/or output format change.</p>
+handling to be seamless.  See the comment block for
+OnOutputConstraints() for more discussion of how servers and clients
+should behave - in particular when they don't seamlessly handle output
+constraint change and/or output format change.</p>
 <p>If this message isn't being sent by the server when expected at the
-start of a stream, the most common reason is that a OnOutputConstraints()
-with buffer_constraints_action_required true hasn't been processed by the
-client (by configuring output buffers using
-SetOutputBufferPartialSettings() etc).</p>
+start of a stream, the most common reason is that a
+OnOutputConstraints() hasn't been processed by the client (by
+configuring output buffers using SetOutputBufferPartialSettings or
+AddBuffer).</p>
 
 
 
@@ -3259,7 +3439,8 @@ processor client.</p>
 switching streams multiple times), unless the buffer_lifetime_ordinal
 has moved on.  A stream change doesn't change which packets are busy
 with the client vs. free with the server.</p>
-<p>The relevant buffer is always the one specified in the packet's buffer_index field.</p>
+<p>The relevant buffer is always the one specified in the packet's
+buffer_index field.</p>
 <p>For low-level buffer types that support it, a StreamProcessor is free to
 emit an output packet before the low-level buffer actually has any
 usable data in the buffer, with the mechanism for signalling the
@@ -3274,8 +3455,8 @@ to report errors that happen during an AU or between AUs.</p>
 delivered output packet on this stream, or the start of stream if there
 were no previous output packets on this stream.  The scope ends at the
 start of the output_packet.</p>
-<p>The error_detected_before bool is separate so that discontinuities can be
-indicated separately from whether the current packet is damaged.</p>
+<p>The error_detected_before bool is separate so that discontinuities can
+be indicated separately from whether the current packet is damaged.</p>
 <p>The scope of error_detected_during is from the start to the end of this
 output_packet.</p>
 
@@ -3302,6 +3483,89 @@ output_packet.</p>
             <td><code>error_detected_during</code></td>
             <td>
                 <code>bool</code>
+            </td>
+        </tr>
+</table>
+
+### OnOutputTimestampHasNoOutput {#StreamProcessor.OnOutputTimestampHasNoOutput}
+
+<p>Most clients can ignore the <code>OnOutputTimestampHasNoOutput</code> message.</p>
+<p><code>OnOutputTimestampHasNoOutput</code> is only sent by <code>StreamProcessor</code> servers
+with <code>supports_dynamic_buffers</code> true.</p>
+<p>When the server determines that a previous input packet with a given
+<code>timestamp_ish</code> value will never generate any output, the server will
+send this message with the <code>timestamp_ish</code> value.</p>
+<p>This message can be thought of as a stand-in for <code>OnOutputPacket</code> when
+the server eventually determines that the timestamp will never generate
+any output; this is why the name starts with &quot;OnOutput&quot;. Similar to
+messages indicating output, the server will not send this message when
+there is an in-progress stream-driven output re-config in progress (as
+occurs starting with <code>OnOutputConstraints</code>).</p>
+<p>While servers should send this message as soon as allowed, feasible, and
+practical, there is no specific timeliness guarantee regarding when this
+message will be sent by a server. For some input packets that don't
+generate any output, the server may send this message fairly soon after
+consuming the corresponding input packet. For other input packets that
+don't generate any output, the server may not send this message until
+the server can prove that the corresponding input packet will never
+generate any output via delayed means such as, for example, logic
+involving <code>max_num_reorder_frames</code>, or any relevant
+bitstream-format-specific logic. The server is allowed to not send this
+message until substantially more input is received and processed by the
+server. The client must not attempt to wait on reception of this message
+before sending more input, as that would create a potential deadlock.</p>
+<p>When sent, this message will be sent at some time after the
+<code>OnFreeInputPacket</code> message for the corresponding input packet that had
+the same <code>timestamp_ish</code> value. The client must not delay re-use of the
+input buffer until after reception of <code>OnOutputTimestampHasNoOutput</code>
+because that would create a potential deadlock.</p>
+<p>When sent, this message will be sent before the <code>OnOutputEndOfStream</code>
+message for the <code>stream_lifetime_ordinal</code> stream. A server is not
+required to send <code>OnOutputTimestampHasNoOutput</code> for all unresolved (in
+terms of output yes/no) input timestamp_ish values prior to sending
+<code>OnOutputEndOfStream</code>, and the <code>OnOutputEndOfStream</code> unambiguously
+resolves the (output yes/no) status of any remaining input timestamp_ish
+values tracked by the client.</p>
+<p>The server must not output the indicated timestamp_ish value in a later
+OnOutputPacket, unless the client is not ensuring that timestamp_ish
+values are unique and the client is re-using the timestamp_ish value on
+another input packet. The server-side mechanism to achieve this robustly
+can be bitstream format specific and codec implementation specific.</p>
+<p>This message is not required to be sent by the server when the reason
+for an input packet not generating output is the client switching to a
+new stream without FlushEndOfStreamAndCloseStream, stream failure, or
+codec failure.</p>
+<p>If the client is ensuring that all input packets with a given
+<code>stream_lifetime_ordinal</code> have unique <code>timestamp_ish</code> values, then the
+client can use this message to determine which input packet will never
+generate any output.</p>
+<p>If the client is not ensuring that all input packets have a unique
+timestamp_ish value, then the client should always ignore this message,
+as the protocol makes no particular gaurantees regarding this message in
+this case (it may not be possible for any such client to disambiguate
+which input packet is meant, the server may not send this message as
+many times as there were input packets with the same <code>timestamp_ish</code>
+value, the server may not send this message at all once it notices any
+non-unique <code>timestamp_ish</code> values, etc).</p>
+<p>Effective and robust use of this message may require the client to
+assign timestamp_ish values as sequential unsigned 64 bit numbers, and
+keep any corresponding real timestamps locally in the client.</p>
+<p>If a client doesn't have any specific reason to pay attention to this
+event, the client should ignore this event. Most clients can completely
+ignore this event with no adverse impact.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+
+#### Response {#StreamProcessor.OnOutputTimestampHasNoOutput_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessorOnOutputTimestampHasNoOutputRequest'>StreamProcessorOnOutputTimestampHasNoOutputRequest</a></code>
             </td>
         </tr>
 </table>
@@ -3352,6 +3616,81 @@ have otherwise expected.</p>
         </tr>
 </table>
 
+### ParticipateInBufferAllocation {#StreamProcessor.ParticipateInBufferAllocation}
+
+<p>This message results in channel closure unless supports_dynamic_buffers
+is set to true.</p>
+<p>This participates in allocation of buffers to be used with AddBuffer
+later. The client can get VMO handles for these buffers by also
+participating in the sysmem allocation, using the client's own related
+sysmem token (associated with the same logical buffer collection). It's
+up to the client to separately set any constraints needed by the client
+using the client's own related sysmem token, if any.</p>
+<p>Some clients may prefer to use SetInputBufferPartialSettings and/or
+SetOutputBufferPartialSettings. Servers must support those messages.</p>
+<p>In handling this message, if <code>allow_single_buffer</code> is set to true, the
+server must not constrain the number of buffers allocated. The server
+must set min_buffer_count to 1, and must leave max_buffer_count un-set
+or set it to 0xFFFFFFFF, and must leave all min_buffer_count_&#42; fields
+un-set. The sender can set min_buffer_count and max_buffer_count to the
+same value if the intent is to allocate exactly that many buffers. If
+<code>allow_single_buffer</code> is un-set or set to false, the server will
+indicate needed buffer counts to sysmem.</p>
+<p>The server's BufferCollection channel (created from the passed-in
+sysmem2_token) may see ZX_CHANNEL_PEER_CLOSED at any time, but in
+particular, the server shouldn't expect the BufferCollection channel to
+remain connected to sysmem beyond the server sending SetConstraints. For
+this reason, the server may not be able to call
+WaitForAllBuffersAllocated or similar, so the server should just send
+SetConstraints, Close, then close the server's BufferCollection
+client_end. This means the server in general shouldn't attempt to get
+VMO handles for these buffers while processing this message.</p>
+<p>The server should not assume that these buffers will necessarily ever be
+added with AddBuffer to this StreamProcessor instance or any other
+StreamProcessor instance (owned by the server or not). These buffers may
+instead be dropped, or as a less-common example, possibly added to a
+different codec served by a different server implementation which also
+participated in the same sysmem buffer collection allocation.</p>
+<p>For input buffers, AddBuffer of the allocated buffer(s) to a different
+StreamProcessor instance of the same codec (same per CodecFactory) is
+likely to work, but using the same StreamProcessor instance is
+recommended when feasible.</p>
+<p>In contrast, for output buffers, AddBuffer of the allocated buffer(s) to
+a different StreamProcessor instance of the same codec (same per
+CodecFactory) can't (within reason) be made work in general, especially
+for video decoders. Therefore, for output buffers, the same
+StreamProcessor instance must be used for this message and AddBuffer.
+While a client may currently be able to get away with using different
+StreamProcessor instances for this message and AddBuffer for output
+buffers for some codecs, this may break at any time without it being
+considered a server-side bug.</p>
+<p>The allocated buffers can later be added using AddBuffer (piecemeal),
+and can be removed (piecemeal) using RemoveBuffer.</p>
+<p>Multiple different ParticipateInBufferAllocation messages can have their
+buffers later added to the same StreamProcessor instance using the same
+buffer_lifetime_ordinal. This can be useful if the client wants to
+allocate buffers incrementally, or dynamically adjust the number of
+buffers, potentially while actively processing. See also the
+<code>buffer_lifetime_ordinal</code> field of this message.</p>
+<p>Server implementations may use sysmem to help verify buffer
+compatibility later when buffers are added with AddBuffer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.ParticipateInBufferAllocation_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessorParticipateInBufferAllocationRequest'>StreamProcessorParticipateInBufferAllocationRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### QueueInputEndOfStream {#StreamProcessor.QueueInputEndOfStream}
 
 <p>Inform the server that all QueueInputPacket() messages for this stream
@@ -3359,33 +3698,33 @@ have been sent.</p>
 <p>If the stream isn't closed first (by the client, or by OnStreamFailed(),
 or StreamProcessor channel closing), there will later be a corresponding
 OnOutputEndOfStream().</p>
-<p>The corresponding OnOutputEndOfStream() message will be generated only if
-the server finishes processing the stream before the server sees the
-client close the stream (such as by starting a new stream).  A way to
+<p>The corresponding OnOutputEndOfStream() message will be generated only
+if the server finishes processing the stream before the server sees the
+client close the stream (such as by starting a new stream). A way to
 force the server to finish the stream before closing is to use
-FlushEndOfStreamAndCloseStream() after QueueInputEndOfStream() before any
-new stream.  Another way to force the server to finish the stream before
-closing is to wait for the OnOutputEndOfStream() before taking any action
-that closes the stream.</p>
+FlushEndOfStreamAndCloseStream() after QueueInputEndOfStream() before
+any new stream. Another way to force the server to finish the stream
+before closing is to wait for the OnOutputEndOfStream() before taking
+any action that closes the stream.</p>
 <p>In addition to serving as an &quot;EndOfStream&quot; marker to make it obvious
 client-side when all input data has been processed, if a client never
-sends QueueInputEndOfStream(), no amount of waiting will necessarily
-result in all input data getting processed through to the output.  Some
+sends QueueInputEndOfStream, no amount of waiting will necessarily
+result in all input data getting processed through to the output. Some
 stream processors have some internally-delayed data which only gets
-pushed through by additional input data <em>or</em> by this EndOfStream marker.
-In that sense, this message can be viewed as a flush-through at
-InputData domain level, but the flush-through only takes effect if the
-stream processor even gets that far before the stream is just closed at
-StreamControl domain level.  This message is not alone sufficient to act
-as an overall flush-through at StreamControl level. For that, send this
-message first and then send FlushEndOfStreamAndCloseStream() (at which
-point it becomes possible to queue input data for a new stream without
-causing discard of this older stream's data), or wait for the
-OnOutputEndOfStream() before closing the current stream.</p>
-<p>If a client sends QueueInputPacket(), QueueInputFormatDetails(),
-QueueInputEndOfStream() for this stream after the first
-QueueInputEndOfStream() for this stream, a server should close the
-StreamProcessor channel.</p>
+drained (pushed through) by additional input data <em>or</em> by this
+EndOfStream marker. In that sense, this message can be viewed as a drain
+at InputData domain level, but the drain only takes effect if the stream
+processor even gets that far before the stream is just closed at
+StreamControl domain level. This message is not alone sufficient to act
+as an overall drain at StreamControl level. For that, send this message
+first and then send FlushEndOfStreamAndCloseStream (at which point it
+becomes possible to queue input data for a new stream without causing
+discard of this older stream's data). Alternately, the client can wait
+for the OnOutputEndOfStream before closing the current stream.</p>
+<p>After a client sends QueueInputEndOfStream for a stream, if the client
+then sends for the same stream any of QueueInputPacket,
+QueueInputFormatDetails, QueueInputEndOfStream, the server will close
+the StreamProcessor channel.</p>
 
 
 
@@ -3412,17 +3751,17 @@ to be sent.</p>
 sent at least one QueueInput&#42; message.</p>
 <p>All servers must permit QueueInputFormatDetails() at the start of a
 stream without failing, as long as the new format is supported by the
-StreamProcessor instance.  Technically this allows for a server to only
+StreamProcessor instance. Technically this allows for a server to only
 support the exact input format set during StreamProcessor creation, and
-that is by design.  A client that tries to switch formats and gets a
+that is by design. A client that tries to switch formats and gets a
 StreamProcessor channel failure should try again one more time with a
 fresh StreamProcessor instance created with CodecFactory using the new
 input format during creation, before giving up.</p>
 <p>These format details override the format details specified during stream
-processor creation for this stream only.  The next stream will default
+processor creation for this stream only. The next stream will default
 back to the format details set during stream processor creation.</p>
 <p>This message is permitted at the start of the first stream (just like at
-the start of any stream).  The format specified need not match what was
+the start of any stream). The format specified need not match what was
 specified during stream processor creation, but if it doesn't match, the
 StreamProcessor channel might close as described above.</p>
 
@@ -3453,12 +3792,29 @@ StreamProcessor channel might close as described above.</p>
 <p>If the stream doesn't exist yet, this message creates the new stream.</p>
 <p>The server won't send OnOutputConstraints() until after the client has
 sent at least one QueueInput&#42; message.</p>
+<p>When using dynamic buffers the server can send OnOutputConstraints,
+OnOutputFormat, OnOutputPacket, or OnOutputEndOfStream at any time after
+the first QueueInputPacket. In the case of OnOutputPacket there must
+also be at least one output buffer that's been added but not yet fully
+removed (RemoveBuffer not yet complete).</p>
 <p>The client must continue to deliver input data via this message even if
-the stream processor has not yet generated the first OnOutputConstraints(),
-and even if the StreamProcessor is generating OnFreeInputPacket() for
-previously-queued input packets.  The input data must continue as long
-as there are free packets to be assured that the server will ever
-generate the first OnOutputConstraints().</p>
+the stream processor has not yet generated the first
+OnOutputConstraints, and even if the StreamProcessor is generating
+OnFreeInputPacket for previously-queued input packets.  The input data
+must continue as long as there are free packets to be assured that the
+server will ever generate the first OnOutputConstraints.</p>
+<p>The server will close the channel if this packet refers to an old
+buffer_lifetime_ordinal. Clients that need to deliver input images of
+different dimensions to a video encoder can either (a) allocate buffers
+large enough to contain the range of needed image sizes and use those to
+deliver all the input images, (b) keep their own sets of buffers used
+for different image dimensions and re-add old buffers with AddBuffer,
+moving to a new buffer_lifetime_ordinal each time image dimensions
+change, or (c) allocate new buffers each time image dimensions change.
+The (a) option is preferred, for clients that have the flexibiilty to
+store images of varying dimensions in a single set of buffers. Clients
+that require each buffer to have a single image size can use option (b)
+or (c).</p>
 
 
 
@@ -3479,13 +3835,17 @@ generate the first OnOutputConstraints().</p>
 
 <p>After the client is done with an output packet, the client needs to tell
 the stream processor that the output packet can be re-used for more
-output, via this method.</p>
+output, using this message.</p>
 <p>It's not permitted to recycle an output packet that's already free with
-the stream processor server.  It's permitted but discouraged for a
-client to recycle an output packet that has been deallocated by an
-explicit or implicit output buffer de-configuration().  See
-buffer_lifetime_ordinal for more on that. A server must ignore any such
-stale RecycleOutputPacket() calls.</p>
+the stream processor server.</p>
+<p>If a client is using EnableOldOutputBuffers, the client must recycle all
+packets when done with them, even those of old buffer_lifetime_ordinal.
+This is also permitted behavior for all clients.</p>
+<p>If a client is not using EnableOldOutputBuffers, the client may
+optionally omit this message for packets with an old
+buffer_lifetime_ordinal. In other words, packets from before an explicit
+or implicit output buffer de-configuration don't need to be recycled if
+the client isn't using and won't be using EnableOldOutputBuffers.</p>
 
 
 
@@ -3502,19 +3862,140 @@ stale RecycleOutputPacket() calls.</p>
 </table>
 
 
+### RemoveBuffer {#StreamProcessor.RemoveBuffer}
+
+<p>When using dynamic buffers, this call removes a buffer as soon as the
+buffer can be removed without adversely impacting any ongoing processing
+or an in-flight output packet referring to the buffer.</p>
+<p>If a client wants to remove a buffer with an in-flight output packet
+referring to the buffer, the client must RecycleOutputPacket for that
+in-flight output packet before the RemoveBuffer will complete.</p>
+<p>When using SetInputBufferPartialSettings /
+SetOutputBufferPartialSettings, this call doesn't initiate removal of
+the buffer. This call will complete when the buffer is done removing due
+to other reasons, such as a new buffer_lifetime_ordinal starting.</p>
+<p>Until RemoveBuffer completes, the codec is still allowed to send
+OnOutputPacket messages referencing the buffer, and the codec may still
+have a VMO handle open to the buffer. After RemoveBuffer completes, the
+codec guarantees that no subsequent output packet will reference the
+buffer, and that the server holds no VMO handles to the buffer.</p>
+<p>The client may need to recycle an output packet before the RemoveBuffer
+call can complete. Clients should take care to avoid blocking packet
+recycling while the RemoveBuffer request is in progress, since this
+would create a potential deadlock.</p>
+<p>The server closing any VMO handles to the buffer prior to completing
+this call is important for the client's ability to prevent memory usage
+spikes.</p>
+<p>If the client has &quot;paused&quot; processing by not providing any more input,
+the client will potentially need to send CloseCurrentStream before
+RemoveBuffer will complete. When using dynamic buffers, setting
+release_input_buffers or release_output_buffers to true is not
+necessary; the RemoveBuffer is explicitly telling the codec to release a
+specific buffer. When not using dynamic buffers, the client will need to
+set release_input_buffers or release_output_buffers to true, since
+RemoveBuffer alone doesn't initiate removal when not using dynamic
+buffers. A current &quot;paused&quot; stream needs to be stopped because frames
+can be held as reference frames, and codecs are never reqiured to copy
+their output data.</p>
+<p>For any video decoder output buffers being removed while there's an
+active stream (being fed input or not), it's typically best for the
+client to assume that removal of a video decoder output buffer may take
+a very long duration. This is because bitstreams, especially
+non-standard-compliant bitstreams, but in some cases potentially even
+standard-compliant bitstreams, can keep a video decoder output buffer in
+the set of active reference frames (aka DPB) indefinitely. The server is
+not required to notice that a stream is not conforming to a bitstream
+standard in this regard.</p>
+<p>In the case of h.264 decode, a standard-complient bitstream will limit
+the reorder delay to no longer than the max DPB occupancy. However, a
+server is not required to detect or reject non-compliant streams that
+potentially keep a frame in the DPB for longer.</p>
+<p>For HEVC, the situation is similar to h.264 (IIUC).</p>
+<p>In the case of VP9, there is nothing in the bitstream spec that limits
+the reorder delay (IIUC), meaning a frame can potentially stay in VP9's
+set of 8 reference frames (aka DPB) indefinitely. The server is not
+required to detect or mitigate this.</p>
+<p>Until this call completes, the server may still be using the buffer. For
+output buffers, the server can still send OnOutputPacket message(s) that
+references this buffer, but only up until the RemoveBuffer completion
+message is sent by the server. The client must continue to
+RecycleOutputPacket for packets that reference the buffer, until
+RemoveBuffer completes.</p>
+<p>When using dynamic buffers, upon receiving this message, the server will
+stop selecting the buffer for any new usage (as in, for any usage that
+moves the buffer from &quot;free&quot; to &quot;not free&quot; within the server). This
+applies even if the server has no other buffers available for use (aka
+no other &quot;free&quot; buffers). Any existing usage of the buffer is not ended
+early by this call alone.</p>
+<p>When not using dynamic buffers, upon receiving this message, the server
+will just remember to complete this call shortly after the buffer has
+completed removal triggered by some other cause (removal is not
+triggered/caused by this call).</p>
+<p>For video decoders, when using dynamic buffers, typically the client
+should take care to avoid removing too many output buffers for continued
+decode to be possible. If this occurs, the decoder will wait until the
+client adds another output buffer with AddBuffer. This can be a deadlock
+if the client never sends that AddBuffer. Due to DPB mechanism(s) and
+frame reordering, sending a single AddBuffer doesn't necessarily
+guarantee another OnOutputPacket, since additional output buffers can be
+needed before the server can send OnOutputPacket.</p>
+<p>The client must not call RemoveBuffer on the same buffer more than once,
+whether overlapping in time or not. The server should enforce this when
+not enforcing would require tracking additional concurrent requests. The
+server is not required to enforce this when enforcing would use more
+server memory.</p>
+<p>The server is allowed to complete this request quickly with success for
+buffer_lifetime_ordinal and buffer_index combinations that were never
+real buffers, but must close the channel if the buffer_lifetime_ordinal
+hasn't been started by the client yet (no removing potential future
+buffers).</p>
+<p>When using dynamic buffers, a buffer_lifetime_ordinal and buffer_index
+combination may be re-used after completion of RemoveBuffer, but only if
+the buffer_lifetime_ordinal is the current buffer_lifetime_ordinal. In
+other words, no adding buffers under an old buffer_lifetime_ordinal.</p>
+<p>Assuming a valid historical buffer is specified, successful completion
+of this call means the buffer has been fully released by the server and
+won't be referenced in any subsequent OnOutputPacket.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#StreamProcessor.RemoveBuffer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessorRemoveBufferRequest'>StreamProcessorRemoveBufferRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#StreamProcessor.RemoveBuffer_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessor_RemoveBuffer_Result'>StreamProcessor_RemoveBuffer_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetInputBufferPartialSettings {#StreamProcessor.SetInputBufferPartialSettings}
 
-<p>This is the replacement for SetInputBufferSettings().</p>
-<p>When the client is using sysmem to allocate buffers, this message is
-used instead of SetInputBufferSettings()+AddInputBuffer().  Instead, a
-single SetInputBufferPartialSettings() provides the StreamProcessor with
-the client-specified input settings and a BufferCollectionToken which
-the StreamProcessor will use to convey constraints to sysmem.  Both the
+<p>When the client is not using dynamic buffers, a single
+SetInputBufferPartialSettings() provides the StreamProcessor with the
+client-specified input settings and a BufferCollectionToken which the
+StreamProcessor will use to convey constraints to sysmem.  Both the
 client and the StreamProcessor will be informed of the allocated buffers
 directly by sysmem via their BufferCollection channel (not via the
 StreamProcessor channel).</p>
-<p>The client must not QueueInput...() until after sysmem informs the client
-that buffer allocation has completed and was successful.</p>
+<p>The client must not QueueInput...() until after sysmem informs the
+client that buffer allocation has completed and was successful.</p>
 <p>The server should be prepared to see QueueInput...() before the server
 has necessarily heard from sysmem that the buffers are allocated - the
 server must tolerate either ordering, as the QueueInput...() and
@@ -3524,6 +4005,16 @@ mean the server knows that allocation is complete yet.  However, the
 server can expect that allocation is in fact complete and can expect to
 get the allocation information from sysmem immediately upon requesting
 the information from sysmem.</p>
+<p>Mixing of AddBuffer and SetInputBufferPartialSettings is not allowed
+while there are any buffers still active on the port. To successfully
+switch modes for a port, most clients will want to just start over with
+a new StreamProcessor instance. This can also be done reliably by first
+ensuring that every added buffer under the port up to &quot;now&quot; (including
+those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
+request. Only then is it known ok to switch modes for that port under
+the same StreamProcessor. Most clients will just use one way or the
+other to add buffers and never need to switch to the other way,
+especially within the same StreamProcessor.</p>
 
 
 
@@ -3547,10 +4038,10 @@ the information from sysmem.</p>
 used instead of SetOutputBufferSettings()+AddOutputBuffer(). Instead, a
 single SetOutputBufferPartialSettings() provides the StreamProcessor
 with the client-specified output settings and a BufferCollectionToken
-which the StreamProcessor will use to convey constraints to sysmem.
-Both the client and the StreamProcessor will be informed of the
-allocated buffers directly by sysmem via their BufferCollection channel
-(not via the StreamProcessor channel).</p>
+which the StreamProcessor will use to convey constraints to sysmem. Both
+the client and the StreamProcessor will be informed of the allocated
+buffers directly by sysmem via their BufferCollection channel (not via
+the StreamProcessor channel).</p>
 <p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
 received by the client with buffer_constraints_action_required true and
 stream_lifetime_ordinal equal to the client's current
@@ -3560,6 +4051,16 @@ stream_lifetime_ordinal (even if there is an active stream), and is
 so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
 subsequent Sync() completion must be received by the client before the
 client knows that there's no longer a current stream.</p>
+<p>Mixing of AddBuffer and SetOutputBufferPartialSettings is not allowed
+while there are any buffers still active on the port. To successfully
+switch modes for a port, most clients will want to just start over with
+a new StreamProcessor instance. This can also be done reliably by first
+ensuring that every added buffer under the port up to &quot;now&quot; (including
+those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
+request. Only then is it known ok to switch modes for that port under
+the same StreamProcessor. Most clients will just use one way or the
+other to add buffers and never need to switch to the other way,
+especially not within the same StreamProcessor instance.</p>
 <p>See also CompleteOutputBufferPartialSettings().</p>
 
 
@@ -4111,7 +4612,7 @@ events will eventually be disconnected.</p>
 ## **STRUCTS**
 
 ### AacConstantBitRate  {#AacConstantBitRate data-text="AacConstantBitRate"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=559)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=536)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4127,7 +4628,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacEncoderSettings  {#AacEncoderSettings data-text="AacEncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=591)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=568)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4166,13 +4667,13 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportAdts  {#AacTransportAdts data-text="AacTransportAdts"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=545)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=522)*
 <p>AAC inside ADTS</p>
 
 &lt;EMPTY&gt;
 
 ### AacTransportLatm  {#AacTransportLatm data-text="AacTransportLatm"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=539)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=516)*
 <p>AAC inside LATM</p>
 
 <table>
@@ -4189,7 +4690,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportRaw  {#AacTransportRaw data-text="AacTransportRaw"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=536)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=513)*
 <p>Raw AAC access units.</p>
 
 &lt;EMPTY&gt;
@@ -4404,7 +4905,7 @@ because those encodings are regarded as uncompressed.</p>
 </table>
 
 ### EncryptionPattern  {#EncryptionPattern data-text="EncryptionPattern"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=400)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=377)*
 <p>EncryptionPattern</p>
 <p>Pattern encryption utilizes a pattern of encrypted and clear 16 byte blocks
 over the protected range of a subsample (the encrypted_bytes of a
@@ -4482,7 +4983,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=178)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=165)*
 <p>PcmFormat</p>
 <p>PCM audio format details.</p>
 
@@ -4546,7 +5047,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### SbcEncoderSettings  {#SbcEncoderSettings data-text="SbcEncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=523)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=500)*
 <p>Settings for an SBC Encoder.</p>
 <p>SBC Encoders take signed little endian 16 bit linear PCM samples and
 return encoded SBC frames. SBC encoder PCM data in batches of
@@ -4690,6 +5191,11 @@ encoding) may differ from segment to segment.</p>
         </tr>
 </table>
 
+### StreamProcessor_RemoveBuffer_Response  {#StreamProcessor_RemoveBuffer_Response data-text="StreamProcessor_RemoveBuffer_Response"}
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1983)*
+
+&lt;EMPTY&gt;
+
 ### StreamType  {#StreamType data-text="StreamType"}
 *Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=13)*
 <p>Describes the type of an elementary stream.</p>
@@ -4737,7 +5243,7 @@ stream.</p>
 &lt;EMPTY&gt;
 
 ### SubsampleEntry  {#SubsampleEntry data-text="SubsampleEntry"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=389)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=366)*
 <p>SubsampleEntry</p>
 <p>A subsample is a byte range within a sample consisting of a clear byte range
 followed by an encrypted byte range. This structure specifies the size of
@@ -4925,7 +5431,7 @@ displayed.</p>
 </table>
 
 ### VideoUncompressedFormat  {#VideoUncompressedFormat data-text="VideoUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=263)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=242)*
 <p>VideoUncompressedFormat</p>
 <p>Uncompressed video format details.</p>
 
@@ -5104,7 +5610,7 @@ displayed.</p>
 ### AacAudioObjectType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacAudioObjectType data-text="AacAudioObjectType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=584)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=561)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5125,7 +5631,7 @@ Type: <code>uint32</code>
 ### AacChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacChannelMode data-text="AacChannelMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=554)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=531)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5144,7 +5650,7 @@ Type: <code>uint32</code>
 ### AacVariableBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacVariableBitRate data-text="AacVariableBitRate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=569)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=546)*
 <p>Variable bit rate modes. The actual resulting bitrate
 varies based on input signal and other encoding settings.</p>
 <p>See https://wiki.hydrogenaud.io/index.php?title=Fraunhofer_FDK_AAC#Bitrate_Modes</p>
@@ -5293,10 +5799,10 @@ Voice/Video chat should use this.</p>
 ### AudioChannelId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId data-text="AudioChannelId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=150)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=140)*
 <p>AudioChannelId</p>
 <p>Used in specifying which audio channel is for which speaker location / type.</p>
-<p>TODO(dustingreen): Do we need more channel IDs than this?</p>
+<p>TODO(b/529511595): Do we need/want more channel IDs than this?</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5389,8 +5895,7 @@ Type: <code>uint32</code>
 ### AudioPcmMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode data-text="AudioPcmMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=125)*
-<p>AudioPcmMode</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=121)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5581,7 +6086,7 @@ Type: <code>uint32</code>
 ### CodecProfile [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecProfile data-text="CodecProfile"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=710)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=687)*
 <p>A list of permitted codec profiles. This list should be flexible since codecs can and will be added
 in the future. This can contain both video and audio profiles if needed.</p>
 
@@ -5726,7 +6231,7 @@ Type: <code>uint32</code>
 ### Lc3FrameDuration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Lc3FrameDuration data-text="Lc3FrameDuration"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=666)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=643)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -5743,10 +6248,39 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Port [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Port data-text="Port"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=17)*
+<p>This enum indicates the StreamProcessor input or output. This is used in
+messages which can apply to either input or output. For example, the
+<code>StreamProcessor.ParticipateInBufferAllocation</code> message includes a <code>port</code>
+field.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Port.INVALID">
+<td><h3 id="Port.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="Port.INPUT">
+<td><h3 id="Port.INPUT" class="add-link hide-from-toc">INPUT</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="Port.OUTPUT">
+<td><h3 id="Port.OUTPUT" class="add-link hide-from-toc">OUTPUT</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### SbcAllocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcAllocation data-text="SbcAllocation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=503)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=480)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5765,7 +6299,7 @@ Type: <code>uint32</code>
 ### SbcBlockCount [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcBlockCount data-text="SbcBlockCount"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=495)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=472)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5794,7 +6328,7 @@ Type: <code>uint32</code>
 ### SbcChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcChannelMode data-text="SbcChannelMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=509)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=486)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5823,7 +6357,7 @@ Type: <code>uint32</code>
 ### SbcSubBands [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcSubBands data-text="SbcSubBands"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=489)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=466)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5916,7 +6450,8 @@ client may try again later if that key becomes available.</p>
 ### VideoColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VideoColorSpace data-text="VideoColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=251)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=233)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6017,7 +6552,7 @@ packet can be. Values outside this range will be clipped.</p>
 ### CvsdEncoderSettings  {#CvsdEncoderSettings data-text="CvsdEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=663)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=640)*
 <p>Settings for CVSD Encoders. It contains no fields for now since we will be
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
@@ -6030,7 +6565,7 @@ section 9.2.</p>
 ### DecryptedFormat  {#DecryptedFormat data-text="DecryptedFormat"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=462)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=439)*
 <p>DecryptedFormat</p>
 <p>This describes the format of the decrypted content. It is required to be
 sent by the StreamProcessor server prior to the delivery of output packets.
@@ -6051,7 +6586,7 @@ Currently, there is no additional format details for decrypted output.</p>
 ### EncryptedFormat  {#EncryptedFormat data-text="EncryptedFormat"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=411)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=388)*
 <p>EncryptedFormat</p>
 <p>The stream format details payload of a decrypting stream processor. This is
 a sparsely populated table to specify parameters necessary for decryption
@@ -6149,7 +6684,7 @@ decryptor.</li>
 ### FormatDetails  {#FormatDetails data-text="FormatDetails"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=758)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=735)*
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
 (separate instances for input vs. output).</p>
@@ -6249,7 +6784,7 @@ possible.</p>
 ### H264EncoderSettings  {#H264EncoderSettings data-text="H264EncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=622)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=599)*
 <p>Settings for H264 Encoders.</p>
 
 <table>
@@ -6331,7 +6866,7 @@ change from encoder defaults is made.</p>
 ### H264QuantizationParameters  {#H264QuantizationParameters data-text="H264QuantizationParameters"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=606)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=583)*
 <p>Customization of h264 encoder parameters for macroblock quantization. The values
 can range from 0 to 51, with lower numbers indicating higher
 quality/bitrate. While encoders should support these fields if feasible,
@@ -6402,7 +6937,7 @@ the requested bitrate.</p>
 ### HevcEncoderSettings  {#HevcEncoderSettings data-text="HevcEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=649)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=626)*
 <p>Settings for HEVC/H265 Encoders.</p>
 
 <table>
@@ -6467,7 +7002,7 @@ input device.</p>
 ### Lc3EncoderSettings  {#Lc3EncoderSettings data-text="Lc3EncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=677)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=654)*
 <p>Settings for LC3 Encoders. Contains parameters stated in LC3 Specification v1.0.
 Contains fields that are not represented by PcmFormat.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -6512,7 +7047,7 @@ a system output.</p>
 ### MSbcEncoderSettings  {#MSbcEncoderSettings data-text="MSbcEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=691)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=668)*
 <p>Settings for the mSBC encoder. There are no settings as the mSBC encoder uses the values
 required by HFP Spec v1.8.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -6524,7 +7059,7 @@ required by HFP Spec v1.8.</p>
 ### Packet  {#Packet data-text="Packet"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=308)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=592)*
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
 <p>stream processor output:</p>
@@ -6554,17 +7089,62 @@ and OnFreeInputPacket().</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Which buffer this packet refers to.  For single-buffer mode this will
-always be 0, but for multi-buffer mode, a given in-flight interval of a
-packet can refer to any buffer.  The packet has an associated buffer only
-while the packet is in-flight, not while the packet is free.</p>
-<p>The default value makes accidental inappropriate use of index 0 less
-likely (will tend to complain in an obvious way if not filled out
-instead of a non-obvious data corruption when decoding buffer 0
-repeatedly instead of the correct buffers).</p>
-<p>TODO(dustingreen): Try to make FIDL table defaults have meaning, and not
-complain about !has when accessing the field.  For now the default
-specified here does nothing.</p>
+            <td><p>Which buffer this packet refers to. A given in-flight interval of a
+packet refers to a specfic buffer using buffer_lifetime_ordinal (in
+PacketHeader) and buffer_index.</p>
+<p>A client should be prepared to handle output packets that refer to a
+buffer_lifetime_ordinal that's old (with buffer_index scoped to the old
+buffer_lifetime_ordinal). Streams that do this are not common (in this
+author's experience so far). Some clients may prefer to just ignore
+output packets with an old buffer_lifetime_ordinal, or notice the old
+buffer_lifetime_ordinal and fail the stream client-side. Clients that do
+want to fully handle such streams (for bitstream formats that can do
+this in the first place) can use RemoveBuffer completion to detect when
+each buffer of an old buffer_lifetime_ordinal will never again be
+referenced in any subsequent output packet. If the dimensions of the
+frame in the old buffer are different than the previous output frame,
+OnOutputFormat will be sent in between the output packets (as usual).</p>
+<p>A client should be prepared to handle (as in &quot;not crash when&quot;) two or
+more output packets reference the same buffer, without the first output
+packet having been recycled back to the StreamProcessor yet. There is
+intentionally no guarantee that packets in-flight with the client will
+all refer to unique buffers, at least due to VP9 show_existing_frame,
+and possibly similar coding tools in other bitstream formats. Some
+layers above the direct client may not support this, in which case
+failing the stream client-side may be acceptable if the client has no
+need to support decode of streams that do this. More sophisticated
+translation strategies in this situation are outside the scope of this
+documentation. Clients intending to handle DRM-protected streams should
+keep in mind that copying frame contents with the CPU is likely not
+possible. To be clear, this author has never seen a DRM-protected stream
+that does this, and the only non-DRM-protected streams that this author
+has seen do this are test streams. Still, client authors should be aware
+that streams &quot;in the wild&quot; can potentially do this.</p>
+<p>RemoveBuffer is supported both when using dynamic buffers, and when not
+using dynamic buffers. When using RemoveBuffer with non-dynamic buffers,
+there is no AddBuffer involved or required, as
+SetInputBufferPartialSettings or SetOutputBufferPartialSettings was used
+to add all the buffers of the buffer_lifetime_ordinal. In the case of
+non-dynamic buffers however, the RemoveBuffer won't actaully start the
+removal of a buffer. But it will complete when the buffer is fully done
+removing.</p>
+<p>The packet has an associated buffer_lifetime_ordinal and buffer_index
+only while the packet is in-flight, not while the packet is free.</p>
+<p>When not using dynamic buffers, this value is the same as the sysmem
+buffer_index.</p>
+<p>When using dynamic buffers, this value is not the same as the sysmem
+buffer_index (other than by chance), nor is it guaranteed to be a small
+number.</p>
+<p>By default, for output buffers, this buffer_index value is guaranteed to
+be unique among buffers with the same buffer_lifetime_ordinal currently
+in-flight with the client. For decoding bitstream formats that can
+output the same buffer backing different output packets where the
+multiple packets are in the output queue at the same time (possibly with
+different timestamp_ish values), a client can send
+EnableSameOutputBufferConcurrentlyInFlight to indicate that the client
+is prepared to handle more than one output packet concurrently in flight
+referencing the same output buffer. Streams where this makes any
+difference are rare outside of bitstream format tests.</p>
 </td>
         </tr>
         <tr id="Packet.stream_lifetime_ordinal">
@@ -6645,7 +7225,8 @@ following conditions must be true:</p>
 <ul>
 <li>promise_separate_access_units_on_input must be true</li>
 <li>has_timestamp_ish must be true for a given input packet, to have that
-timestamp_ish value (potentially) propagate through to an output</li>
+timestamp_ish value (potentially) propagate through to an output
+packet</li>
 <li>the StreamProcessor instance itself decides (async) that the input
 packet generates an output packet - if a given input never generates
 an output packet then the timestamp_ish value on the input will never
@@ -6683,13 +7264,26 @@ ignored.</p>
             </td>
             <td><p>A client is never required to set this boolean to true.</p>
 <p>If promise_separate_access_units_on_input is true, for input data, this
-boolean must be false if the last byte of this packet is not the last
-byte of an AU, and this boolean <em>may</em> be true if the last byte of this
-packet is the last byte of an AU.  A client delivering one AU at a time
-that's interested in the lowest possible latency via the decoder should
-set this boolean to true when it can be set to true.</p>
+boolean must be false if this packet does not contain the last byte of
+the up to one AU contained or partially contained in this packet, and
+this boolean <em>may</em> be true if the last byte of the up-to-one AU is in
+this packet. A client delivering one AU at a time that's interested in
+the lowest possible latency via the decoder should set this boolean to
+true when it can be set to true.</p>
 <p>If promise_separate_access_units_on_input is false, this boolean is
 ignored.</p>
+<p>Some bitstream formats have the concept of an access unit delimiter or
+similar. A client wishing to achieve low latency may choose to inject
+correctly-formed access unit delimiters (or similar) after each access
+unit as an alternate way to signal to a decoder that the access unit has
+ended. However, such a client is encouraged to also set this field to
+true when possible, to ensure that all layers of a decoder notice.
+Injecting an access unit delimiter is allowed but unnecessary (for
+latency reduction purposes) if this is set to true (for a
+properly-functioning decoder). A client never needs to strip away any
+access unit delimiters that are potentially already present in the
+stream - there is no requirement that the setting of this field match
+the existence/non-existence of any access unit delimiter(s).</p>
 </td>
         </tr>
         <tr id="Packet.key_frame">
@@ -6699,8 +7293,8 @@ ignored.</p>
                 <code>bool</code>
             </td>
             <td><p>Used for compressed video packets. If not present should be assumed to
-be unknown. If false, indicates the packet is not part of a key frame. If
-true, indicates the packet is part of a key frame.</p>
+be unknown. If false, indicates the packet is not part of a key frame.
+If true, indicates the packet is part of a key frame.</p>
 </td>
         </tr>
 </table>
@@ -6708,7 +7302,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader  {#PacketHeader data-text="PacketHeader"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=255)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=480)*
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
 Packet, since while a packet is free it doesn't really have meaningful
@@ -6724,13 +7318,17 @@ offset or length etc.</p>
                 <code>uint64</code>
             </td>
             <td><p>This is which buffer configuration lifetime this header is referring to.</p>
-<p>A packet_index is only really meaningful with respect to a particular
-buffer_lifetime_ordinal.</p>
-<p>See StreamBufferPartialSettings.buffer_lifetime_ordinal.</p>
-<p>For QueueInputPacket(), a server receiving a buffer_lifetime_ordinal that
-isn't the current input buffer_lifetime_ordinal will close the channel.</p>
-<p>For OnFreeInputPacket() and RecycleOutputPacket(), the receiver (client
-or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
+<p>See
+<code>[fuchsia.mediacodec/StreamBufferPartialSettings.buffer_lifetime_ordinal]</code>.</p>
+<p>For QueueInputPacket(), a server receiving a buffer_lifetime_ordinal
+that isn't the current input buffer_lifetime_ordinal will close the
+channel.</p>
+<p>For output packets, this can be an old buffer_lifetime_ordinal only if
+EnableOldOutputBuffers was sent by the client. See also RemoveBuffer to
+determine when it's safe to stop tracking old output buffers (only
+relevant to some video bitstream formats such as VP9, and only relevant
+to decoders). Streams that want to emit old output buffers are rare
+outside of bitstream format test streams.</p>
 </td>
         </tr>
         <tr id="PacketHeader.packet_index">
@@ -6739,21 +7337,83 @@ or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The overall set of packet_index values is densely packed from 0..count-1
-for input and output separately.  They can be queued in any order.</p>
+            <td><p>When using <code>SetInputBufferPartialSettings</code> or
+<code>SetOutputBufferPartialSettings</code> to allocate buffers, the valid range of
+<code>packet_index</code> is from 0..buffer_count-1, where buffer_count is the
+length of <code>[fuchsia.sysmem2/BufferCollectionInfo.buffers]</code>, considering
+input and output separately.</p>
+<p>When using <code>ParticipateInBufferAllocation</code> and <code>AddBuffer</code> to allocate
+and add buffers, the valid range of <code>packet_index</code> is unconstrained (any
+uint32 value). The client and server must still ensure that
+<code>packet_index</code> values aren't re-used until the other end has indicated
+the <code>packet_index</code> value is again available and can be re-used.</p>
+<p>The number of concurrently in-flight <code>packet_index</code> values is limited
+per port (input vs. output) and <code>buffer_lifetime_ordinal</code>. If a client
+never puts the same input buffer in flight using more than one input
+packet concurrently, this inherently ensures the client will conform to
+this limit. Most clients can safely ignore this limit for output from
+the server. The limit is as follows:
+&#42; When sending a packet, the sender must ensure that the number of
+concurrently in-flight <code>packet_index</code> values under the port (input
+or output) and <code>buffer_lifetime_ordinal</code> does not exceed the
+high-water-mark number of buffers that have concurrently existed
+from the server's point of view under the <code>buffer_lifetime_ordinal</code>
+so far. When using <code>SetInputBufferPartialSettings</code>, this is
+buffer_count as defined above.</p>
+<ul>
+<li>When using <code>AddBuffer</code>, the high-water-mark value is determined
+slightly differently for input vs. output.
+<ul>
+<li>For input, this high-water-mark value is the maximum value so far
+under the <code>buffer_lifetime_ordinal</code> of the total number of
+<code>AddBuffer</code> messages regarding the <code>buffer_lifetime_ordinal</code> minus
+the total number of <code>RemoveBuffer</code> messages regarding the
+<code>buffer_lifetime_ordinal</code>.
+<ul>
+<li>If a client never puts an input buffer in flight more than once
+concurrently using multiple different input <code>packet_index</code>
+values, then the client will inherently stay under this limit
+for input.</li>
+</ul>
+</li>
+<li>For output, this high-water-mark value is the maximum so far under
+the <code>buffer_lifetime_ordinal</code> of the total number of <code>AddBuffer</code>
+messages regarding the <code>buffer_lifetime_ordinal</code> minus the total
+number of completed buffer removals under the
+<code>buffer_lifetime_ordinal</code>. This is without regard to which buffer
+removals had a corresponding <code>RemoveBuffer</code> completion.
+<ul>
+<li>If a client wishes to (optionally) validate this server
+behavior, the client can rely on the server to not complete a
+<code>RemoveBuffer</code> until after completion of buffer removal
+server-side (else the server is failing to conform to
+<code>RemoveBuffer</code> semantics or failing to conform to this limit).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>For input, the client chooses an available <code>packet_index</code> value
+arbitrarily when sending an input packet with <code>QueueInputPacket</code>, and
+the client doesn't re-use the value until the server has sent
+<code>OnFreeInputPacket</code> with that <code>packet_index</code> value.</p>
+<p>For output, the server chooses an available <code>packet_index</code> value
+arbitrarily (among all uint32 values) when sending an output packet with
+<code>OnOutputPacket</code>, and doesn't re-use the value until the client has sent
+<code>RecycleOutputPacket</code> with that <code>packet_index</code> value.</p>
+<p>Available <code>packet_index</code> values can be queued in arbitrary order.</p>
 <p>Both the client and server should validate the packet_index against the
-known bound and disconnect if it's out of bounds.</p>
-<p>When running in single-buffer mode, the buffer index is always 0.</p>
+known bound (if any; see above) and disconnect if it's out of bounds.</p>
 <p>The packet_index values don't imply anything about order of use of
 packets. The client should not expect the ordering to remain the same
 over time - the stream processor is free to hold on to an input or
-output packet for a while during which other packet_index values may be
-used multiple times.</p>
-<p>For a given properly-functioning StreamProcessor instance, packet_index
-values will be unique among concurrently-outstanding packets.  Servers
-should validate that a client isn't double-using a packet and clients
-should validate as necessary to avoid undefined or unexpected client
-behavior.</p>
+output packet for a while during which some other packet_index values
+may be re-used multiple times.</p>
+<p>For a given properly-functioning StreamProcessor instance, output
+packet_index values will be unique among concurrently-outstanding
+packets.</p>
+<p>Servers should validate that a client isn't double-using a packet and
+clients may similarly validate <code>packet_index</code> values from the server.</p>
 </td>
         </tr>
 </table>
@@ -6761,7 +7421,7 @@ behavior.</p>
 ### StreamBufferConstraints  {#StreamBufferConstraints data-text="StreamBufferConstraints"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=21)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=35)*
 <p>This struct conveys the buffer_constraints_version_ordinal.</p>
 <p>Historically this table conveyed more fields than it currently does, but
 those fields are all deprecated in favor of using sysmem instead.</p>
@@ -6788,7 +7448,7 @@ buffer_constraints_version_ordinal that had
 buffer_constraints_action_required true.  See
 buffer_constraints_action_required comments for more.</p>
 <p>A buffer_constraints_version_ordinal of 0 is not permitted, to simplify
-initial state handling.  Other than 0, both odd and even version ordinals
+initial state handling. Other than 0, both odd and even version ordinals
 are allowed (in contrast to the stream_lifetime_ordinal, neither the
 client nor server ever has a reason to consider the latest version to be
 stale, so there would be no benefit to disallowing even values).</p>
@@ -6890,12 +7550,187 @@ stale, so there would be no benefit to disallowing even values).</p>
             </td>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
+        <tr id="StreamBufferConstraints.buffer_count_for_server_current">
+<td><h3 id="StreamBufferConstraints.buffer_count_for_server_current" class="add-link hide-from-toc">14</h3></td>
+            <td><code>buffer_count_for_server_current</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>If a codec has
+<code>[fuchsia.mediacodec/DetailedCodecDescription.supports_dynamic_buffers]</code>
+set to true, this field must be set by the server and will be the
+minimum number of input or output buffers that the server needs to be
+able to concurrently use (or continue using) to guarantee forward
+progress. For video decoders, this number assumes a
+bitstream-standard-compliant stream. Any time the server doesn't have
+this many buffers available for the server's concurrent use (DPB size +
+1), processing may pause, but will not fail - in this case the client
+can add more buffers with AddBuffers to get the processing to start
+again. When the DPB needs to reference more images, recycling an output
+buffer won't necessarily cause processing to start again, as the image
+may still be in the DPB, so the buffer can't be re-used yet despite
+being recycled by the client.</p>
+<p>For input, the codec may require this many buffers before the codec will
+process any input. Currently, for input, this value is static per
+StreamProcessor instance. The client is allowed to send QueueInput...()
+messages before this many input buffers have been added, but should not
+expect any output to necessarily be emitted until at least this many
+input buffers have been added. This also applies for
+QueueInputFormatDetails and QueueInputEndOfStream before any
+QueueInputPacket, for a newly starting stream, so the first two can be
+sent while there are still zero added input buffers so far. Codecs that
+only need one input buffer to make forward progress (non-continuous
+non-smooth forward progress still counts) should set this to one. Most
+clients will want to add a low number of additional buffers to keep the
+pipeline running smoothly, to avoid stalling processing while an
+OnFreeInputPacket is on its way from the codec to the client. Decoders
+that copy input data into a separate stream buffer (sometimes treated as
+circular) typically will only need one input buffer for forward progress
+to be possible, but most clients will still want to add a low number of
+additional input buffers for smoother thread scheduling, even if such a
+decoder core might be able to run at 100% utilization with a single
+input buffer.</p>
+<p>For video decoder output, if a client were to only <code>AddBuffers</code> this
+many buffers overall, every time <code>OnOutputPacket</code> happened, the decoder
+would be potentially stalled until <code>RecycleOutputPacket</code> is received at
+the server. For this reason, most clients will prefer to allocate a few
+more buffers, accounting for other parts of the pipeline (locally in the
+client or not) that may also need to &quot;camp&quot; on buffers for reasons
+unrelated to video decode, and possibly also a low number of additional
+buffers to keep the pipeline running smoothly, to avoid stalling decode
+while a free buffer on its way to being recycled or similar.</p>
+<p>For video decoder output, when set, this value will always be less than
+or equal to
+<code>[fuchsia.mediacodec/DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe]</code>.</p>
+<p>This value can be updated by a new OnOutputConstraints from the server
+with action_required false. However, despite &quot;action_required&quot; being
+false, the client must still ensure that the number of buffers currently
+available for concurrent use by the codec is at least this many.</p>
+<p>If a client using dynamic buffers with a video decoder doesn't want to
+pay attention to this field, the client should still pay attention to
+<code>[fuchsia.mediacodec/DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe]</code>.
+Or the client can instead use
+SetInputBufferPartialSettings/SetOutputBufferPartialSettings which has
+approximately the same (potentially adverse) effect in terms of overall
+buffer count (assuming a correctly operating pipeline). While these less
+complicated client implementation options might initially seem like
+they're wasting some memory, paying attention to
+buffer_count_for_server_current (in contrast to only
+dynamic_buffers_video_decoder_output_safe) only saves memory if the
+stream has the needed optional fields with values less than the max DPB
+size, which is unfortunately not guaranteed. In particular, h.264
+streams without max_num_reorder_frames or max_dec_frame_buffering set in
+vui_parameters (or anywhere else) seem more common than not (to this
+author, among streams looked at so far), though this could depend
+strongly on which particular set of streams a client wants to decode.
+Client implementers may want to check some of the relevant streams for
+relevant bitstream header fields before caring about this field and the
+dynamic changes to the value conveyed by this field, for video decoders.
+Also, client implementers are free to use other strategies to save
+memory, such as being stingy with buffer counts but adding buffers
+dynamically and quickly if it seems like the codec might be starving for
+buffers (such as if downstream queued output buffers start to run low).
+This sort of strategy is up to the client, and it's on the client to get
+the timing right if it goes with that sort of strategy (not super easy
+to get perfectly correct / tuned). The platform makes no specific
+guarantee re. how quickly an additional buffer can be allocated, so a
+client attempting to run with fewer than
+dynamic_buffers_video_decoder_output_safe may encounter stream rendering
+jank or similar, including mid-stream. The platform makes no promises
+regarding the ability to avoid jank in this situation, such as if
+there's a mid-stream header that increases this value for output (not
+common).</p>
+<p>Layers above are encouraged to permit storing smaller images in larger
+buffers, so that mid-stream dimensions changes don't each need to
+re-allocate buffers. Instead, it's almost always better to just keep
+using existing larger buffers in this case, to avoid possibility of
+rendering jank due to allocating buffers not always being as fast as
+desired combined with output buffer count not necessarily having
+sufficient extra buffers to absorb the buffer reallocation in a timing
+sense. However, if a layer above really must re-allocate buffers when
+the image size changes and the needed buffer size to hold the images
+goes down, such a client must set force_new_buffers_for_new_dimensions
+passed to CreateDecoder. Otherwise a video decoder is permitted to start
+putting smaller images in the existing larger buffers, with
+OnOutputFormat message(s) indicating this.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="StreamBufferConstraints.size">
+<td><h3 id="StreamBufferConstraints.size" class="add-link hide-from-toc">15</h3></td>
+            <td><code>size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p>Clients are free to ignore this field.</p>
+<p>This field is set iff
+<code>[fuchsia.mediacodec/DetailedCodecDescription.supports_dynamic_buffers]</code>
+is true and the indicating port is outputting uncompressed video.</p>
+<p>This field is provided for informational purposes, for clients that may
+want to know this information. However, the StreamProcessor and sysmem
+protocols work fine without the client ever reading this field.</p>
+<p>This is the required coded size, without any cropping down to display
+size.</p>
+<p>If the client gets directly involved as a sysmem participant, the client
+should not set constraints which are incompatible with this size, or
+allocation will fail. This field should not be taken to imply that a
+given buffer only has a single allowed image size. That is incorrect in
+general. Rather, this field indicates a size which will be covered by
+the required_min_size and required_max_size set by the StreamProcessor
+sysmem participant using token passed into
+SetInputBufferPartialSettings, SetOutputBufferPartialSettings, or
+ParticipateInBufferAllocation.</p>
+<p>Despite this size indicating a specific width and height, the allocated
+buffers may permit a range of image sizes (for video decoder output or
+video encoder input).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="StreamBufferConstraints.pixel_format">
+<td><h3 id="StreamBufferConstraints.pixel_format" class="add-link hide-from-toc">16</h3></td>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormat'>PixelFormat</a></code>
+            </td>
+            <td><p>Clients are free to ignore this field.</p>
+<p>This field is set iff
+<code>[fuchsia.mediacodec/DetailedCodecDescription.supports_dynamic_buffers]</code>
+is true and the indicating port is conveying uncompressed video.</p>
+<p>This field is provided for informational purposes, for clients that may
+want to know this information. However, the StreamProcessor and sysmem
+protocols work fine without the client ever reading this field.</p>
+<p>Among the pixel formats supported by the StreamProcessor server which
+can carry the full bit depth of the images, and which are broadly
+supported for carrying images of the needed bit depth, and assuming
+linear pixel_format_modifier, this is the pixel format that is most
+performant for the StreamProcessor considered in isolation. If multiple
+qualified formats are essentially the same performance, this should be
+the most common format (or chosen arbitrarily among roughly
+equally-common formats). Most StreamProcessor servers will hard code a
+particular format to put in this field for each supported bit depth.</p>
+<p>Currently, there is no anticipated need for a list here, but please
+don't hesitate to reach out if a non-test scenario is encountered which
+can only be addressed by having a list here (or by attempting several
+test allocations via ParticipateInBufferAllocation, or by adding a
+sysmem feature).</p>
+<p>In general, sysmem is not guaranteed to select this pixel format, since
+that depends on the full set of pixel formats supported by the
+StreamProcessor instance and other sysmem participants. If only the
+client and StreamProcessor are sysmem participants (such as in some
+tests), if the client requires this pixel format, buffer allocation can
+still succeed. Typical non-test clients will not need or want to
+constrain the sysmem allocation to only allow this pixel format, as that
+would be more likely to fail allocation in comparison to letting sysmem
+pick a format mutually supported by all participants.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### StreamBufferPartialSettings [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamBufferPartialSettings data-text="StreamBufferPartialSettings"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=196)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=407)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6905,15 +7740,27 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
+            <td><p>Each buffer is associated with a <code>buffer_lifetime_ordinal</code> value.</p>
 <p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
-<p>Re-use of the same value is not allowed.  Values must be odd.  Values
-must only increase (increasing by more than 2 is permitted).</p>
-<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
-SetOutputBufferSettings(), and ends at the earlier of
-CloseCurrentStream() with release_input_buffers/release_output_buffers
-set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
-case of mid-stream output config change.</p>
+<p>Values must be odd. Values must only increase (increasing by more than 2
+is permitted).</p>
+<p>When using <code>SetInputBufferPartialSettings</code> or
+<code>SetOutputBufferPartialSettings</code>, re-use of the same value (considering
+input and output separately) for the new message is not allowed. Using
+these messages, all the buffers of a given buffer_lifetime_ordinal value
+are allocated as one sysmem buffer collection.</p>
+<p>When a new buffer_lifetime_ordinal starts, that also automatically
+starts un-registering and releasing any buffers associated with prior
+buffer_lifetime_ordinal values, but does not force them to complete
+un-registration (or release) if they're still used by the codec for
+reference purposes (VP9 can do this across a mid-stream dimensions
+switch). A buffer can still be output by the server (as indicated by an
+output packet) until un-registration completes.</p>
+<p>If the client wants the server to drop all buffers quickly, the client
+can send <code>CloseCurrentStream</code> with <code>release_input_buffers</code> and/or
+<code>release_output_buffers</code> set. This of course also stops decode of the
+current stream. Closing the <code>StreamProcessor</code> client end is another
+option.</p>
 </td>
         </tr>
         <tr id="StreamBufferPartialSettings.buffer_constraints_version_ordinal">
@@ -6922,8 +7769,8 @@ case of mid-stream output config change.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>This value indicates which version of constraints the client is/was aware
-of so far.</p>
+            <td><p>This value indicates which version of constraints the client is/was
+aware of so far.</p>
 <p>For input, this must always be 0 because constraints don't change for
 input (settings can change, but there's no settings vs current
 constraints synchronization issue on input).</p>
@@ -6989,7 +7836,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings  {#StreamBufferSettings data-text="StreamBufferSettings"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1124)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2194)*
 <p>Deprecated.  Use SetStreamBufferPartialSettings() and
 StreamBufferPartialSettings instead.</p>
 <p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
@@ -7048,7 +7895,7 @@ StreamBufferPartialSettings instead.</p>
 ### StreamOutputConstraints  {#StreamOutputConstraints data-text="StreamOutputConstraints"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=72)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=259)*
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
 
@@ -7081,11 +7928,33 @@ new stream.</p>
                 <code>bool</code>
             </td>
             <td><p>When the buffer constraints are delivered, they indicate whether action
-is required.  A false value here permits delivery of constraints which
-are fresher without forcing a buffer reconfiguration.  If this is false,
+is required. A false value here permits delivery of constraints which
+are fresher without forcing a buffer reconfiguration. If this is false,
 a client cannot assume that it's safe to immediately re-configure output
-buffers.  If this is true, the client can assume it's safe to
-immediately configure output buffers once.</p>
+buffers. If this is true, the client can assume it's safe to immediately
+configure output buffers once.</p>
+<p>When not using dynamic buffers, a false value is deprecated and not sent
+by any known servers.</p>
+<p>When using dynamic buffers, a false value can be sent by the server to
+update buffer_count_for_server_current, but that value will always be
+less than or equal to dynamic_buffers_video_decoder_output_safe. A
+client that prefers to just use
+dynamic_buffers_video_decoder_output_safe can ignore new
+StreamOutputConstraints if buffer_constraints_action_required false
+(assuming the client has no other reason to pay attention to the
+message). If a client is using buffer_count_for_server_current to
+potentially save a few buffers for streams that explicitly allow for
+that (unfortunately streams which specify a lower required DPB size are
+fairly rare AFAICT), the client must pay attention to new values of
+buffer_count_for_server_current even when
+buffer_constraints_action_required false, and ensure that the codec will
+have a buffer count available for the codec's use that's consistent with
+the new value. The codec will not set true or false depending on how
+many buffers the codec currently has available / free / seemingly for
+the codec's use, because there's no way for the codec to reliably detect
+that, as buffers can be opportunistically handed to the codec, yet
+actually reserved for potential use (and potential &quot;camping&quot;) by the
+downstream pipeline (or similar).</p>
 <p>A client is permitted to ignore buffer constraint versions which have
 buffer_constraints_action_required false.  The server is not permitted
 to change buffer_constraints_action_required from false to true for the
@@ -7119,7 +7988,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat  {#StreamOutputFormat data-text="StreamOutputFormat"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=120)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=331)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7204,6 +8073,358 @@ have a mid-stream format change.</p>
         </tr>
 </table>
 
+### StreamProcessorAddBufferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorAddBufferRequest data-text="StreamProcessorAddBufferRequest"}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1747)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StreamProcessorAddBufferRequest.port">
+<td><h3 id="StreamProcessorAddBufferRequest.port" class="add-link hide-from-toc">1</h3></td>
+            <td><code>port</code></td>
+            <td>
+                <code><a class='link' href='#Port'>Port</a></code>
+            </td>
+            <td><p>Must be set. Which port (input or output) the buffer is for.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorAddBufferRequest.buffer_constraints_version_ordinal">
+<td><h3 id="StreamProcessorAddBufferRequest.buffer_constraints_version_ordinal" class="add-link hide-from-toc">2</h3></td>
+            <td><code>buffer_constraints_version_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Typically this is the latest buffer_constraints_version_ordinal
+known to the client based on OnInputConstraints/OnOutputConstraints.
+Older values are not harmful to correctness.</p>
+<p>The server will ignore this message if the server has already
+created a later buffer_constraints_version_ordinal value that has
+action_required true. If the server ignores this message, a later
+RemoveBuffer for this buffer will complete quickly and without
+creating an error.</p>
+<p>A client is not required to ensure that every call to AddBuffer with
+the same buffer_lifetime_ordinal uses the same
+buffer_constraints_version_ordinal, but the client must ensure that
+all buffer_constraints_version_ordinal values which share the same
+buffer_lifetime_ordinal are within the same action_required true
+interval. Each such interval starts with a value that has
+action_required true, and lasts until but not including the next
+value with action_required true, or until the current value if there
+is not yet a next value with action_required true. If this would
+create a problem for a server, that server should set
+action_required true instead of false.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorAddBufferRequest.buffer_lifetime_ordinal">
+<td><h3 id="StreamProcessorAddBufferRequest.buffer_lifetime_ordinal" class="add-link hide-from-toc">3</h3></td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>These values are scoped to input/output separately.</p>
+<p>The first message from the client with a new (higher)
+buffer_lifetime_ordinal value begins removing all buffers on the
+same port with lower buffer_lifetime_ordinal. However, until removal
+is complete, the older buffers can still be used by the codec.</p>
+<p>The AddBuffer message adds the buffer to this
+buffer_lifetime_ordinal.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorAddBufferRequest.buffer_index">
+<td><h3 id="StreamProcessorAddBufferRequest.buffer_index" class="add-link hide-from-toc">4</h3></td>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The buffer_index values under a buffer_lifetime_ordinal must be
+unique among all added but not yet fully removed buffers. This value
+is initially allocated/specified by the client using this field, and
+then both the client and the server will then refer to a this added
+buffer uniquely using input vs output, buffer_lifetime_ordinal, and
+the buffer_index (all three parts are needed to unambiguously
+specify this buffer).</p>
+<p>See RemoveBuffer doc comments for how to safely remove a buffer and
+potentially re-use a buffer_index value.</p>
+<p>In contrast to using
+SetInputBufferPartialSettings/SetOutputBufferPartialSettings, when
+using AddBuffer and RemoveBuffer, the StreamProcessor buffer_index
+value has no relation to the sysmem buffer_index (under the sysmem
+buffer_collection_id). Instead, the StreamProcessor buffer_index is
+specified by this field, not by using sysmem's buffer_index. This
+way, two buffers from two sysmem collections having the same sysmem
+buffer_index (under separate buffer_collection_id(s)) can be
+specified unambiguously in StreamProcessor messages.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorAddBufferRequest.buffer">
+<td><h3 id="StreamProcessorAddBufferRequest.buffer" class="add-link hide-from-toc">5</h3></td>
+            <td><code>buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>This is a VMO handle that the server can use to access the sysmem
+buffer.</p>
+<p>This VMO is required to have been provided by sysmem, and required
+to be compatible with the server's sysmem constraints.</p>
+<p>The buffer_constraints_version_ordinal check occurs first, and
+failure of that check just silently ignores the remainder of this
+message without checking the buffer field (buffer is just dropped).</p>
+<p>If the buffer_constraints_version_ordinal check passes, but <code>buffer</code>
+isn't a sysmem-provided VMO or isn't consistent with the server's
+sysmem constraints, the server will close the StreamProcessor
+server_end. The client can avoid triggering this failure case by
+allocating the buffers per the following.</p>
+<p>For video decoder input buffers, the client can allocate the buffer
+using sysmem, with participation of this or another instance of the
+same codec implementation, using ParticipateInBufferAllocation with
+Port.INPUT. The same StreamProcessor instance isn't required
+in this case, only the same codec implementation. If using a
+different StreamProcessor instance (but still from the same codec
+implementation), the client should take care to create the two
+StreamProcessor instances with the same requirements specified to
+CodecFactory (for example with secure_input_mode and
+secure_output_mode set the same way). Video decoder server
+implementations with supports_dynamic_buffers true are required to
+support allocating input buffers using one StreamProcessor instance
+then using them with a different StreamProcessor instance (in
+contrast, for output buffers, this is not required).</p>
+<p>For video decoder output buffers, this can be achieved by allocating
+the buffer using sysmem, with participation of the same
+StreamProcessor instance, using ParticipateInBufferAllocation with
+Port.OUTPUT.</p>
+<p>Servers should verify that this VMO is (a) provided by sysmem, and
+(b) meets the server's current sysmem constraints. The server can
+verify both (a) and (b) by checking the result of sysmem's
+CheckVmoConstraints before using this VMO. If that check fails, the
+server can close the StreamProcessor server_end.</p>
+</td>
+        </tr>
+</table>
+
+### StreamProcessorOnOutputTimestampHasNoOutputRequest  {#StreamProcessorOnOutputTimestampHasNoOutputRequest data-text="StreamProcessorOnOutputTimestampHasNoOutputRequest"}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2178)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StreamProcessorOnOutputTimestampHasNoOutputRequest.stream_lifetime_ordinal">
+<td><h3 id="StreamProcessorOnOutputTimestampHasNoOutputRequest.stream_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>All servers will set this field. This is the
+<code>stream_lifetime_ordinal</code> value from the input <code>Packet</code> that will
+never generate any output packet.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorOnOutputTimestampHasNoOutputRequest.timestamp_ish">
+<td><h3 id="StreamProcessorOnOutputTimestampHasNoOutputRequest.timestamp_ish" class="add-link hide-from-toc">2</h3></td>
+            <td><code>timestamp_ish</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>All servers will set this field. This is the <code>timestamp_ish</code> value
+from the input <code>Packet</code> that will never generate any output packet
+under the <code>stream_lifetime_ordinal</code> having this <code>timestamp_ish</code>
+value.</p>
+</td>
+        </tr>
+</table>
+
+### StreamProcessorParticipateInBufferAllocationRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorParticipateInBufferAllocationRequest data-text="StreamProcessorParticipateInBufferAllocationRequest"}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1543)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StreamProcessorParticipateInBufferAllocationRequest.port">
+<td><h3 id="StreamProcessorParticipateInBufferAllocationRequest.port" class="add-link hide-from-toc">1</h3></td>
+            <td><code>port</code></td>
+            <td>
+                <code><a class='link' href='#Port'>Port</a></code>
+            </td>
+            <td><p>Which port (input or output) the buffer(s) are for.</p>
+<p>Must be set.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorParticipateInBufferAllocationRequest.buffer_constraints_version_ordinal">
+<td><h3 id="StreamProcessorParticipateInBufferAllocationRequest.buffer_constraints_version_ordinal" class="add-link hide-from-toc">2</h3></td>
+            <td><code>buffer_constraints_version_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>For input, this field must be set to 1, at least for now.</p>
+<p>For output, this field must set to the latest known (to the client)
+buffer_constraints_version_ordinal value from the server. If the
+value is less than the latest buffer_constraints_version_ordinal
+created by the server which had action_reqiured true, then the
+server will set generic sysmem constraints (just min_buffer_count 1)
+and otherwise ignore this message. This is intended to allow
+allocation to succeed (to allow simpler client error handling for
+some clients); in this case a new buffer_constraints_version_ordinal
+will reach the client and the client can catch up to the latest.</p>
+<p>If this value is a future value, the server will drop the
+sysmem2_token which will cause allocation failure.</p>
+<p>Must be set.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorParticipateInBufferAllocationRequest.sysmem2_token">
+<td><h3 id="StreamProcessorParticipateInBufferAllocationRequest.sysmem2_token" class="add-link hide-from-toc">3</h3></td>
+            <td><code>sysmem2_token</code></td>
+            <td>
+                <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+            <td><p>This sysmem token is used by the server to inform sysmem directly of
+any applicable buffer constraints. These constraints are allowed to
+(and in some cases must) depend on how this StreamProcessor instance
+was created. For example, secure_input_mode/secure_output_mode
+during StreamProcessor creation causes the server to set
+secure_required for input/output respectively (as specified by
+Port.INPUT or Port.OUTPUT respectively).</p>
+<p>Must be set.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorParticipateInBufferAllocationRequest.buffer_lifetime_ordinal">
+<td><h3 id="StreamProcessorParticipateInBufferAllocationRequest.buffer_lifetime_ordinal" class="add-link hide-from-toc">4</h3></td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>If set, and there's been at least one AddBuffer previously sent with
+this buffer_lifetime_ordinal on the same StreamProcessor instance
+which hasn't yet been removed server-side, the new buffer(s) will be
+allocated with identical SingleBufferSettings, or fail allocation.
+If any of the conditions in this paragraph aren't met, the effect is
+the same as if this field is not set.</p>
+<p>If this field is not set, the sysmem constraints set by the server
+will be suitable for a buffer of a new buffer_lifetime_ordinal, and
+the new buffer's SingleBufferSettings might not match any previous
+buffer's SingleBufferSettings.</p>
+<p>If the server has a current stream and <code>port</code> indicates the output
+port, the constraints set will allow the stream to be correctly
+processed across the switch to new buffer_lifetime_ordinal (assuming
+the client is using a new buffer_lifetime_ordinal and adds the new
+buffer(s) subsequently etc). If port indicates the input port, the
+constraints set will be generic for the input port regardless of any
+current stream.</p>
+<p>If this mechanism isn't used, the client must still ensure that all
+AddBuffer with a given StreamProcessor instance, port, and
+buffer_lifetime_ordinal have identical SingleBufferSettings. One way
+to do this is to allocate all the buffers of a
+buffer_lifetime_ordinal under a single sysmem buffer collection.
+Another way is for the client to tell sysmem directly that a new
+buffer collection must match the SingleBufferSettings of a prior
+collection using
+<code>[fuchsia.sysmem2/BufferCollectionConstraints.must_match_vmo]</code>
+client-side.</p>
+<p>It's not recommended for a client to attempt to force a new
+collecton's SingleBufferSettings to match an old collection's
+SingleBufferSettings without sysmem's help and without
+StreamProcessor's help via this field, because sysmem intentionally
+allows clients participating in the same collection to be using
+different versions of the sysmem interfaces, so the client may not
+have enough information to successfully force the
+SingleBufferSettings to match without using <code>must_match_vmo</code>, for
+example if the client is unaware of a new SingleBufferSettings field
+(or similar). The most common StreamProcessor server implementation
+(CodecImpl) will handle this field using <code>must_match_vmo</code> on behalf
+of the client as long as there's still at least one buffer of the
+buffer_lifetime_ordinal active in the server. The ability to
+dynamically add more buffers to an existing sysmem collection may be
+added to sysmem at some point; that would give the client another
+way to ensure identical SingleBufferSettings within a
+buffer_lifetime_ordinal, but only if/when all sysmem collection
+participants indicate support for a dynamic sysmem buffer
+collection.</p>
+<p>For output, setting this field is strongly recommended if a client
+is adding additional output buffers to an existing
+buffer_lifetime_ordinal using a new/different sysmem buffer
+collection, and setting this field is recommended for all output
+buffer allocations.</p>
+<p>For input, if a client is using the same StreamProcessor instance
+for this message and AddBuffer (which is itself recommended when
+feasible), use of this field is recommended for those input buffers.</p>
+<p>If set, this value must match the buffer_lifetime_ordinal later sent
+in AddBuffer.</p>
+<p>Clients should set this when feasible; see above.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorParticipateInBufferAllocationRequest.allow_single_buffer">
+<td><h3 id="StreamProcessorParticipateInBufferAllocationRequest.allow_single_buffer" class="add-link hide-from-toc">5</h3></td>
+            <td><code>allow_single_buffer</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If set to true, the server will leave all <code>buffer_count_&#42;</code> fields
+un-set when sending SetConstraints to sysmem, and will set
+<code>min_buffer_count</code> to 1.</p>
+<p>If un-set or set to false, the server will fill out buffer count
+fields when sending SetConstraints to sysmem based on the current
+value of <code>buffer_count_for_server_current</code>, without any extra slack.
+The client can add slack as desired via its own retained token.</p>
+<p>Regardless of whether this field is set to true, it's up to the
+client to <code>AddBuffer</code> at least <code>buffer_count_for_server_current</code>
+buffers so that processing can make progress.</p>
+</td>
+        </tr>
+</table>
+
+### StreamProcessorRemoveBufferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorRemoveBufferRequest data-text="StreamProcessorRemoveBufferRequest"}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1958)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StreamProcessorRemoveBufferRequest.port">
+<td><h3 id="StreamProcessorRemoveBufferRequest.port" class="add-link hide-from-toc">1</h3></td>
+            <td><code>port</code></td>
+            <td>
+                <code><a class='link' href='#Port'>Port</a></code>
+            </td>
+            <td><p>Must be set. Which port (input or output) the buffer is for.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorRemoveBufferRequest.buffer_lifetime_ordinal">
+<td><h3 id="StreamProcessorRemoveBufferRequest.buffer_lifetime_ordinal" class="add-link hide-from-toc">2</h3></td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Scoped to input or output, this is the buffer_lifetime_ordinal under
+which the buffer_index is meaningful.</p>
+</td>
+        </tr>
+        <tr id="StreamProcessorRemoveBufferRequest.buffer_index">
+<td><h3 id="StreamProcessorRemoveBufferRequest.buffer_index" class="add-link hide-from-toc">3</h3></td>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The buffer_index of the buffer previously established (and most
+recently established) by AddBuffer, or by
+SetInputBufferPartialSettings / SetOutputBufferPartialSettings. The
+scope of this value is under input vs. output and under the
+buffer_lifetime_ordinal value.</p>
+<p>When using dynamic buffers, the buffer_index values that are between
+AddBuffer starting and RemoveBuffer completing (the active
+buffer_index values) must be unique for a given Port value and
+buffer_lifetime_ordinal value.</p>
+<p>Clients using dynamic buffers may wish to not re-use a buffer_index
+value quickly upon completion of RemoveBuffer just to make
+debugging/diagnosing easier, but technically re-use of buffer_index
+in a subsequent AddBuffer is permitted as soon as RemoveBuffer
+completes (from the StreamProcessor point of view - the client may
+have its own reasons to not re-use that quickly). AddBuffer under an
+old (not current) buffer_lifetime_ordinal is never allowed.</p>
+</td>
+        </tr>
+</table>
+
 ### UsageStateDucked  {#UsageStateDucked data-text="UsageStateDucked"}
 
 
@@ -7240,7 +8461,7 @@ mute the volume of all streams with this usage.</p>
 ## **UNIONS**
 
 ### AacBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacBitRate data-text="AacBitRate"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=578)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=555)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AacBitRate.constant">
@@ -7262,7 +8483,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AacTransport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacTransport data-text="AacTransport"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=547)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=524)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AacTransport.raw">
@@ -7458,7 +8679,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioFormat data-text="AudioFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=228)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=211)*
 <p>AudioFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7481,7 +8702,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioUncompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioUncompressedFormat data-text="AudioUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=220)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=203)*
 <p>AudioUncompressedFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7496,7 +8717,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### CryptoFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CryptoFormat data-text="CryptoFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=471)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=448)*
 <p>CryptoFormat</p>
 <p>Crypto (encrypted or decrypted) format details.</p>
 <table>
@@ -7520,7 +8741,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### DomainFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DomainFormat data-text="DomainFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=480)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=457)*
 <p>DomainFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -7551,7 +8772,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### EncoderSettings [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EncoderSettings data-text="EncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=695)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=672)*
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
 <table>
@@ -7651,6 +8872,28 @@ formats.</p>
             <td><code>subpicture</code></td>
             <td>
                 <code><a class='link' href='#SubpictureStreamType'>SubpictureStreamType</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### StreamProcessor_RemoveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamProcessor_RemoveBuffer_Result data-text="StreamProcessor_RemoveBuffer_Result"}
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1983)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="StreamProcessor_RemoveBuffer_Result.response">
+<td><h3 id="StreamProcessor_RemoveBuffer_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StreamProcessor_RemoveBuffer_Response'>StreamProcessor_RemoveBuffer_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="StreamProcessor_RemoveBuffer_Result.framework_err">
+<td><h3 id="StreamProcessor_RemoveBuffer_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -7780,7 +9023,7 @@ formats.</p>
 </table>
 
 ### VideoCompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoCompressedFormat data-text="VideoCompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=241)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=224)*
 <p>VideoCompressedFormat</p>
 <p>Compressed video format details.</p>
 <table>
@@ -7791,12 +9034,14 @@ formats.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Temp field to make the compiler happy until we have at least one real
+field. Do not reference this field in code.</p>
+</td>
         </tr>
 </table>
 
 ### VideoFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoFormat data-text="VideoFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=365)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=342)*
 <p>VideoFormat</p>
 <p>Video (compress or uncompressed) format details.  In this context,
 &quot;uncompressed&quot; can include block-based image compression formats that still
@@ -8013,31 +9258,31 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CBC1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=377">ENCRYPTION_SCHEME_CBC1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=354">ENCRYPTION_SCHEME_CBC1</a></td>
                     <td><code>cbc1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CBCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=379">ENCRYPTION_SCHEME_CBCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=356">ENCRYPTION_SCHEME_CBCS</a></td>
                     <td><code>cbcs</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CENC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=376">ENCRYPTION_SCHEME_CENC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=353">ENCRYPTION_SCHEME_CENC</a></td>
                     <td><code>cenc</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CENS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=378">ENCRYPTION_SCHEME_CENS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=355">ENCRYPTION_SCHEME_CENS</a></td>
                     <td><code>cens</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_UNENCRYPTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=375">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=352">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
                     <td><code>unencrypted</code></td>
                     <td><code>String</code></td>
             <td></td>
@@ -8310,7 +9555,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
         <tr id="kMaxOobBytesSize">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=486">kMaxOobBytesSize</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=463">kMaxOobBytesSize</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -8331,19 +9576,19 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
         <tr id="EncryptionScheme">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=374">EncryptionScheme</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=351">EncryptionScheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ENCRYPTION_SCHEME_SIZE'>MAX_ENCRYPTION_SCHEME_SIZE</a></code>]</td>
             <td></td>
         </tr>
         <tr id="InitVector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=382">InitVector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=359">InitVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_INIT_VECTOR_SIZE'>MAX_INIT_VECTOR_SIZE</a></code>]</td>
             <td></td>
         </tr>
         <tr id="KeyId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=381">KeyId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=358">KeyId</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_KEY_ID_SIZE'>MAX_KEY_ID_SIZE</a></code>]</td>
             <td></td>
