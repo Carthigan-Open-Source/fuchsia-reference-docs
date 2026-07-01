@@ -14772,7 +14772,7 @@ __Options__ | &nbsp;
 | <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
 | <nobr>--snapshot-id</nobr> | snapshot ID to be downloaded
 | <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
-| <nobr>--output-file</nobr> | output protobuf file
+| <nobr>--output-file</nobr> | output compressed protobuf file (extension: .pb.gz)
 | <nobr>--symbolize</nobr> | symbolize the generated profile
 
 
@@ -14826,7 +14826,7 @@ __Options__ | &nbsp;
 | <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
 | <nobr>--by-name</nobr> | select process by name
 | <nobr>--by-koid</nobr> | select process by koid
-| <nobr>--output-file</nobr> | output protobuf file
+| <nobr>--output-file</nobr> | output compressed protobuf file (extension: .pb.gz)
 | <nobr>--with-tags</nobr> | write per-block metadata (as tags) in the protobuf file
 | <nobr>--output-contents-dir</nobr> | optional directory to dump each blocks' contents into
 | <nobr>--symbolize</nobr> | symbolize the generated profile
