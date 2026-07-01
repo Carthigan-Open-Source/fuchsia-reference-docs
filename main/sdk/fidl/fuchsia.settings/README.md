@@ -406,7 +406,7 @@ be closed.</p>
 </table>
 
 ## Input {#Input}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=11)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=21)*
 <p>Settings related to input to the device.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
@@ -430,7 +430,7 @@ will not be modified.</p>
         <tr>
             <td><code>input_states</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#InputState'>InputState</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#InputState'>InputState</a>&gt;:256</code>
             </td>
         </tr>
 </table>
@@ -1076,7 +1076,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Input_Set_Response  {#Input_Set_Response data-text="Input_Set_Response"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=40)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=50)*
 
 &lt;EMPTY&gt;
 
@@ -1232,7 +1232,7 @@ light.</p>
 ### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource data-text="DeviceStateSource"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=75)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=85)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1251,7 +1251,7 @@ Type: <code>uint32</code>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=69)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=79)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1809,7 +1809,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=108)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=121)*
 <p>Holds the state for an |InputDevice|.</p>
 
 <table>
@@ -1961,7 +1961,7 @@ When false, that functionality is disabled.</p>
 ### InputDevice  {#InputDevice data-text="InputDevice"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=93)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=106)*
 <p>Contains the information for an input device. The device is uniquely identified
 by the combination of device_name and device_type.</p>
 
@@ -1971,7 +1971,7 @@ by the combination of device_name and device_type.</p>
 <td><h3 id="InputDevice.device_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_name</code></td>
             <td>
-                <code>string</code>
+                <code>string:128</code>
             </td>
             <td><p>Uniquely identifies a device within a device type.</p>
 </td>
@@ -2018,7 +2018,7 @@ of the source states.</p>
 ### InputSettings  {#InputSettings data-text="InputSettings"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=87)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=97)*
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
 <p>InputSettings contains a list of input devices, e.g. Microphone and Camera
 devices. There may be multiple devices of each type. If so, they will be
@@ -2041,7 +2041,7 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 ### InputState  {#InputState data-text="InputState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=121)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=134)*
 <p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
 
@@ -2051,7 +2051,7 @@ software state of an InputDevice.</p>
 <td><h3 id="InputState.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code>string</code>
+                <code>string:128</code>
             </td>
             <td></td>
         </tr>
@@ -2274,7 +2274,7 @@ over during setup.</p>
 ### SourceState  {#SourceState data-text="SourceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=127)*
 <p>Describes what the |source|'s |state| is.</p>
 
 <table>
@@ -2518,7 +2518,7 @@ regardless of <code>level</code>.</p>
 </table>
 
 ### Input_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Input_Set_Result data-text="Input_Set_Result"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=40)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Input_Set_Result.response">
@@ -2752,7 +2752,7 @@ Type: <code>uint32</code>
 ### ToggleStateFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggleStateFlags data-text="ToggleStateFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=55)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=65)*
 <p>A series of flags determining the state of an input device mute toggle.</p>
 
 <table>
@@ -2794,6 +2794,24 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_DEVICE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=12">MAX_DEVICE_NAME_LENGTH</a></td>
+                <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The string length limit for dynamically added input device names.</p>
+</td>
+        </tr>
+        <tr id="MAX_INPUT_DEVICES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=14">MAX_INPUT_DEVICES</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of input devices which can be registered to Settings.</p>
+</td>
+        </tr>
         <tr id="MAX_LIGHT_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=8">MAX_LIGHT_NAME_LENGTH</a></td>
                 <td>
