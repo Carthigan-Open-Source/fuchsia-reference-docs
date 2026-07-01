@@ -12,7 +12,7 @@ Platform configuration options for usb.
         </tr>
         <tr id="enable_policy">
             <td><code>enable_policy</code></td>
-            <td><code>bool</code></td>
+            <td><code>\[bool]</code></td>
             <td>Set this to `true` to enable the USB policy and health services.</td>
             <td></td>
         </tr>
