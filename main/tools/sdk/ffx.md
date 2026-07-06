@@ -13373,7 +13373,38 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [generate](#ffx_package_ota-manifest_generate) | Generate a new OTA Manifest.
 | [show](#ffx_package_ota-manifest_show) | Show the contents of a signed ota-manifest.
+
+
+
+
+
+
+
+
+#### generate {#ffx_package_ota-manifest_generate}
+
+Generate a new OTA Manifest.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx package ota-manifest generate --target <target> -o <output> [--blob-base-url <blob-base-url>] [--vbmeta <vbmeta>] [--zbi <zbi>] [--key <key>] [--key-signature <key-signature>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--target</nobr> | path to the target product bundle directory or an existing manifest file
+| <nobr>-o, --output</nobr> | output file path for the new manifest
+| <nobr>--blob-base-url</nobr> | optional new blob base url
+| <nobr>--vbmeta</nobr> | optional vbmeta asset image file to replace the existing one
+| <nobr>--zbi</nobr> | optional zbi asset image file to replace the existing one
+| <nobr>--key</nobr> | optional manifest private key file (PEM or PKCS8). If not provided, the default dev key is used.
+| <nobr>--key-signature</nobr> | optional file containing the signature of the manifest public key. If not provided, the manifest private key is used as root key to sign its own public key.
+
+
 
 
 
