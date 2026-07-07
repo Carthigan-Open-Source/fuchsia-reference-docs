@@ -11,6 +11,7 @@ Creates a fuchsia virtual device for running in an emulator.
 | :------------- | :------------- | :------------- | :------------- | :------------- |
 | name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
 | device_name | Name of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
+| avx2_enabled | Whether AVX2 (and AVX512) is enabled for the emulator. | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `True` |
 | description | Description of the virtual device. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | arch | The architecture of the cpu. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | required | - |
 | cpu_count | The number of CPUs | <a href="https://bazel.build/rules/lib/toplevel/attr#int">Integer</a> | optional | `4` |
