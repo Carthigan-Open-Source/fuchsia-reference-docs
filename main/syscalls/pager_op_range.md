@@ -115,6 +115,7 @@ this.
 `ZX_RIGHT_WRITE`.
 
 `ZX_ERR_INVALID_ARGS` under any of these conditions:
+
 - *pager_vmo* is not a VMO created from *pager*.
 - *offset* or *length* is not page aligned.
 - *op* is `ZX_PAGER_OP_FAIL` and *data* is not one of `ZX_ERR_IO`, `ZX_ERR_IO_DATA_INTEGRITY`

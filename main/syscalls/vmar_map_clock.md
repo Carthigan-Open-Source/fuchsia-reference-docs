@@ -76,6 +76,7 @@ event of failure, a negative error value is returned.
 `ZX_ERR_BAD_STATE`  *handle* refers to a destroyed VMAR.
 
 `ZX_ERR_INVALID_ARGS` for any of the following:
+
  - `len` does not match the mapped size reported by `ZX_INFO_CLOCK_MAPPED_SIZE`.
  - `options` contains one of the explicitly disallowed flags specified above.
 

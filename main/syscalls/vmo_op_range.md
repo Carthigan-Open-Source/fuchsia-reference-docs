@@ -190,6 +190,7 @@ a valid operation, *size* is zero and *op* is a cache operation, or *op* was `ZX
 and range was not page aligned.
 
 `ZX_ERR_NOT_SUPPORTED` under any of these conditions:
+
 - *op* was `ZX_VMO_OP_LOCK`, `ZX_VMO_OP_TRY_LOCK` or `ZX_VMO_OP_UNLOCK` and the VMO was not
   created with `ZX_VMO_DISCARDABLE`.
 - *op* was `ZX_VMO_OP_DECOMMIT` and the underlying VMO does not allow decommiting.

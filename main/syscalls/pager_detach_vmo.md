@@ -37,7 +37,9 @@ The following pager syscalls will fail on a detached VMO:
 
  - [`zx_pager_supply_pages()`]
  - [`zx_pager_op_range()`] with `ZX_PAGER_OP_DIRTY` and `ZX_PAGER_OP_FAIL`
+
 And the following will continue working as before the detach:
+
  - [`zx_pager_query_dirty_ranges()`]
  - [`zx_pager_query_vmo_stats()`]
  - [`zx_pager_op_range()`] with `ZX_PAGER_OP_WRITEBACK_BEGIN` and `ZX_PAGER_OP_WRITEBACK_END`

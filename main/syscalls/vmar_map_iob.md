@@ -66,6 +66,7 @@ and non-zero.  In the event of failure, a negative error value is returned.
 `ZX_ERR_BAD_STATE`  *handle* refers to a destroyed VMAR.
 
 `ZX_ERR_INVALID_ARGS` for any of the following:
+
  - *mapped_addr* or *options* is not valid.
  - *vmar_offset* is non-zero when none of `ZX_VM_SPECIFIC`, `ZX_VM_SPECIFIC_OVERWRITE` or
    `ZX_VM_OFFSET_IS_UPPER_LIMIT` is specified.
@@ -95,6 +96,7 @@ There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
 `ZX_ERR_OUT_OF_RANGE` for any of the following:
+
   - `region_offset + ROUNDUP(len, PAGE_SIZE)` overflows.
   - *region_index* is not valid for the provided IOB
 

@@ -95,7 +95,9 @@ In addition one of the following power-of-two alignment flags can added:
 - `ZX_VM_ALIGN_2KB` aligns *child_addr* to a power-of-2 at least 2K bytes.
 - `ZX_VM_ALIGN_4KB` aligns *child_addr* to a power-of-2 at least 4K bytes.
 - `ZX_VM_ALIGN_8KB` aligns *child_addr* to a power-of-2 at least 8K bytes.
+
 and continues up to
+
 - `ZX_VM_ALIGN_4GB` aligns *child_addr* to a power-of-2 at least 4G bytes.
 
 Using `ZX_VM_ALIGN` flags with `ZX_VM_SPECIFIC` will fail if the vmar
@@ -122,6 +124,7 @@ and non-zero.  In the event of failure, a negative error value is returned.
 `ZX_ERR_BAD_STATE`  *handle* refers to a destroyed VMAR.
 
 `ZX_ERR_INVALID_ARGS` for any of the following:
+
  - *mapped_addr* or *options* is not valid.
  - *vmar_offset* is non-zero when none of `ZX_VM_SPECIFIC`, `ZX_VM_SPECIFIC_OVERWRITE` or
    `ZX_VM_OFFSET_IS_UPPER_LIMIT` is specified.

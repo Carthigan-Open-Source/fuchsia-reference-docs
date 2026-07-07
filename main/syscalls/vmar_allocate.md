@@ -98,6 +98,7 @@ In the event of failure, a negative error value is returned.
 `ZX_ERR_BAD_STATE`  *parent_vmar* refers to a destroyed VMAR.
 
 `ZX_ERR_INVALID_ARGS`  for any of the following:
+
  - *child_vmar* or *child_addr* are not valid,
  - *offset* is non-zero when `ZX_VM_SPECIFIC` or `ZX_VM_OFFSET_IS_UPPER_LIMIT` is not given.
  - `ZX_VM_OFFSET_IS_UPPER_LIMIT` is specified together with `ZX_VM_SPECIFIC`.

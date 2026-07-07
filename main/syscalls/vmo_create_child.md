@@ -46,6 +46,7 @@ contain zeros, and writes allocate new zero filled pages. Creates an immutable V
 `ZX_VMO_CHILD_NO_WRITE` and not `ZX_VMO_CHILD_RESIZABLE`.
 
 This flag is not supported on:
+
  - VMOs with pinned regions.
  - VMOs created with or descended from [`zx_vmo_create_physical()`] or
    [`zx_vmo_create_contiguous()`]

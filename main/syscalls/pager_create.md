@@ -33,6 +33,7 @@ will make an effort to ensure that the faults happen as quickly as possible (e.g
 present pages), but the precise behavior is implementation dependent.
 
 The returned handle will have the following rights:
+
  - `ZX_RIGHT_TRANSFER` - The handle may be transferred to another process.
  - `ZX_RIGHT_INSPECT` - May be inspected with [`zx_object_get_info()`].
  - `ZX_RIGHT_ATTACH_VMO` - May attach VMOs with [`zx_pager_create_vmo()`] and detach VMOs with
