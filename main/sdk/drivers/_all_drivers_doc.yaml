@@ -3530,16 +3530,6 @@ drivers_documentation:
   short_description: Test driver for power framework system integration test example.
   supported_system_configurations: []
 - areas:
-  - Storage
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: toy_driver
-  path: //src/storage/block-relay/testing/toy-driver
-  short_description: Toy driver for block-relay integration test
-  supported_system_configurations: []
-- areas:
   - DriverFramework
   - Test
   families: []
