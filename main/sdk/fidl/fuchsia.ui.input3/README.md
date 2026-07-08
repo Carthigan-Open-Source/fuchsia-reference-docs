@@ -37,17 +37,17 @@ client was not available.</p>
 <pre><code class="language-rust">use fidl_fuchsia_ui_input3 as ui_input;
 
 let keyboard = connect_to_protocol::&lt;ui_input::KeyboardMarker&gt;()
-    .context(&quot;Failed to connect to Keyboard service&quot;)?;
+    .context("Failed to connect to Keyboard service")?;
 
 let (listener_client_end, mut listener_stream) =
     create_request_stream::&lt;ui_input::KeyboardListenerMarker&gt;()?;
 
-keyboard.add_listener(view_ref, listener_client_end).await.expect(&quot;add_listener&quot;);
+keyboard.add_listener(view_ref, listener_client_end).await.expect("add_listener");
 
 match listener_stream.next().await {
     Some(Ok(ui_input::KeyboardListenerRequest::OnKeyEvent { event, responder, .. })) =&gt; {
         assert_eq!(event.key, Some(fuchsia_input::Key::A));
-        responder.send(ui_input::Status::Handled).expect(&quot;response from key listener&quot;)
+        responder.send(ui_input::Status::Handled).expect("response from key listener")
     },
 }
 </code></pre>
@@ -273,7 +273,7 @@ key events.</p>
 - The key was actuated while the event recipient did not
   have focus.
 </code></pre>
-<p>Therefore, this is not a &quot;regular&quot; key actuation. It reports
+<p>Therefore, this is not a "regular" key actuation. It reports
 now that the key has been actuated in the unknown past. Some
 event recipients may therefore decide that this is not an
 actionable key event, while some others may decide that it is.</p>
@@ -294,7 +294,7 @@ de-actuation.</p>
 <pre><code>- A device was disconnected while its key was actuated.
 - The event recipient just lost focus.
 </code></pre>
-<p>Therefore, this is not a &quot;regular&quot; key de-actuation. It reports
+<p>Therefore, this is not a "regular" key de-actuation. It reports
 the key is no longer validly actuated due to an event other than
 a key release. Some event recipients may therefore decide that
 this is not an actionable key event, while some others may
@@ -517,25 +517,25 @@ character to the left for LTR languages).</p>
         <tr id="NonPrintableKey.END">
 <td><h3 id="NonPrintableKey.END" class="add-link hide-from-toc">END</h3></td>
             <td><code>101</code></td>
-            <td><p>The &quot;End&quot; key.</p>
+            <td><p>The "End" key.</p>
 </td>
         </tr>
         <tr id="NonPrintableKey.HOME">
 <td><h3 id="NonPrintableKey.HOME" class="add-link hide-from-toc">HOME</h3></td>
             <td><code>102</code></td>
-            <td><p>The &quot;Home&quot; key.</p>
+            <td><p>The "Home" key.</p>
 </td>
         </tr>
         <tr id="NonPrintableKey.PAGE_DOWN">
 <td><h3 id="NonPrintableKey.PAGE_DOWN" class="add-link hide-from-toc">PAGE_DOWN</h3></td>
             <td><code>103</code></td>
-            <td><p>The &quot;Page Down&quot; key.</p>
+            <td><p>The "Page Down" key.</p>
 </td>
         </tr>
         <tr id="NonPrintableKey.PAGE_UP">
 <td><h3 id="NonPrintableKey.PAGE_UP" class="add-link hide-from-toc">PAGE_UP</h3></td>
             <td><code>104</code></td>
-            <td><p>The &quot;Page Up&quot; key.</p>
+            <td><p>The "Page Up" key.</p>
 </td>
         </tr>
         <tr id="NonPrintableKey.ESCAPE">
@@ -804,7 +804,7 @@ will always be present.</p>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a></code>
             </td>
             <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc. This is called
-the &quot;physical key&quot; on some platforms. In cases where the key event did not originate
+the "physical key" on some platforms. In cases where the key event did not originate
 from a physical keyboard (e.g. onscreen keyboard) this field may be empty.</p>
 </td>
         </tr>
@@ -988,7 +988,7 @@ irrespective of whether the modifier has an associated lock state or not.</p>
 Lock needs to turn all letters into uppercase),you want [LockState]
 instead.</p>
 <p>Somewhat specially, and as a convenience for the users, the modifiers that
-have &quot;left&quot; and &quot;right&quot; flavors have special bit values which can be used
+have "left" and "right" flavors have special bit values which can be used
 if the distinction between sides does not matter.</p>
 
 <table>

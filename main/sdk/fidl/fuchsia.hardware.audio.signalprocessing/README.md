@@ -960,7 +960,7 @@ in <code>supported_controls</code>.</p>
             </td>
             <td><p>The width of the knee region, in input dB. If present, cannot be negative.
 If not included, the width of the knee region is unspecified.
-A value of zero is a &quot;hard&quot; knee; larger values lead to &quot;softer&quot; knees.
+A value of zero is a "hard" knee; larger values lead to "softer" knees.
 This knee is centered on <code>threshold_db</code>.</p>
 <p>Optional. If specified, must be finite.
 Disallowed in <code>SetElementState</code> if <code>DynamicsSupportedControls.KNEE_WIDTH</code> is not set
@@ -1348,7 +1348,7 @@ started and not bypassed.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Maximum quality factor, usually denoted by &quot;Q&quot;, for all bands.
+            <td><p>Maximum quality factor, usually denoted by "Q", for all bands.
 This indicates how narrow the frequency transition is. Higher Q values imply narrower
 notches/peaks and steeper cuts/shelves. Must be positive.</p>
 <p>Optional. If specified, must be finite.</p>
@@ -1449,7 +1449,7 @@ then <code>CAN_CONTROL_FREQUENCY</code> must be set in <code>Element.supported_c
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Quality factor, usually denoted as &quot;Q&quot;.
+            <td><p>Quality factor, usually denoted as "Q".
 Indicates how narrow the frequency transition is. Higher Q values imply narrower
 notches/peaks and steeper cuts/shelves. Must be positive.</p>
 <p>Optional.

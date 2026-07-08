@@ -255,7 +255,7 @@ played.</p>
             </td>
             <td><p>Adjusts the gain applied to
 <a class='link' href='../fuchsia.hardware.haptics/'>fuchsia.hardware.haptics</a>/<a class='link' href='../fuchsia.hardware.haptics/#SupportedEffect.waveform'>SupportedEffect.waveform</a> when played. Must
-be in range [0.0, 1.0] where 0.0 is the minimum &quot;feelable&quot; amplitude.</p>
+be in range [0.0, 1.0] where 0.0 is the minimum "feelable" amplitude.</p>
 </td>
             <td>No default</td>
         </tr>

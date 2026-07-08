@@ -678,7 +678,7 @@ or similar interface, including within an automated test.</p>
         <tr id="RebootReason2.ANDROID_RESCUE_PARTY">
 <td><h3 id="RebootReason2.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
             <td><code>14</code></td>
-            <td><p>Android called for the &quot;RescueParty&quot;.</p>
+            <td><p>Android called for the "RescueParty".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
@@ -822,7 +822,7 @@ including within an automated test.</p>
         <tr id="ShutdownReason.ANDROID_RESCUE_PARTY">
 <td><h3 id="ShutdownReason.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
             <td><code>13</code></td>
-            <td><p>Android called for the &quot;RescueParty&quot;.</p>
+            <td><p>Android called for the "RescueParty".</p>
 </td>
         </tr>
         <tr id="ShutdownReason.ANDROID_CRITICAL_PROCESS_FAILURE">

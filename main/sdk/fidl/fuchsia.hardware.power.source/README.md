@@ -97,7 +97,7 @@
 
 ### Watch {#Source.Watch}
 
-<p>Change notification for power source state using a &quot;hanging-get&quot; pattern.</p>
+<p>Change notification for power source state using a "hanging-get" pattern.</p>
 <p>The first call to this method returns the current hardware state immediately.
 Subsequent calls block until a change occurs that matches the provided masks.</p>
 <p>At most one <code>Watch</code> call may be outstanding at a time per connection.
@@ -364,7 +364,7 @@ Type: <code>uint32</code>
             <td>
                 <code>string</code>
             </td>
-            <td><p>Unique name of the source (e.g., &quot;USB-C&quot;, &quot;Main Battery&quot;).</p>
+            <td><p>Unique name of the source (e.g., "USB-C", "Main Battery").</p>
 </td>
         </tr>
         <tr id="Spec.supported_roles">

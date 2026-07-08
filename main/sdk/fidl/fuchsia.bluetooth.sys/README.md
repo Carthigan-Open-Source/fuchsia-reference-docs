@@ -136,7 +136,7 @@ given <code>id</code>.</p>
 
 ### MakeDiscoverable {#Access.MakeDiscoverable}
 
-<p>Put the system into the &quot;General Discoverable&quot; mode on the BR/EDR transport. The active
+<p>Put the system into the "General Discoverable" mode on the BR/EDR transport. The active
 host will respond to general inquiry (by regularly entering the inquiry scan mode).</p>
 <ul>
 <li>request <code>token</code> <a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#ProcedureToken'>ProcedureToken</a> that will remain valid while a
@@ -2321,8 +2321,8 @@ assigned to the controller.</p>
             </td>
             <td><p>If true then enable LE background-scan feature, if false disable it. If not present, leaves
 the current value unchanged. When enabled, the system maintains an on-going passive scan
-and establishes connections to bonded peers that are in &quot;Connectable&quot; or &quot;Directed
-Connectable&quot; mode.</p>
+and establishes connections to bonded peers that are in "Connectable" or "Directed
+Connectable" mode.</p>
 </td>
         </tr>
         <tr id="Settings.bredr_connectable_mode">

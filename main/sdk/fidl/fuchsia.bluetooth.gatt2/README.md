@@ -647,7 +647,7 @@ the given <code>handle</code>.</p>
 <p>Either notifications or indications will be enabled depending on
 characteristic properties. Indications will be preferred if they are
 supported. This operation fails if the characteristic does not have the
-&quot;notify&quot; or &quot;indicate&quot; property.</p>
+"notify" or "indicate" property.</p>
 <p>A write request will be issued to configure the characteristic for
 notifications/indications if it contains a Client Characteristic
 Configuration descriptor. This method fails if an error occurs while
@@ -1365,21 +1365,21 @@ is meant to be empty, the vector should be empty, but present.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=166)*
-<p>The kind (&quot;type&quot;) of a GATT Service as outlined in Bluetooth Core Spec v5.3 Vol. 1 Part A 6.5.1.</p>
+<p>The kind ("type") of a GATT Service as outlined in Bluetooth Core Spec v5.3 Vol. 1 Part A 6.5.1.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ServiceKind.PRIMARY">
 <td><h3 id="ServiceKind.PRIMARY" class="add-link hide-from-toc">PRIMARY</h3></td>
             <td><code>1</code></td>
-            <td><p>A &quot;service that provides functionality of a device that can be used on its own&quot; (Ibid)</p>
+            <td><p>A "service that provides functionality of a device that can be used on its own" (Ibid)</p>
 </td>
         </tr>
         <tr id="ServiceKind.SECONDARY">
 <td><h3 id="ServiceKind.SECONDARY" class="add-link hide-from-toc">SECONDARY</h3></td>
             <td><code>2</code></td>
-            <td><p>A &quot;service that provides additional functionality [...] in association with a primary
-service and is included from at least one primary service&quot; (Ibid)</p>
+            <td><p>A "service that provides additional functionality [...] in association with a primary
+service and is included from at least one primary service" (Ibid)</p>
 </td>
         </tr>
 </table>

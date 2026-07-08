@@ -52,8 +52,8 @@ server does not have metadata to provide.</p>
             </td>
             <td><p>The key for a dictionary entry.
 Nested dictionaries are represented by flattening the keys using '.' as a separator.
-For example, a key &quot;a.b&quot; with value 42 represents a dictionary &quot;a&quot; containing
-a key &quot;b&quot; with value 42.</p>
+For example, a key "a.b" with value 42 represents a dictionary "a" containing
+a key "b" with value 42.</p>
 </td>
             <td>No default</td>
         </tr>

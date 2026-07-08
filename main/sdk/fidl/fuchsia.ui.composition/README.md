@@ -769,7 +769,7 @@ Passing in an empty box to the |rect| parameter will remove the clip bounds.</p>
 
 <p>Setting a piece of Content on a Transform makes that Content visible in the render tree as
 long as the Transform is visible from the root Transform. The Content will be rendered
-before, and therefore &quot;behind&quot;, any Content attached to the descendants of the Transform.</p>
+before, and therefore "behind", any Content attached to the descendants of the Transform.</p>
 <p>Because each Transform can have, at most, a single piece of Content on it, calling this
 function on a Transform that already has Content will replace that Content.</p>
 <p>A Content may be set on more than one Transform.</p>
@@ -831,7 +831,7 @@ rules given below dictate which hit region has interacted with the hit test. Onl
 that transitively connect to the root Transform have their hit regions interact with a hit
 test.</p>
 <p>Calling this function replaces any previous values set on this Transform. To reset a
-Transform to &quot;no hit testing&quot;: send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
+Transform to "no hit testing": send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
 <p>Note that root transforms get a default hit region installed by Flatland. For more details,
 see the <a class='link' href='#SetRootTransform'>SetRootTransform</a> documentation.</p>
 <p>Precedence rules
@@ -842,12 +842,12 @@ S (<a class='link' href='#SEMANTICALLY_INVISIBLE'>SEMANTICALLY_INVISIBLE</a>) on
 and (2) A only interacts with D. Generally, hit regions that overlap in a single Transform
 can cause confusing behavior.</p>
 <p>Within a View, for a given hit test, the front-most Transform's hit regions take
-precedence over those behind. This follows the expected reverse &quot;render order&quot; of
+precedence over those behind. This follows the expected reverse "render order" of
 Transforms (described in <a class='link' href='#CreateTransform'>CreateTransform</a>), where a user expects to interact with
 Content that is visible, or front-most.</p>
 <p>Across Flatland instances, for a given hit test, the front-most instance's front-most
 Transform's hit regions take precedence over those behind. This follows the expected
-reverse &quot;render order&quot; of views, where a user expects to interact with the View that is
+reverse "render order" of views, where a user expects to interact with the View that is
 visible, or front-most. For example, if a child View owns Content that is rendered over
 the parent View, the user expects to interact with the child's Content.</p>
 
@@ -1059,7 +1059,7 @@ orientation of the Transform.</p>
 <p>An infinite hit region is still limited in extent by the View's clip boundary, just like a
 finite hit region.</p>
 <p>Calling this function replaces any previous values set on this Transform. To reset a
-Transform to &quot;no hit testing&quot;: send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
+Transform to "no hit testing": send an empty vector with <a class='link' href='#SetHitRegions'>SetHitRegions</a>.</p>
 
 
 
@@ -1327,7 +1327,7 @@ be set using this function.</p>
 
 ## FlatlandDisplay {#FlatlandDisplay}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1071)*
-<p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
+<p>This API connects to the singleton "primary display", and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
 
@@ -1469,7 +1469,7 @@ eventually be rendered to using this method. All the buffers in the
 collection from 0 to (buffer_count-1) may be used for screen capture.</p>
 <p>Clients are responsible for determining the rotation of the display,
 and applying the corrective rotation. For instance, if the display is
-mounted 90 degrees clockwise (the &quot;top&quot; is on the right, when looking
+mounted 90 degrees clockwise (the "top" is on the right, when looking
 at the display), then the client should specify a 270 degree rotation
 to account for it.</p>
 <p>Similarly, the clients are responsible for specifying a buffer big
@@ -1871,7 +1871,7 @@ this hit region.</p>
                 <code><a class='link' href='#HitTestInteraction'>HitTestInteraction</a></code>
             </td>
             <td><p>The interaction behavior specified for this hit region.
-To specify &quot;no interaction at all&quot;, remove this hit region from the owning Transform.</p>
+To specify "no interaction at all", remove this hit region from the owning Transform.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -2038,7 +2038,7 @@ and accessibility hit testing.</p>
 <td><h3 id="HitTestInteraction.SEMANTICALLY_INVISIBLE" class="add-link hide-from-toc">SEMANTICALLY_INVISIBLE</h3></td>
             <td><code>1</code></td>
             <td><p>Some use cases require that a hit region to interact with regular hit testing, but not
-interact with accessibility hit testing. Here, &quot;semantics&quot; refers to accessibility's
+interact with accessibility hit testing. Here, "semantics" refers to accessibility's
 semantic tree data, which describes UI elements in a View.</p>
 </td>
         </tr>
@@ -2083,7 +2083,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=31)*
 <p>In Flatland, the +X axis is to the right and +Y axis is down. There is no notion of a Z axis.
-Due to the lack of a Z axis, there is no mathematical notion of &quot;handedness&quot; (either right or
+Due to the lack of a Z axis, there is no mathematical notion of "handedness" (either right or
 left) with respect to rotation. Thus, we define a counter-clockwise rotation in the same way
 as if a skeuomorphic clock were to be displayed on the screen, with the hands of said clock
 moving in a CCW motion from the POV of the observer.</p>
@@ -2882,9 +2882,9 @@ reporting focus movement on/off this View.</p>
                 <code>server_end:<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a></code>
             </td>
             <td><p>Enable a View to request focus transfer to a child (target) View.</p>
-<p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the &quot;requestor&quot; ViewRef
-explicitly, only the &quot;target&quot; ViewRef. Instead, the server implementation uses the ViewRef
-used in View creation as the &quot;requestor&quot; ViewRef.</p>
+<p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the "requestor" ViewRef
+explicitly, only the "target" ViewRef. Instead, the server implementation uses the ViewRef
+used in View creation as the "requestor" ViewRef.</p>
 </td>
         </tr>
         <tr id="ViewBoundProtocols.touch_source">

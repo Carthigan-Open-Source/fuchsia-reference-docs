@@ -515,7 +515,7 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
         <tr id="ReasonCode.FOURWAY_HANDSHAKE_TIMEOUT">
 <td><h3 id="ReasonCode.FOURWAY_HANDSHAKE_TIMEOUT" class="add-link hide-from-toc">FOURWAY_HANDSHAKE_TIMEOUT</h3></td>
             <td><code>15</code></td>
-            <td><p>15 is named &quot;4WAY_HANDSHAKE_TIMEOUT&quot; in 802.11-2016.</p>
+            <td><p>15 is named "4WAY_HANDSHAKE_TIMEOUT" in 802.11-2016.</p>
 </td>
         </tr>
         <tr id="ReasonCode.GK_HANDSHAKE_TIMEOUT">
@@ -556,7 +556,7 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
         <tr id="ReasonCode.IEEE802_1_X_AUTH_FAILED">
 <td><h3 id="ReasonCode.IEEE802_1_X_AUTH_FAILED" class="add-link hide-from-toc">IEEE802_1_X_AUTH_FAILED</h3></td>
             <td><code>23</code></td>
-            <td><p>23 is named &quot;802_1_X_AUTH_FAILED&quot; in 802.11-2016.</p>
+            <td><p>23 is named "802_1_X_AUTH_FAILED" in 802.11-2016.</p>
 </td>
         </tr>
         <tr id="ReasonCode.REASON_CIPHER_OUT_OF_POLICY">
@@ -627,13 +627,13 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
         <tr id="ReasonCode.END_TS_BA_DLS">
 <td><h3 id="ReasonCode.END_TS_BA_DLS" class="add-link hide-from-toc">END_TS_BA_DLS</h3></td>
             <td><code>37</code></td>
-            <td><p>37 is assigned to multiple names &quot;END_TS&quot;, &quot;END_BA&quot;, and &quot;END_DLS&quot; in 802.11-2016.</p>
+            <td><p>37 is assigned to multiple names "END_TS", "END_BA", and "END_DLS" in 802.11-2016.</p>
 </td>
         </tr>
         <tr id="ReasonCode.UNKNOWN_TS_BA">
 <td><h3 id="ReasonCode.UNKNOWN_TS_BA" class="add-link hide-from-toc">UNKNOWN_TS_BA</h3></td>
             <td><code>38</code></td>
-            <td><p>38 is assigned to multiple names &quot;UNKNOWN_TS&quot; and &quot;UNKNOWN_BA&quot; in 802.11-2016.</p>
+            <td><p>38 is assigned to multiple names "UNKNOWN_TS" and "UNKNOWN_BA" in 802.11-2016.</p>
 </td>
         </tr>
         <tr id="ReasonCode.TIMEOUT">
@@ -1037,7 +1037,7 @@ IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>
         <tr id="StatusCode.REQUESTED_TCLAS_NOT_SUPPORTED_BY_AP">
 <td><h3 id="StatusCode.REQUESTED_TCLAS_NOT_SUPPORTED_BY_AP" class="add-link hide-from-toc">REQUESTED_TCLAS_NOT_SUPPORTED_BY_AP</h3></td>
             <td><code>56</code></td>
-            <td><p>56 is assigned to &quot;REQUESTED_TCLAS_NOT_SUPPORTED_BY_AP&quot; in 802.11-2016, duplicate with 80.
+            <td><p>56 is assigned to "REQUESTED_TCLAS_NOT_SUPPORTED_BY_AP" in 802.11-2016, duplicate with 80.
 Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>

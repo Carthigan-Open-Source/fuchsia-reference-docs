@@ -944,7 +944,7 @@ Type: <code>uint8</code>
         <tr id="RxPacketStatus.CORRECTLY_RECEIVED_DATA">
 <td><h3 id="RxPacketStatus.CORRECTLY_RECEIVED_DATA" class="add-link hide-from-toc">CORRECTLY_RECEIVED_DATA</h3></td>
             <td><code>0</code></td>
-            <td><p>The controller marked all data as &quot;good data&quot;.</p>
+            <td><p>The controller marked all data as "good data".</p>
 </td>
         </tr>
         <tr id="RxPacketStatus.POSSIBLY_INVALID_DATA">
@@ -2809,7 +2809,7 @@ Used in DataElement as protocol parameters for L2CAP.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=95">ProtocolDescriptorList</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_SEQUENCE_LENGTH'>MAX_SEQUENCE_LENGTH</a></code>]</td>
-            <td><p>A ProtocolDescriptorList is a list of protocols in a &quot;stack&quot; from lowest to highest,
+            <td><p>A ProtocolDescriptorList is a list of protocols in a "stack" from lowest to highest,
 Specifying a specific protocol endpoint that can be connected.</p>
 </td>
         </tr>

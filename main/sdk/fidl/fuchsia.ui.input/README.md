@@ -1453,8 +1453,8 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=36)*
-<p>Determines what happens if the &quot;action&quot; key is pressed on the keyboard,
-typically would either be the &quot;Enter&quot; key on a physical keyboard, or an
+<p>Determines what happens if the "action" key is pressed on the keyboard,
+typically would either be the "Enter" key on a physical keyboard, or an
 action button on a virtual keyboard, which is usually placed where Enter
 would be, but with a custom label.</p>
 
@@ -1475,7 +1475,7 @@ would be, but with a custom label.</p>
         <tr id="InputMethodAction.GO">
 <td><h3 id="InputMethodAction.GO" class="add-link hide-from-toc">GO</h3></td>
             <td><code>2</code></td>
-            <td><p>The action is &quot;Go&quot;, e.g. execute a command.</p>
+            <td><p>The action is "Go", e.g. execute a command.</p>
 </td>
         </tr>
         <tr id="InputMethodAction.SEARCH">
@@ -1487,7 +1487,7 @@ would be, but with a custom label.</p>
         <tr id="InputMethodAction.SEND">
 <td><h3 id="InputMethodAction.SEND" class="add-link hide-from-toc">SEND</h3></td>
             <td><code>4</code></td>
-            <td><p>The action is to invoke &quot;send&quot;, e.g. if this is an email or a SMS
+            <td><p>The action is to invoke "send", e.g. if this is an email or a SMS
 message.</p>
 </td>
         </tr>

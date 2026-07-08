@@ -525,7 +525,7 @@ identifier, and avoid naming collisions. For example, a session may
 use a custom namespace to define annotations that are specific
 to its implementation.</p>
 <p>The namespace is required and must be non-empty.</p>
-<p>The namespace &quot;global&quot; is represents the global namespace, reserved for
+<p>The namespace "global" is represents the global namespace, reserved for
 annotations common across many products and session components.</p>
 <p>To ensure compatibility, clients should use a unique namespace,
 like a UUID or the client's component URL, when introducing new keys.</p>

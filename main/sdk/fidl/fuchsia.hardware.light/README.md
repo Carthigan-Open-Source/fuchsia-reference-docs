@@ -290,7 +290,7 @@ index: Index of the light defined by board. Must be less than value returned by 
 ### GetNumLightGroups {#Light.GetNumLightGroups}
 
 <p>Returns the total number of light groups (does not count single lights).
-The light groups are addressed using &quot;group_id&quot; parameter in the calls below.</p>
+The light groups are addressed using "group_id" parameter in the calls below.</p>
 
 
 
@@ -316,7 +316,7 @@ The light groups are addressed using &quot;group_id&quot; parameter in the calls
 <p>Returns the total number of physical lights.
 This will typically be 1 for a simple LED light, but may be greater than one for an array of
 lights or a more complicated lighting device.
-The multiple lights are addressed using &quot;index&quot; parameter in the calls below.</p>
+The multiple lights are addressed using "index" parameter in the calls below.</p>
 
 
 

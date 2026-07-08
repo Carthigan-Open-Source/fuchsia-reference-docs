@@ -358,7 +358,7 @@ To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
 <h1>Deprecation</h1>
-<p>Use &quot;RegisterV2&quot; instead to use the FIDL-based coordination protocol.</p>
+<p>Use "RegisterV2" instead to use the FIDL-based coordination protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 
@@ -400,7 +400,7 @@ To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
 <h1>Deprecation</h1>
-<p>Use &quot;RegisterV2Synchronously&quot; instead to use the FIDL-based coordination protocol.</p>
+<p>Use "RegisterV2Synchronously" instead to use the FIDL-based coordination protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span></div>
 
 

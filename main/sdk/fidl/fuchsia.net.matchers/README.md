@@ -29,7 +29,7 @@
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to check for an &quot;inverse&quot; or &quot;negative&quot; match (in which case,
+            <td><p>Whether to check for an "inverse" or "negative" match (in which case,
 if the matcher criteria do <em>not</em> apply, it <em>is</em> considered a match, and
 vice versa).</p>
 </td>
@@ -147,7 +147,7 @@ vice versa).</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to check for an &quot;inverse&quot; or &quot;negative&quot; match.</p>
+            <td><p>Whether to check for an "inverse" or "negative" match.</p>
 <p>The mask is applied as normal, but the value is checked for
 inequality.</p>
 </td>
@@ -185,7 +185,7 @@ inequality.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to check for an &quot;inverse&quot; or &quot;negative&quot; match.</p>
+            <td><p>Whether to check for an "inverse" or "negative" match.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -211,7 +211,7 @@ inequality.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to check for an &quot;inverse&quot; or &quot;negative&quot; match.</p>
+            <td><p>Whether to check for an "inverse" or "negative" match.</p>
 </td>
             <td>No default</td>
         </tr>

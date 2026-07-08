@@ -171,9 +171,9 @@ not changed.</p>
 
 ### DeviceClass  {#DeviceClass data-text="DeviceClass"}
 *Defined in [fuchsia.bluetooth/device_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=13)*
-<p>The &quot;Class of Device/Service&quot; is a variable-format field that defines the category of a
-Bluetooth device. The bitfield is divided into segments called &quot;major service class&quot;,
-&quot;major device class&quot;, and &quot;minor device class&quot;.</p>
+<p>The "Class of Device/Service" is a variable-format field that defines the category of a
+Bluetooth device. The bitfield is divided into segments called "major service class",
+"major device class", and "minor device class".</p>
 <p>No assumptions about the specific functionality or characteristics of any application should be
 based solely on its inclusion within a Major or Minor device class. For more information, see
 https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
@@ -746,14 +746,14 @@ for more information.</p>
 <td><h3 id="ConnectionRole.LEADER" class="add-link hide-from-toc">LEADER</h3></td>
             <td><code>1</code></td>
             <td><p>The role of the device that defines the piconet physical channel in BR/EDR or the
-&quot;initiating&quot; device in LE.</p>
+"initiating" device in LE.</p>
 </td>
         </tr>
         <tr id="ConnectionRole.FOLLOWER">
 <td><h3 id="ConnectionRole.FOLLOWER" class="add-link hide-from-toc">FOLLOWER</h3></td>
             <td><code>2</code></td>
             <td><p>The role of a device that synchronizes to the piconet physical channel in BR/EDR or the
-&quot;advertising&quot; device in LE.</p>
+"advertising" device in LE.</p>
 </td>
         </tr>
 </table>

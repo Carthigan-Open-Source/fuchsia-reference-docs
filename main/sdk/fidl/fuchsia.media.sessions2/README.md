@@ -12,7 +12,7 @@
 *Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=184)*
 <p>A protocol for watching the current active media session on the device.</p>
 <p>The currently active media session is the most recent existing media session
-to announce a &quot;Playing&quot; state on the local device, even if it is now paused.</p>
+to announce a "Playing" state on the local device, even if it is now paused.</p>
 
 
 ### WatchActiveSession {#ActiveSession.WatchActiveSession}

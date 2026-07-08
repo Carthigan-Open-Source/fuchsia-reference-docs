@@ -97,7 +97,7 @@ on the specified target.
 the viewport's position and size, relative to the target.</p>
 <p>Guarantees. A |Device| is directed at a specified target in the scene, and
 such a target is afforded some guarantees against snooping and interference
-from UI clients outside the target's view tree (&quot;non-target clients&quot;).
+from UI clients outside the target's view tree ("non-target clients").
 Non-target clients never have injected events dispatched to them: a |Device|
 preserves <em>confidentiality</em> for target clients.  Non-target clients never
 block injected events from reaching the target on injection, or from
@@ -201,7 +201,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=186)*
 <p>A specification of the UI clients that may have injected events dispatched
 to them in an |Target|. One is specified in |Config|.</p>
-<p>A useful concept is &quot;latching&quot;, where one or more clients may start
+<p>A useful concept is "latching", where one or more clients may start
 receiving the pointer event stream, prior to assignment of stream ownership.
 After ownership is assigned (e.g., through a gesture disambiguation
 protocol), non-owning clients have their latch terminated -- they stop
@@ -609,7 +609,7 @@ system.</p>
 <ul>
 <li>The boundary of the viewport, a rectangle, is axis aligned with the
 viewport coordinate system; however it may otherwise be freely positioned
-(&quot;float&quot;) within it: there is translation and scaling, but no rotation.</li>
+("float") within it: there is translation and scaling, but no rotation.</li>
 <li>Floating gives the injector some choice in how to convey coordinates, such
 as in Vulkan NDC, or in display pixel coordinates.</li>
 <li>The viewport rectangle defines a latch region used in dispatch (described

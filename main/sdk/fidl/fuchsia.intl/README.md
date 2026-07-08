@@ -189,8 +189,8 @@ epoch.</p>
 specifying the calendar ID (from
 https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 <p>Examples:
-&quot;und-u-ca-gregory&quot;
-&quot;und-u-ca-islamic&quot;</p>
+"und-u-ca-gregory"
+"und-u-ca-islamic"</p>
 </td>
             <td>No default</td>
         </tr>
@@ -213,15 +213,15 @@ priority.</p>
 (http://www.unicode.org/reports/tr35/#BCP_47_Conformance).</p>
 <p>Must be canonicalized and well-formed. This field should not be populated from arbitrary
 user- or third-party input, but instead generated programmatically.</p>
-<p>Includes language, region, script, and variant, plus Unicode extensions (under the &quot;u&quot;
+<p>Includes language, region, script, and variant, plus Unicode extensions (under the "u"
 singleton). Other extensions are allowed but ignored.</p>
 <p>Examples:
-&quot;en-US&quot;
+"en-US"
 American English
-&quot;fr-u-hc-h12&quot;
+"fr-u-hc-h12"
 French, with 12-hour clock
-&quot;ar-EG-u-fw-mon-nu-latn&quot;
-Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday</p>
+"ar-EG-u-fw-mon-nu-latn"
+Egyptian Arabic with "Latin" numerals and first day of week on Monday</p>
 </td>
             <td>No default</td>
         </tr>
@@ -238,7 +238,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
             <td>
                 <code>string</code>
             </td>
-            <td><p>Time zone ID from tzdata, e.g. &quot;America/New_York&quot;. See https://www.iana.org/time-zones.</p>
+            <td><p>Time zone ID from tzdata, e.g. "America/New_York". See https://www.iana.org/time-zones.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -422,7 +422,7 @@ times should be assumed during the conversion to absolute time.</p>
 <td><h3 id="RepeatedTimeConversion.BEFORE_TRANSITION" class="add-link hide-from-toc">BEFORE_TRANSITION</h3></td>
             <td><code>1</code></td>
             <td><p>Returns the wall clock time before the transition.</p>
-<p>For example, in &quot;America/New_York&quot; on the night of the fall transition to standard time,
+<p>For example, in "America/New_York" on the night of the fall transition to standard time,
 <code>1:30 AM</code> is interpreted as <code>01:30-04:00</code> (EDT), which is <code>05:30Z</code>.</p>
 </td>
         </tr>
@@ -449,7 +449,7 @@ invalid civil times within this span should be treated.</p>
 <td><h3 id="SkippedTimeConversion.NEXT_VALID_TIME" class="add-link hide-from-toc">NEXT_VALID_TIME</h3></td>
             <td><code>2</code></td>
             <td><p>Returns the closest valid time after the requested time.</p>
-<p>For example, in &quot;America/New_York&quot; on the night of the spring transition to daylight savings
+<p>For example, in "America/New_York" on the night of the spring transition to daylight savings
 time, <code>2:30 AM</code> doesn't exist, so the next valid time, <code>3:00 AM</code> (EDT) is returned instead.</p>
 </td>
         </tr>
@@ -660,9 +660,9 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
             <td>
                 <code>vector&lt;<a class='link' href='#LocaleId'>LocaleId</a>&gt;</code>
             </td>
-            <td><p>Ranked list of locales (in descending order of preference).  The vector will always 
+            <td><p>Ranked list of locales (in descending order of preference).  The vector will always
 be set, and always contain at least one element. For example,
-locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but locales = [], or locales = <unset> is not.</p>
+locales = [ LocaleId("en-US") ] is valid, but locales = [], or locales = <unset> is not.</p>
 </td>
         </tr>
         <tr id="Profile.calendars">

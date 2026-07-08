@@ -98,9 +98,9 @@ times on this channel.</li>
 <p>The <code>url</code> can be in one of the following formats:</p>
 <ul>
 <li>an absolute component URL (such as,
-&quot;fuchsia-pkg://fuchsia.com/some-package#meta/some-component.cm&quot;)</li>
+"fuchsia-pkg://fuchsia.com/some-package#meta/some-component.cm")</li>
 <li>a relative path component URL to a subpackaged component (like,
-&quot;some-subpackage#meta/subpackaged-component.cm&quot;); or</li>
+"some-subpackage#meta/subpackaged-component.cm"); or</li>
 <li>a relative fragment-only URL (like, <code>#meta/other-component.cm</code>;
 see https://fuchsia.dev/fuchsia-src/reference/components/url#relative-fragment-only)
 indicating the path to a component manifest in the <code>pkg_dir</code> supplied
@@ -491,7 +491,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 ### AddRoute {#Realm.AddRoute}
 
 <p>Identical to <code>AddRouteFromDictionary</code>, except it does not accept <code>from_dictionary</code> which
-it always sets to &quot;.&quot;.</p>
+it always sets to ".".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 29</span></div>
 <p><b>DEPRECATED </b>- use AddRouteFromDictionary instead</p>
 

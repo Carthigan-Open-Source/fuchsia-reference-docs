@@ -215,7 +215,7 @@ will result in the protocol being closed.</p>
 
 ### SetActive {#Device.SetActive}
 
-<p>Activate (&quot;bring-up&quot;) or deactivate (&quot;shut-down&quot;) the
+<p>Activate ("bring-up") or deactivate ("shut-down") the
 network interface.</p>
 <p>Note that simply setting this to <code>true</code> does not mean that
 the network interface will necessarily become online and usable,
@@ -321,7 +321,7 @@ does not support this protocol.</li>
 
 ## DeviceExtra {#DeviceExtra}
 *Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=417)*
-<p>LoWPAN Device &quot;Extra&quot; Protocol.</p>
+<p>LoWPAN Device "Extra" Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
@@ -763,7 +763,7 @@ traffic on behalf of other nodes.</p>
             <td><p>Router role. Routers help route traffic
 around the mesh network.</p>
 <p>Note that this role is independent of the
-device being a &quot;border router&quot;.</p>
+device being a "border router".</p>
 <p>Not all network types support this role.</p>
 </td>
         </tr>
@@ -797,7 +797,7 @@ other routers and their children.</p>
             <td><code>6</code></td>
             <td><p>Leader role.</p>
 <p>On Thread networks, for each partition/fragment
-one router is designated as the &quot;leader&quot;, which
+one router is designated as the "leader", which
 means that it is considered authoritative for
 all network data. In most cases this role can be
 considered as a synonym to Role::ROUTER.</p>
@@ -1308,8 +1308,8 @@ have differing bytecode representations.</p>
             </td>
             <td><p>String identifying the type of network.</p>
 <p>Well-known protocol ids are associated with
-specific string values (like &quot;org.threadgroup.std.thread&quot;
-or &quot;org.zigbee.std.zigbee-ip&quot;). For unknown protocol ids,
+specific string values (like "org.threadgroup.std.thread"
+or "org.zigbee.std.zigbee-ip"). For unknown protocol ids,
 the string will map to something like
 <code>fuchsia.lowpan.net_type.802.15.4.pid.XX</code>, where <code>XX</code> is
 the value of the protocol id from a 802.14.5 beacon.

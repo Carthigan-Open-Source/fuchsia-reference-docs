@@ -1276,8 +1276,8 @@ not stopped.</p>
 ## PacketStreamSink {#PacketStreamSink}
 *Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=277)*
 <p>The protocol for streaming packet-based audio data.
-This protocol functions as a data sink. The &quot;server&quot; of this protocol consumes packets,
-and the &quot;client&quot; produces packets.</p>
+This protocol functions as a data sink. The "server" of this protocol consumes packets,
+and the "client" produces packets.</p>
 <p>This protocol can be used in two directions:</p>
 <ol>
 <li><strong>Output (Client -&gt; Driver)</strong>: The Driver implements <code>PacketStreamSink</code>. The Client (App)
@@ -1411,7 +1411,7 @@ alignment.</p>
 <code>driver_transfer_bytes</code> immediately adjacent to the current position, see the
 <code>driver_transfer_bytes</code> parameter specification in <code>RingBufferProperties</code> for more details.</p>
 <p>The returned VMO handle must include ZX_RIGHT_TRANSFER, ZX_RIGHT_READ and ZX_RIGHT_MAP.
-If the ring buffer is &quot;outgoing&quot; (conveys audio data from client to device), then the
+If the ring buffer is "outgoing" (conveys audio data from client to device), then the
 handle must also include ZX_RIGHT_WRITE.</p>
 <p>If <code>clock_recovery_notifications_per_ring</code> is non-zero, the driver will send replies to
 <code>WatchClockRecoveryPositionInfo</code> client requests at most at
@@ -3106,8 +3106,8 @@ notification updates to recover the hardware's clock.</p>
             </td>
             <td><p>The driver's best estimate (for the chosen format) of the delay internal to the hardware it
 abstracts.</p>
-<p>&quot;Internal&quot; refers to the hardware between the DAI interconnect and the ring buffer (such as
-an SoC audio subsystem), whereas &quot;external&quot; refers to hardware on the far side of any DAI
+<p>"Internal" refers to the hardware between the DAI interconnect and the ring buffer (such as
+an SoC audio subsystem), whereas "external" refers to hardware on the far side of any DAI
 interconnect (such as hardware codecs).</p>
 <p>For a given frame during playback, this is any delay after the driver copies it out of the
 ring buffer, before it exits any interconnect.
@@ -3129,8 +3129,8 @@ field <code>driver_transfer_bytes</code>.</p>
             </td>
             <td><p>The driver's best estimate (for the chosen format) of the delay external to the hardware it
 abstracts.</p>
-<p>&quot;External&quot; refers to hardware on the far side of any DAI interconnect (such as hardware
-codecs), whereas &quot;internal&quot; refers to hardware between the DAI interconnect and the ring
+<p>"External" refers to hardware on the far side of any DAI interconnect (such as hardware
+codecs), whereas "internal" refers to hardware between the DAI interconnect and the ring
 buffer (such as an SoC audio subsystem).</p>
 <p><code>external_delay</code> must be taken into account by the client when determining the requirements
 for minimum lead time (during playback) and minimum capture delay (during capture).</p>

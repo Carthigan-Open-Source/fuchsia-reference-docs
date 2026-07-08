@@ -12,7 +12,7 @@
 ### Ipv4Address  {#Ipv4Address data-text="Ipv4Address"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=32)*
 <p>Ipv4Address is expressed in network byte order, so the most significant byte
-(&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
+("127" in the address "127.0.0.1") will be at index 0.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -82,7 +82,7 @@
 ### Ipv6Address  {#Ipv6Address data-text="Ipv6Address"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=39)*
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
-(&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
+("ff" in the address "ff02::1") will be at index 0.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

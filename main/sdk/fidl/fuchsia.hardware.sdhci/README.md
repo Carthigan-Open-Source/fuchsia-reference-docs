@@ -366,7 +366,7 @@ receive the tuning pattern from the device.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>SDHCI defines two clocks: the clock delivered to the external card (&quot;SD clock&quot;) and the
+            <td><p>SDHCI defines two clocks: the clock delivered to the external card ("SD clock") and the
 internal clock (upstream of the SD clock).</p>
 <p><code>VendorConfigureBus()</code> with <code>frequency_hz</code> always enables the internal clock, and if
 <code>frequency_hz</code> is nonzero, enables the SD clock with the given frequency (the SD clock

@@ -10,14 +10,14 @@
 
 ## CapabilityStore {#CapabilityStore}
 *Defined in [fuchsia.component.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.sandbox/sandbox.fidl;l=174)*
-<p>Protocol that represents the concept of a &quot;capability store&quot;, a repository
+<p>Protocol that represents the concept of a "capability store", a repository
 for [Capability]s that are held by the component framework runtime.</p>
 <p>[CapabilityStore] serves as the main bridge between the component runtime and clients
 that enables them to operate on and exchange [Capability]s. A [CapabilityStore] instance
 contains a set of [Capability]s, each of which has a [CapabilityId] assigned by the client.</p>
 <p>Normally, a program would not exchange a [CapabilityStore] or [CapabilityId] with other
 programs -- a [CapabilityStore] connection and its enclosed capabilities are intended to
-be &quot;local&quot; to a program. Instead, if a program wishes to exchange a [Capability] with other
+be "local" to a program. Instead, if a program wishes to exchange a [Capability] with other
 programs, it should [Export] the [Capability] out of the store, send the [Capability] to the
 target program, which can then [Import] the capability into its own store.</p>
 <p>[CapabilityStore] is also used to manage capability lifetimes. The lifetime of a capability is

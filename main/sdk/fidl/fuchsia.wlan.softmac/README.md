@@ -1787,7 +1787,7 @@ the C++ portion of wlansoftmac.</p>
 of specifying no flags. In practice, <code>0x1</code> means the status is up,
 and <code>0x0</code> means the status is down.</p>
 <p>While this method should belong in something like an
-&quot;<code>EthernetImplIfcBridge</code> protocol&quot;, it's included in the
+"<code>EthernetImplIfcBridge</code> protocol", it's included in the
 <code>WlanSoftmacBridge</code> protocol as a convenience. The wlansoftmac driver
 will eventually cease using a <code>fuchsia.hardware.ethernet/EthernetImplIfc</code>
 proxy and use a <code>fuchsia.hardware.network.driver/NetworkDeviceIfc</code>

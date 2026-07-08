@@ -358,7 +358,7 @@ using the same <code>id</code> will be replaced.</p>
 <p>The order in which multiple bindings are executed is the same as the order in which the
 bindings were added. If a script is added which clobbers an existing script of the same
 <code>id</code>, the previous script's precedence in the injection order will be preserved.</p>
-<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;\&#42;&quot;</code> is specified in
+<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>"\&#42;"</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
 <p>If an error occurred, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
@@ -585,7 +585,7 @@ May only be used on a Context created with <a class='link' href='#ContextFeature
 
 <p>Executes a UTF-8 encoded <code>script</code> in the <a class='link' href='#Frame'>Frame</a> if the <a class='link' href='#Frame'>Frame</a>'s URL has an origin
 which matches entries in <code>origins</code>.</p>
-<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;\&#42;&quot;</code> is specified in
+<p>At least one <code>origins</code> entry must be specified. If a wildcard <code>"\&#42;"</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
 <p>Returns the result of executing <code>script</code>, as a JSON-encoded string.</p>
 <p>Note that scripts share the same execution context as the document,
@@ -765,7 +765,7 @@ document. The returned size might not reflect the memory usage of embedded ifram
 
 <p>Posts a message to the frame's onMessage handler.</p>
 <p><code>target_origin</code> restricts message delivery to the specified origin. If <code>target_origin</code> is
-<code>&quot;\&#42;&quot;</code>, then the message will be sent to the document regardless of its origin.
+<code>"\&#42;"</code>, then the message will be sent to the document regardless of its origin.
 See the
 <a href="https://html.spec.whatwg.org/multipage/web-messaging.html#posting-messages">HTML spec</a>
 section 9.4.3 for more details on how the target origin policy is applied.</p>
@@ -1932,17 +1932,17 @@ pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>Inpu
 <p>Defines a provider which hosts resources from a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>. Content can <code>GET</code>
 resource files via the provider, but not enumerate directories. Resources can be accessed by
 their URLs: <code>fuchsia-dir://&lt;provider-name&gt;/&lt;path/to/resource&gt;</code></p>
-<p>By default the MIME types of files are determined automatically by &quot;sniffing&quot; the contents of
+<p>By default the MIME types of files are determined automatically by "sniffing" the contents of
 the files. No content encoding will be declared, which browsers will interpret as meaning
-<code>&quot;text/plain&quot;</code>.</p>
+<code>"text/plain"</code>.</p>
 <p>Content type and encoding metadata may optionally be specified explicitly by metadata files,
 which reside alongside the file. Metadata is expressed in JSON files, named after the files
-they describe with a <code>&quot;._metadata&quot;</code> suffix.</p>
-<p>For example, the file <code>&quot;index.html&quot;</code> would have the a metadata file called
-<code>&quot;index.html._metadata&quot;</code>, with the following contents:</p>
+they describe with a <code>"._metadata"</code> suffix.</p>
+<p>For example, the file <code>"index.html"</code> would have the a metadata file called
+<code>"index.html._metadata"</code>, with the following contents:</p>
 <pre><code>{
-  &quot;charset&quot;: &quot;utf-8&quot;,
-  &quot;mime&quot;: &quot;text/html&quot;
+  "charset": "utf-8",
+  "mime": "text/html"
 }
 </code></pre>
 
@@ -2011,7 +2011,7 @@ that at least 4096 bytes are supported.</p>
             <td>
                 <code><a class='link' href='#CookieName'>CookieName</a></code>
             </td>
-            <td><p>An RFC2616 &quot;token&quot; chosen by the site to identify the cookie.</p>
+            <td><p>An RFC2616 "token" chosen by the site to identify the cookie.</p>
 </td>
         </tr>
         <tr id="CookieId.domain">
@@ -2020,8 +2020,8 @@ that at least 4096 bytes are supported.</p>
             <td>
                 <code>string:255</code>
             </td>
-            <td><p>The RFC1034 &quot;subdomain&quot; to which this cookie is scoped.
-e.g. &quot;example.com&quot; allows access from all &#42;.example.com sub-domains.</p>
+            <td><p>The RFC1034 "subdomain" to which this cookie is scoped.
+e.g. "example.com" allows access from all &#42;.example.com sub-domains.</p>
 </td>
         </tr>
         <tr id="CookieId.path">
@@ -2030,8 +2030,8 @@ e.g. &quot;example.com&quot; allows access from all &#42;.example.com sub-domain
             <td>
                 <code>string:65536</code>
             </td>
-            <td><p>The URL &quot;path&quot; prefix to which this cookie is scoped.
-e.g. &quot;/&quot; allows access from all paths.</p>
+            <td><p>The URL "path" prefix to which this cookie is scoped.
+e.g. "/" allows access from all paths.</p>
 </td>
         </tr>
 </table>
@@ -2175,7 +2175,7 @@ string. The string should be a reverse domain name, as required by
             <td><p>Treat given insecure origins as secure origins. For the definition of secure contexts, see
 <a href="https://w3c.github.io/webappsec-secure-contexts/">Secure Contexts</a> and
 <a href="https://www.w3.org/TR/powerful-features/#is-origin-trustworthy">origin trustworthiness</a>.</p>
-<p>Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>.</p>
+<p>Example value: <code>{"http://a.com", "http://b.com"}</code>.</p>
 </td>
         </tr>
         <tr id="CreateContextParams.cors_exempt_headers">

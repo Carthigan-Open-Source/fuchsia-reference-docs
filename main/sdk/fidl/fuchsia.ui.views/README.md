@@ -72,7 +72,7 @@ focus, an attempt is made to transfer focus immediately to the target
 instead. If the target is unfocusable, the new target is the first
 focusable ancestor of the target instead. Setting an auto focus target
 places no limitations on simultaneous use of RequestFocus().</p>
-<p>An auto focus target is &quot;valid&quot; only while it is a descendant of the
+<p>An auto focus target is "valid" only while it is a descendant of the
 caller's View in the ViewTree. Specifying an invalid auto focus target is
 allowed, since it may become valid later.
 It is the client's responsibility to ensure the target is a valid
@@ -167,7 +167,7 @@ grant the power to learn about a ViewRef's focus state.</p>
 <p>Sets up a callback to fire when the implicit ViewRef has gained or lost
 focus. Typically, focus changes happen at a slow pace, such that every
 transition is captured by the callback. However, focus changes can
-happen rapidly, so the callback may &quot;compress&quot; focus change history into
+happen rapidly, so the callback may "compress" focus change history into
 just the latest known focus state.</p>
 <p>The callback reports the last focus change spanning the duration from
 its issuance to the previous callback's issuance. The client may observe
@@ -182,7 +182,7 @@ gained focus by the time of callback issuance.</li>
 <li>false -&gt; false: The ViewRef has gained focus at least once, and has
 lost focus by the time of callback issuance.</li>
 </ul>
-<p>The client avoids &quot;focus flapping&quot; and always sees the latest state.
+<p>The client avoids "focus flapping" and always sees the latest state.
 Every callback issuance is meaningful, and the client should renegotiate
 focus-related services appropriately, such as IME.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Watch| call
@@ -211,15 +211,15 @@ returns. Non-compliance results in channel closure.</p>
 ## ViewRefInstalled {#ViewRefInstalled}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=25)*
 <p>A method of enabling ViewRef holders to determine if a ViewRef has been
-&quot;installed&quot; in the view tree: the time it is first connected, transitively,
+"installed" in the view tree: the time it is first connected, transitively,
 to the root view.  Typically, after installation, view focus may be
 transferred to that ViewRef.</p>
 <p>Note: It's important to distinguish between a ViewRef's installed status and
 current connected-to-view-tree status.  The former undergoes a state
-change once, from &quot;no&quot; to &quot;yes&quot;.  The latter may change continuously,
-depending on view tree topology.  As such, &quot;installed&quot; cannot imply
-&quot;currently connected to view tree&quot;; even a hypothetical
-&quot;ViewRefConnected&quot; protocol is fundamentally racy.</p>
+change once, from "no" to "yes".  The latter may change continuously,
+depending on view tree topology.  As such, "installed" cannot imply
+"currently connected to view tree"; even a hypothetical
+"ViewRefConnected" protocol is fundamentally racy.</p>
 
 
 ### Watch {#ViewRefInstalled.Watch}
@@ -374,7 +374,7 @@ it to Scenic.</p>
 semantic nodes, and semantic operations, associated with a client's View.
 It must validate a client's ViewRef with Scenic.</p>
 <p>Example 2. We use ViewRefs to create a FocusChain, which identifies Views
-considered as &quot;in-focus&quot; down the View hierarchy. When a View is destroyed,
+considered as "in-focus" down the View hierarchy. When a View is destroyed,
 Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 
 <table>

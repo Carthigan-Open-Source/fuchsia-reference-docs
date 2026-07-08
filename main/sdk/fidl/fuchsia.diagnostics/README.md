@@ -482,7 +482,7 @@ node hierarchy. eg:
 root/a/b/<em>/d
 will match all nodes named d which are below some child of node b.
 root/a/b/c</em>
-will match all nodes below b which start with the character &quot;c&quot;.</p>
+will match all nodes below b which start with the character "c".</p>
 </td>
             <td>No default</td>
         </tr>
@@ -527,7 +527,7 @@ node hierarchy. eg:
 root/a/b/<em>/d
 will match all nodes named d which are below some child of node b.
 root/a/b/c</em>
-will match all nodes below b which start with the character &quot;c&quot;.</p>
+will match all nodes below b which start with the character "c".</p>
 </td>
             <td>No default</td>
         </tr>
@@ -746,13 +746,13 @@ the stream, newly arrived data is buffered.</p>
 *Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=70)*
 <p>Specifies a pattern of component monikers which
 identify components being selected for.</p>
-<p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
+<p>Component selectors support wildcarding, which will glob a single "level" of a
 component moniker. eg:
 core/&#42;/echo
 will match all echo instances running only in realms directly under core, but none
 nested further.</p>
 <p>Component selectors also support a recursive wildcard, which will glob multiple
-&quot;levels&quot; of a component moniker. eg:
+"levels" of a component moniker. eg:
 core/&#42;&#42;
 will match all component instances running under core/ and all descendants of it.
 Note that the wildcard does not select core itself. Clients that wish to choose a
@@ -770,7 +770,7 @@ The recursive wildcard is only allowed as the final segment of the selector.</p>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;:25</code>
             </td>
             <td><p>Vector encoding the a pattern for monikers of components being selected for.
-These monikers are child-monikers relative to a &quot;root&quot; hierarchy that the archivist
+These monikers are child-monikers relative to a "root" hierarchy that the archivist
 is aware of.</p>
 <p>There must be at least one StringSelector provided, which
 specifies the component names that are matched by
@@ -893,7 +893,7 @@ NOTE: OPTIONAL</p>
                 <code>int64</code>
             </td>
             <td><p>Configuration specifying max number of seconds to wait for a single
-component to have its diagnostics data &quot;pumped&quot;. This value can used
+component to have its diagnostics data "pumped". This value can used
 for testing or if you know the component you are interested is in under
 heavy load.
 If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
@@ -1066,8 +1066,8 @@ within the data hierarchies owned by components matched by
             </td>
             <td><p>A set of fuchsia.inspect.Tree names to filter with before applying
 hierarchy/property selectors.</p>
-<p>Omitting a name-filter is equivalent to TreeNames::some([&quot;root&quot;]).
-Note that &quot;root&quot; is the default tree name.</p>
+<p>Omitting a name-filter is equivalent to TreeNames::some(["root"]).
+Note that "root" is the default tree name.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 </td>
         </tr>
@@ -1133,7 +1133,7 @@ NOTE: REQUIRED</p>
                 <code>int64</code>
             </td>
             <td><p>Configuration specifying max number of seconds to wait for a single
-component to have its diagnostics data &quot;pumped&quot;. This value can used
+component to have its diagnostics data "pumped". This value can used
 for testing or if you know the component you are interested is in under
 heavy load.
 If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
@@ -1433,14 +1433,14 @@ match against. The parser treats asterisks (&#42;), colons (:) and backslashes
 <p>If you wish to match against literal asterisks (&#42;), they must be escaped.
 If you wish to match against literal backslashes (), they must be escaped.
 If you wish to match against literal colons (:), they must be escaped.</p>
-<p>eg: abc will match any string with the exact name &quot;abc&quot;.
-eg: a&#42; will match any string with the exact name &quot;a&#42;&quot;.
-eg: a\&#42; will match any that starts with exactly &quot;a&quot;.
-eg: a&#42; will match any string that starts with &quot;a&quot;.
+<p>eg: abc will match any string with the exact name "abc".
+eg: a&#42; will match any string with the exact name "a&#42;".
+eg: a\&#42; will match any that starts with exactly "a".
+eg: a&#42; will match any string that starts with "a".
 eg: a<em>b will match any string that starts with a and ends with b.
 eg: a</em>b&#42;c will match any string that starts with a and ends with c, with <code>b</code>
 in the middle.</p>
-<p>In addition, the &quot;&#42;&#42;&quot; literal is treated as a special sequence that may match
+<p>In addition, the "&#42;&#42;" literal is treated as a special sequence that may match
 multiple levels in a component selector only. See |ComponentSelector| for
 details.</p>
 </td>

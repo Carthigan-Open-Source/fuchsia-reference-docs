@@ -10,8 +10,8 @@
 
 ## ViewTreeWatcher {#ViewTreeWatcher}
 *Defined in [fuchsia.ui.observation.geometry/watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl;l=67)*
-<p>A method of obtaining view tree snapshots for a particular view, the &quot;context
-view&quot;, and its child views, if any. The returned data is a sequence of
+<p>A method of obtaining view tree snapshots for a particular view, the "context
+view", and its child views, if any. The returned data is a sequence of
 snapshots during the period of observation, which starts at the client's
 prior Watch() call's <a class='link' href='#epoch_end'>epoch_end</a> (or zx.Time 0), and ending at the
 current <a class='link' href='#epoch_end'>epoch_end</a>. The timebase is ZX_CLOCK_MONOTONIC.</p>
@@ -21,7 +21,7 @@ For more information see <code>fuchsia.ui.observation.test.Registry</code> and
 <code>fuchsia.ui.test.scene.Controller</code>.</p>
 <p>Usage note. With this protocol, a client can watch for changes to the view
 tree over which it has authority. For example, if a client owns view A, then
-A serves as the context view for A's subtree (i.e., a &quot;root view&quot;), where A
+A serves as the context view for A's subtree (i.e., a "root view"), where A
 is a parent of view B, and B is a parent of view C. The client can then
 observe key lifecycle events in all of A, B, and C, such as newly connected
 views, changes to view position and size, etc. In doing so, a client can
@@ -30,7 +30,7 @@ manner. For example, a client can wait for a descendant view C to become
 connected before requesting a focus transfer to C.</p>
 <p>Configuration: The context view is determined outside of this protocol.</p>
 <p>Frequency: A client can receive one or more snapshots per frame. Clients
-should not &quot;count snapshots&quot;, as the per-frame snapshot count can be
+should not "count snapshots", as the per-frame snapshot count can be
 non-deterministic. Instead, clients should look for specific conditions on
 the snapshot state.</p>
 <p>Issuance: If the context view is disconnected from a display, no
@@ -42,7 +42,7 @@ sit quietly.</p>
 ### Watch {#ViewTreeWatcher.Watch}
 
 <p>A method of obtaining view tree snapshots for a particular view.</p>
-<p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
+<p>This call is formulated as a "hanging get" pattern: the client asks for
 a set of recent snapshots, and receives them via the callback. This
 pull-based approach ensures that clients consume events at their own
 pace; events don't clog up the channel in an unbounded manner.</p>
@@ -113,10 +113,10 @@ The size is: (abs(max.x - min.x), abs(max.y - min.y)).</p>
 *Defined in [fuchsia.ui.observation.geometry/watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl;l=195)*
 <p>Geometric data of a view.</p>
 <p>Note that these are server-side values, and some graphics APIs do not have
-consistency guarantees with UI clients around when these values &quot;take
-effect&quot;. I.e., the UI client may need to be directly queried to learn what
+consistency guarantees with UI clients around when these values "take
+effect". I.e., the UI client may need to be directly queried to learn what
 values they are currently using. However, UI clients are expected to use
-these values &quot;immediately&quot;, within a few frames.</p>
+these values "immediately", within a few frames.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -159,7 +159,7 @@ Concretely, |RotatableExtent| describes the origin, size, and rotation angle
 about the origin, for a view's bounding box.</p>
 <p>Note: For describing a view's bounding box in the view's own coordinate
 system, see |AlignedExtent|.</p>
-<p>We use &quot;V&quot; to refer to the view being described, and &quot;W&quot; to refer to the
+<p>We use "V" to refer to the view being described, and "W" to refer to the
 view where V is being described.</p>
 <p>Note that while |angle| can be arbitrary, typical usage is axis aligned.
 To find the bounding box of V in W in clockwise order, starting with
@@ -257,12 +257,12 @@ client) are allowed to diverge for some time.</p>
             </td>
             <td><p>This view's extent, in the context view's coordinate system.
 It does NOT describe the child view's logical size.</p>
-<p>This describes the &quot;ground truth&quot; position of this view within the context
+<p>This describes the "ground truth" position of this view within the context
 view, regardless of view tree depth, or specific layout state of
 intermediate views.</p>
-<p>Limitations. It does NOT describe whether the view is &quot;visible&quot; (e.g.,
+<p>Limitations. It does NOT describe whether the view is "visible" (e.g.,
 whether the view has opacity applied, or is not occluded by another view),
-and it does NOT describe whether the view is &quot;hittable&quot; (e.g., whether the
+and it does NOT describe whether the view is "hittable" (e.g., whether the
 view is positioned fully inside of every ancestor view's bounding box).</p>
 </td>
         </tr>
@@ -289,11 +289,11 @@ It does NOT describe the child view's logical size.</p>
 described by the extent of the child view within the parent view's
 coordinate system.</p>
 <p>The view tree topology is reliable. A child placed here is equivalent to
-the parent view receiving a &quot;child view connected&quot; signal.</p>
+the parent view receiving a "child view connected" signal.</p>
 <p>Limitations. A child's view boundary is described in the parent view's
 coordinate system, which is subject to weak consistency (depending on the
 graphics API). That is, when a parent view has a change in size or metrics,
-the context view may observe a &quot;jump&quot; as the parent view incorporates those
+the context view may observe a "jump" as the parent view incorporates those
 data. In such cases, a new ViewTreeSnapshot is issued to describe the
 change in position, relative to the context view.</p>
 </td>

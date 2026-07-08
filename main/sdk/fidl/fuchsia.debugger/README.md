@@ -392,14 +392,14 @@ when those threads or processes have been destroyed. These are not fatal
 errors, but can happen multiple times in one iteration.</p>
 <p>For example, take this process structure, and assume DebugAgent is attached
 to everything:</p>
-<p>pr: &quot;process-1&quot; 1234
-t: &quot;pr1234-t1&quot; 1
-t: &quot;pr1234-t2&quot; 2
-pr: &quot;process-2&quot; 2345
-t: &quot;pr2345-t1&quot; 3</p>
-<p>If &quot;process-1&quot; is killed after &quot;pr1234-t1&quot; is yielded, but before
-&quot;pr1234-t2&quot; is yielded, a THREAD_GONE error will be returned on the next
-|GetNext| call. Calling |GetNext| again will yield &quot;pr2345-t1&quot;.</p>
+<p>pr: "process-1" 1234
+t: "pr1234-t1" 1
+t: "pr1234-t2" 2
+pr: "process-2" 2345
+t: "pr2345-t1" 3</p>
+<p>If "process-1" is killed after "pr1234-t1" is yielded, but before
+"pr1234-t2" is yielded, a THREAD_GONE error will be returned on the next
+|GetNext| call. Calling |GetNext| again will yield "pr2345-t1".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -785,8 +785,8 @@ children components launched in this realm will be attached to.</p>
 matching the filter. When true, the parent job's standard exception
 channel will be bound, rather than the exception channel of the process.
 See https://fuchsia.dev/fuchsia-src/concepts/kernel/exceptions#exception_channel_types
-for more details. Note that this is <em>not</em> the same as the &quot;Debugger&quot;
-exception channel, which only delivers process starting &quot;exceptions&quot; but
+for more details. Note that this is <em>not</em> the same as the "Debugger"
+exception channel, which only delivers process starting "exceptions" but
 not architectural exceptions.</p>
 </td>
         </tr>

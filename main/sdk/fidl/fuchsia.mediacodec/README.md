@@ -50,7 +50,7 @@ the attach message(s) and the Create{X}() messages will be sent.</p>
 <p>Closing the client's end doesn't result in any action by the server.
 If the server listens to events from the client end at all, it is for
 debug logging only.</p>
-<p>The server intentionally doesn't &quot;trust&quot; any bits signalled by the
+<p>The server intentionally doesn't "trust" any bits signalled by the
 client.  This mechanism intentionally uses only ZX_EVENTPAIR_PEER_CLOSED
 which can't be triggered early, and is only triggered when all handles
 to codec_end are closed.  No meaning is associated with any of the other
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
 <p>Whether buffers need to be secure.  If not specified, the default is OFF.</p>
 <p>This enum may have additional values added later; code handling this type
 should be written with this in mind.  For example, in C++, having a
-&quot;default&quot; case in any switch statement on this type will avoid compilation
+"default" case in any switch statement on this type will avoid compilation
 warnings/errors when a new value is added.</p>
 
 <table>
@@ -516,7 +516,7 @@ are guaranteed to show up on output.</p>
 <p>This field is a temporary field that will be going away.</p>
 <p>TODO(dustingreen): Remove this field once we're down to zero codecs with
 problems handling split headers.</p>
-<p>By default, a Codec instance is required to handle &quot;split headers&quot;, meaning
+<p>By default, a Codec instance is required to handle "split headers", meaning
 that a client is allowed to deliver parts of an AU one byte at a time,
 including parts near the beginning of the AU, and the codec is required to
 tolerate and handle that properly.  However, unfortunately not all codecs
@@ -757,8 +757,10 @@ profile, the requirements specified in this table must be adhered to.</p>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
             <td><p>The minimum image size this decoder supports for the given |profile|.
-Decoders must set this field, and this field must specify a size that is
-&gt;= the min size defined for the profile in the codec spec.</p>
+Decoders must set this field, and this field must specify a size that is</p>
+<blockquote>
+<p>= the min size defined for the profile in the codec spec.</p>
+</blockquote>
 <p>This size refers to the pixel layout in memory, not the display_rect which can be smaller
 than the fuchsia.Images2.ImageFormat.size / fuchsia.sysmem.ImageFormat2.coded_width/height.</p>
 </td>
@@ -817,7 +819,7 @@ allow_input_protection, require_input_protection.</p>
                 <code>bool</code>
             </td>
             <td><p>This |profile| entry can apply when input data delivered via protected memory.  Whether to
-protect input and which protected &quot;heap&quot; to use (if protecting input) is determined during
+protect input and which protected "heap" to use (if protecting input) is determined during
 sysmem constraints aggregation and via DRM mechanisms.  See also require_input_protection,
 allow_encryption, require_encryption.</p>
 </td>
@@ -829,7 +831,7 @@ allow_encryption, require_encryption.</p>
                 <code>bool</code>
             </td>
             <td><p>This |profile| entry applies only when input data is delivered via protected memory. Whether
-to protect input and which protected &quot;heap&quot; to use (if protecting input) is determined
+to protect input and which protected "heap" to use (if protecting input) is determined
 during sysmem constraints aggregation, and by separate DRM mechanisms.</p>
 <p>If this is set to true and there is no profile with require_input_protection false in the
 same DetailedCodecDescription, then this decoder only supports protected input.</p>
@@ -857,7 +859,7 @@ compressed input data, there is some additional somewhat-subtle meaning that dif
 video and audio decoders.</p>
 <p>Audio decoders are always required to permit more than one input chunk in a single input
 packet, including mulitple input chunks which each contain compressed input data (not just
-prepended &quot;context&quot; headers), regardless of this field being set or unset.  For audio
+prepended "context" headers), regardless of this field being set or unset.  For audio
 decoders, this field only indicates whether splitting an input chunk across packets is
 allowed.</p>
 <p>Audio decoders shouldn't set split_header_handling to true unless they also set
@@ -865,7 +867,7 @@ can_stream_bytes_input to true, since allowing splitting header bytes is meaning
 it's allowed to split an input chunk.</p>
 <p>For video decoders, if this field is un-set or false, the decoder may not be able to handle
 bytes of more than one input chunk in a single input packet.  However, for all decoders
-(both video and audio) it's always ok for preceding &quot;context&quot; headers such as the h264 SPS
+(both video and audio) it's always ok for preceding "context" headers such as the h264 SPS
 and PPS headers to be in the same input packet as the following input chunk containing
 compressed input data such as an h264 slice (for example).  A video decoder is always
 required to permit continuation of an input chunk in the next packet, with the split between
@@ -937,7 +939,7 @@ in separate input chunks is always permitted.</p>
 separate input chunks, and so such headers that have their own input chunk can be delivered
 in a separate packet regardless of the setting of this field, and a subsequent h264 slice
 header can be in yet another packet.</p>
-<p>It is always permissible regardless of the setting of this field for &quot;context&quot; headers (such
+<p>It is always permissible regardless of the setting of this field for "context" headers (such
 as h264 SPS and PPS headers) to be delivered in the same packet as the subsequent chunk
 which conveys compressed image data (such as an h264 slice).</p>
 <p>Splitting a single header between oob_bytes and the stream data is never supported (as in,

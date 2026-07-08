@@ -5,7 +5,7 @@
 
 <p>Magma is the driver model for GPUs/NPUs on Fuchsia.</p>
 <p>Magma has two driver components: a hardware-specific library loaded into each application’s
-address space (&quot;client driver&quot;, sometimes known as &quot;Installable client driver&quot; or &quot;ICD&quot;);
+address space ("client driver", sometimes known as "Installable client driver" or "ICD");
 and the Magma system driver that interfaces with the hardware.
 The communication protocols between the two driver pieces are defined here.</p>
 <p>Some names have a numeric suffix (eg, BufferRangeOp2); the number is a detail of how the
@@ -1649,7 +1649,7 @@ maximum clock frequency.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Required. The target frequency that the level represents. If <code>allow_max==false' (or allow_max isn't set) then this must be &gt;= </code>hz<code>; otherwise, it can be any value relative to </code>hz`.</p>
+            <td><p>Required. The target frequency that the level represents. If <code>allow_max==false' (or  allow_max isn't set) then this must be &gt;= </code>hz<code>; otherwise, it can be any value relative  to </code>hz`.</p>
 </td>
         </tr>
 </table>

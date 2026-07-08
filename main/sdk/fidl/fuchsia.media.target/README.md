@@ -4,7 +4,7 @@
 # fuchsia.media.target
 
 <p>A library of protocols for routing media between devices.</p>
-<p>This library is based on &quot;targets&quot;, which are devices or groups of devices
+<p>This library is based on "targets", which are devices or groups of devices
 which can render media sessions. See <code>fuchsia.media.sessions2</code> for media
 session details.</p>
 <p>Through the <code>Discovery</code> protocol, clients can discover what media targets

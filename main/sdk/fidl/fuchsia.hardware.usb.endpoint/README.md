@@ -113,7 +113,7 @@ if the data in the buffer is ready or not and will always process requests on sc
 is the responsibility of the USB Endpoint Client that submits requests to ensure that data
 is ready on schedule.</p>
 <ul>
-<li>Definition of &quot;on schedule&quot; varies for different endpoints and controllers. In general,
+<li>Definition of "on schedule" varies for different endpoints and controllers. In general,
 this will be communicated by the <code>lead_time</code> parameter returned by <code>GetInfo</code>.</li>
 </ul>
 

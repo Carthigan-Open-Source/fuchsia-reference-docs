@@ -295,7 +295,7 @@ See zx_info_task_runtime.cpu_time.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>Total amount of time spent waiting to run. Only counts &quot;ready&quot; time.
+            <td><p>Total amount of time spent waiting to run. Only counts "ready" time.
 See zx_info_task_runtime.queue_time.</p>
 </td>
         </tr>

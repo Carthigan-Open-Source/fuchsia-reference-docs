@@ -16,7 +16,7 @@
 ### GetInspectVmo {#Counter.GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
-in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
+in <code>buffer</code> is in "inspect-vmo" format, documented elsewhere.</p>
 
 
 

@@ -63,7 +63,7 @@ that will be connected to the thermal state of <code>client_type</code>.</p>
 <p>This protocol cannot be connected to the service directly. Instead, the
 server endpoint of a <code>ClientStateWatcher</code> channel must be connected to the
 thermal state of the desired client type using the
-[<code>ClientStateConnector.Connect'] method. The client endpoint of a </code>ClientStateWatcher` channel is only useful after it has been connected in
+[<code>ClientStateConnector.Connect'] method. The client endpoint of a  </code>ClientStateWatcher` channel is only useful after it has been connected in
 this way.</p>
 
 
@@ -566,8 +566,8 @@ connect a <a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a> to t
 type.</p>
 <p>A <code>ClientType</code> value should describe the type of subsystem a client
 represents and must exactly (case-sensitive) match with a client entry found
-in the central thermal configuration. Typical examples include &quot;audio&quot;,
-&quot;wifi&quot;, etc.</p>
+in the central thermal configuration. Typical examples include "audio",
+"wifi", etc.</p>
 </td>
         </tr>
 </table>

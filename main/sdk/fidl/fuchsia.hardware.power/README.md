@@ -171,7 +171,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
 
 <p>Request a particular voltage. The actual_voltage is the voltage that the power domain
 is transitioned to after considering supported voltage ranges of all the registered
-dependents. &quot;voltage&quot; should be in uV.</p>
+dependents. "voltage" should be in uV.</p>
 
 
 

@@ -2053,7 +2053,7 @@ via GATT.</p>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
             </td>
-            <td><p>The local &quot;Class of Device&quot; used during the BR/EDR inquiry procedure.</p>
+            <td><p>The local "Class of Device" used during the BR/EDR inquiry procedure.</p>
 </td>
         </tr>
 </table>
@@ -2072,7 +2072,7 @@ via GATT.</p>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
             </td>
-            <td><p>The <code>BD_ADDR</code> (BR/EDR) or LE Public Device Address. Defaults to &quot;00:00:00:00:00:00&quot;.</p>
+            <td><p>The <code>BD_ADDR</code> (BR/EDR) or LE Public Device Address. Defaults to "00:00:00:00:00:00".</p>
 </td>
         </tr>
         <tr id="EmulatorSettings.hci_config">
@@ -2081,7 +2081,7 @@ via GATT.</p>
             <td>
                 <code><a class='link' href='#HciConfig'>HciConfig</a></code>
             </td>
-            <td><p>Supported HCI command configuration. Defaults to &quot;<code>DUAL_MODE</code>&quot;.</p>
+            <td><p>Supported HCI command configuration. Defaults to "<code>DUAL_MODE</code>".</p>
 </td>
         </tr>
         <tr id="EmulatorSettings.extended_advertising">
@@ -2090,7 +2090,7 @@ via GATT.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>True if the 5.0 extended advertising features are supported. Defaults to &quot;false&quot;.</p>
+            <td><p>True if the 5.0 extended advertising features are supported. Defaults to "false".</p>
 </td>
         </tr>
         <tr id="EmulatorSettings.acl_buffer_settings">
@@ -2196,7 +2196,7 @@ total_num_data_packets: 5</p>
                 <code>uint16</code>
             </td>
             <td><p>The scan interval and window parameters. These are defined in Bluetooth controller
-&quot;timeslices&quot; where 1 slice = 0.625 ms. Valid values range from 0x4 (2.5 ms) to 0x4000 (10.24
+"timeslices" where 1 slice = 0.625 ms. Valid values range from 0x4 (2.5 ms) to 0x4000 (10.24
 ms).</p>
 </td>
         </tr>

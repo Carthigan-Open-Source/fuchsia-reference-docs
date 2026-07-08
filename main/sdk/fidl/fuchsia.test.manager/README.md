@@ -219,8 +219,8 @@ after running all the tests.</p>
 
 ## RunBuilder {#RunBuilder}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=605)*
-<p>This is the entry point of running test suites. A test &quot;run&quot; consists of
-multiple test &quot;suites&quot; which consists of running multiple &quot;test cases&quot;.</p>
+<p>This is the entry point of running test suites. A test "run" consists of
+multiple test "suites" which consists of running multiple "test cases".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span> <span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 
@@ -228,7 +228,7 @@ multiple test &quot;suites&quot; which consists of running multiple &quot;test c
 
 <p>Add a suite to this run. A suite is a component that implements
 <code>fuchsia.test.Suite</code>. Implementors of this API will talk to test suites
-using &quot;Suite&quot; protocol and return results using <code>controller</code>. The
+using "Suite" protocol and return results using <code>controller</code>. The
 controller is also used to control the execution of the test suite.</p>
 
 
@@ -262,7 +262,7 @@ controller is also used to control the execution of the test suite.</p>
 
 <p>Add a suite to this run which would run in provided 'realm'. A suite is
 a component that implements <code>fuchsia.test.Suite</code>. Implementors of this
-API will talk to test suites using &quot;Suite&quot; protocol and return results
+API will talk to test suites using "Suite" protocol and return results
 using <code>controller</code>. The controller is also used to control the execution
 of the test suite.</p>
 
@@ -1453,9 +1453,9 @@ negative filters, are run.</li>
 <p>For example, given that a suite has the test cases <code>Foo.Test1</code>,
 <code>Foo.Test2</code>, <code>Bar.Test1</code>, and <code>Bar.Test2</code>:</p>
 <ul>
-<li>The filters <code>[&quot;Foo.&#42;&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
-<li>The filters <code>[&quot;-Foo.&#42;&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
-<li>The filters <code>[&quot;Foo.&#42;&quot;, &quot;-&#42;.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
+<li>The filters <code>["Foo.&#42;"]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
+<li>The filters <code>["-Foo.&#42;"]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
+<li>The filters <code>["Foo.&#42;", "-&#42;.Test1"]</code> will execute <code>Foo.Test2</code>.</li>
 </ul>
 </td>
         </tr>
@@ -1582,9 +1582,9 @@ Negative filters may be specified by prepending '-'. This value is an empty vect
 <p>For example, given that a suite has the test cases <code>Foo.Test1</code>, <code>Foo.Test2</code>, <code>Bar.Test1</code>,
 and <code>Bar.Test2</code>:</p>
 <ul>
-<li>The filters <code>[&quot;Foo.&#42;&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
-<li>The filters <code>[&quot;-Foo.&#42;&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
-<li>The filters <code>[&quot;Foo.&#42;&quot;, &quot;-&#42;.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
+<li>The filters <code>["Foo.&#42;"]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
+<li>The filters <code>["-Foo.&#42;"]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
+<li>The filters <code>["Foo.&#42;", "-&#42;.Test1"]</code> will execute <code>Foo.Test2</code>.</li>
 </ul>
 </td>
         </tr>

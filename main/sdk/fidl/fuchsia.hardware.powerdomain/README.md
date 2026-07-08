@@ -167,7 +167,7 @@ is not required or is handled elsewhere.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>The name of the power domain reference (e.g., from &quot;power-domain-names&quot;).</p>
+            <td><p>The name of the power domain reference (e.g., from "power-domain-names").</p>
 </td>
         </tr>
 </table>

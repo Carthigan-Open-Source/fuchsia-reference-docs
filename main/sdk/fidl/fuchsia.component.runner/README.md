@@ -103,7 +103,7 @@ guaranteed.</p>
 
 <p>Store some of the component's state in the framework, to be redelivered
 to the component the next time it's started (a practice called
-&quot;escrowing&quot;).</p>
+"escrowing").</p>
 <p>When the framework receives this event, it will wait until the current
 execution of the component has finished, then start the component again
 when the <code>ZX_CHANNEL_READABLE</code> signal is observed on <code>outgoing_dir</code>.</p>
@@ -314,7 +314,7 @@ the framework will return these handles via
 <p>Let's say a component needs to escrow an event pair that represents
 the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
-(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.
+(e.g. <code>"my_event_pair"</code>), then check for that entry on startup.
 Note that this is deprecated, please use
 <code>escrowed_dictionary_handle</code> instead.</p>
 </td>
@@ -333,7 +333,7 @@ the framework will return these handles via
 <p>Let's say a component needs to escrow an event pair that represents
 the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
-(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.</p>
+(e.g. <code>"my_event_pair"</code>), then check for that entry on startup.</p>
 </td>
         </tr>
 </table>
@@ -373,7 +373,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
                 <code>string:4095</code>
             </td>
             <td><p>The mount point for the directory, including a
-leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
+leading slash. For example: "/pkg", "/svc", or "/config/data".</p>
 </td>
         </tr>
         <tr id="ComponentNamespaceEntry.directory">
@@ -431,13 +431,13 @@ framework.</p>
 <p>By convention, a component's namespace typically contains some or all
 of the following directories:</p>
 <ul>
-<li>&quot;/svc&quot;: A directory containing services that the component requested
-to use via its &quot;import&quot; declarations.</li>
-<li>&quot;/pkg&quot;: A directory containing the component's package, including its
+<li>"/svc": A directory containing services that the component requested
+to use via its "import" declarations.</li>
+<li>"/pkg": A directory containing the component's package, including its
 binaries, libraries, and other assets.</li>
 </ul>
 <p>The mount points specified in each entry must be unique and
-non-overlapping. For example, [{&quot;/foo&quot;, ..}, {&quot;/foo/bar&quot;, ..}] is
+non-overlapping. For example, [{"/foo", ..}, {"/foo/bar", ..}] is
 invalid.</p>
 </td>
         </tr>

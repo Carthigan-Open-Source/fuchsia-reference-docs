@@ -49,8 +49,8 @@
 <p>Deprecated. See <code>GetFontFamilyInfo</code>.</p>
 <p>Returns information for the specified font family or null if there is
 no family with the specified name. This function respects family name
-aliases and ignores case, so request for &quot;robotoSLAB&quot; will return
-FamilyInfo for &quot;Roboto Slab&quot;.</p>
+aliases and ignores case, so request for "robotoSLAB" will return
+FamilyInfo for "Roboto Slab".</p>
 
 
 
@@ -115,9 +115,9 @@ FamilyInfo for &quot;Roboto Slab&quot;.</p>
 
 <p>Returns information for the specified font family, or an empty table if there is no family
 with the specified name.</p>
-<p>This function respects family name aliases and ignores case. For example, &quot;RobotoSlab&quot; is an
-alias for the canonical name &quot;Roboto Slab&quot;. A request for &quot;robotoSLAB&quot; would return the
-<code>FontFamilyInfo</code> for &quot;Roboto Slab&quot; due to the case-insensitivity and alias resolution.</p>
+<p>This function respects family name aliases and ignores case. For example, "RobotoSlab" is an
+alias for the canonical name "Roboto Slab". A request for "robotoSLAB" would return the
+<code>FontFamilyInfo</code> for "Roboto Slab" due to the case-insensitivity and alias resolution.</p>
 
 
 
@@ -221,8 +221,8 @@ A client can register as many listeners as it wishes.</p>
             </td>
             <td><p>Canonical font family name. Note that this may be different from the
 value passed to GetFamilyInfo() because GetFamilyInfo() also resolves
-font aliases and ignores case. For example GetFamilyInfo(&quot;robotoslab&quot;)
-will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
+font aliases and ignores case. For example GetFamilyInfo("robotoslab")
+will FamilyInfo.name = "Robot Slab".</p>
 </td>
             <td>No default</td>
         </tr>
@@ -240,7 +240,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 ### FamilyName  {#FamilyName data-text="FamilyName"}
 *Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=31)*
 <p>The name of a family of fonts.</p>
-<p>Examples: &quot;Roboto&quot;, &quot;Noto Serif&quot;.</p>
+<p>Examples: "Roboto", "Noto Serif".</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -266,7 +266,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
             <td>
                 <code>string:128?</code>
             </td>
-            <td><p>Desired font family name, e.g. &quot;Roboto&quot;. Font family search is
+            <td><p>Desired font family name, e.g. "Roboto". Font family search is
 case-insensitive. In case when there is no specified family or the
 specified family doesn't have glyph for the requested <code>character</code> then
 a font from another family may be returned. This behavior can be disabled
@@ -503,8 +503,8 @@ Type: <code>uint32</code>
 <p>Every font family belongs to some <em>generic</em> font family (see examples below).</p>
 <p>If an exact requested family is unavailable but a fallback group is specified in the request,
 the provider may return some other family that belongs to the fallback group. For example, if
-the client requests the &quot;Arial&quot; family with a <code>SANS_SERIF</code> fallback, and &quot;Arial&quot; is unavailable,
-the provider may return another available sans serif family, such as &quot;Roboto Regular&quot;, instead.</p>
+the client requests the "Arial" family with a <code>SANS_SERIF</code> fallback, and "Arial" is unavailable,
+the provider may return another available sans serif family, such as "Roboto Regular", instead.</p>
 <p>See also:
 https://www.w3.org/TR/css-fonts-4/#generic-font-families</p>
 
@@ -513,7 +513,7 @@ https://www.w3.org/TR/css-fonts-4/#generic-font-families</p>
         <tr id="GenericFontFamily.SERIF">
 <td><h3 id="GenericFontFamily.SERIF" class="add-link hide-from-toc">SERIF</h3></td>
             <td><code>1</code></td>
-            <td><p>Glyphs have little &quot;serifs&quot;, hooks, or notches at the ends of most strokes.
+            <td><p>Glyphs have little "serifs", hooks, or notches at the ends of most strokes.
 Examples: Georgia, Noto Serif, Times New Roman.</p>
 </td>
         </tr>
@@ -775,7 +775,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
             <td>
                 <code><a class='link' href='#FamilyName'>FamilyName</a></code>
             </td>
-            <td><p>Desired font family name, e.g. &quot;Roboto&quot;. Font family search is case-insensitive.</p>
+            <td><p>Desired font family name, e.g. "Roboto". Font family search is case-insensitive.</p>
 <p>Note: In cases where the specified family doesn't exist, or the specified family doesn't
 have a glyph for the requested <code>code_point</code>, a face from another family may be returned.
 This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</code>.</p>
@@ -963,8 +963,8 @@ requested font family doesn't exist or if it doesn't contain the requested code 
 <td><h3 id="TypefaceRequestFlags.EXACT_STYLE" class="add-link hide-from-toc">EXACT_STYLE</h3></td>
             <td>2</td>
             <td><p>Disables approximate style matching. The service will only return a face that matches the
-requested style exactly. For example, there will be no substitutions of &quot;medium&quot; for a
-requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &quot;italic&quot; slant.</p>
+requested style exactly. For example, there will be no substitutions of "medium" for a
+requested "semi-bold" weight, or "oblique" for a requested "italic" slant.</p>
 </td>
         </tr>
 </table>

@@ -563,9 +563,9 @@ Offset height &#42; stride:
 8 bit UV data interleaved bytes as UVUVUV.</p>
 <p>Y plane has line stride &gt;= width.</p>
 <p>In this context, both width and height are required to be even.</p>
-<p>The UV data is separated into &quot;lines&quot;, with each &quot;line&quot; having same byte
-width as a line of Y data, and same &quot;line&quot; stride as Y data's line stride.
-The UV data has height / 2 &quot;lines&quot;.</p>
+<p>The UV data is separated into "lines", with each "line" having same byte
+width as a line of Y data, and same "line" stride as Y data's line stride.
+The UV data has height / 2 "lines".</p>
 <p>In converting to RGB, the UV data gets up-scaled by 2x in both directions
 overall.  This comment is intentionally silent on exactly how UV up-scaling
 phase/filtering/signal processing works, as it's a complicated topic that

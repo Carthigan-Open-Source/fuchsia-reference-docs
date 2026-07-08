@@ -529,7 +529,7 @@ transport.</p>
 ### GetNamespace {#FDomain.GetNamespace}
 
 <p>Adds a new channel handle to this namespace which points to a
-fuchsia.io.Directory. Can be used to &quot;bootstrap&quot; the FDomain.</p>
+fuchsia.io.Directory. Can be used to "bootstrap" the FDomain.</p>
 
 
 

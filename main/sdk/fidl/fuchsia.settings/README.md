@@ -558,7 +558,7 @@ will be closed.</p>
 ### Set {#Keyboard.Set}
 
 <p>Setting protocol: if a field is left unset, it is not modified.
-To clear a field, set it to its type's &quot;zero&quot; value.</p>
+To clear a field, set it to its type's "zero" value.</p>
 
 
 
@@ -591,7 +591,7 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 <p>The Watch protocol is the same as in the other <code>fuchsia.settings.&#42;</code> protocols.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
-change, and then returns following the &quot;hanging get&quot; pattern.</p>
+change, and then returns following the "hanging get" pattern.</p>
 
 
 
@@ -620,7 +620,7 @@ change, and then returns following the &quot;hanging get&quot; pattern.</p>
 ### Set {#KeyboardSet.Set}
 
 <p>Setting protocol: if a field is left unset, it is not modified.
-To clear a field, set it to its type's &quot;zero&quot; value.</p>
+To clear a field, set it to its type's "zero" value.</p>
 
 
 
@@ -658,7 +658,7 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 <p>The Watch protocol is the same as in the other <code>fuchsia.settings.&#42;</code> protocols.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
-change, and then returns following the &quot;hanging get&quot; pattern.</p>
+change, and then returns following the "hanging get" pattern.</p>
 
 
 
@@ -1284,7 +1284,7 @@ Type: <code>uint32</code>
         <tr id="EdgeStyle.DROP_SHADOW">
 <td><h3 id="EdgeStyle.DROP_SHADOW" class="add-link hide-from-toc">DROP_SHADOW</h3></td>
             <td><code>1</code></td>
-            <td><p>A shadow &quot;behind&quot; and slightly offset from each edge.</p>
+            <td><p>A shadow "behind" and slightly offset from each edge.</p>
 </td>
         </tr>
         <tr id="EdgeStyle.RAISED">
@@ -2024,7 +2024,7 @@ of the source states.</p>
 devices. There may be multiple devices of each type. If so, they will be
 differentiated by the device_name. If there is only one device of a certain
 [DeviceType], then the name defaults to the same as the device type, e.g.
-DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
+DeviceType::Microphone -&gt; "microphone".</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

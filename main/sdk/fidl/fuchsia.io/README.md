@@ -583,9 +583,9 @@ remains open.</p>
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
-<p><code>src</code> must be a resolved object name. Including &quot;/&quot; in the string will
+<p><code>src</code> must be a resolved object name. Including "/" in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
+<p><code>dst</code> must be a resolved object name. Including "/" in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code> and
 <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns <code>ZX_ERR_BAD_HANDLE</code>.</p>
@@ -1826,7 +1826,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 
 <p>Creates a link to this this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
-<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires the maximal set of rights supported by the filesystem for this object.
 For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
@@ -2494,7 +2494,7 @@ successful write of zero bytes.</li>
 
 <p>Creates a link to this this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
-<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires the maximal set of rights supported by the filesystem for this object.
 For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
@@ -3625,7 +3625,7 @@ specified with the <code>fuchsia.io/Directory.Open</code> request used to create
 
 <p>Creates a link to this this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
-<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will return
+<p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires the maximal set of rights supported by the filesystem for this object.
 For files this would typically be <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
@@ -4204,9 +4204,9 @@ new struct types.</p>
             </td>
             <td><p>An optional event which transmits information about an object's readability
 or writability. This event relays information about the underlying object, not
-the capability granted to client: this event may be signalled &quot;readable&quot; on a
+the capability granted to client: this event may be signalled "readable" on a
 connection that does not have the capability to read.</p>
-<p>The &quot;<code>FILE_SIGNAL_</code>&quot; values may be observed on this event.</p>
+<p>The "<code>FILE_SIGNAL_</code>" values may be observed on this event.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -4916,7 +4916,7 @@ write, the two steps performed in an atomic manner.</p>
             <td><p>An optional event which transmits information about an object's
 readability or writability. This event relays information about the
 underlying object, not the capability granted to client: this event
-may be signalled &quot;readable&quot; on a connection that does not have
+may be signalled "readable" on a connection that does not have
 the capability to read.</p>
 <p>This event will be present if the following conditions are met:</p>
 <ul>
@@ -5153,7 +5153,7 @@ The only filesystem to support this at the time of writing is Fxfs.</p>
             <td>
                 <code><a class='link' href='#SelinuxContext'>SelinuxContext</a></code>
             </td>
-            <td><p>The value of the extended attribute &quot;security.selinux&quot; to be used in the context of SELinux
+            <td><p>The value of the extended attribute "security.selinux" to be used in the context of SELinux
 implementations. The value can only be set or returned if it is
 <a class='link' href='#MAX_SELINUX_CONTEXT_ATTRIBUTE_LEN'>MAX_SELINUX_CONTEXT_ATTRIBUTE_LEN</a> characters or less to constrain the size of the
 response. If the value is not currently found on the node the response the field will not
@@ -6395,8 +6395,8 @@ Type: <code>uint64</code>
 <td><h3 id="NodeAttributesQuery.CASEFOLD" class="add-link hide-from-toc">CASEFOLD</h3></td>
             <td>131072</td>
             <td><p>Casefold (case-insensitive filename) support.
-When true, file lookups will be case-insensitive but case-preserving. i.e. &quot;Foo&quot; will
-be stored verbatim but can be opened as &quot;foo&quot;, &quot;fOO&quot;, etc. Casefolding is done in
+When true, file lookups will be case-insensitive but case-preserving. i.e. "Foo" will
+be stored verbatim but can be opened as "foo", "fOO", etc. Casefolding is done in
 accordance to the Unicode 12 NFD normalization and casefolding standard.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -6571,7 +6571,7 @@ or <code>SetFlags</code> will result in <code>ZX_ERR_BAD_HANDLE</code>.</li>
         <tr id="OpenFlags.DESCRIBE">
 <td><h3 id="OpenFlags.DESCRIBE" class="add-link hide-from-toc">DESCRIBE</h3></td>
             <td>8388608</td>
-            <td><p>Requests that an &quot;OnOpen&quot; event is sent to the interface request.</p>
+            <td><p>Requests that an "OnOpen" event is sent to the interface request.</p>
 <p>The event will contain a non-null <code>NodeInfoDeprecated</code> if the open/clone is successful. This
 can be used to open a protocol that does not compose fuchsia.io/Node; the event is sent as
 if the protocol is fuchsia.io/Node and then the target protocol is used exclusively.</p>
@@ -6852,9 +6852,9 @@ is linkable (i.e. if it composes the <code>Linkable</code> protocol). When this 
 <code>Flags.FLAG_CREATE_AS_UNNAMED_TEMPORARY</code>, an unnamed temporary object will be created that
 cannot be linked into the filesystem. This would be similar to Linux <code>O_TMPFILE | O_EXCL</code>.</p>
 <p>CAUTION: if <code>Flags.FLAG_CREATE_AS_UNNAMED_TEMPORARY</code> is not specified,  then this is treated as
-a &quot;must create&quot; flag.</p>
-<p>The reason for overloading <code>Flags.FLAG_MUST_CREATE</code> to mean &quot;not linkable&quot; in this context and
-&quot;must create&quot; in other contexts is due to the assumption that some POSIX flags are compatible
+a "must create" flag.</p>
+<p>The reason for overloading <code>Flags.FLAG_MUST_CREATE</code> to mean "not linkable" in this context and
+"must create" in other contexts is due to the assumption that some POSIX flags are compatible
 with the members in <code>Flags</code>. In particular the POSIX <code>O_EXCL</code> has the same value as
 <code>Flags.FLAG_MUST_CREATE</code>. We are not able to define different bit members of the same value,
 hence it is defined separately outside of <code>Flags</code>.</p>
@@ -7126,9 +7126,9 @@ E.g. <code>foo</code></p>
 <ul>
 <li>It cannot be longer than <a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a>.</li>
 <li>It cannot be empty.</li>
-<li>It cannot be &quot;..&quot; (dot-dot).</li>
-<li>It cannot be &quot;.&quot; (single dot).</li>
-<li>It cannot contain &quot;/&quot;.</li>
+<li>It cannot be ".." (dot-dot).</li>
+<li>It cannot be "." (single dot).</li>
+<li>It cannot contain "/".</li>
 <li>It cannot contain embedded NUL.</li>
 </ul>
 </td>
@@ -7137,19 +7137,19 @@ E.g. <code>foo</code></p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=47">Path</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
-            <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
+            <td><p>A path is a string of one or more components, separated by "/".
 E.g. <code>foo/bar/baz</code></p>
 <h2>Invariants</h2>
 <p>A valid path must meet the following criteria:</p>
 <ul>
 <li>It cannot be empty.</li>
 <li>It cannot be longer than <a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a>.</li>
-<li>It cannot have a leading &quot;/&quot;.</li>
-<li>It cannot have a trailing &quot;/&quot;.</li>
-<li>It must be exactly &quot;.&quot; OR each of its components must be a valid <a class='link' href='#Name'>Name</a>.</li>
+<li>It cannot have a leading "/".</li>
+<li>It cannot have a trailing "/".</li>
+<li>It must be exactly "." OR each of its components must be a valid <a class='link' href='#Name'>Name</a>.</li>
 </ul>
 <p>Paths should be transformed into their canonical forms at client side.
-For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> to <code>&quot;foo/baz&quot;</code>
+For example, a client should convert <code>"foo/bar/.././baz/"</code> to <code>"foo/baz"</code>
 before using it as a path.</p>
 </td>
         </tr>

@@ -134,7 +134,7 @@ updates about wlan access point operation.</p>
 control and is intended to be called by applications or entities representing
 the user (ex, Settings). This API is not intended to be called by other
 applications to change wlan state without explicit user control.</p>
-<p>The second aim of this API design is to eliminate the &quot;last-caller wins&quot;
+<p>The second aim of this API design is to eliminate the "last-caller wins"
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
@@ -451,7 +451,7 @@ updates about wlan operation.</p>
 to be called by applications or entities representing the user (ex, Settings).
 This API is not intended to be called by other applications to change wlan
 state without explicit user control.</p>
-<p>The second aim of this API design is to eliminate the &quot;last-caller wins&quot;
+<p>The second aim of this API design is to eliminate the "last-caller wins"
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 

@@ -1879,8 +1879,8 @@ routing an event stream.</p>
             </td>
             <td><p>Disables allowlist checking for the routed capability. This flag is
 ignored when not running on host, and is necessary for performing checks
-on intermediate routes in scrutiny (e.g. routing from an &quot;offer&quot; and not
-a &quot;use&quot;). May be set for any build-time capability type.</p>
+on intermediate routes in scrutiny (e.g. routing from an "offer" and not
+a "use"). May be set for any build-time capability type.</p>
 </td>
         </tr>
 </table>

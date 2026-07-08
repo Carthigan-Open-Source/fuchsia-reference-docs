@@ -12,7 +12,7 @@
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
-<p>The virtual keyboard is &quot;owned&quot; by at most one Controller at a time.
+<p>The virtual keyboard is "owned" by at most one Controller at a time.
 The owner is the Controller whose associated <code>View</code> is focused. If no such
 Controller exists, the virtual keyboard is unowned (and hidden).</p>
 <p>Only the owning Controller may modify the virtual keyboard's configuration.

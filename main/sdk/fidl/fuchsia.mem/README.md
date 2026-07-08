@@ -77,7 +77,7 @@ the first byte in the VMO.</p>
             </td>
             <td><p>The number of bytes in the range.</p>
 <p>For example, if the offset is 3 and the size is 2, and the VMO starts
-with &quot;abcdefg...&quot;, then the range contains &quot;de&quot;.</p>
+with "abcdefg...", then the range contains "de".</p>
 <p>The sum of the offset and the size must not be greater than the
 physical size of the VMO.</p>
 </td>

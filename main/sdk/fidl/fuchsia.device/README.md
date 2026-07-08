@@ -24,7 +24,7 @@ for future plans for DevFS.</p>
 
 <p>Attempt to bind a driver to this device.</p>
 <ul>
-<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
+<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: "fvm.cm").
 If this is non-empty, then the only drivers that will try to bind
 are ones that match this url suffix.</li>
 </ul>
@@ -124,7 +124,7 @@ or fuchsia.io.Node.</p>
 <p>Unbind all the children of this device, and then attempt to bind a driver to the device.
 This will not return until the bind completes.</p>
 <ul>
-<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: &quot;fvm.cm&quot;).
+<li>request <code>driver</code> This represents the suffix of a driver URL (e.g: "fvm.cm").
 If this is non-empty, then the only drivers that will try to bind
 are ones that match this url suffix.</li>
 </ul>

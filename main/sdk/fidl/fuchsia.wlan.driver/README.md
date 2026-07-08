@@ -22,7 +22,7 @@
                 <code>uint8</code>
             </td>
             <td><p>Lower bound of contention window in exponential form
-<code>cw_min = 2^(ecw_min) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+<code>cw_min = 2^(ecw_min) - 1</code>. The unit for contention window is "slot time", which
 is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </td>
             <td>No default</td>
@@ -33,7 +33,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
                 <code>uint8</code>
             </td>
             <td><p>Upper bound of contention window in exponential form
-<code>cw_max = 2^(ecw_max) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+<code>cw_max = 2^(ecw_max) - 1</code>. The unit for contention window is "slot time", which
 is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </td>
             <td>No default</td>

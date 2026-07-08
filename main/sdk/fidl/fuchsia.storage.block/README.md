@@ -494,12 +494,12 @@ status.</p>
 
 <p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
 another partition (by instance GUID) and marking it as active.</p>
-<p>If the &quot;old&quot; partition does not exist, the GUID is ignored.
-If the &quot;old&quot; partition is the same as the &quot;new&quot; partition, the &quot;old&quot;
+<p>If the "old" partition does not exist, the GUID is ignored.
+If the "old" partition is the same as the "new" partition, the "old"
 GUID is ignored.
-If the &quot;new&quot; partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
-<p>This function does not destroy the &quot;old&quot; partition, it just marks it as
-inactive -- to reclaim that space, the &quot;old&quot; partition must be explicitly
+If the "new" partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
+<p>This function does not destroy the "old" partition, it just marks it as
+inactive -- to reclaim that space, the "old" partition must be explicitly
 destroyed.  This destruction can also occur automatically when the FVM driver
 is rebound (i.e., on reboot).</p>
 <p>This function may be useful for A/B updates within the FVM,
@@ -1012,7 +1012,7 @@ of the physical device (which may be larger or smaller).</p>
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=372)*
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
-starting offset, starting from the &quot;index zero&quot; slice.</p>
+starting offset, starting from the "index zero" slice.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1069,7 +1069,7 @@ be cached internally.</p>
 <td><h3 id="BlockOpcode.TRIM" class="add-link hide-from-toc">TRIM</h3></td>
             <td><code>4</code></td>
             <td><p>Instructs the device to invalidate a number of blocks, making them  usable
-for storing something else. This is basically a &quot;delete&quot; optimization,
+for storing something else. This is basically a "delete" optimization,
 where the device is in charge of discarding the old content without
 clients having to write a given pattern. The operation may be cached
 internally.</p>
@@ -1286,7 +1286,7 @@ completed. Only valid with <code>GROUP_ITEM</code>.</p>
         <tr id="BlockIoFlag.FORCE_ACCESS">
 <td><h3 id="BlockIoFlag.FORCE_ACCESS" class="add-link hide-from-toc">FORCE_ACCESS</h3></td>
             <td>4</td>
-            <td><p>Mark this operation as &quot;Force Unit Access&quot; (FUA), indicating that
+            <td><p>Mark this operation as "Force Unit Access" (FUA), indicating that
 it should not complete until the data is written to the non-volatile
 medium (write), and that reads should bypass any on-device caches.</p>
 </td>
@@ -1383,7 +1383,7 @@ PRE_BARRIER without device support, since this is expensive.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates that the partition should be created as inactive, implying that it
-will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;).</p>
+will be destroyed on reboot (unless activated by a call to "Activate").</p>
 </td>
         </tr>
         <tr id="GUID_LENGTH">
@@ -1433,11 +1433,11 @@ effectively exists no maximum for a single operation.</p>
             <td><p>Multiple block I/O operations may be sent at once before a response is
 actually sent back. Block I/O ops may be sent concurrently to different
 vmoids, and they also may be sent to different groups at any point in time.</p>
-<p><code>MAX_TXN_GROUP_COUNT</code> &quot;groups&quot; are pre-allocated lanes separated on the
+<p><code>MAX_TXN_GROUP_COUNT</code> "groups" are pre-allocated lanes separated on the
 block server.  Using a group allows multiple message to be buffered at once
 on a single communication channel before receiving a response.</p>
 <p>Usage of groups is identified by the <code>GROUP_ITEM</code> flag, and is optional.</p>
-<p>These groups may be referred to with a &quot;groupid&quot;, in the range [0,
+<p>These groups may be referred to with a "groupid", in the range [0,
 <code>MAX_TXN_GROUP_COUNT</code>).</p>
 <p>The protocol to communicate with a single group is as follows:</p>
 <ol>
@@ -1496,7 +1496,7 @@ device, <code>ZX_ERR_OUT_OF_RANGE</code> is returned.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><p>Value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
+            <td><p>Value reserved for "invalid" VmoId. Will never be allocated by the server,
 and may be utilized as a local value for an unallocated ID.</p>
 </td>
         </tr>

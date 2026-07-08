@@ -51,7 +51,7 @@ The file must support writable mmap() access.</p>
 
 ## ConsumerConnector {#ConsumerConnector}
 *Defined in [fuchsia.tracing.perfetto/consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/consumer.fidl;l=13)*
-<p>Interface for creating connections between Perfetto &quot;Consumers&quot; and
+<p>Interface for creating connections between Perfetto "Consumers" and
 a shared Perfetto service.
 To learn more about Perfetto, see: https://www.perfetto.dev/docs/
 and https://perfetto.dev/docs/concepts/service-model .</p>
@@ -95,7 +95,7 @@ Multiple producers may be connected simultaneously.</p>
 
 ## ProducerConnector {#ProducerConnector}
 *Defined in [fuchsia.tracing.perfetto/producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.perfetto/producer.fidl;l=46)*
-<p>Interface for creating connections between Perfetto &quot;Producers&quot; and
+<p>Interface for creating connections between Perfetto "Producers" and
 a shared Perfetto service.
 To learn more about Perfetto, see: https://www.perfetto.dev/docs/
 and https://perfetto.dev/docs/concepts/service-model .</p>
@@ -105,7 +105,7 @@ and https://perfetto.dev/docs/concepts/service-model .</p>
 
 <p>Connects a Perfetto Producer to the Perfetto backend. Both sides
 will communicate over <code>producer_socket</code> using Perfetto's internal
-wire format &quot;ProducerPort&quot; (see
+wire format "ProducerPort" (see
 //third_party/perfetto/protos/perfetto/ipc/producer_port.proto).</p>
 <p><code>trace_buffer</code> either provides a buffer for communicating trace data
 from the client, or an interface for receiving a buffer from the

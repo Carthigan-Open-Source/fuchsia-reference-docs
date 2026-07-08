@@ -725,7 +725,7 @@ them.</p>
                 <code><a class='link' href='#ResolveResult'>ResolveResult</a></code>
             </td>
             <td><p>A resolved route.</p>
-<p>Contains the information for the &quot;next-hop&quot; or immediate-destination
+<p>Contains the information for the "next-hop" or immediate-destination
 that is the result of a route resolution. A resolved route is only
 meaningful in the context of a requested destination.</p>
 </td>
@@ -744,7 +744,7 @@ meaningful in the context of a requested destination.</p>
                 <code><a class='link' href='#Resolved'>Resolved</a></code>
             </td>
             <td><p>A resolved route.</p>
-<p>Contains the information for the &quot;next-hop&quot; or immediate-destination
+<p>Contains the information for the "next-hop" or immediate-destination
 that is the result of a route resolution. A resolved route is only
 meaningful in the context of a requested destination.</p>
 </td>
@@ -845,7 +845,7 @@ corresponding properties.</p>
 
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=73)*
 <p>Collection of addresses and identifiers describing a network destination.</p>
-<p>A <code>Destination</code> is the &quot;next-hop&quot; for a routed packet.</p>
+<p>A <code>Destination</code> is the "next-hop" for a routed packet.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1499,7 +1499,7 @@ received.</p>
             <td><p>The route's metric is inherited from its outbound interface, and
 will track this value as it changes throughout the route's lifetime.
 Clients may prefer this approach if they wish to offload the
-responsibility of &quot;which route is best&quot; to the system.</p>
+responsibility of "which route is best" to the system.</p>
 </td>
         </tr>
 </table>

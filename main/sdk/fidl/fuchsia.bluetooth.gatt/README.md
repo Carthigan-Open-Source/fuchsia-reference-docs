@@ -351,8 +351,8 @@ client.</p>
 <p>Either notifications or indications will be enabled depending on
 characteristic properties. Indications will be preferred if they are
 supported.</p>
-<p>This operation fails if the characteristic does not have the &quot;notify&quot; or
-&quot;indicate&quot; property.</p>
+<p>This operation fails if the characteristic does not have the "notify" or
+"indicate" property.</p>
 <p>A write request will be issued to configure the characteristic for notifications/indications
 if it contains a Client Characteristic Configuration descriptor. This method fails if an
 error occurs while writing to the descriptor.</p>

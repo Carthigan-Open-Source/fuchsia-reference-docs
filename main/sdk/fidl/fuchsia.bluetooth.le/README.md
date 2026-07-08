@@ -3131,7 +3131,7 @@ is enabled in the system.</p>
 
 
 *Defined in [fuchsia.bluetooth.le/iso.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/iso.fidl;l=291)*
-<p>The &quot;BIGInfo&quot; parameters describing an LE Audio Broadcast Isochronous Group (BIG).
+<p>The "BIGInfo" parameters describing an LE Audio Broadcast Isochronous Group (BIG).
 Missing fields to be added as part of fxbug.dev/429213165.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
@@ -4048,7 +4048,7 @@ available for the path loss calculation;</li>
 <p>NOTE: This field is calculated using the RSSI and TX Power information
 obtained from advertising and scan response data during a scan procedure.
 It should NOT be confused with information for an active connection
-obtained using the &quot;Path Loss Reporting&quot; feature.</p>
+obtained using the "Path Loss Reporting" feature.</p>
 </td>
         </tr>
         <tr id="Filter.solicitation_uuid">
@@ -4247,7 +4247,7 @@ broadcaster role.</p>
             </td>
             <td><p>The last observed signal strength of this peer. This field is only present for a peer that
 is broadcasting. The RSSI can be stale if the peer has not been advertising.</p>
-<p>NOTE: This field should NOT be confused with the &quot;connection RSSI&quot; of a peer that is currently
+<p>NOTE: This field should NOT be confused with the "connection RSSI" of a peer that is currently
 connected to the system.</p>
 </td>
         </tr>
@@ -4527,8 +4527,8 @@ Time: N × 1.25 ms</p>
                 <code>int8</code>
             </td>
             <td><p>The radio transmit power level reported by an advertising and/or scannable peer.</p>
-<p>NOTE: This field should NOT be confused with the &quot;connection TX Power Level&quot; of a peer that
-is currently connected to the system obtained via the &quot;Transmit Power reporting&quot; feature.</p>
+<p>NOTE: This field should NOT be confused with the "connection TX Power Level" of a peer that
+is currently connected to the system obtained via the "Transmit Power reporting" feature.</p>
 </td>
         </tr>
         <tr id="ScanData.appearance">

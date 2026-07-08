@@ -29,31 +29,31 @@ update the value, otherwise insert the annotation with that key under that names
 <p>For instance, assuming these are the data already held by the server (from previous calls
 to Upsert()):</p>
 <pre><code>{
-  &quot;bar&quot;: { # namespace
-    &quot;channel&quot;: &quot;stable&quot;,
+  "bar": { # namespace
+    "channel": "stable",
   },
-  &quot;foo&quot;: { # namespace
-    &quot;version&quot;: &quot;0.2&quot;,
+  "foo": { # namespace
+    "version": "0.2",
   }
 }
 </code></pre>
 <p>then:</p>
 <pre><code>Upsert({
-  &quot;namespace&quot;: &quot;bar&quot;,
-  &quot;annotations&quot;: [
-    &quot;version&quot;: &quot;1.2.3.45&quot;,
-    &quot;channel&quot;: &quot;beta&quot;,
+  "namespace": "bar",
+  "annotations": [
+    "version": "1.2.3.45",
+    "channel": "beta",
   ]
 })
 </code></pre>
 <p>would result in the server now holding:</p>
 <pre><code>{
-  &quot;bar&quot;: { # namespace
-    &quot;channel&quot;: &quot;beta&quot;, # updated
-    &quot;version&quot;: &quot;1.2.3.45&quot; # inserted
+  "bar": { # namespace
+    "channel": "beta", # updated
+    "version": "1.2.3.45" # inserted
   },
-  &quot;foo&quot;: { # namespace
-    &quot;version&quot;: &quot;0.2&quot;, # untouched
+  "foo": { # namespace
+    "version": "0.2", # untouched
   }
 }
 </code></pre>
@@ -438,7 +438,7 @@ Type: <code>uint32</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=222)*
-<p>&quot;Memory&quot; refers to a non-persistent location, e.g. a memory-backed
+<p>"Memory" refers to a non-persistent location, e.g. a memory-backed
 filesystem.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -629,7 +629,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
         <tr id="RebootReason.ANDROID_RESCUE_PARTY">
 <td><h3 id="RebootReason.ANDROID_RESCUE_PARTY" class="add-link hide-from-toc">ANDROID_RESCUE_PARTY</h3></td>
             <td><code>23</code></td>
-            <td><p>The device rebooted because Android called for the &quot;RescueParty&quot;.</p>
+            <td><p>The device rebooted because Android called for the "RescueParty".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
@@ -747,11 +747,11 @@ namespaces.</li>
 component or across components that want to expose related data and they would all use
 the same namespace.</li>
 <li>Will be prefixed to every data key passed within that namespace in all feedback reports,
-e.g., the annotation &quot;version&quot; would appear as &quot;foo.version&quot; in all feedback reports if
-the namespace is &quot;foo&quot;.</li>
+e.g., the annotation "version" would appear as "foo.version" in all feedback reports if
+the namespace is "foo".</li>
 <li>Must match [a-z-]+, i.e. only lowercase letters and hyphens or this will result in a
 ZX_ERR_INVALID_ARGS epitaph.</li>
-<li>Must not match a reserved namespace used internally for platform data, e.g., &quot;build&quot;, or
+<li>Must not match a reserved namespace used internally for platform data, e.g., "build", or
 this will result in a ZX_ERR_INVALID_ARGS epitaph. The list of reserved namespaces is
 internal and subject to change for now.</li>
 </ul>
@@ -763,14 +763,14 @@ internal and subject to change for now.</li>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;:16</code>
             </td>
-            <td><p>A vector of key-value string pairs, e.g., <code>&lt;&quot;version&quot;, &quot;1.2.3.45&quot;&gt;</code>.</p>
+            <td><p>A vector of key-value string pairs, e.g., <code>&lt;"version", "1.2.3.45"&gt;</code>.</p>
 <p>Keys:</p>
 <ul>
 <li>Should be unique as only the latest value for a given key in the vector will be
 considered.</li>
 <li>Must match [a-z-.]+, i.e. only lowercase letters, hyphens and periods. Use periods for
-sub-namespacing, e.g., &quot;build.label&quot; and &quot;build.type&quot;, so that related annotations are
-grouped together (here related to &quot;build&quot;) when sorted lexicographically.</li>
+sub-namespacing, e.g., "build.label" and "build.type", so that related annotations are
+grouped together (here related to "build") when sorted lexicographically.</li>
 </ul>
 </td>
         </tr>
@@ -796,9 +796,9 @@ immediately. As a result, it's sanitized when used as a filesystem path, e.g., s
 any fuchsia-pkg:// prefix. ZX_ERR_INVALID_ARGS will be returned if the sanitized program
 name is any of the following:</p>
 <ul>
-<li>&quot;&quot;</li>
-<li>&quot;.&quot;</li>
-<li>&quot;..&quot;</li>
+<li>""</li>
+<li>"."</li>
+<li>".."</li>
 </ul>
 </td>
         </tr>
@@ -837,11 +837,11 @@ attached to a crash report.</p>
 considered.</p>
 <p>ZX_ERR_INVALID_ARGS will be returned if any of the following is true:</p>
 <ul>
-<li>a key is &quot;&quot;</li>
-<li>a key is &quot;.&quot;</li>
-<li>a key is &quot;..&quot;</li>
-<li>a key contains a forward slash &quot;/&quot;</li>
-<li>a key contains a space &quot; &quot;</li>
+<li>a key is ""</li>
+<li>a key is "."</li>
+<li>a key is ".."</li>
+<li>a key contains a forward slash "/"</li>
+<li>a key contains a space " "</li>
 <li>a key contains characters other than printable ASCII</li>
 <li>a key is reserved for use by Feedback:
 <ul>
@@ -884,7 +884,7 @@ server causing a crash in a high-level UI widget.</p>
                 <code>string:128</code>
             </td>
             <td><p>A text signature that the crash server can use to track the same crash over time, e.g.,
-&quot;kernel-panic&quot; or &quot;oom&quot;. This signature will take precedence over any automated signature
+"kernel-panic" or "oom". This signature will take precedence over any automated signature
 derived from the rest of the data.</p>
 <p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
 but happening over multiple events, e.g., a null pointer exception in a server whenever
@@ -980,7 +980,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
             <td>
                 <code>string</code>
             </td>
-            <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
+            <td><p>Optional product release channel for the component, e.g., "canary", "beta", "stable".</p>
 <p>If no channel is specified then none is reported to the crash server.</p>
 </td>
         </tr>
@@ -1223,7 +1223,7 @@ excluding any time spent in suspend-to-idle.</p>
             <td>
                 <code>string:128</code>
             </td>
-            <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
+            <td><p>The exception type, e.g., "FileSystemException".</p>
 </td>
         </tr>
         <tr id="RuntimeCrashReport.exception_message">
@@ -1232,7 +1232,7 @@ excluding any time spent in suspend-to-idle.</p>
             <td>
                 <code>string:4096</code>
             </td>
-            <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
+            <td><p>The exception message, e.g., "cannot open file".</p>
 </td>
         </tr>
         <tr id="RuntimeCrashReport.exception_stack_trace">

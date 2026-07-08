@@ -156,7 +156,7 @@ received by the application.</p>
 ### ScheduleSimulateButtonPress {#MediaButtonsDevice.ScheduleSimulateButtonPress}
 
 <p>Schedules a button press and release of the requested button at a
-specific duration from now. &quot;Now&quot; is defined as the time when the request is processed by the
+specific duration from now. "Now" is defined as the time when the request is processed by the
 device, so there is some latency.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
@@ -859,19 +859,19 @@ Type: <code>uint32</code>
         <tr id="MouseButton.FIRST">
 <td><h3 id="MouseButton.FIRST" class="add-link hide-from-toc">FIRST</h3></td>
             <td><code>0</code></td>
-            <td><p>&quot;Left&quot; mouse button.</p>
+            <td><p>"Left" mouse button.</p>
 </td>
         </tr>
         <tr id="MouseButton.SECOND">
 <td><h3 id="MouseButton.SECOND" class="add-link hide-from-toc">SECOND</h3></td>
             <td><code>1</code></td>
-            <td><p>&quot;Right&quot; mouse button.</p>
+            <td><p>"Right" mouse button.</p>
 </td>
         </tr>
         <tr id="MouseButton.THIRD">
 <td><h3 id="MouseButton.THIRD" class="add-link hide-from-toc">THIRD</h3></td>
             <td><code>2</code></td>
-            <td><p>&quot;Third&quot; mouse button.</p>
+            <td><p>"Third" mouse button.</p>
 </td>
         </tr>
 </table>

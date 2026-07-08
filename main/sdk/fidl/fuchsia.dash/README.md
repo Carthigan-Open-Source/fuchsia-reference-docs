@@ -133,9 +133,9 @@ forwarding the given stdio socket.</p>
 <p>The dash launcher will implicitly create a PTY and transfer bytes between the PTY and
 the socket.</p>
 <p>Always uses <a class='link' href='../fuchsia.dash/'>fuchsia.dash</a>/<a class='link' href='../fuchsia.dash/#FuchsiaPkgResolver.FULL'>FuchsiaPkgResolver.FULL</a> to resolve package URLs with scheme
-&quot;fuchsia-pkg&quot;.
+"fuchsia-pkg".
 Use <a class='link' href='../fuchsia.dash/'>fuchsia.dash</a>/<a class='link' href='../fuchsia.dash/#Launcher.ExplorePackageOverSocket2'>Launcher.ExplorePackageOverSocket2</a> instead to pick which resolver to
-use with &quot;fuchsia-pkg&quot; URLs.</p>
+use with "fuchsia-pkg" URLs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 20</span></div>
 
 

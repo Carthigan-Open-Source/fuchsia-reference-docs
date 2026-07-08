@@ -10,7 +10,7 @@
 
 ## Listener {#Listener}
 *Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=60)*
-<p>Provides the ability to inform an interested party (&quot;listener&quot;) of changes
+<p>Provides the ability to inform an interested party ("listener") of changes
 in virtual keyboard state (e.g. visibility).</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>

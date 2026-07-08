@@ -131,7 +131,7 @@ identified by <code>scene_id</code>.</p>
 rather than a child differ based on the type of the part.  However, one
 implication is constant: removing all of a node's children (e.g. via
 DetachChildrenCmd) does not affect its parts.  This is similar to the
-&quot;shadow DOM&quot; in a web browser: the controls of a <video> element are
+"shadow DOM" in a web browser: the controls of a <video> element are
 implemented as using the shadow DOM, and do no show up amongst the children
 of that element.</p>
 <p>Constraints:</p>
@@ -280,7 +280,7 @@ in all directions.</p>
 <p>If any of the dimensions has a negative extent (e.g. max.x &lt; min.x) then the
 bounding box is treated as empty. It is valid for a client to define an
 empty bounding box.</p>
-<p>An &quot;empty bounding box&quot; is one that does not admit a point inhabitant.
+<p>An "empty bounding box" is one that does not admit a point inhabitant.
 Note that a zero-volume, zero-area bounding box (e.g., a point like
 (0,0,0)-(0,0,0), or a line like (0,0,0)-(1,0,0)) is thus not empty.</p>
 
@@ -1433,7 +1433,7 @@ from the origin along that vector.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=377)*
 <p>A PointLight is a Light that emits light in all directions.  By default, the
 intensity of the light falls off according to the physically based
-&quot;inverse-square law&quot; (see Wikipedia), although it can be adjusted to other
+"inverse-square law" (see Wikipedia), although it can be adjusted to other
 values for artistic effect.</p>
 <p>Supported commands:</p>
 <ul>
@@ -1950,7 +1950,7 @@ both changes in scale, as well as changes to layout width and height.</p>
 
 ### SetCameraPoseBufferCmd  {#SetCameraPoseBufferCmd data-text="SetCameraPoseBufferCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=649)*
-<p>Sets the &quot;pose buffer&quot; for the camera identified by <code>camera_id</code>.
+<p>Sets the "pose buffer" for the camera identified by <code>camera_id</code>.
 This operation can be applied to both Cameras and StereoCameras.</p>
 <p>This will override any position and rotation set for the camera and will
 make it take its position and rotation from the pose buffer each frame
@@ -1991,7 +1991,7 @@ the pose buffer.</p>
 possible that when a pose is latched it will be only partially updated, and
 the pose being read will contain some components from the pose before it is
 updated and some components from the updated pose. The safety of using these
-&quot;torn&quot; poses relies on two things:</p>
+"torn" poses relies on two things:</p>
 <ol>
 <li>
 <p>Sequential poses written to poses[index(t)] are very similar to each
@@ -2101,7 +2101,7 @@ This operation can be applied to both Cameras and StereoCameras.</p>
 <li><code>camera_id</code> refs a <code>Camera</code>.</li>
 <li><code>eye_position</code> is the position of the eye.</li>
 <li><code>eye_look_at</code> is the point is the scene the that eye is pointed at.</li>
-<li><code>eye_up</code> defines the camera's &quot;up&quot; vector.</li>
+<li><code>eye_up</code> defines the camera's "up" vector.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2597,7 +2597,7 @@ Constraints:</p>
 <li><code>material_id</code> refs a <code>Material</code>, or nothing.</li>
 <li>if this command causes the target to have both a <code>Shape</code> and a <code>Material</code>,
 then these must be compatible with each other (see README.md regarding
-&quot;Shape/Material Compatibility&quot;).</li>
+"Shape/Material Compatibility").</li>
 </ul>
 <p>Discussion:
 In order to be painted, a node requires both a <code>Shape</code> and a <code>Material</code>.
@@ -2658,7 +2658,7 @@ Without a shape, a node cannot do any of the above.</p>
 ### SetPointLightFalloffCmd  {#SetPointLightFalloffCmd data-text="SetPointLightFalloffCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=962)*
 <p>Sets the falloff factor of the PointLight identified by <code>light_id</code>.
-A value of 1.0 corresponds to the physically-based &quot;inverse-square law&quot;
+A value of 1.0 corresponds to the physically-based "inverse-square law"
 (see Wikipedia).  Other values can be used for artistic effect, e.g. a
 value of 0.0 means that the radiance of a surface is not dependant on
 its distance from the light.</p>
@@ -2866,7 +2866,7 @@ are ignored by hit tests performed for accessibility.</p>
 <li><code>shape_id</code> refs a <code>Shape</code>, or nothing.</li>
 <li>if this command causes the target to have both a <code>Shape</code> and a <code>Material</code>,
 then these must be compatible with each other (see README.md regarding
-&quot;Shape/Material Compatibility&quot;).</li>
+"Shape/Material Compatibility").</li>
 </ul>
 <p>Discussion:
 In order to be painted, a node requires both a <code>Shape</code> and a <code>Material</code>.
@@ -3868,7 +3868,7 @@ Type: <code>uint32</code>
 <p>Describes an exported resource that is to be imported by an
 ImportResourceCmd.</p>
 <p>NOTE: Currently just an enum of importable resource types, but may later be
-expanded to express concepts like &quot;meshes with a particular vertex format&quot;.</p>
+expanded to express concepts like "meshes with a particular vertex format".</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>

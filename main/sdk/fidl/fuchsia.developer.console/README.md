@@ -278,7 +278,7 @@ destroyed when the peer handle for <code>stopper</code> is closed.</p>
 namespace.</p>
 <p>When using the /toolbox namespace for launching programs, it may be
 necessary to organize the directories given to toolbox so that they look
-like a &quot;standardized&quot; directory layout. This is a built-in feature that
+like a "standardized" directory layout. This is a built-in feature that
 allows the server to provide this fix up which consists of walking
 <code>/directories</code> in the namespace and applying the following renaming
 rules:</p>

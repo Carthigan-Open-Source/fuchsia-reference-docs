@@ -276,7 +276,7 @@ restrict output for HDCP 1.x, then the client can choose to fetch SD
 content rather than HD.</p>
 <ul>
 <li>request <code>hdcp_version</code> a field containing the HDCP version to check,
-such as &quot;1.2&quot; or &quot;2.0&quot;.</li>
+such as "1.2" or "2.0".</li>
 </ul>
 <ul>
 <li>response <code>key_status</code> a field indicating what the status of a
@@ -1209,7 +1209,7 @@ implementation.</li>
                 <code><a class='link' href='#LicenseInitDataType'>LicenseInitDataType</a></code>
             </td>
             <td><p>The type is a string that indicates the format of the accompanying init
-data. Common types include &quot;cenc&quot;, &quot;keyids&quot;, &quot;webm&quot;, and &quot;hls&quot;. CDMs may
+data. Common types include "cenc", "keyids", "webm", and "hls". CDMs may
 also define their own.</p>
 </td>
             <td>No default</td>
@@ -1377,7 +1377,7 @@ has already started the license release process.</p>
 <td><h3 id="Error.QUOTA_EXCEEDED" class="add-link hide-from-toc">QUOTA_EXCEEDED</h3></td>
             <td><code>4</code></td>
             <td><p>An error that occurs when a requested action would exceed allowable
-limits, such as attempting to load an already opened session. </p>
+limits, such as attempting to load an already opened session.</p>
 </td>
         </tr>
         <tr id="Error.INTERNAL">

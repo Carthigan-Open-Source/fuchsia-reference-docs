@@ -87,8 +87,8 @@ latest_commit_date.</p>
                 <code>string:100</code>
             </td>
             <td><p>The timestamp of the most recent commit to the integration repository
-(specifically, the &quot;CommitDate&quot; field) formatted in strict ISO 8601 format in
-the UTC timezone. Example: &quot;2019-03-28T15:42:20+00:00&quot;</p>
+(specifically, the "CommitDate" field) formatted in strict ISO 8601 format in
+the UTC timezone. Example: "2019-03-28T15:42:20+00:00"</p>
 </td>
         </tr>
         <tr id="BuildInfo.platform_version">

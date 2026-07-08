@@ -194,7 +194,7 @@ minutes have passed, whichever comes first.</p>
 ### CreateInstance {#LifecycleController.CreateInstance}
 
 <p>Creates a new child instance identified by the given moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The function returns once the child instance has been added to the topology.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -246,7 +246,7 @@ monikers must start with &quot;./&quot;.</p>
 ### DestroyInstance {#LifecycleController.DestroyInstance}
 
 <p>Destroys the instance identified by the given moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The function returns once the child instance no longer exists in the topology.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -286,7 +286,7 @@ monikers must start with &quot;./&quot;.</p>
 ### ResolveInstance {#LifecycleController.ResolveInstance}
 
 <p>Resolves the instance identified by the given moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The function returns once the instance has been resolved.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -320,7 +320,7 @@ monikers must start with &quot;./&quot;.</p>
 ### StartInstance {#LifecycleController.StartInstance}
 
 <p>Starts the instance identified by the given moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The client can pass in the server end of a channel
 for the fuchsia.component.Binder protocol. This protocol
 will notify the client when the instance has stopped.</p>
@@ -408,7 +408,7 @@ it will connect the Binder channel if a valid handle is provided.</p>
 ### StopInstance {#LifecycleController.StopInstance}
 
 <p>Stops the instance identified by the given moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The function returns once the instance has been stopped.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -442,7 +442,7 @@ monikers must start with &quot;./&quot;.</p>
 ### UnresolveInstance {#LifecycleController.UnresolveInstance}
 
 <p>Unresolves the component designated by the provided moniker. Relative
-monikers must start with &quot;./&quot;.</p>
+monikers must start with "./".</p>
 <p>The function returns once the instance has been unresolved.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 
@@ -981,7 +981,7 @@ Returns successfully even if some errors happen during the deletion progress.</p
 ### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
 
 <p>Deletes the contents of the storage for this component. The moniker can be a regular
-moniker (ie, &quot;foo/bar&quot;) or a moniker with internal instance IDs (unusual, ie, &quot;foo:0/bar:0&quot;).
+moniker (ie, "foo/bar") or a moniker with internal instance IDs (unusual, ie, "foo:0/bar:0").
 Preserves the component's subdirectory itself within the storage backing directory.</p>
 
 

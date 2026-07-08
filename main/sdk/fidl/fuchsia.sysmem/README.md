@@ -84,7 +84,7 @@ will be populated with buffers.</p>
 <p><code>token</code> the client endpoint of a channel whose server end was sent to
 sysmem using AllocateSharedCollection or whose server end was sent to
 sysmem using BufferCollectionToken.Duplicate().  The token is being
-&quot;exchanged&quot; for a channel to the logical BufferCollection.</p>
+"exchanged" for a channel to the logical BufferCollection.</p>
 <p><code>buffer_collection_request</code> the server end of a BufferCollection
 channel.  The sender retains the client end as usual.  The
 BufferCollection channel is a single participant's connection to the
@@ -245,7 +245,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
-interface is a view of a &quot;logical buffer collection&quot;.</p>
+interface is a view of a "logical buffer collection".</p>
 <p>This connection exists to facilitate async indication of when the logical
 BufferCollection has been populated with buffers.</p>
 <p>Also, the channel's closure by the server is an indication to the client
@@ -308,7 +308,7 @@ eventpair doesn't subtract from the number of pending attach(es).</p>
 <p>Closing the client's end doesn't result in any action by the server.
 If the server listens to events from the client end at all, it is for
 debug logging only.</p>
-<p>The server intentionally doesn't &quot;trust&quot; any bits signalled by the
+<p>The server intentionally doesn't "trust" any bits signalled by the
 client.  This mechanism intentionally uses only ZX_EVENTPAIR_PEER_CLOSED
 which can't be triggered early, and is only triggered when all handles
 to server_end are closed.  No meaning is associated with any of the
@@ -1056,7 +1056,7 @@ a potentially hostile/untrusted provider of the token, consider using
 ValidateBufferCollectionToken() first instead of potentially getting
 stuck indefinitely if DuplicateSync() never responds due to the calling
 token not being a real token.</p>
-<p>In contrast to Duplicate(), no Sync() (see &quot;protocol Node&quot;) is needed
+<p>In contrast to Duplicate(), no Sync() (see "protocol Node") is needed
 after calling this method.</p>
 <p>All tokens must be turned in via BindSharedCollection() or Close() for a
 BufferCollection to be successfully created.</p>
@@ -1470,7 +1470,7 @@ parents higher priority than children, and left children higher priority
 than right children.</p>
 <p>When a particular child of a group is selected (whether provisionally during
 a constraints aggregation attempt, or as a final selection), the
-non-selection of other children of the group can potentially &quot;hide&quot; other
+non-selection of other children of the group can potentially "hide" other
 groups under those non-selected children.</p>
 <p>Within a logical allocation, aggregation is attempted first by provisionally
 selecting the child 0 of the highest-priority group, and child 0 of the next
@@ -2980,7 +2980,7 @@ domain, data must be available in RAM (with CPU cache state such that
 the RAM data won't get corrupted by a dirty CPU cache line writing
 incorrect data to RAM), and a consumer reading using the CPU must
 invalidate CPU cache before reading (the producer doesn't guarantee
-zero stale &quot;clean&quot; cache lines)</p>
+zero stale "clean" cache lines)</p>
 </td>
             <td>false</td>
         </tr>
@@ -3420,7 +3420,7 @@ field.
                 <code>uint32</code>
             </td>
             <td><p>required_ dimension bounds.</p>
-<p>In contrast to the corresponding fields without &quot;required_&quot; at the
+<p>In contrast to the corresponding fields without "required_" at the
 start, these fields (when set to non-zero values) express a requirement
 that the resulting aggregated non-required_ fields specify a space that
 fully contain the space expressed by each participant's required_
@@ -3737,7 +3737,7 @@ Parametric pixel formats may require additional properties.</p>
                 <code>bool</code>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
-'ForDeprecatedCBindings', to satisfy &quot;FIDL Simple C Bindings&quot;.</p>
+'ForDeprecatedCBindings', to satisfy "FIDL Simple C Bindings".</p>
 </td>
             <td>No default</td>
         </tr>
@@ -3948,7 +3948,7 @@ for the RGB variants of 2020 or 2100.  Similarly for the YcCbcCrc variant of
 provides a bits-per-sample that's compatible with the ColorSpaceType's
 official spec.  Not all spec-valid combinations are necessarily supported.
 See ImageFormatIsSupportedColorSpaceForPixelFormat() for the best-case degree
-of support, but a &quot;true&quot; from that function doesn't guarantee that any given
+of support, but a "true" from that function doesn't guarantee that any given
 combination of participants will all support the desired combination of
 ColorSpaceType and PixelFormatType.</p>
 <p>The sysmem service helps find a mutually supported combination and allocate
@@ -3980,25 +3980,25 @@ insufficiently-defined combos).</p>
         <tr id="ColorSpaceType.REC601_NTSC">
 <td><h3 id="ColorSpaceType.REC601_NTSC" class="add-link hide-from-toc">REC601_NTSC</h3></td>
             <td><code>2</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+            <td><p>601 NTSC ("525 line") YCbCr primaries, narrow</p>
 </td>
         </tr>
         <tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
 <td><h3 id="ColorSpaceType.REC601_NTSC_FULL_RANGE" class="add-link hide-from-toc">REC601_NTSC_FULL_RANGE</h3></td>
             <td><code>3</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+            <td><p>601 NTSC ("525 line") YCbCr primaries, wide</p>
 </td>
         </tr>
         <tr id="ColorSpaceType.REC601_PAL">
 <td><h3 id="ColorSpaceType.REC601_PAL" class="add-link hide-from-toc">REC601_PAL</h3></td>
             <td><code>4</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+            <td><p>601 PAL ("625 line") YCbCr primaries, narrow</p>
 </td>
         </tr>
         <tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
 <td><h3 id="ColorSpaceType.REC601_PAL_FULL_RANGE" class="add-link hide-from-toc">REC601_PAL_FULL_RANGE</h3></td>
             <td><code>5</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+            <td><p>601 PAL ("625 line") YCbCr primaries, wide</p>
 </td>
         </tr>
         <tr id="ColorSpaceType.REC709">

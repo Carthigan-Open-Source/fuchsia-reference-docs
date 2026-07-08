@@ -729,97 +729,97 @@ Type: <code>uint8</code>
         <tr id="DtmfCode.ONE">
 <td><h3 id="DtmfCode.ONE" class="add-link hide-from-toc">ONE</h3></td>
             <td><code>49</code></td>
-            <td><p>Represented by ASCII &quot;1&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "1" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.TWO">
 <td><h3 id="DtmfCode.TWO" class="add-link hide-from-toc">TWO</h3></td>
             <td><code>50</code></td>
-            <td><p>Represented by ASCII &quot;2&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "2" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.THREE">
 <td><h3 id="DtmfCode.THREE" class="add-link hide-from-toc">THREE</h3></td>
             <td><code>51</code></td>
-            <td><p>Represented by ASCII &quot;3&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "3" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.FOUR">
 <td><h3 id="DtmfCode.FOUR" class="add-link hide-from-toc">FOUR</h3></td>
             <td><code>52</code></td>
-            <td><p>Represented by ASCII &quot;4&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "4" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.FIVE">
 <td><h3 id="DtmfCode.FIVE" class="add-link hide-from-toc">FIVE</h3></td>
             <td><code>53</code></td>
-            <td><p>Represented by ASCII &quot;5&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "5" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.SIX">
 <td><h3 id="DtmfCode.SIX" class="add-link hide-from-toc">SIX</h3></td>
             <td><code>54</code></td>
-            <td><p>Represented by ASCII &quot;6&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "6" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.SEVEN">
 <td><h3 id="DtmfCode.SEVEN" class="add-link hide-from-toc">SEVEN</h3></td>
             <td><code>55</code></td>
-            <td><p>Represented by ASCII &quot;7&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "7" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.EIGHT">
 <td><h3 id="DtmfCode.EIGHT" class="add-link hide-from-toc">EIGHT</h3></td>
             <td><code>56</code></td>
-            <td><p>Represented by ASCII &quot;8&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "8" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.NINE">
 <td><h3 id="DtmfCode.NINE" class="add-link hide-from-toc">NINE</h3></td>
             <td><code>57</code></td>
-            <td><p>Represented by ASCII &quot;9&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "9" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.NUMBER_SIGN">
 <td><h3 id="DtmfCode.NUMBER_SIGN" class="add-link hide-from-toc">NUMBER_SIGN</h3></td>
             <td><code>35</code></td>
-            <td><p>Represented by ASCII &quot;#&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "#" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.ZERO">
 <td><h3 id="DtmfCode.ZERO" class="add-link hide-from-toc">ZERO</h3></td>
             <td><code>48</code></td>
-            <td><p>Represented by ASCII &quot;0&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "0" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.ASTERISK">
 <td><h3 id="DtmfCode.ASTERISK" class="add-link hide-from-toc">ASTERISK</h3></td>
             <td><code>42</code></td>
-            <td><p>Represented by ASCII &quot;&#42;&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "&#42;" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.A">
 <td><h3 id="DtmfCode.A" class="add-link hide-from-toc">A</h3></td>
             <td><code>65</code></td>
-            <td><p>Represented by ASCII &quot;A&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "A" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.B">
 <td><h3 id="DtmfCode.B" class="add-link hide-from-toc">B</h3></td>
             <td><code>66</code></td>
-            <td><p>Represented by ASCII &quot;B&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "B" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.C">
 <td><h3 id="DtmfCode.C" class="add-link hide-from-toc">C</h3></td>
             <td><code>67</code></td>
-            <td><p>Represented by ASCII &quot;C&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "C" in AT commands.</p>
 </td>
         </tr>
         <tr id="DtmfCode.D">
 <td><h3 id="DtmfCode.D" class="add-link hide-from-toc">D</h3></td>
             <td><code>68</code></td>
-            <td><p>Represented by ASCII &quot;D&quot; in AT commands.</p>
+            <td><p>Represented by ASCII "D" in AT commands.</p>
 </td>
         </tr>
 </table>

@@ -22,8 +22,8 @@ other thread settings.</p>
 (https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/connectivity/openthread/third_party/openthread/platform/thread_config_manager.cc).
 The json format is:
 {
-&quot;key1&quot; : [ base64_encoded_string1_1, base64_encoded_string1_2, ... ],
-&quot;key2&quot; : [ base64_encoded_string2_1, base64_encoded_string2_2, ... ],
+"key1" : [ base64_encoded_string1_1, base64_encoded_string1_2, ... ],
+"key2" : [ base64_encoded_string2_1, base64_encoded_string2_2, ... ],
 ...
 }
 where key1, key2 etc are decimal representation of uint16_t values.

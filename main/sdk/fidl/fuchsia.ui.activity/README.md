@@ -107,7 +107,7 @@ In other words, the system is not ACTIVE.</p>
 system.</p>
 <p>Activity can be signalled by discrete interactions (cursor, keyboard,
 touchscreen), or by ongoing activities (video playback).</p>
-<p>The specific meaning of &quot;recently&quot; is an implementation
+<p>The specific meaning of "recently" is an implementation
 detail of the Activity Service, but a typical value is 15 minutes.</p>
 </td>
         </tr>
@@ -132,7 +132,7 @@ a keyboard press or an alarm going off.</p>
                 <code>string</code>
             </td>
             <td><p>Brief human-readable label for the activity, for logging/debugging.
-e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
+e.g. "cursor", "key", "video"</p>
 </td>
         </tr>
 </table>

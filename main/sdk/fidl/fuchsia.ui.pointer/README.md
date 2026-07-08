@@ -27,7 +27,7 @@ view's clip bounds, may trigger a change in the viewport extents.</p>
 ### Watch {#MouseSource.Watch}
 
 <p>A method for a client to receive mouse pointer events.</p>
-<p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
+<p>This call is formulated as a "hanging get" pattern: the client asks for
 a set of recent events, and receives them via the callback. This
 pull-based approach ensures that clients consume events at their own
 pace; events don't clog up the channel in an unbounded manner.</p>
@@ -84,10 +84,10 @@ view's clip bounds, may trigger a change in the viewport extents.</p>
 
 ### UpdateResponse {#TouchSource.UpdateResponse}
 
-<p>The gesture protocol allows a client to enact a &quot;hold&quot; on an open
+<p>The gesture protocol allows a client to enact a "hold" on an open
 interaction of touch events; it prevents resolution of interaction
 ownership, even after the interaction closes. This method updates the
-client's previous &quot;hold&quot; by replacing it with a response that allows
+client's previous "hold" by replacing it with a response that allows
 ownership resolution to proceed.</p>
 <p>See |TouchInteractionId| for how a stream is structured into
 interactions.</p>
@@ -95,8 +95,8 @@ interactions.</p>
 per interaction, and it must be on a closed interaction. It is a logical
 error to call |UpdateResponse| when a normal response is possible with
 the |Watch| call.</p>
-<p>Validity. This TouchResponse must not be another &quot;hold&quot; response, and
-the overwritten response is expected to be a &quot;hold&quot; response.</p>
+<p>Validity. This TouchResponse must not be another "hold" response, and
+the overwritten response is expected to be a "hold" response.</p>
 
 
 
@@ -126,7 +126,7 @@ the overwritten response is expected to be a &quot;hold&quot; response.</p>
 ### Watch {#TouchSource.Watch}
 
 <p>A method for a client to receive touch pointer events.</p>
-<p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
+<p>This call is formulated as a "hanging get" pattern: the client asks for
 a set of recent events, and receives them via the callback. This
 pull-based approach ensures that clients consume events at their own
 pace; events don't clog up the channel in an unbounded manner.</p>
@@ -136,7 +136,7 @@ Non-compliance results in channel closure.</p>
 <p>Client pacing. The server will dispatch events to the caller on a FIFO,
 lossless, best-effort basis, but the caller must allocate enough time to
 keep up with new events. An unresponsive client may be categorized as
-&quot;App Not Responding&quot; and targeted for channel closure.</p>
+"App Not Responding" and targeted for channel closure.</p>
 <p>Responses. The gesture disambiguation scheme relies on the server
 receiving a |TouchResponse| for each |TouchEvent|.|TouchPointerSample|;
 non-sample events should return an empty |TouchResponse| table to the
@@ -269,7 +269,7 @@ coordinates.</li>
 
 ### TouchInteractionId  {#TouchInteractionId data-text="TouchInteractionId"}
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=204)*
-<p>A unique identifier for a &quot;interaction&quot; of touch events in an event stream.
+<p>A unique identifier for a "interaction" of touch events in an event stream.
 Touch events are observed as a succession of interactions, as fingers engage
 and disengage with the display.</p>
 <p>A finite sequence of pointer events that follows the <code>EventPhase</code> state
@@ -550,7 +550,7 @@ interaction.</p>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of the
 interaction. During ownership resolution, it exerts its priority over
-lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot; claim.</p>
+lower-priority "maybe" claims, but always loses to a "yes" claim.</p>
 </td>
         </tr>
         <tr id="TouchResponseType.MAYBE_SUPPRESS">
@@ -569,8 +569,8 @@ resolve interaction ownership.</p>
 events to decide; the client has not yet claimed ownership of the
 interaction. Moreover, it suppresses lower-priority claims that try to
 resolve interaction ownership. During ownership resolution, it exerts
-its priority over lower-priority &quot;maybe&quot; claims, but always loses to a
-&quot;yes&quot; claim.</p>
+its priority over lower-priority "maybe" claims, but always loses to a
+"yes" claim.</p>
 </td>
         </tr>
         <tr id="TouchResponseType.HOLD">
@@ -598,7 +598,7 @@ try to resolve interaction ownership.</p>
             <td><p>The client wishes exclusive access to the remaining events in this
 interaction; it claims ownership of this interaction (but that claim may
 be granted or denied). During ownership resolution, it yields its
-priority to lower-priority &quot;yes&quot; claims.</p>
+priority to lower-priority "yes" claims.</p>
 </td>
         </tr>
         <tr id="TouchResponseType.YES_PRIORITIZE">
@@ -607,7 +607,7 @@ priority to lower-priority &quot;yes&quot; claims.</p>
             <td><p>The client wishes exclusive access to the remaining events in this
 interaction; it claims ownership of this interaction (but that claim may
 be granted or denied). During ownership resolution, it exerts its
-priority over lower-priority &quot;yes&quot; claims.</p>
+priority over lower-priority "yes" claims.</p>
 </td>
         </tr>
 </table>
@@ -723,7 +723,7 @@ the capabilities and usage intent of the device.</p>
                 <code><a class='link' href='#MousePointerSample'>MousePointerSample</a></code>
             </td>
             <td><p>A description of each sampled data point in a mouse event stream.</p>
-<p>Issuance policy. There are two dispatch modes, &quot;hover&quot; and &quot;latched&quot;.
+<p>Issuance policy. There are two dispatch modes, "hover" and "latched".
 Hover mode is default, and the stream is dispatched in fragments to the
 visible client that each mouse event hovers above. Latched mode directs
 the stream to a single client (regardless of view boundary) until

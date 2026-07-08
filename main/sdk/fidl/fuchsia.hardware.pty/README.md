@@ -3,9 +3,9 @@
 [TOC]
 # fuchsia.hardware.pty
 
-<p>A PTY (pseudoterminal) emulates terminal devices, with a &quot;server&quot; side
+<p>A PTY (pseudoterminal) emulates terminal devices, with a "server" side
 (which represents the keyboard+monitor side of the terminal and is obtained
-by opening /dev/misc/ptmx) and a number of &quot;client&quot; sides which are obtained
+by opening /dev/misc/ptmx) and a number of "client" sides which are obtained
 by calling <code>OpenClient</code>.</p>
 <p>Client PTYs are identified by the <code>id</code> used in the <code>OpenClient</code> call. The
 first Client PTY <em>must</em> be 0, and it is the only Client PTY that is allowed

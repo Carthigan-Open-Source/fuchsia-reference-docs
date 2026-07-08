@@ -765,7 +765,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=135)*
 <p>The state of the tracing session.
-A &quot;session&quot; is everything between <code>Initialize</code> and <code>Terminate</code>.</p>
+A "session" is everything between <code>Initialize</code> and <code>Terminate</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1224,7 +1224,7 @@ trace.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>Determines how long a trace recording will run before terminating in
-nanoseconds. This is an &quot;at-least&quot; duration, with the actual
+nanoseconds. This is an "at-least" duration, with the actual
 runtime terminating likely a few dozen milliseconds longer.</p>
 <p>If this is not set, a trace will run indefinitely and must be stopped
 using <code>StopRecording</code>. Or by cleanly shutting down the daemon via

@@ -322,7 +322,7 @@ Actual behavior varies by layout.</p>
         <tr id="Key.APOSTROPHE">
 <td><h3 id="Key.APOSTROPHE" class="add-link hide-from-toc">APOSTROPHE</h3></td>
             <td><code>458804</code></td>
-            <td><p>Keyboard ' and &quot;</p>
+            <td><p>Keyboard ' and "</p>
 </td>
         </tr>
         <tr id="Key.GRAVE_ACCENT">

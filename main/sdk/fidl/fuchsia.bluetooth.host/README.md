@@ -104,7 +104,7 @@ instead.</p>
 <li>
 <p>If the peer is known to support the BR/EDR transport then a logical link over that
 transport will be established to the device. If the connection attempt is successful,
-local services registered using &quot;RequestProfile()&quot; will be available to the peer.
+local services registered using "RequestProfile()" will be available to the peer.
 Traditional services discovered on the peer will be notified to local services
 asynchronously.</p>
 </li>

@@ -11,7 +11,7 @@
 ## Device {#Device}
 *Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=13)*
 <p>A Device represents a unique physical camera present in the system. Only one client may connect
-to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
+to an unbound physical camera, however the "Rebind" method can be used to create multiple
 connections to it to be used by a coordinated set of clients.</p>
 
 

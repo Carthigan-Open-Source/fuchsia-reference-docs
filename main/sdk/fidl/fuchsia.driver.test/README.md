@@ -46,7 +46,7 @@ fake-resolver component to access the various directories and metadata of the te
 
 ### GetBootDirectory {#Internal.GetBootDirectory}
 
-<p>Get the '/boot' directory to be used for the &quot;fuchsia-boot:///&quot; resolver.
+<p>Get the '/boot' directory to be used for the "fuchsia-boot:///" resolver.
 If an invalid |boot_dir| is returned, the driver test realm's '/pkg' directory is
 treated as the boot directory.</p>
 
@@ -736,7 +736,7 @@ this to do anything meaningful.</p>
             <td><p>The list of driver component names that should be considered as boot drivers.
 Boot drivers are started in the boot-drivers collection which has more
 capabilities available to it.
-Entries should be the component name (eg: &quot;my_driver_component.cm&quot;).
+Entries should be the component name (eg: "my_driver_component.cm").
 Default: empty</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
 </td>

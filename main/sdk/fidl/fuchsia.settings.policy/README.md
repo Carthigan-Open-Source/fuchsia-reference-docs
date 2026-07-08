@@ -83,7 +83,7 @@ at 0% but still being able to hear audio.</p>
 added, it will automatically be raised to the specified minimum. Calls
 to set the volume below the minimum level will not fail, but the actual
 volume will stay above the specified minimum level.</p>
-<p>Note that the minimum volume limit is a limit on the internal &quot;true&quot;
+<p>Note that the minimum volume limit is a limit on the internal "true"
 volume level. If a maximum volume policy is set, the minimum that
 clients of fuchsia.settings.Audio will see is higher. See the
 documentation of the MAX volume transform for more information.</p>

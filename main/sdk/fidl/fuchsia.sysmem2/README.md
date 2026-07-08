@@ -50,7 +50,7 @@ sysmem by sending <code>BufferCollectionToken</code>s to those participants.</p>
 ### AllocateSharedCollection {#Allocator.AllocateSharedCollection}
 
 <p>Creates a root <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a>.</p>
-<p>The <code>BufferCollectionToken</code> can be &quot;duplicated&quot; for distribution to
+<p>The <code>BufferCollectionToken</code> can be "duplicated" for distribution to
 participants by using
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken.Duplicate'>BufferCollectionToken.Duplicate</a>. Each
 <code>BufferCollectionToken</code> can be converted into a
@@ -94,7 +94,7 @@ been populated with buffers - the participant must first also send
 <code>BufferCollection</code> client end.</p>
 <p>All <code>BufferCollectionToken</code>(s) duplicated from a root
 <code>BufferCollectionToken</code> (created via <code>AllocateSharedCollection</code>) must be
-&quot;turned in&quot; via <code>BindSharedCollection</code> (or <code>Release</code>ed), and all
+"turned in" via <code>BindSharedCollection</code> (or <code>Release</code>ed), and all
 existing <code>BufferCollection</code> client ends must have sent <code>SetConstraints</code>
 before the logical BufferCollection will be populated with buffers (or
 will fail if the overall set of constraints can't be satisfied).</p>
@@ -104,7 +104,7 @@ sent to sysmem using
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Allocator.AllocateSharedCollection'>Allocator.AllocateSharedCollection</a> or whose server
 end was sent to sysmem using
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken.Duplicate'>BufferCollectionToken.Duplicate</a>.  The token is
-being &quot;turned in&quot; in exchange for a
+being "turned in" in exchange for a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a>.</li>
 <li>request <code>buffer_collection_request</code> The server end of a
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> channel.  The sender retains the
@@ -136,7 +136,7 @@ about the corresponding sysmem logical buffer.</p>
 <p>Most callers will duplicate a VMO handle first and send the duplicate to
 this call.</p>
 <p>If the client has created a child VMO of a sysmem-provided VMO, that
-child VMO isn't considered a &quot;sysmem VMO&quot; for purposes of this call.</p>
+child VMO isn't considered a "sysmem VMO" for purposes of this call.</p>
 <ul>
 <li>request <code>vmo</code> A handle to a sysmem-provided VMO (or see errors).</li>
 <li>request <code>need_weak</code> Iff set to true, the response will have weak_vmo
@@ -419,10 +419,10 @@ the conditions are met (all holders of duplicates have closed their
 server end handle(s)). Also, thanks to how eventpair endponts work, the
 client end can (also) be duplicated without preventing the
 <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</p>
-<p>The server intentionally doesn't &quot;trust&quot; any signals set on the
+<p>The server intentionally doesn't "trust" any signals set on the
 <code>server_end</code>. This mechanism intentionally uses only
 <code>ZX_EVENTPAIR_PEER_CLOSED</code> set on the client end, which can't be set
-&quot;early&quot;, and is only set when all handles to the server end eventpair
+"early", and is only set when all handles to the server end eventpair
 are closed. No meaning is associated with any of the other signals, and
 clients should ignore any other signal bits on either end of the
 <code>eventpair</code>.</p>
@@ -511,11 +511,11 @@ tree rooted at the attached <a class='link' href='../fuchsia.sysmem2/'>fuchsia.s
 goes through the normal procedure of setting constraints or closing
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Node'>Node</a>(s), and then appearing to allocate buffers from
 clients' point of view, despite the possibility that all the buffers
-were actually allocated previously. This process is called &quot;logical
-allocation&quot;. Most instances of &quot;allocation&quot; in docs for other messages
-can also be read as &quot;allocation or logical allocation&quot; while remaining
-valid, but we just say &quot;allocation&quot; in most places for brevity/clarity
-of explanation, with the details of &quot;logical allocation&quot; left for the
+were actually allocated previously. This process is called "logical
+allocation". Most instances of "allocation" in docs for other messages
+can also be read as "allocation or logical allocation" while remaining
+valid, but we just say "allocation" in most places for brevity/clarity
+of explanation, with the details of "logical allocation" left for the
 docs here on <code>AttachToken</code>.</p>
 <p>Failure of an attached <code>Node</code> does not propagate to the parent of the
 attached <code>Node</code>. More generally, failure of a child <code>Node</code> is blocked
@@ -852,8 +852,7 @@ failing the buffer collection, ensure that AllChildrenPresent() has been
 sent, and send <code>Release</code> before closing the <code>BufferCollectionTokenGroup</code>
 client end.</p>
 <p>If <code>Release</code> occurs before
-[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the buffer collection will fail (triggered by reception of </code>Release<code>without prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean close requires </code>AllChildrenPresent<code>(if not already sent), then
-</code>Release`, then close client end.</p>
+[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the  buffer collection will fail (triggered by reception of </code>Release<code>without  prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause  buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean  close requires </code>AllChildrenPresent<code>(if not already sent), then </code>Release`, then close client end.</p>
 <p>If <code>Release</code> occurs after <code>AllChildrenPresent</code>, the children and all
 their constraints remain intact (just as they would if the
 <code>BufferCollectionTokenGroup</code> channel had remained open), and the client
@@ -1115,7 +1114,7 @@ child/delegate will need to send <code>SetWeakOk</code> before
 child nodes of this node created after this message plus all
 descendants of those nodes will behave as if <code>SetWeakOk</code> was sent on
 those nodes. Any child node of this node that was created before this
-message is not included. This setting is &quot;sticky&quot; in the sense that a
+message is not included. This setting is "sticky" in the sense that a
 subsequent <code>SetWeakOk</code> without this bool set to true does not reset
 the server-side bool. If this creates a problem for a participant, a
 workaround is to <code>SetWeakOk</code> with <code>for_child_nodes_also</code> true on child
@@ -1702,8 +1701,7 @@ failing the buffer collection, ensure that AllChildrenPresent() has been
 sent, and send <code>Release</code> before closing the <code>BufferCollectionTokenGroup</code>
 client end.</p>
 <p>If <code>Release</code> occurs before
-[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the buffer collection will fail (triggered by reception of </code>Release<code>without prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean close requires </code>AllChildrenPresent<code>(if not already sent), then
-</code>Release`, then close client end.</p>
+[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the  buffer collection will fail (triggered by reception of </code>Release<code>without  prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause  buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean  close requires </code>AllChildrenPresent<code>(if not already sent), then </code>Release`, then close client end.</p>
 <p>If <code>Release</code> occurs after <code>AllChildrenPresent</code>, the children and all
 their constraints remain intact (just as they would if the
 <code>BufferCollectionTokenGroup</code> channel had remained open), and the client
@@ -2016,7 +2014,7 @@ child/delegate will need to send <code>SetWeakOk</code> before
 child nodes of this node created after this message plus all
 descendants of those nodes will behave as if <code>SetWeakOk</code> was sent on
 those nodes. Any child node of this node that was created before this
-message is not included. This setting is &quot;sticky&quot; in the sense that a
+message is not included. This setting is "sticky" in the sense that a
 subsequent <code>SetWeakOk</code> without this bool set to true does not reset
 the server-side bool. If this creates a problem for a participant, a
 workaround is to <code>SetWeakOk</code> with <code>for_child_nodes_also</code> true on child
@@ -2122,7 +2120,7 @@ with parents higher priority than children, and left children higher
 priority than right children.</p>
 <p>When a particular child of a group is selected (whether provisionally during
 a constraints aggregation attempt, or as a final selection), the
-non-selection of other children of the group will &quot;hide&quot; any other groups
+non-selection of other children of the group will "hide" any other groups
 under those non-selected children.</p>
 <p>Within a logical allocation, aggregation is attempted first by provisionally
 selecting child 0 of the highest-priority group, and child 0 of the next
@@ -2551,8 +2549,7 @@ failing the buffer collection, ensure that AllChildrenPresent() has been
 sent, and send <code>Release</code> before closing the <code>BufferCollectionTokenGroup</code>
 client end.</p>
 <p>If <code>Release</code> occurs before
-[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the buffer collection will fail (triggered by reception of </code>Release<code>without prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean close requires </code>AllChildrenPresent<code>(if not already sent), then
-</code>Release`, then close client end.</p>
+[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the  buffer collection will fail (triggered by reception of </code>Release<code>without  prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause  buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean  close requires </code>AllChildrenPresent<code>(if not already sent), then </code>Release`, then close client end.</p>
 <p>If <code>Release</code> occurs after <code>AllChildrenPresent</code>, the children and all
 their constraints remain intact (just as they would if the
 <code>BufferCollectionTokenGroup</code> channel had remained open), and the client
@@ -2788,7 +2785,7 @@ child/delegate will need to send <code>SetWeakOk</code> before
 child nodes of this node created after this message plus all
 descendants of those nodes will behave as if <code>SetWeakOk</code> was sent on
 those nodes. Any child node of this node that was created before this
-message is not included. This setting is &quot;sticky&quot; in the sense that a
+message is not included. This setting is "sticky" in the sense that a
 subsequent <code>SetWeakOk</code> without this bool set to true does not reset
 the server-side bool. If this creates a problem for a participant, a
 workaround is to <code>SetWeakOk</code> with <code>for_child_nodes_also</code> true on child
@@ -3131,8 +3128,7 @@ failing the buffer collection, ensure that AllChildrenPresent() has been
 sent, and send <code>Release</code> before closing the <code>BufferCollectionTokenGroup</code>
 client end.</p>
 <p>If <code>Release</code> occurs before
-[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the buffer collection will fail (triggered by reception of </code>Release<code>without prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean close requires </code>AllChildrenPresent<code>(if not already sent), then
-</code>Release`, then close client end.</p>
+[<code>fuchsia.sysmem2/BufferCollectionTokenGroup.AllChildrenPresent], the  buffer collection will fail (triggered by reception of </code>Release<code>without  prior</code>AllChildrenPresent<code>). This is intentionally not analogous to how  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.Release'&gt;BufferCollection.Release&lt;/a&gt; without  &lt;a class='link' href='../fuchsia.sysmem2/'&gt;fuchsia.sysmem2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'&gt;BufferCollection.SetConstraints&lt;/a&gt; first doesn't cause  buffer collection failure. For a </code>BufferCollectionTokenGroup<code>, clean  close requires </code>AllChildrenPresent<code>(if not already sent), then </code>Release`, then close client end.</p>
 <p>If <code>Release</code> occurs after <code>AllChildrenPresent</code>, the children and all
 their constraints remain intact (just as they would if the
 <code>BufferCollectionTokenGroup</code> channel had remained open), and the client
@@ -3368,7 +3364,7 @@ child/delegate will need to send <code>SetWeakOk</code> before
 child nodes of this node created after this message plus all
 descendants of those nodes will behave as if <code>SetWeakOk</code> was sent on
 those nodes. Any child node of this node that was created before this
-message is not included. This setting is &quot;sticky&quot; in the sense that a
+message is not included. This setting is "sticky" in the sense that a
 subsequent <code>SetWeakOk</code> without this bool set to true does not reset
 the server-side bool. If this creates a problem for a participant, a
 workaround is to <code>SetWeakOk</code> with <code>for_child_nodes_also</code> true on child
@@ -3957,7 +3953,7 @@ in zx_status_t are deprecated.</p>
             <td><code>0</code></td>
             <td><p>This is not a valid error value in this error enum. The server will
 never send this value as a failure code. This value is not treated as
-&quot;success&quot;. In some languages, a locally default-initialized Error
+"success". In some languages, a locally default-initialized Error
 instance will have this value until it is initialized with a valid
 positive error code.</p>
 </td>
@@ -3974,12 +3970,12 @@ channel delivering this error.</p>
 closed from the client end unexpectedly (without sending
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Node.Release'>Node.Release</a> first), thereby causing failure of any
 nodes in the same tree or sub-tree. In this usage, the main thing that's
-relevant is it isn't the receiving client's &quot;fault&quot; - no reason to be
+relevant is it isn't the receiving client's "fault" - no reason to be
 more specific since there's probably nothing the receiving client could
 do about the error, at least not directly.</p>
 <p>As another example, this error can be used if a syscall that is normally
 expected to succeed fails unexpectedly, and there's no identified reason
-to &quot;blame&quot; the client.</p>
+to "blame" the client.</p>
 <p>A client should never require / depend on a particular cause of error
 continuing to result in UNSPECIFIED, as any particular error cause can
 potentially start resulting in a more specific error code in future.</p>
@@ -4513,7 +4509,7 @@ will be sent in response to
             </td>
             <td><p>Per-participant number of buffers that the participant may concurrently
 hold for its exclusive use for more than a transient duration (camp on).
-In this context, a &quot;transient&quot; duration is the time it takes to finish
+In this context, a "transient" duration is the time it takes to finish
 running a small amount of non-blocking code that finishes transfering
 away ownership of the buffer. Things like reading from storage, waiting
 on hardware that isn't already known to be done, or doing things like
@@ -4528,7 +4524,7 @@ transient duration concurrent with decode of the next frame.</p>
 for a transient duration) else processing may get stuck.</p>
 <p>When aggregating BufferCollectionConstraints, these values add.</p>
 <p>In testing scenarios, camping on more buffers than this for any
-significant duration (one screen refresh period is &quot;significant&quot; in this
+significant duration (one screen refresh period is "significant" in this
 context) may (ideally will) be flagged as a failure.  In testing
 scenarios, the participant may not be provided with more buffers than
 this concurrently.</p>
@@ -4615,7 +4611,7 @@ participant should still fill out the min_buffer_count_for_&#42; fields.</p>
 typically specify the minimum buffer size implicitly via
 <code>image_format_constraints</code>, and possibly specify only the max buffer
 size via <code>buffer_memory_constraints</code>.</p>
-<p>If un-set, the client is specifying &quot;don't care&quot; re. any buffer memory
+<p>If un-set, the client is specifying "don't care" re. any buffer memory
 constraints.</p>
 </td>
         </tr>
@@ -4778,7 +4774,7 @@ satisfied as well, else the allocation will fail.</p>
 a new field to SingleBufferSettings remains compatible with this
 mechanism without needing to update/rebuild all clients using this
 mechanism to copy the new field.</p>
-<p>This field is a VMO rather than a &quot;handle to a SingleBufferSettings&quot;
+<p>This field is a VMO rather than a "handle to a SingleBufferSettings"
 (or similar) to avoid this field causing allocation failure when
 there are zero actual still-existing buffers to match (in which case
 not setting this field is better than letting an already-gone buffer
@@ -4986,7 +4982,7 @@ constraints known to the client, and this field should not be set.</p>
             <td><p>When false, physical pages of a buffer VMO can be non-contiguous. When
 true, physical pages of a buffer VMO must be sequentially contiguous. A
 client that doesn't require physically contiguous VMOs must still accept
-physically contiguous VMOs or &quot;physical&quot; VMOs.</p>
+physically contiguous VMOs or "physical" VMOs.</p>
 </td>
         </tr>
         <tr id="BufferMemoryConstraints.secure_required">
@@ -5033,7 +5029,7 @@ buffers (when they should) without needing to do any CPU cache ops.</p>
 (with CPU cache state such that the RAM data won't get corrupted by a
 dirty CPU cache line writing incorrect data to RAM), and a consumer
 reading using the CPU must invalidate CPU cache before reading (the
-producer doesn't guarantee zero stale &quot;clean&quot; cache lines).</p>
+producer doesn't guarantee zero stale "clean" cache lines).</p>
 <p>In other words, if a producer participant uses the CPU to write data on
 a non-cache-coherent architecture such as arm, the producer must flush
 the data to RAM before indicating to another participant that the buffer
@@ -5483,7 +5479,7 @@ buffer collection.</p>
 <p>Then the lowest-cost format is chosen for that buffer collection among
 the formats that are mutually suppored by all the participants of that
 buffer collection.</p>
-<p>The main intent of this field is to allow &quot;waving off&quot; a format that
+<p>The main intent of this field is to allow "waving off" a format that
 works, but doesn't perform well, for a particular combination of usages.
 In that case the cost can be set high when the problematic combination
 of usage bits is set. The format will still be chosen if this format is
@@ -5557,8 +5553,8 @@ schema and mechanism described in comments in the
 fuchsia.sysmem.heap.bind file.</p>
 <p>Examples:</p>
 <ul>
-<li>&quot;fuchsia.sysmem.heap.HEAP_TYPE.SYSTEM_RAM&quot;</li>
-<li>&quot;fuchsia.goldfish.platform.sysmem.heap.HEAP_TYPE.HOST_VISIBLE&quot;</li>
+<li>"fuchsia.sysmem.heap.HEAP_TYPE.SYSTEM_RAM"</li>
+<li>"fuchsia.goldfish.platform.sysmem.heap.HEAP_TYPE.HOST_VISIBLE"</li>
 </ul>
 </td>
         </tr>
@@ -5731,8 +5727,8 @@ height separately, if there is no enforced max, that sub-field will be
             </td>
             <td><p>The minimum number of bytes per row, including any padding beyond the
 last image data in a row.</p>
-<p>This is sometimes called the &quot;stride in bytes&quot; or the &quot;line to line
-offset&quot;. For single-plane formats, this is the number of bytes per row
+<p>This is sometimes called the "stride in bytes" or the "line to line
+offset". For single-plane formats, this is the number of bytes per row
 of pixels. For multi-plane formats, this is the number of bytes per row
 of samples in plane 0 (for example, the number of bytes per row of luma
 samples in the case of a multi-plane YUV format). For multi-plane
@@ -5742,13 +5738,13 @@ row.</p>
 <p>When sending <code>ImageFormatConstraints</code> to sysmem, setting this field is
 optional. Not setting this field is recommended unless the participant
 needs to force the <code>bytes_per_row</code> to be larger than the minimum value
-implied by <code>min_size.width</code>, the &quot;stride bytes per width pixel&quot; of the
+implied by <code>min_size.width</code>, the "stride bytes per width pixel" of the
 <code>pixel_format</code> plus <code>pixel_format_modifier</code> (see also
 <code>ImageFormatStrideBytesPerWidthPixel</code>), and <code>bytes_per_row_divisor</code>.</p>
 <p>When this structure is received from sysmem, this field will always be
 set (when the parent structure is present), and will always be at least
-the value implied by <code>min_size.width</code>, the &quot;stride bytes per width
-pixel&quot; of the <code>pixel_format</code> plus <code>pixel_format_modifier</code>, and
+the value implied by <code>min_size.width</code>, the "stride bytes per width
+pixel" of the <code>pixel_format</code> plus <code>pixel_format_modifier</code>, and
 <code>bytes_per_row_divisor</code>.</p>
 <p>Some producer participants may prefer to simply set
 <code>ImageFormat.bytes_per_row</code> to
@@ -5769,7 +5765,7 @@ just calculate the <code>bytes_per_row</code> directly.</p>
             <td><p>The maximum number of bytes per row, including any padding beyond the
 last image data in a row.</p>
 <p>When sent to sysmem, must be &gt;= the value implied by <code>max_size.width</code>,
-&quot;stride bytes per width pixel&quot;, and <code>bytes_per_row_divisor</code>, or
+"stride bytes per width pixel", and <code>bytes_per_row_divisor</code>, or
 constraints aggregation will fail. Un-set means the participant doesn't
 need/want to set a strict max.</p>
 <p>Sending to sysmem, un-set is treated as 0xFFFFFFFF.</p>
@@ -5922,7 +5918,7 @@ is to ensure that `bytes_per_row' will be a multiple of the pixel size
 in bytes.</p>
 <p>Prefer to use <code>size_alignment.width</code> when the intent is to ensure that
 the width in pixels is aligned. In contrast, this field can specify that
-the &quot;stride in bytes&quot; (byte offset from start of image to start of row n
+the "stride in bytes" (byte offset from start of image to start of row n
 minus byte offset from start of image to start of row n-1, with result
 in bytes) needs to be aligned to the specified number of bytes. For
 example, when <code>PixelFormat.BGR24</code> (24 bit color; 3 bytes per pixel) is
@@ -5932,10 +5928,10 @@ imply some padding bytes at the end of each row of pixels, before the
 start of the next row of pixels.</p>
 <p>While any value of <code>bytes_per_row_divisor</code> could instead be enforced by
 setting <code>size_alignment.width</code> to the least-common-multiple of the
-&quot;stride bytes per width pixel&quot; and the stride alignment requirement,
+"stride bytes per width pixel" and the stride alignment requirement,
 enforcing the stride alignment requirement that way can lead to more
 padding than necessary (implying larger buffer than necessary), and can
-also result in a &quot;fake&quot; <code>size.width</code> values that other participants
+also result in a "fake" <code>size.width</code> values that other participants
 would need to care about; this field exists to avoid that situation.
 Instead, the stride alignment requirement in bytes is specified directly
 here.</p>
@@ -6004,10 +6000,10 @@ not be any other entry (considering all the entries under
 <a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#PixelFormatModifier.DO_NOT_CARE'>PixelFormatModifier.DO_NOT_CARE</a> (but not both, for
 purposes of this example) can be combined with a
 <code>PixelFormatAndModifier</code> from a separate participant with the other
-field indicating &quot;do not care&quot;, resulting in a complete
+field indicating "do not care", resulting in a complete
 <code>PixelFormatAndModifier</code> that can succeed allocation. However, at least
 for now, it's not permitted for a single participant to specify two
-separate <code>PixelFormatAndModifier</code> values which have &quot;do not care&quot; in
+separate <code>PixelFormatAndModifier</code> values which have "do not care" in
 different fields. This does not prohibit a single
 <code>PixelFormatAndModifier</code> with both <code>PixelFormat.DO_NOT_CARE</code> and
 <code>PixelFormatModifier.DO_NOT_CARE</code> (which is only a single
@@ -6113,7 +6109,7 @@ it's covered by another entry.</p>
 <code>required_max_size_list</code> to ensure the buffer actually has the capacity
 to store an image that has both width and height less than or equal to
 the entry's width and height respectively. See
-<code>BufferMemorySettings.size_bytes</code> for more on what &quot;capacity&quot; means
+<code>BufferMemorySettings.size_bytes</code> for more on what "capacity" means
 here.</p>
 <p>A typical usage of more than one entry in this list would be specifying
 that each buffer needs to be able to store up to a given portrait size
@@ -6135,8 +6131,8 @@ entries are removed.</p>
 pixel data in blocks of the specified size, even for the lower right
 pixel whose access block can extend beyond that pixel, sometimes
 requiring more page(s) in the VMO to avoid access fault or out-of-bounds
-DMA. The extra &quot;pixel&quot; data of blocks on the right and bottom will not
-overlap with any other pixel (or &quot;pixel&quot;) data.</p>
+DMA. The extra "pixel" data of blocks on the right and bottom will not
+overlap with any other pixel (or "pixel") data.</p>
 <p>At least for now this field is only accepted for linear single-plane
 formats. This corresponds to <code>PixelFormatModifier.Linear</code> and
 <code>ImageFormatPlaneByteOffset</code> returning false when plane is 1.</p>
@@ -6150,7 +6146,7 @@ different participant to correctly locate the data of any pixel. The
 accesses by the block-accessing participant just need to remain within
 the VMO, so that all accesses remain within the VMO's pages.</p>
 <p>This field ensures the VMO size is sufficient to store the lower right
-&quot;pixel&quot; of the lower right block, but by design, that &quot;pixel&quot; data is
+"pixel" of the lower right block, but by design, that "pixel" data is
 not necessarily within <code>BufferMemorySettings.size_bytes</code>. Participants
 specifying <code>pad_for_block_size</code> are allowed to access beyond
 <code>BufferMemorySettings.size_bytes</code>. Block access per <code>pad_for_block_size</code>

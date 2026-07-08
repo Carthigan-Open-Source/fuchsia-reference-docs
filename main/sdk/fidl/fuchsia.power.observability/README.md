@@ -8,8 +8,8 @@
 in Inspect output associate well with their meaning.</p>
 <p>Some conventions used for uniform reporting:</p>
 <ul>
-<li>All timestamps are expressed in nanoseconds, and suffixed with &quot;_ns&quot;.</li>
-<li>All durations are expressed in nanoseconds, and suffixed with &quot;_ns&quot;.</li>
+<li>All timestamps are expressed in nanoseconds, and suffixed with "_ns".</li>
+<li>All durations are expressed in nanoseconds, and suffixed with "_ns".</li>
 <li>All plain counters are suffixed with <code>_count</code>.</li>
 <li>All node constant names are suffixed with <code>_NODE</code>.</li>
 </ul>

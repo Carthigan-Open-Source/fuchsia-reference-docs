@@ -244,7 +244,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code><a class='link' href='#Method'>Method</a></code>
             </td>
             <td><p>The HTTP method if applicable.</p>
-<p>Defaults to &quot;GET&quot;.</p>
+<p>Defaults to "GET".</p>
 </td>
         </tr>
         <tr id="Request.url">
@@ -273,7 +273,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code><a class='link' href='#Body'>Body</a></code>
             </td>
             <td><p>The payload for the request body. For HTTP requests, the method must be
-set to &quot;POST&quot; or &quot;PUT&quot;. If a buffer is used for the body, a
+set to "POST" or "PUT". If a buffer is used for the body, a
 Content-Length header will automatically be added.</p>
 </td>
         </tr>

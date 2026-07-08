@@ -87,8 +87,8 @@ occurred, if one exists, and all touch button events going forward.</p>
 
 ## DisplayBacklight {#DisplayBacklight}
 *Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=21)*
-<p>Manipulates global policy for display backlight. Serves as the main &quot;front
-end&quot; interface for usage by UX components; other protocols (such as
+<p>Manipulates global policy for display backlight. Serves as the main "front
+end" interface for usage by UX components; other protocols (such as
 fuchsia.ui.scenic.Session and fuchsia.hardware.display.Controller) act as
 implementation.</p>
 <p>Global Scope. All displays, in all display controllers, are affected uniformly.</p>

@@ -225,7 +225,7 @@ in <code>fuchsia.hardware.display.Info</code>.</p>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#VecF'>VecF</a></code>
             </td>
-            <td><p>The number of physical pixels per &quot;logical&quot; pixel, for example as in
+            <td><p>The number of physical pixels per "logical" pixel, for example as in
 <code>fuchsia.ui.composition.LayoutInfo.logical_size</code>.  It provides an indication
 of the size of image buffers that should be allocated.  This value would typically
 be used by a component near the root of the scene graph to set a scale for the rest

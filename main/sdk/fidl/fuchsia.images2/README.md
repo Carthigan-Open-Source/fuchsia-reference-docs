@@ -25,12 +25,12 @@ combination of <code>PixelFormat</code> and <code>ColorSpace</code> is potential
 <p>Generally, a <code>ColorSpace</code> is not supported for any <code>PixelFormat</code> whose
 bits-per-sample isn't compatible with the color space's spec, nor for any
 <code>PixelFormat</code> which is a mismatch in terms of RGB vs. YUV.</p>
-<p>The &quot;limited range&quot; in comments below refers to where black and white are
+<p>The "limited range" in comments below refers to where black and white are
 defined to be (and simimlar for chroma), but should not be interpreted as
-guaranteeing that there won't be values outside the nominal &quot;limited range&quot;.
-In other words, &quot;limited range&quot; doesn't necessarily mean there won't be any
-values below black or above white, or outside the &quot;limited&quot; chroma range.
-For &quot;full range&quot;, black is 0 and white is the max possible/permitted numeric
+guaranteeing that there won't be values outside the nominal "limited range".
+In other words, "limited range" doesn't necessarily mean there won't be any
+values below black or above white, or outside the "limited" chroma range.
+For "full range", black is 0 and white is the max possible/permitted numeric
 value (and similar for chroma).</p>
 
 <table>
@@ -50,25 +50,25 @@ value (and similar for chroma).</p>
         <tr id="ColorSpace.REC601_NTSC">
 <td><h3 id="ColorSpace.REC601_NTSC" class="add-link hide-from-toc">REC601_NTSC</h3></td>
             <td><code>2</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, limited range</p>
+            <td><p>601 NTSC ("525 line") YCbCr primaries, limited range</p>
 </td>
         </tr>
         <tr id="ColorSpace.REC601_NTSC_FULL_RANGE">
 <td><h3 id="ColorSpace.REC601_NTSC_FULL_RANGE" class="add-link hide-from-toc">REC601_NTSC_FULL_RANGE</h3></td>
             <td><code>3</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, full range</p>
+            <td><p>601 NTSC ("525 line") YCbCr primaries, full range</p>
 </td>
         </tr>
         <tr id="ColorSpace.REC601_PAL">
 <td><h3 id="ColorSpace.REC601_PAL" class="add-link hide-from-toc">REC601_PAL</h3></td>
             <td><code>4</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, limited range</p>
+            <td><p>601 PAL ("625 line") YCbCr primaries, limited range</p>
 </td>
         </tr>
         <tr id="ColorSpace.REC601_PAL_FULL_RANGE">
 <td><h3 id="ColorSpace.REC601_PAL_FULL_RANGE" class="add-link hide-from-toc">REC601_PAL_FULL_RANGE</h3></td>
             <td><code>5</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, full range</p>
+            <td><p>601 PAL ("625 line") YCbCr primaries, full range</p>
 </td>
         </tr>
         <tr id="ColorSpace.REC709">
@@ -82,7 +82,7 @@ value (and similar for chroma).</p>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc), 10 or 12 bit according to
 <code>PixelFormat</code>, with primaries, limited range (not full range), transfer
-function (&quot;gamma&quot;), etc all per spec, wide color gamut SDR</p>
+function ("gamma"), etc all per spec, wide color gamut SDR</p>
 </td>
         </tr>
         <tr id="ColorSpace.REC2100">
@@ -91,7 +91,7 @@ function (&quot;gamma&quot;), etc all per spec, wide color gamut SDR</p>
             <td><p>2100 YCbCr (not RGB, not ICtCp), 10 or 12 bit according to
 <code>PixelFormat</code>, BT.2020 primaries (same wide color gamut as REC2020),
 limited range (not full range), PQ (aka SMPTE ST 2084) HDR transfer
-function (not HLG, not SDR &quot;gamma&quot; used by REC2020 and REC709), wide
+function (not HLG, not SDR "gamma" used by REC2020 and REC709), wide
 color gamut HDR</p>
 </td>
         </tr>
@@ -360,7 +360,7 @@ values can be used to help create or interpret a <code>PixelFormatModifier</code
 in terms of vendor-specific bitfields.</p>
 <p>When the <code>pixel_format_modifier</code> is set to a supported value (excluding
 <code>DO_NOT_CARE</code>, <code>INVALID</code>, <code>LINEAR</code>), the arrangement of pixel data otherwise
-specified by the <code>pixel_format</code> field is &quot;modified&quot;, typically to allow for
+specified by the <code>pixel_format</code> field is "modified", typically to allow for
 some combination of tiling, compression (typically lossless, typically for
 memory bandwidth reduction not framebuffer size reduction), transaction
 elimination, dirt tracking, but typically not modifying the bit depth of the
@@ -368,8 +368,8 @@ elimination, dirt tracking, but typically not modifying the bit depth of the
 involved, or similar. The <code>pixel_format</code> field often still needs to be set
 to a valid supported value that works in combination with the
 <code>pixel_format_modifier</code>, and that <code>pixel_format</code> value can also contribute
-to the overall meaning of the <code>ImageFormat</code>. In other words, the &quot;modifier&quot;
-part of the name is more accurate than &quot;override&quot; would be.</p>
+to the overall meaning of the <code>ImageFormat</code>. In other words, the "modifier"
+part of the name is more accurate than "override" would be.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -534,33 +534,33 @@ not to be displayed.  See <code>display_rect</code>.</p>
 of bytes per row in the Y plane.</p>
 <p>When this field is not set, there is no padding at the end of each row
 of pixels. In other words, when not set, the stride is equal to the
-&quot;stride bytes per width pixel&quot; times the <code>size.width</code>.</p>
-<p>When set, the value in this field must be &gt;= the &quot;stride bytes per width
-pixel&quot; times the <code>size.width</code>. If equal, there is no padding at the end
+"stride bytes per width pixel" times the <code>size.width</code>.</p>
+<p>When set, the value in this field must be &gt;= the "stride bytes per width
+pixel" times the <code>size.width</code>. If equal, there is no padding at the end
 of each row of pixels. If greater, the difference is how much padding is
 at the end of each row of pixels, in bytes.</p>
 <p>This field has no assigned meaning when 'pixel_format_modifier' isn't
 'PixelFormatModifier::Linear'. Instead participants are expected to
 implicitly know that a tiled (not linear) format will contain <code>size</code>
 pixels by rounding up to the closest tile boundary greater than or equal
-to width and same separately for height, without any &quot;extra&quot; tiles in
+to width and same separately for height, without any "extra" tiles in
 either direction. Tiled (not linear) formats don't have any way to
 specify more blocks in either direction than are implied by <code>size</code>. When
 relevant consumers support display_rect, <code>size</code> can imply more tiles
 than display_rect touches.</p>
-<p>This is not &quot;row stride in pixels&quot;, nor is it &quot;per-pixel stride&quot; (which
+<p>This is not "row stride in pixels", nor is it "per-pixel stride" (which
 themselves are two different things both distinct from bytes_per_row).</p>
-<p>The number in this field is also known as the &quot;row stride in bytes&quot;,
-&quot;line to line offset in bytes&quot;, &quot;row to row offset in bytes&quot;, and other
-variants of these names, sometimes just &quot;stride&quot;, but only when
+<p>The number in this field is also known as the "row stride in bytes",
+"line to line offset in bytes", "row to row offset in bytes", and other
+variants of these names, sometimes just "stride", but only when
 understood to be in bytes.</p>
-<p>Regarding &quot;row stride in pixels&quot; vs <code>bytes_per_row</code>, as an example, it's
+<p>Regarding "row stride in pixels" vs <code>bytes_per_row</code>, as an example, it's
 not uncommon for BGR24 (3 bytes per pixel) to have some padding at the
 end of each row so that each row of pixels starts at a 4 byte aligned
 offset from the start of the image. That padding's size is not
-necessarily divisible by the size in bytes of a pixel (&quot;stride bytes per
-width pixel&quot;), so we indicate the padding using this field rather than
-trying to incorporate the padding as a larger &quot;fake&quot; <code>size.width</code>.</p>
+necessarily divisible by the size in bytes of a pixel ("stride bytes per
+width pixel"), so we indicate the padding using this field rather than
+trying to incorporate the padding as a larger "fake" <code>size.width</code>.</p>
 <p>When <code>pixel_format_modifier</code> == <code>PixelFormatModifier.Linear</code>, this is
 the offset in bytes of byte 0 of row 1 of plane 0 minus the offset in
 bytes of byte 0 of row 0 of plane 0.</p>
@@ -574,7 +574,7 @@ bytes of byte 0 of row 0 of plane 0.</p>
             </td>
             <td><p>The rect within a frame that's for display. This is the location and
 size in pixels of the rectangle of pixels that should be displayed, when
-displaying the &quot;whole image&quot; in a UI display sense.</p>
+displaying the "whole image" in a UI display sense.</p>
 <p>The <code>x</code> + <code>width</code> must be &lt;= <code>size.width</code>, and the <code>y</code> + <code>height</code> must
 be &lt;= <code>size.height</code>.</p>
 <p>For output from a video decoder, pixels outside the display_rect are
@@ -623,7 +623,7 @@ and may or may not contain any real image data. Typically anything that
 looks like real image data in these regions is only an artifact of video
 compression and the existence of the remainder of a macroblock which can
 be referenced by later frames despite not being within the displayed
-region, and not really any additional &quot;real&quot; pixels from the source. The
+region, and not really any additional "real" pixels from the source. The
 pixel values in this region are defined by the codec decode process and
 must be retained for correct decoder operation. Typically the pixels
 inside valid_size but outside display_rect will be up to the size of a

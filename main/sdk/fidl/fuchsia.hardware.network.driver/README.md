@@ -217,7 +217,7 @@ order as long as <a class='link' href='#MAX_PORTS'>MAX_PORTS</a> is not exceeded
 call. Number of buffers in a single call must be limited to the
 <a class='link' href='#DeviceInfo.rx_depth'>DeviceInfo.rx_depth</a> reported by the <code>NetworkDeviceImpl</code> that is
 returning the buffers.</p>
-<p>Buffers with zero length are considered &quot;unfulfilled&quot;. They're not
+<p>Buffers with zero length are considered "unfulfilled". They're not
 reported to any sessions and the buffer space comprising them may be
 reused. Devices should return any outstanding buffer space as
 unfulfilled on stop. See <a class='link' href='#NetworkDeviceImpl.Stop'>NetworkDeviceImpl.Stop</a>.</p>
@@ -275,7 +275,7 @@ that are being returned.</p>
 
 <p>Transfers a receive wake lease up to the application.</p>
 <p>Devices that allow applications to fully deal with a frame after a wake
-from network traffic may use this method as a &quot;lease baton passing&quot;
+from network traffic may use this method as a "lease baton passing"
 strategy. Applications that support wake handling hold on to the lease
 until the rx traffic is fully processed.</p>
 <p>Devices must keep track of the number of rx frames sent over
@@ -460,7 +460,7 @@ the device.</p>
 <p>Initializes the network device.</p>
 <p><code>Init</code> is only called once during the lifetime of the device to register
 <code>iface</code> as the callback target for the Network Device implementation.</p>
-<p>Upon initialization, the device is expected to be in the &quot;Stopped&quot;
+<p>Upon initialization, the device is expected to be in the "Stopped"
 state, the <code>Start</code> method will be called once the data path needs to be
 opened.</p>
 <ul>
@@ -1260,7 +1260,7 @@ Required.</p>
 <p>New buffer notifications from <a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a> may be skipped while
 the number of rx buffers held by the implementation is larger than
 <code>rx_threshold</code>. It is invalid to provide a value larger than <code>rx_depth</code>.
-<code>rx_threshold = rx_depth</code> is functionally equivalent to <code>rx_threshold = rx_depth - 1</code>.</p>
+<code>rx_threshold = rx_depth</code> is functionally equivalent to <code>rx_threshold =  rx_depth - 1</code>.</p>
 <p>A large value (close to <code>rx_depth</code>) may cause considerable CPU thrash
 for small rx completion transaction sizes, while a small value may cause
 the implementation to be starved of buffers. The typical choice of value

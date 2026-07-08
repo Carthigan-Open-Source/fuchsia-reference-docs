@@ -113,8 +113,8 @@ fire due to an error.</p>
 the caller that <em>at least</em> the requested amount of time has expired. The
 alarm may fire later than the requested amount of time at the discretion of
 the server implementing this API.</p>
-<p>When this notification happens, we say that the wake alarm has &quot;fired&quot;.</p>
-<p>A &quot;wake&quot; alarm firing also ensures that the system comes back from a reduced
+<p>When this notification happens, we say that the wake alarm has "fired".</p>
+<p>A "wake" alarm firing also ensures that the system comes back from a reduced
 power state if needed, so that it can notify the caller.</p>
 <p>The general shape of a wake alarm API has three parts:</p>
 <ul>
@@ -231,7 +231,7 @@ or the alarm is canceled. This return style is required for some
 clients, such as Starnix, which rely on FIDL response tallying to guide
 their power management strategy.</p>
 <p>As an example, under Starnix, a response to this request will cause a
-Starnix container to be unsuspended (&quot;woken up&quot;). This is a critical
+Starnix container to be unsuspended ("woken up"). This is a critical
 behavior for suspend correctness under Starnix. Using the [Notifier]
 approach would side-step this mechanism and result in incorrect wake
 behavior under Starnix.</p>
@@ -292,7 +292,7 @@ as an empty <code>alarm_id</code>.</li>
 <p>Similar to [SetAndWait], except the alarm is scheduled on the UTC
 timeline.</p>
 <p>Refer to [SetAndWait] documentation for the functionality details, and
-especially see the section &quot;Return value&quot; for the return value
+especially see the section "Return value" for the return value
 subtleties.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
@@ -358,7 +358,7 @@ it harder to provide a timestamp set on the wrong timeline.</p>
 <h2>Usage note</h2>
 <p>Timestamps that reference the UTC timeline are unusual. This is because
 the UTC timeline is actively adjusted to match the external notion of
-accurate UTC time, and can change the rate, or can even &quot;jump&quot; both
+accurate UTC time, and can change the rate, or can even "jump" both
 forwards or backwards. Adjusting the notion of the UTC time manually
 can pull in or push out deadlines tied to this timeline.</p>
 <p>This is why it is always recommended to use the UTC timeline only to

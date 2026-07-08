@@ -105,7 +105,7 @@ of this domain compared to others in the system.</p>
                 <code>vector&lt;uint32&gt;:4</code>
             </td>
             <td><p>The index of the GPIO to use for each SPI device. GPIOs are expected to be fragments named
-&quot;gpio-cs-n&quot;, where n is the valued stored in <code>cs</code>.
+"gpio-cs-n", where n is the valued stored in <code>cs</code>.
 Alternatively, entries may be set to <code>CS_CLIENT_MANAGED</code> to indicate that the client driver
 will manage the cs GPIO for this chip (or that cs isn't needed).</p>
 </td>

@@ -505,7 +505,7 @@ Events at this time. Try again later. This condition should be rare.</p>
                 <code>uint32</code>
             </td>
             <td><p>The customer ID. If omitted (i.e. set to 0) then it defaults to the
-customer ID for the default &quot;fuchsia&quot; customer.</p>
+customer ID for the default "fuchsia" customer.</p>
 </td>
         </tr>
         <tr id="ProjectSpec.project_id">

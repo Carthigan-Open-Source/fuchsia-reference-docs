@@ -96,7 +96,7 @@
 
 ### Watch {#Charger.Watch}
 
-<p>Change notification for charger state using a &quot;hanging-get&quot; pattern.</p>
+<p>Change notification for charger state using a "hanging-get" pattern.</p>
 <p>Follows the same semantics and power management rules as
 <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Source.Watch'>Source.Watch</a>.</p>
 

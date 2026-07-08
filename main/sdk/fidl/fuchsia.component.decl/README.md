@@ -226,8 +226,8 @@ Type: <code>uint32</code>
         <tr id="AllowedOffers.STATIC_ONLY">
 <td><h3 id="AllowedOffers.STATIC_ONLY" class="add-link hide-from-toc">STATIC_ONLY</h3></td>
             <td><code>1</code></td>
-            <td><p>Only static offers may target components in the collection. &quot;Static
-offers&quot; are the offers in the <code>ComponentDecl</code> that target the collection
+            <td><p>Only static offers may target components in the collection. "Static
+offers" are the offers in the <code>ComponentDecl</code> that target the collection
 itself.</p>
 <p>This is the default behavior.</p>
 </td>
@@ -236,8 +236,8 @@ itself.</p>
 <td><h3 id="AllowedOffers.STATIC_AND_DYNAMIC" class="add-link hide-from-toc">STATIC_AND_DYNAMIC</h3></td>
             <td><code>2</code></td>
             <td><p>Both static offers and dynamic offers may target components in the
-collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl</code> that
-target the collection itself. &quot;Dynamic offers&quot; are additional offers
+collection. "Static offers" are the offers in the <code>ComponentDecl</code> that
+target the collection itself. "Dynamic offers" are additional offers
 that are passed to <code>CreateChild</code> at runtime.</p>
 </td>
         </tr>
@@ -2659,7 +2659,7 @@ to the runner when executing this program.</p>
 <p>For instance, this might contain a path to the program's executable
 image, or program arguments.</p>
 <ul>
-<li>The keys represent namespaced properties, delimited by &quot;.&quot;.</li>
+<li>The keys represent namespaced properties, delimited by ".".</li>
 <li>Properties may be nested in values, but only in the case of an object
 vector.</li>
 </ul>
@@ -4338,9 +4338,9 @@ Type: <code>uint32</code>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
             <td><p>Path in a dictionary. The format is similar to a directory path, except no <code>.</code> or <code>..</code>.
 is allowed and each path segment must conform to the format of the <code>name</code> type.</p>
-<p>The &quot;dirname&quot; (first to the penultimate segment, or empty if there is one
+<p>The "dirname" (first to the penultimate segment, or empty if there is one
 segment) represents a sequence of nested dictionaries.
-The &quot;basename&quot; (last segment) identifies a capability in the last nested
+The "basename" (last segment) identifies a capability in the last nested
 dictionary.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>

@@ -48,7 +48,7 @@ TODO(b/454722784): Consider removing this in the future.</p>
 
 <p>Returns a list of <a class='link' href='../fuchsia.hardware.power.suspend/'>fuchsia.hardware.power.suspend</a>/<a class='link' href='../fuchsia.hardware.power.suspend/#SuspendState'>SuspendState</a> supported.
 by the system. The system must return at least 1 suspend state which
-corresponds to the &quot;suspend-to-idle&quot; state but may return up to
+corresponds to the "suspend-to-idle" state but may return up to
 <a class='link' href='../fuchsia.hardware.power.suspend/'>fuchsia.hardware.power.suspend</a>/<a class='link' href='../fuchsia.hardware.power.suspend/#MAX_SUSPEND_STATES'>MAX_SUSPEND_STATES</a> states.
 The suspend states must be ordered in order of decreasing
 <code>resume_latency</code> (and thereby increasing power consumption).

@@ -33,7 +33,7 @@ call with a <code>StopLogging</code> call, after which the only reason for The
 logger to be active would be a conflict with another client.</p>
 <ul>
 <li>request <code>client_id</code> String format Id of the client. Client may choose
-any Id with a maximum byte size of 8 (e.g., &quot;ffxTest&quot;).</li>
+any Id with a maximum byte size of 8 (e.g., "ffxTest").</li>
 <li>request <code>metrics</code> Type of the metrics to be polled and logged.</li>
 <li>request <code>duration_ms</code> Duration of logging in milliseconds. After this
 duration, polling and logging will cease.</li>
@@ -104,7 +104,7 @@ different metrics. Logging will only end upon a <code>StopLogging</code> call.</
 ensure that logging terminates even if the test crashes.</p>
 <ul>
 <li>request <code>client_id</code> String format Id of the client. Client may choose
-any Id with a maximum byte size of 8 (e.g., &quot;ffxTest&quot;).</li>
+any Id with a maximum byte size of 8 (e.g., "ffxTest").</li>
 <li>request <code>metrics</code> Type of the metrics to be polled and logged.</li>
 <li>request <code>output_samples_to_syslog</code> Toggle for outputting raw data to
 syslog.</li>

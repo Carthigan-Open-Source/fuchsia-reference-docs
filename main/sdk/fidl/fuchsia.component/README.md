@@ -748,7 +748,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
 <p>Opens the exposed directory of a child component. When this function
 successfully returns, <code>exposed_dir</code> is bound to a directory that
 contains the capabilities which the child exposed to its realm via
-<code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in the
+<code>ComponentDecl.exposes</code> (specified via "expose" declarations in the
 component's manifest). The child component will not start as a result of
 this call.</p>
 <p><code>exposed_dir</code> is open as long as <code>child</code> exists.</p>
@@ -1640,7 +1640,7 @@ parent's <code>ComponentDecl</code> that target the collection.</p>
 <p>Any kind of offer (e.g., protocol, directory) can be used as a dynamic
 offer. Any source that would be valid for a static offer is also valid
 for a dynamic offer. Additionally, unlike static offers, dynamic offers
-can use a &quot;sibling&quot; dynamic child component as a source by setting the
+can use a "sibling" dynamic child component as a source by setting the
 source to a <code>ChildRef</code> that sets the <code>collection</code> field.</p>
 <p>Dynamic offers always target the newly created child component. As a
 result, <code>OfferDecl</code>s in <code>dynamic_offers</code> must not set the <code>target</code>
@@ -1843,7 +1843,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
                 <code>string:4095</code>
             </td>
             <td><p>The mount point for the directory, including a
-leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
+leading slash. For example: "/pkg", "/svc", or "/config/data".</p>
 </td>
         </tr>
         <tr id="NamespaceEntry.directory">

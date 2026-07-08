@@ -21,39 +21,39 @@ The socket is closed by the server after all the data is written into
 it.</p>
 <p>TODO(https://fxbug.dev/42073090): Document the schema of the JSON.</p>
 <p>Sample output:
-{&quot;Capture&quot;:
+{"Capture":
 {
-&quot;Time&quot;:28477260758625,
-&quot;Kernel&quot;:{
-&quot;total&quot;:1610612736,
-&quot;free&quot;:170565632,
-&quot;wired&quot;:67395584,
-&quot;total_heap&quot;:30904320,
-&quot;free_heap&quot;:1873728,
-&quot;vmo&quot;:1276194816,
-&quot;mmu&quot;:65294336,
-&quot;ipc&quot;:196608,
-&quot;other&quot;:61440
+"Time":28477260758625,
+"Kernel":{
+"total":1610612736,
+"free":170565632,
+"wired":67395584,
+"total_heap":30904320,
+"free_heap":1873728,
+"vmo":1276194816,
+"mmu":65294336,
+"ipc":196608,
+"other":61440
 },
-&quot;Processes&quot;:[
-[&quot;koid&quot;,&quot;name&quot;,&quot;vmos&quot;],
-[47325,&quot;fonts.cm&quot;,[47353, ...]],
+"Processes":[
+["koid","name","vmos"],
+[47325,"fonts.cm",[47353, ...]],
 ...
 ],
-&quot;VmoNames&quot;:[&quot;scudo:primary&quot;, ...],
-&quot;Vmos&quot;:[
-[&quot;koid&quot;,&quot;name&quot;,&quot;parent_koid&quot;,&quot;committed_bytes&quot;,&quot;allocated_bytes&quot;],
+"VmoNames":["scudo:primary", ...],
+"Vmos":[
+["koid","name","parent_koid","committed_bytes","allocated_bytes"],
 [47440,38,47437,4096,4096],
 ...
 ]
 }
-&quot;Buckets&quot;:
+"Buckets":
 [
 {
-&quot;event_code&quot;: 29,
-&quot;name&quot;: &quot;BlobfsInactive&quot;,
-&quot;process&quot;: &quot;blobfs\.cm&quot;,
-&quot;vmo&quot;: &quot;inactive-blob-.&#42;&quot;
+"event_code": 29,
+"name": "BlobfsInactive",
+"process": "blobfs\.cm",
+"vmo": "inactive-blob-.&#42;"
 },
 ...
 ]

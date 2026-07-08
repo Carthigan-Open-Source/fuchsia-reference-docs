@@ -1471,7 +1471,7 @@ serialization and, for that reason, <code>tx_types</code> is a vector of
 <a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a> which includes specific features per frame type.
 For example, a device that supports Ethernet frames but needs to convert
 the Ethernet header may only support standard Ethernet II frames, and
-not any &quot;raw&quot; Ethernet frame.</p>
+not any "raw" Ethernet frame.</p>
 </td>
         </tr>
 </table>
@@ -1855,7 +1855,7 @@ Type: <code>uint32</code>
         <tr id="RxFlags.FULL_CHECKSUMS_VERIFIED">
 <td><h3 id="RxFlags.FULL_CHECKSUMS_VERIFIED" class="add-link hide-from-toc">FULL_CHECKSUMS_VERIFIED</h3></td>
             <td>1</td>
-            <td><p>The device verified one or more &quot;full&quot; checksums (meaning an Internet
+            <td><p>The device verified one or more "full" checksums (meaning an Internet
 Checksum over the full contents of e.g. a UDP or TCP packet).</p>
 <p>The number of verified checksums, minus one, is indicated by the
 <code>rx_full_csums_verified</code> field of the <code>accel_metadata</code> field of the rx

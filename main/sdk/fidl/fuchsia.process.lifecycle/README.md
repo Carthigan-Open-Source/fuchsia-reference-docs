@@ -12,7 +12,7 @@
 *Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=18)*
 <p>A component can implement the Lifecycle protocol to be notified of lifecycle
 events. It can also store some state in the framework, to be redelivered to
-the component the next time it is started (a practice called &quot;escrowing&quot;).</p>
+the component the next time it is started (a practice called "escrowing").</p>
 <p>The ELF Runner uses this protocol to communicate lifecycle changes
 to the component, for more details on how it uses this protocol see:
 https://fuchsia.dev/fuchsia-src/concepts/components/v2/elf_runner#lifecycle</p>
@@ -97,7 +97,7 @@ processargs entry.</p>
 <p>Let's say a component needs to escrow an event pair that represents
 the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
-(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.
+(e.g. <code>"my_event_pair"</code>), then check for that entry on startup.
 Note that this is deprecated, please use
 <code>escrowed_dictionary_handle</code> instead.</p>
 </td>
@@ -116,7 +116,7 @@ processargs entry.</p>
 <p>Let's say a component needs to escrow an event pair that represents
 the result of some expensive calculation. It can create a
 dictionary, put the event pair inside with an appropriate key
-(e.g. <code>&quot;my_event_pair&quot;</code>), then check for that entry on startup.</p>
+(e.g. <code>"my_event_pair"</code>), then check for that entry on startup.</p>
 </td>
         </tr>
 </table>

@@ -192,7 +192,7 @@ It will first go through |Resume| before it is told to |Stop|.</p>
 Drivers should maintain their client connection to the node. Dropping
 the client connection while the driver is running will cause the
 driver framework to remove the driver and node from the topology.
-If the driver has set <code>host_restart_on_crash</code> to &quot;true&quot; in their
+If the driver has set <code>host_restart_on_crash</code> to "true" in their
 component manifest, dropping the connection will initiate a restart of
 the driver host and driver.</p>
 
@@ -1223,7 +1223,7 @@ the primary node.</p>
             <td><p>An identifier for the driver host which a driver that binds to this node spec should live
 in. All drivers which specify the same identifier will be colocated into the same driver
 host. If the driver host hasn't been started, it will be started upon the time the node is
-bound to. </p>
+bound to.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
@@ -1531,13 +1531,13 @@ used only to provide data for inspect.</p>
             <td><p>Information about the driver to start. Currently, we support the
 following entries:</p>
 <ol>
-<li>&quot;binary&quot;: a string containing the package-relative path to the
+<li>"binary": a string containing the package-relative path to the
 driver binary.</li>
-<li>&quot;colocate&quot; (optional): a string containing &quot;true&quot; or &quot;false&quot;
+<li>"colocate" (optional): a string containing "true" or "false"
 specifying whether the driver should be colocated in the same
 driver host as the driver that added |node|. If not specified, the
 driver will be launched in a new driver host.</li>
-<li>&quot;default_dispatcher_opts&quot; (optional): an array of strings specifying
+<li>"default_dispatcher_opts" (optional): an array of strings specifying
 the options for creating the default dispatcher. A string can be one
 of the following:
 <ul>
@@ -1545,7 +1545,7 @@ of the following:
 default dispatcher's thread.</li>
 </ul>
 </li>
-<li>&quot;default_dispatcher_scheduler_role&quot; (optional): the scheduler role to
+<li>"default_dispatcher_scheduler_role" (optional): the scheduler role to
 set for the default dispatcher created for the driver.</li>
 </ol>
 </td>
@@ -1593,10 +1593,10 @@ set for the default dispatcher created for the driver.</li>
                 <code><a class='link' href='#NodePropertyDictionary'>NodePropertyDictionary</a></code>
             </td>
             <td><p>Node properties of the node the driver is bound to.
-If the node is non-composite then the &quot;default&quot; entry will contain the
+If the node is non-composite then the "default" entry will contain the
 node's own properties.
 If the node is a composite then there is an entry for each of its parents
-and the &quot;default&quot; entry will reference the primary composite parent
+and the "default" entry will reference the primary composite parent
 node's properties. The composite parent node's properties are those that
 were provided in the composite node specification and not the original
 properties of the parent.</p>
@@ -1652,7 +1652,7 @@ if they want to have the same scheduler profile applied to them.</p>
             </td>
             <td><p>Handles related to the driver's power elements on products where suspend is enabled by the
 <code>fuchsia.power.SuspendEnabled</code> config capability.
-If the driver's manifest contains <code>suspend_enabled = &quot;true&quot;</code> in the program section of its
+If the driver's manifest contains <code>suspend_enabled = "true"</code> in the program section of its
 manifest, the <code>element_server</code>, <code>lessor_client</code>, and <code>token</code> are passed to the driver,
 otherwise the handles are retained by the driver host. <code>control_client</code> is always retained
 by the driver host and never passed to the driver.</p>
@@ -1854,7 +1854,7 @@ bind through the normal bind process.</p>
             </td>
             <td><p>If this is set, then only drivers matching this URL suffix will be considered in
 binding.
-E.g: &quot;gpt.cm&quot;, &quot;meta/gpt.cm&quot;, &quot;fuchsia-boot:///#meta/gpt.cm&quot;.</p>
+E.g: "gpt.cm", "meta/gpt.cm", "fuchsia-boot:///#meta/gpt.cm".</p>
 </td>
         </tr>
 </table>

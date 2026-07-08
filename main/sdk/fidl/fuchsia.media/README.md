@@ -217,7 +217,7 @@ the system still regions supplied by CaptureAt waiting to be filled.</p>
 the past, but wishes to reclaim those regions, they may do so using the
 DiscardAllPackets method. Calling the DiscardAllPackets method will cause
 all pending regions to be returned, but with <code>NO_TIMESTAMP</code> as their
-StreamPacket's PTS. See &quot;Timing and Overflows&quot;, below, for a discussion of
+StreamPacket's PTS. See "Timing and Overflows", below, for a discussion of
 timestamps and discontinuity flags. After a DiscardAllPackets operation,
 an OnEndOfStream event will be produced. While an AudioCapturer will never
 overwrite any region of the payload buffer after a completed region is
@@ -282,7 +282,7 @@ capture time of the first frame of audio, including all outboard and hardware
 introduced buffering delay. As a result, all timestamps produced by an
 AudioCapturer should be expected to be in the past relative to 'now' on the
 stream's reference clock timeline.</p>
-<p>The one exception to the &quot;everything has an explicit timestamp&quot; rule is when
+<p>The one exception to the "everything has an explicit timestamp" rule is when
 discarding submitted regions while operating in synchronous mode. Discarded
 packets have no data in them, but FIDL demands that all pending
 method-return-value callbacks be executed. Because of this, the regions will
@@ -1632,12 +1632,12 @@ device change.</p>
 *Defined in [fuchsia.media/audio_renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=25)*
 <p>AudioRenderers can be in one of two states at any time: <em>configurable</em> or <em>operational</em>. A
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
-is <em>configurable</em>. Once an AudioRenderer enters the operational state, calls to &quot;configuring&quot;
+is <em>configurable</em>. Once an AudioRenderer enters the operational state, calls to "configuring"
 methods are disallowed and will cause the audio service to disconnect the client's connection.
 The following are considered configuring methods: <code>AddPayloadBuffer</code>, <code>SetPcmStreamType</code>,
 <code>SetStreamType</code>, <code>SetPtsUnits</code>, <code>SetPtsContinuityThreshold</code>.</p>
 <p>If an AudioRenderer must be reconfigured, the client must ensure that no packets are still
-enqueued when these &quot;configuring&quot; methods are called. Thus it is best practice to call
+enqueued when these "configuring" methods are called. Thus it is best practice to call
 <code>DiscardAllPackets</code> on the AudioRenderer (and ideally <code>Stop</code> before <code>DiscardAllPackets</code>), prior
 to reconfiguring the renderer.</p>
 
@@ -1729,7 +1729,7 @@ value changes, an <code>OnMinLeadTimeChanged</code> event will be raised with th
 new value. This behavior will continue until the user calls
 <code>EnableMinLeadTimeEvents(false)</code>.</p>
 <p>The minimum clock lead time is the amount of time ahead of the reference
-clock's understanding of &quot;now&quot; that packets needs to arrive (relative to
+clock's understanding of "now" that packets needs to arrive (relative to
 the playback clock transformation) in order for the mixer to be able to
 mix packet. For example...</p>
 <ul>
@@ -1934,7 +1934,7 @@ one or both of these timestamps. A timestamp may be omitted by supplying
 the special value '<code>NO_TIMESTAMP</code>'. The AudioRenderer automatically deduces
 any omitted timestamp value using the following rules:</p>
 <p>Reference Time
-If 'reference_time' is omitted, the AudioRenderer will select a &quot;safe&quot;
+If 'reference_time' is omitted, the AudioRenderer will select a "safe"
 reference time to begin presentation, based on the minimum lead times for
 the output devices that are currently bound to this AudioRenderer. For
 example, if an AudioRenderer is bound to an internal audio output
@@ -2872,13 +2872,13 @@ SetOutputBufferPartialSettings is not allowed while there are any
 buffers still active on the port. To successfully switch modes for a
 port, most clients will want to just start over with a new
 StreamProcessor instance. This can also be done reliably by first
-ensuring that every added buffer under the port up to &quot;now&quot; (including
+ensuring that every added buffer under the port up to "now" (including
 those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
 request. Only then is it known ok to switch modes for that port under
 the same StreamProcessor. Most clients will just use one way or the
 other to add buffers and never need to switch to the other way,
 especially within the same StreamProcessor.</p>
-<p>If a client might plausibly &quot;spam&quot; creation of many new
+<p>If a client might plausibly "spam" creation of many new
 buffer_lifetime_ordinal values without the buffers seeing any actual
 usage in between, the client should consider starting a Sync every few
 buffer_lifetime_ordinal(s) to fence cleanup of old
@@ -2917,7 +2917,7 @@ AddBuffer.</p>
 
 ### CloseCurrentStream {#StreamProcessor.CloseCurrentStream}
 
-<p>This &quot;closes&quot; the current stream, leaving no current stream.  In
+<p>This "closes" the current stream, leaving no current stream.  In
 addition, this message can optionally release (and unregister) input
 buffers or output buffers.</p>
 <p>If there has never been any active stream, the stream_lifetime_ordinal
@@ -3138,8 +3138,8 @@ is true.</p>
 ### FlushEndOfStreamAndCloseStream {#StreamProcessor.FlushEndOfStreamAndCloseStream}
 
 <p>This message is optional; a client isn't required to send this ever.</p>
-<p>Terminology note: In the name of this message, &quot;flush&quot; means flush
-through, sometimes called &quot;drain&quot;. This messge does not discard. To
+<p>Terminology note: In the name of this message, "flush" means flush
+through, sometimes called "drain". This messge does not discard. To
 discard, just QueueInputPacket with a new stream_lifetime_ordinal
 without first waiting for OnOutputEndOfStream of the old stream and
 without sending FlushEndOfStreamAndCloseStream.</p>
@@ -3164,7 +3164,7 @@ later completely discarding the rest of the current stream by closing
 the current stream (with or without a stream switch).  In contrast,
 FlushEndOfStreamAndCloseStream() is a request from the client that all
 the previously-queued input data be processed including the logical
-&quot;EndOfStream&quot; showing up as OnOutputEndOfStream() (in success case)
+"EndOfStream" showing up as OnOutputEndOfStream() (in success case)
 before moving on to any newer stream - this essentially changes the
 close-stream handling from discard to flush-through for this stream
 only.</p>
@@ -3244,13 +3244,13 @@ OnStreamFailed.</p>
 ### OnInputConstraints {#StreamProcessor.OnInputConstraints}
 
 <p>The server sends this shortly after StreamProcessor creation to indicate
-input buffer constraints.  The &quot;min&quot; and &quot;max&quot; input constraints don't
+input buffer constraints.  The "min" and "max" input constraints don't
 change for the life of the StreamProcessor.</p>
-<p>The &quot;max&quot; values for buffer size and count are large enough to support
+<p>The "max" values for buffer size and count are large enough to support
 the most demanding format the server supports on input.  The
-&quot;recommended&quot; values should be workable for use with the input
+"recommended" values should be workable for use with the input
 FormatDetails conveyed during StreamProcessor creation.  The
-&quot;recommended&quot; values are not necessarily suitable if the client uses
+"recommended" values are not necessarily suitable if the client uses
 QueueInputFormatDetails() to change the input format.  In that case it's
 up to the client to determine suitable values, either by creating a new
 StreamProcessor instance instead, or knowing suitable values outside the
@@ -3259,11 +3259,11 @@ scope of this protocol.</p>
 <p>This message is guaranteed to be sent unsolicited to the StreamProcessor
 client during or shortly after StreamProcessor creation.  Clients should
 not depend on this being the very first message to arrive at the client.</p>
-<p>The &quot;min&quot; and &quot;max&quot; input constraints are guaranteed not to change for a
-given StreamProcessor instance.  The &quot;recommended&quot; values may
+<p>The "min" and "max" input constraints are guaranteed not to change for a
+given StreamProcessor instance.  The "recommended" values may
 effectively change when the server processes QueueInputFormatDetails().
 There is not any way in the protocol short of creating a new
-StreamProcessor instance for the client to get those new &quot;recommended&quot;
+StreamProcessor instance for the client to get those new "recommended"
 values.</p>
 <p>The first buffer_constraints_version_ordinal from the server (for input)
 will always be 1.</p>
@@ -3497,7 +3497,7 @@ with <code>supports_dynamic_buffers</code> true.</p>
 send this message with the <code>timestamp_ish</code> value.</p>
 <p>This message can be thought of as a stand-in for <code>OnOutputPacket</code> when
 the server eventually determines that the timestamp will never generate
-any output; this is why the name starts with &quot;OnOutput&quot;. Similar to
+any output; this is why the name starts with "OnOutput". Similar to
 messages indicating output, the server will not send this message when
 there is an in-progress stream-driven output re-config in progress (as
 occurs starting with <code>OnOutputConstraints</code>).</p>
@@ -3706,7 +3706,7 @@ FlushEndOfStreamAndCloseStream() after QueueInputEndOfStream() before
 any new stream. Another way to force the server to finish the stream
 before closing is to wait for the OnOutputEndOfStream() before taking
 any action that closes the stream.</p>
-<p>In addition to serving as an &quot;EndOfStream&quot; marker to make it obvious
+<p>In addition to serving as an "EndOfStream" marker to make it obvious
 client-side when all input data has been processed, if a client never
 sends QueueInputEndOfStream, no amount of waiting will necessarily
 result in all input data getting processed through to the output. Some
@@ -3886,7 +3886,7 @@ would create a potential deadlock.</p>
 <p>The server closing any VMO handles to the buffer prior to completing
 this call is important for the client's ability to prevent memory usage
 spikes.</p>
-<p>If the client has &quot;paused&quot; processing by not providing any more input,
+<p>If the client has "paused" processing by not providing any more input,
 the client will potentially need to send CloseCurrentStream before
 RemoveBuffer will complete. When using dynamic buffers, setting
 release_input_buffers or release_output_buffers to true is not
@@ -3894,7 +3894,7 @@ necessary; the RemoveBuffer is explicitly telling the codec to release a
 specific buffer. When not using dynamic buffers, the client will need to
 set release_input_buffers or release_output_buffers to true, since
 RemoveBuffer alone doesn't initiate removal when not using dynamic
-buffers. A current &quot;paused&quot; stream needs to be stopped because frames
+buffers. A current "paused" stream needs to be stopped because frames
 can be held as reference frames, and codecs are never reqiured to copy
 their output data.</p>
 <p>For any video decoder output buffers being removed while there's an
@@ -3923,9 +3923,9 @@ RecycleOutputPacket for packets that reference the buffer, until
 RemoveBuffer completes.</p>
 <p>When using dynamic buffers, upon receiving this message, the server will
 stop selecting the buffer for any new usage (as in, for any usage that
-moves the buffer from &quot;free&quot; to &quot;not free&quot; within the server). This
+moves the buffer from "free" to "not free" within the server). This
 applies even if the server has no other buffers available for use (aka
-no other &quot;free&quot; buffers). Any existing usage of the buffer is not ended
+no other "free" buffers). Any existing usage of the buffer is not ended
 early by this call alone.</p>
 <p>When not using dynamic buffers, upon receiving this message, the server
 will just remember to complete this call shortly after the buffer has
@@ -4009,7 +4009,7 @@ the information from sysmem.</p>
 while there are any buffers still active on the port. To successfully
 switch modes for a port, most clients will want to just start over with
 a new StreamProcessor instance. This can also be done reliably by first
-ensuring that every added buffer under the port up to &quot;now&quot; (including
+ensuring that every added buffer under the port up to "now" (including
 those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
 request. Only then is it known ok to switch modes for that port under
 the same StreamProcessor. Most clients will just use one way or the
@@ -4055,7 +4055,7 @@ client knows that there's no longer a current stream.</p>
 while there are any buffers still active on the port. To successfully
 switch modes for a port, most clients will want to just start over with
 a new StreamProcessor instance. This can also be done reliably by first
-ensuring that every added buffer under the port up to &quot;now&quot; (including
+ensuring that every added buffer under the port up to "now" (including
 those with older buffer_lifetime_ordinal) has completed a RemoveBuffer
 request. Only then is it known ok to switch modes for that port under
 the same StreamProcessor. Most clients will just use one way or the
@@ -4951,7 +4951,7 @@ blocks followed by the number of clear data blocks.</p>
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=34)*
 <p>Parameter</p>
 <p>Generic parameter.</p>
-<p>We want to minimize use of this generic &quot;Parameter&quot; structure by natively
+<p>We want to minimize use of this generic "Parameter" structure by natively
 defining as many stream-specific parameter semantics as we can.</p>
 
 <table>
@@ -7104,7 +7104,7 @@ each buffer of an old buffer_lifetime_ordinal will never again be
 referenced in any subsequent output packet. If the dimensions of the
 frame in the old buffer are different than the previous output frame,
 OnOutputFormat will be sent in between the output packets (as usual).</p>
-<p>A client should be prepared to handle (as in &quot;not crash when&quot;) two or
+<p>A client should be prepared to handle (as in "not crash when") two or
 more output packets reference the same buffer, without the first output
 packet having been recycled back to the StreamProcessor yet. There is
 intentionally no guarantee that packets in-flight with the client will
@@ -7119,7 +7119,7 @@ keep in mind that copying frame contents with the CPU is likely not
 possible. To be clear, this author has never seen a DRM-protected stream
 that does this, and the only non-DRM-protected streams that this author
 has seen do this are test streams. Still, client authors should be aware
-that streams &quot;in the wild&quot; can potentially do this.</p>
+that streams "in the wild" can potentially do this.</p>
 <p>RemoveBuffer is supported both when using dynamic buffers, and when not
 using dynamic buffers. When using RemoveBuffer with non-dynamic buffers,
 there is no AddBuffer involved or required, as
@@ -7251,7 +7251,7 @@ depending on whether byte 0 <em>is</em> or <em>is not</em> the start of an acces
 unit. The client is required to know, and required to set this boolean
 properly. The server is allowed to infer that when this boolean is
 false, byte 0 is the first byte of a continuation of a
-previously-started AU.  (The byte at start_offset is &quot;byte 0&quot;.)</p>
+previously-started AU.  (The byte at start_offset is "byte 0".)</p>
 <p>If promise_separate_access_units_on_input is false, this boolean is
 ignored.</p>
 </td>
@@ -7595,7 +7595,7 @@ many buffers overall, every time <code>OnOutputPacket</code> happened, the decod
 would be potentially stalled until <code>RecycleOutputPacket</code> is received at
 the server. For this reason, most clients will prefer to allocate a few
 more buffers, accounting for other parts of the pipeline (locally in the
-client or not) that may also need to &quot;camp&quot; on buffers for reasons
+client or not) that may also need to "camp" on buffers for reasons
 unrelated to video decode, and possibly also a low number of additional
 buffers to keep the pipeline running smoothly, to avoid stalling decode
 while a free buffer on its way to being recycled or similar.</p>
@@ -7603,7 +7603,7 @@ while a free buffer on its way to being recycled or similar.</p>
 or equal to
 <code>[fuchsia.mediacodec/DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe]</code>.</p>
 <p>This value can be updated by a new OnOutputConstraints from the server
-with action_required false. However, despite &quot;action_required&quot; being
+with action_required false. However, despite "action_required" being
 false, the client must still ensure that the number of buffers currently
 available for concurrent use by the codec is at least this many.</p>
 <p>If a client using dynamic buffers with a video decoder doesn't want to
@@ -7953,7 +7953,7 @@ the new value. The codec will not set true or false depending on how
 many buffers the codec currently has available / free / seemingly for
 the codec's use, because there's no way for the codec to reliably detect
 that, as buffers can be opportunistically handed to the codec, yet
-actually reserved for potential use (and potential &quot;camping&quot;) by the
+actually reserved for potential use (and potential "camping") by the
 downstream pipeline (or similar).</p>
 <p>A client is permitted to ignore buffer constraint versions which have
 buffer_constraints_action_required false.  The server is not permitted
@@ -8028,7 +8028,7 @@ before the first output data of a stream unless there is a real
 mid-stream format change in the stream.  Unnecessary mid-stream format
 changes can cause simpler clients that have no need to handle mid-stream
 format changes to just close the channel.  Format changes before the
-first output data of a stream are not &quot;mid-stream&quot; in this context -
+first output data of a stream are not "mid-stream" in this context -
 those can be useful for stream format detection / setup reasons.</p>
 <p>Note that in case output buffers don't really need to be re-configured
 despite a format change, a server is encouraged, but not required, to
@@ -8977,7 +8977,7 @@ formats.</p>
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=16)*
 <p>Value</p>
-<p>Generic &quot;value&quot; for use within generic &quot;Parameter&quot; struct.</p>
+<p>Generic "value" for use within generic "Parameter" struct.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Value.bool_value">
@@ -9044,7 +9044,7 @@ field. Do not reference this field in code.</p>
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=342)*
 <p>VideoFormat</p>
 <p>Video (compress or uncompressed) format details.  In this context,
-&quot;uncompressed&quot; can include block-based image compression formats that still
+"uncompressed" can include block-based image compression formats that still
 permit fairly fast random access to image data.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

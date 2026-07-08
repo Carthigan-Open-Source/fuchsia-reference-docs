@@ -69,7 +69,7 @@ validated. Actual system changes to be applied as a result of changing a
 client's configuration will occur after the call has returned.
 Therefore, any errors that occur while updating clients according to the
 new system power mode are not propagated back to the caller. Instead,
-client updates are applied on a &quot;best effort&quot; basis.</p>
+client updates are applied on a "best effort" basis.</p>
 <p>If the provided <code>config</code> is not valid, then no changes will be applied
 and the channel will be closed. Validation will fail if a given
 <code>SystemMode</code> is repeated across multiple <code>mode_match</code> entries contained
@@ -118,18 +118,18 @@ validated, and accepted. Actual system changes to be applied as a result
 of this request will occur after the call has returned. Therefore, any
 errors that occur while updating clients according to the new system
 power mode are not propagated back to the caller. Instead, client
-updates are applied on a &quot;best effort&quot; basis.</p>
+updates are applied on a "best effort" basis.</p>
 <p>An error returned by this method means the request itself is not valid
 and was rejected. Details of the specific rejection reason are reflected
 by the error value. In the event of an error, the channel will remain
 open.</p>
 <p>A client can use this method to set or clear system power mode variants
 independently. For example:</p>
-<p>// battery is below the &quot;low&quot; threshold
+<p>// battery is below the "low" threshold
 Request(LOW_BATTERY, true);</p>
 <p>// device is now plugged into the wall
 Request(ON_AC_POWER, true);</p>
-<p>// battery is now above the &quot;low&quot; threshold
+<p>// battery is now above the "low" threshold
 Request(LOW_BATTERY, false);</p>
 <ul>
 <li><code>mode</code> is the <code>SystemMode</code> to request to be set or cleared</li>
@@ -272,11 +272,11 @@ Type: <code>uint32</code>
 <p>Enumerates the supported system power modes.</p>
 <p>Power modes in the system are non-exclusive -- more than one could be active
 at any given time. They typically define a system-wide low-power state or
-power goal, like &quot;battery-saver mode&quot;. See the
+power goal, like "battery-saver mode". See the
 <a href="/src/power/power-manager/system_power_mode_config/README.md">README.md</a> for
 more details.</p>
 <p>Note when adding a new variant: update <a class='link' href='#MAX_MODE_MATCHES_PER_CLIENT'>MAX_MODE_MATCHES_PER_CLIENT</a> to be
-equal to the number of <code>SystemMode</code> variants to support the &quot;worst case&quot;
+equal to the number of <code>SystemMode</code> variants to support the "worst case"
 client configuration.</p>
 
 <table>
@@ -323,8 +323,8 @@ client configuration.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of <a class='link' href='#ModeMatch'>ModeMatch</a> entries that a <a class='link' href='#ClientConfig'>ClientConfig</a> may contain.</p>
 <p>This value should be set equal to the number of <a class='link' href='#SystemMode'>SystemMode</a> variants, as
-that is the number of entries required to support the &quot;worst case&quot; client
-configuration (&quot;worst case&quot; means a configuration where a mode match entry
+that is the number of entries required to support the "worst case" client
+configuration ("worst case" means a configuration where a mode match entry
 is needed for each of the supported power modes).</p>
 </td>
         </tr>
