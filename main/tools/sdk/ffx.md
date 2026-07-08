@@ -18161,7 +18161,6 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#ffx_target_add) | Make the daemon aware of a specific target
 | [bootloader](#ffx_target_bootloader) | Communicates with the bootloader
-| [clear-preferred-ssh-address](#ffx_target_clear-preferred-ssh-address) | Clears a previously configured SSH address
 | [default](#ffx_target_default) | View the default target
 | [discover](#ffx_target_discover) | Discovers targets
 | [echo](#ffx_target_echo) | run echo test against the target
@@ -18176,7 +18175,6 @@ __Subcommands__ | &nbsp;
 | [remove](#ffx_target_remove) | Make the daemon forget a specific target
 | [repository](#ffx_target_repository) | Interact with target repository registration
 | [screenshot](#ffx_target_screenshot) | Takes a screenshot of the target
-| [set-preferred-ssh-address](#ffx_target_set-preferred-ssh-address) | Sets the preferred SSH address
 | [shell](#ffx_target_shell) | open a developer shell to a target device
 | [show](#ffx_target_show) | Display relevant information for the target
 | [snapshot](#ffx_target_snapshot) | Takes a snapshot of the target's state
@@ -18384,36 +18382,6 @@ __Options__ | &nbsp;
 
 
 
-
-
-
-
-### clear-preferred-ssh-address {#ffx_target_clear-preferred-ssh-address}
-
-Clears a previously configured SSH address
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target clear-preferred-ssh-address
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-__Notes__
-
-* <pre>Clears a preferred SSH address that was set using the
-set-preferred-ssh-address command on the default target. Executing this command
-severs any existing connection to the target and establishes a new connection.
-The newly selected address is chosen using the standard address selection
-logic.</pre>
 
 
 
@@ -19478,49 +19446,6 @@ screenshot saving location `/tmp/screenshot/YYYYMMDD_HHMMSS/`.
 The --format can be supplied to override the default format png.
 Accepted format values: bgra, rgba, png.
 The screenshot file name is `screenshot.<format>`.</pre>
-
-
-
-
-### set-preferred-ssh-address {#ffx_target_set-preferred-ssh-address}
-
-Sets the preferred SSH address
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx target set-preferred-ssh-address addr
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-__Examples__
-
-
-<pre>To set a preferred IPv4 SSH address:
-
-    $ ffx target set-preferred-ssh-address 127.0.0.1
-
-Or to set a preferred IPv6 SSH address:
-
-    $ ffx target set-preferred-ssh-addres fe80::32fd:38ff:fea8:a00a%qemu
-
-If provided, the scope may either correspond to the numerical ID or the
-interface name.</pre>
-
-
-
-__Notes__
-
-* <pre>Manually set the preferred SSH address on the default target. If
-successful, then any existing connection to the target is severed and a new
-connection is established. The specified address is not persisted across daemon
-version changes or restarts.</pre>
 
 
 
