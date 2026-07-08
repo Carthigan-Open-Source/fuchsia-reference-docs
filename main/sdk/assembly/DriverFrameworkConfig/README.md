@@ -10,6 +10,14 @@ Platform configuration options for driver framework support.
             <td>Fuzzing configuration used for testing.</td>
             <td></td>
         </tr>
+        <tr id="enabled_devicetree_nodes">
+            <td><code>enabled_devicetree_nodes</code></td>
+            <td><code>vector</code></td>
+            <td>The list of devicetree nodes to enable even if their status is disabled.
+
+List of absolute devicetree node paths (always starting with `"/"` and separated by `"/"`).</td>
+            <td></td>
+        </tr>
         <tr id="eager_drivers">
             <td><code>eager_drivers</code></td>
             <td><code>vector</code></td>
