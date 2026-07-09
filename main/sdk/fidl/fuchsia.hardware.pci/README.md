@@ -1905,6 +1905,14 @@ bus driver will assume INTA and rely on interrupt mappings, and will wake any de
 a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </td>
         </tr>
+        <tr id="BoardConfiguration.devicetree_bdfs">
+<td><h3 id="BoardConfiguration.devicetree_bdfs" class="add-link hide-from-toc">2</h3></td>
+            <td><code>devicetree_bdfs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Address'>Address</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 
