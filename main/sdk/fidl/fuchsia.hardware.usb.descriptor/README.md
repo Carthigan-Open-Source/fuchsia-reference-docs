@@ -499,6 +499,58 @@
 
 ## **ENUMS**
 
+### EndpointDirection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EndpointDirection data-text="EndpointDirection"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=79)*
+<p>Endpoint transfer direction (IN from device to host, or OUT from host to device)
+encoded in bit 7 of the endpoint address (<code>bEndpointAddress</code>), as defined in
+USB 2.0 specification section 9.6.6.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="EndpointDirection.OUT">
+<td><h3 id="EndpointDirection.OUT" class="add-link hide-from-toc">OUT</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="EndpointDirection.IN">
+<td><h3 id="EndpointDirection.IN" class="add-link hide-from-toc">IN</h3></td>
+            <td><code>128</code></td>
+            <td></td>
+        </tr>
+</table>
+
+### EndpointType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EndpointType data-text="EndpointType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=85)*
+<p>Endpoint transfer type as defined in USB 2.0 specification section 9.6.6.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="EndpointType.CONTROL">
+<td><h3 id="EndpointType.CONTROL" class="add-link hide-from-toc">CONTROL</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="EndpointType.ISOCHRONOUS">
+<td><h3 id="EndpointType.ISOCHRONOUS" class="add-link hide-from-toc">ISOCHRONOUS</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="EndpointType.BULK">
+<td><h3 id="EndpointType.BULK" class="add-link hide-from-toc">BULK</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="EndpointType.INTERRUPT">
+<td><h3 id="EndpointType.INTERRUPT" class="add-link hide-from-toc">INTERRUPT</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### UsbSpeed [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UsbSpeed data-text="UsbSpeed"}
 Type: <code>uint32</code>
 
