@@ -3,10 +3,11 @@
 perform a system OTA on a connected device
 
 ```none
-usage: fx ota [--help] [--build|--no-build] [--serve]
+usage: fx ota [--help] [--build|--no-build] [--serve] [--packageless]
 
   --build | --no-build   Build (or not) the 'updates' target before initiating OTA.
   --serve                Spawn 'fx serve' for the duration of the OTA if not already running.
+  --packageless          Use a packageless update (direct blob fetching).
   --help                 Print out this message.
 
 Ask the connected Fuchsia device to do an OTA.
