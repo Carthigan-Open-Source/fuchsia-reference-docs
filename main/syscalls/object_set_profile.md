@@ -33,7 +33,7 @@ The parameter *profile* is a handle to a [profile] object created with [`zx_prof
 
 *options* is currently ignored, and should be set to `0` by callers.
 
-Currently, the the only two supported *target* object types are [thread] and [vmar]. Other
+Currently, the only two supported *target* object types are [thread] and [vmar]. Other
 object types may be supported in the future.
 
 [profile]: /docs/reference/kernel_objects/profile.md

@@ -42,7 +42,7 @@ typedef struct {
 ```
 
 The caller must provide *count* `zx_wait_item_t`s in the *items* array,
-containing the handle and signals bitmask to wait for for each item.
+containing the handle and signals bitmask to wait for each item.
 Each item should contain a valid *handle* referring to an object to
 wait for, and a bitmask *waitfor* indicating which signals should wake
 the calling thread.
