@@ -336,12 +336,23 @@ dictionary, put the event pair inside with an appropriate key
 (e.g. <code>"my_event_pair"</code>), then check for that entry on startup.</p>
 </td>
         </tr>
+        <tr id="ComponentControllerOnEscrowRequest.recoverable_bytes">
+<td><h3 id="ComponentControllerOnEscrowRequest.recoverable_bytes" class="add-link hide-from-toc">4</h3></td>
+            <td><code>recoverable_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Recoverable bytes when this component stops running. Used to track
+how much memory is saved when a component is escrowed, which is only
+used for development purposes.</p>
+</td>
+        </tr>
 </table>
 
 ### ComponentDiagnostics [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentDiagnostics data-text="ComponentDiagnostics"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=371)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=376)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -547,7 +558,7 @@ during its previous execution via <a class='link' href='#ComponentController.OnE
 ### ComponentStopInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStopInfo data-text="ComponentStopInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=323)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=328)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -579,7 +590,7 @@ leave this blank.</p>
 ### ComponentTasks [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentTasks data-text="ComponentTasks"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=351)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=356)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
@@ -606,7 +617,7 @@ leave this blank.</p>
 ## **UNIONS**
 
 ### Task [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Task data-text="Task"}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=341)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=346)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

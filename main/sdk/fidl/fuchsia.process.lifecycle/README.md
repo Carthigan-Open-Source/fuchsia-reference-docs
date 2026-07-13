@@ -119,6 +119,17 @@ dictionary, put the event pair inside with an appropriate key
 (e.g. <code>"my_event_pair"</code>), then check for that entry on startup.</p>
 </td>
         </tr>
+        <tr id="LifecycleOnEscrowRequest.recoverable_bytes">
+<td><h3 id="LifecycleOnEscrowRequest.recoverable_bytes" class="add-link hide-from-toc">4</h3></td>
+            <td><code>recoverable_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Recoverable bytes when this component stops running. Used to track
+how much memory is saved when a component is escrowed, which is only
+used for development purposes.</p>
+</td>
+        </tr>
 </table>
 
 
