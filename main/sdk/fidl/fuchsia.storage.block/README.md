@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=383)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=398)*
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
@@ -486,7 +486,7 @@ status.</p>
 </table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=270)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=285)*
 <p>VolumeManager controls a collection of Volumes.</p>
 
 
@@ -838,7 +838,7 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
 </table>
 
 ### Block_GetInfo_Response  {#Block_GetInfo_Response data-text="Block_GetInfo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=385)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=400)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -915,7 +915,7 @@ a partition.</p>
 </table>
 
 ### VolumeInfo  {#VolumeInfo data-text="VolumeInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=249)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=264)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -946,7 +946,7 @@ partition had already grown to the current size.</p>
 </table>
 
 ### VolumeManagerInfo  {#VolumeManagerInfo data-text="VolumeManagerInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=227)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=242)*
 <p>VolumeManagerInfo describes the properties of the volume manager and not each individual volume.</p>
 
 <table>
@@ -1004,12 +1004,12 @@ of the physical device (which may be larger or smaller).</p>
 </table>
 
 ### VolumeManager_SetPartitionName_Response  {#VolumeManager_SetPartitionName_Response data-text="VolumeManager_SetPartitionName_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=361)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=376)*
 
 &lt;EMPTY&gt;
 
 ### VsliceRange  {#VsliceRange data-text="VsliceRange"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=372)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=387)*
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
 starting offset, starting from the "index zero" slice.</p>
@@ -1086,63 +1086,66 @@ internally.</p>
 
 ## **TABLES**
 
-### Block_GetMetadata_Response  {#Block_GetMetadata_Response data-text="Block_GetMetadata_Response"}
+### PartitionInfo  {#PartitionInfo data-text="PartitionInfo"}
 
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=438)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=227)*
+<p>Metadata describing a partition.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Block_GetMetadata_Response.name">
-<td><h3 id="Block_GetMetadata_Response.name" class="add-link hide-from-toc">1</h3></td>
+        <tr id="PartitionInfo.name">
+<td><h3 id="PartitionInfo.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string:128</code>
             </td>
             <td></td>
         </tr>
-        <tr id="Block_GetMetadata_Response.type_guid">
-<td><h3 id="Block_GetMetadata_Response.type_guid" class="add-link hide-from-toc">2</h3></td>
+        <tr id="PartitionInfo.type_guid">
+<td><h3 id="PartitionInfo.type_guid" class="add-link hide-from-toc">2</h3></td>
             <td><code>type_guid</code></td>
             <td>
                 <code><a class='link' href='#Guid'>Guid</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Block_GetMetadata_Response.instance_guid">
-<td><h3 id="Block_GetMetadata_Response.instance_guid" class="add-link hide-from-toc">3</h3></td>
+        <tr id="PartitionInfo.instance_guid">
+<td><h3 id="PartitionInfo.instance_guid" class="add-link hide-from-toc">3</h3></td>
             <td><code>instance_guid</code></td>
             <td>
                 <code><a class='link' href='#Guid'>Guid</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Block_GetMetadata_Response.start_block_offset">
-<td><h3 id="Block_GetMetadata_Response.start_block_offset" class="add-link hide-from-toc">4</h3></td>
+        <tr id="PartitionInfo.start_block_offset">
+<td><h3 id="PartitionInfo.start_block_offset" class="add-link hide-from-toc">4</h3></td>
             <td><code>start_block_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>start_block_offset will be absent if the partition is non-contiguous.</p>
-</td>
+            <td></td>
         </tr>
-        <tr id="Block_GetMetadata_Response.num_blocks">
-<td><h3 id="Block_GetMetadata_Response.num_blocks" class="add-link hide-from-toc">5</h3></td>
+        <tr id="PartitionInfo.num_blocks">
+<td><h3 id="PartitionInfo.num_blocks" class="add-link hide-from-toc">5</h3></td>
             <td><code>num_blocks</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>num_blocks will be absent if the partition is a dynamic volume, in which case
-fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
+            <td><p>num_blocks will be absent if the partition is a volume, which is dynamically sized and can
+grow via fuchsia.storage.block.Block/Extend.  To get the current size, use
+fuchsia.storage.block.Block/GetVolumeInfo.</p>
 </td>
         </tr>
-        <tr id="Block_GetMetadata_Response.flags">
-<td><h3 id="Block_GetMetadata_Response.flags" class="add-link hide-from-toc">6</h3></td>
+        <tr id="PartitionInfo.flags">
+<td><h3 id="PartitionInfo.flags" class="add-link hide-from-toc">6</h3></td>
             <td><code>flags</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The partition table entry flags (for example, in a GPT partition, the GPT partition table
+entry flags).  Note that this is distinct from the device flags returned in BlockInfo.</p>
+</td>
         </tr>
 </table>
 
@@ -1150,7 +1153,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 ## **UNIONS**
 
 ### Block_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetInfo_Result data-text="Block_GetInfo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=385)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=400)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetInfo_Result.response">
@@ -1172,14 +1175,14 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### Block_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetMetadata_Result data-text="Block_GetMetadata_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=438)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=453)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetMetadata_Result.response">
 <td><h3 id="Block_GetMetadata_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Block_GetMetadata_Response'>Block_GetMetadata_Response</a></code>
+                <code><a class='link' href='#PartitionInfo'>PartitionInfo</a></code>
             </td>
             <td></td>
         </tr>
@@ -1238,7 +1241,7 @@ fuchsia.storage.block.Block/GetVolumeInfo should be called instead.</p>
 </table>
 
 ### VolumeManager_SetPartitionName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VolumeManager_SetPartitionName_Result data-text="VolumeManager_SetPartitionName_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=361)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=376)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="VolumeManager_SetPartitionName_Result.response">
@@ -1377,7 +1380,7 @@ PRE_BARRIER without device support, since this is expensive.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=267">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=282">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -1405,7 +1408,7 @@ operations.</p>
 </td>
         </tr>
         <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=366">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=381">MAX_SLICE_REQUESTS</a></td>
                 <td>
                     <code>16</code>
                 </td>
