@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## MouseSource {#MouseSource}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=25)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=26)*
 <p>A method for a client to receive mouse pointer events.</p>
 <p>The position of a pointer event is defined in the context of a viewport,
 situated in the view. The dimensions of the view and viewport, and their
@@ -189,7 +189,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=216)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=220)*
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
@@ -217,7 +217,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 </table>
 
 ### MouseSourceWatchResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseSourceWatchResponse data-text="MouseSourceWatchResponse"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=59)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=60)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -475,7 +475,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus data-text="MouseViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=226)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=230)*
 <p>A description of mouse event stream's relationship to this view.</p>
 
 <table>
@@ -618,7 +618,7 @@ priority over lower-priority "yes" claims.</p>
 ### MouseDeviceInfo  {#MouseDeviceInfo data-text="MouseDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=145)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
 <p>Information about a device that issues a mouse event stream.</p>
 
 <table>
@@ -674,7 +674,7 @@ Required.</p>
 ### MouseEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseEvent data-text="MouseEvent"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=102)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=103)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -767,7 +767,7 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample  {#MousePointerSample data-text="MousePointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=175)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=179)*
 <p>A description of each sampled data point in a mouse event stream.</p>
 <p><code>MousePointerSample</code> may bundle multiple state changes into one event.
 For example, if user scrolls mouse wheel and presses the left buttton
@@ -1058,7 +1058,7 @@ component boundaries or abstraction layers.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MOUSE_MAX_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=9">MOUSE_MAX_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=10">MOUSE_MAX_EVENT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -1100,7 +1100,7 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotion">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=166">RelativeMotion</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=170">RelativeMotion</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The relative motion performed by a mouse device.</p>
@@ -1111,13 +1111,10 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotionRange">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=142">RelativeMotionRange</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=146">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
-            <td><p>The valid values of relative motion for a mouse device.</p>
-<ul>
-<li>The ranges are placed in (x, y) order.</li>
-</ul>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>

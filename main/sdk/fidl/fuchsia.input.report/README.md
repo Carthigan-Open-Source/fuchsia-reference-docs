@@ -222,30 +222,6 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 
 ## **STRUCTS**
 
-### Axis  {#Axis data-text="Axis"}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=67)*
-<p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Axis.range">
-            <td><code>range</code></td>
-            <td>
-                <code><a class='link' href='#Range'>Range</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="Axis.unit">
-            <td><code>unit</code></td>
-            <td>
-                <code><a class='link' href='#Unit'>Unit</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### InputDevice_GetFeatureReport_Response  {#InputDevice_GetFeatureReport_Response data-text="InputDevice_GetFeatureReport_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=61)*
 
@@ -301,30 +277,6 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
         </tr>
 </table>
 
-### Range  {#Range data-text="Range"}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=61)*
-<p>Describe a <code>Range</code> of values.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Range.min">
-            <td><code>min</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="Range.max">
-            <td><code>max</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### SensorAxis  {#SensorAxis data-text="SensorAxis"}
 *Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=47)*
 <p>A <code>SensorAxis</code> is a normal <code>Axis</code> with an additional <code>SensorType</code> to describe what the
@@ -350,98 +302,8 @@ axis is measuring.</p>
         </tr>
 </table>
 
-### Unit  {#Unit data-text="Unit"}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=55)*
-<p>Describes a given unit by giving the unit and the unit's exponent.
-E.g: Nanometers would have type METERS and exponent -9.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Unit.type">
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#UnitType'>UnitType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="Unit.exponent">
-            <td><code>exponent</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 ## **ENUMS**
-
-### ConsumerControlButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsumerControlButton data-text="ConsumerControlButton"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=12)*
-<p>These ControlButtons represent on/off buttons whose purpose is to change
-the host's configuration.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ConsumerControlButton.VOLUME_UP">
-<td><h3 id="ConsumerControlButton.VOLUME_UP" class="add-link hide-from-toc">VOLUME_UP</h3></td>
-            <td><code>1</code></td>
-            <td><p>This button represents increasing volume.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.VOLUME_DOWN">
-<td><h3 id="ConsumerControlButton.VOLUME_DOWN" class="add-link hide-from-toc">VOLUME_DOWN</h3></td>
-            <td><code>2</code></td>
-            <td><p>This button represents decreasing volume.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.PAUSE">
-<td><h3 id="ConsumerControlButton.PAUSE" class="add-link hide-from-toc">PAUSE</h3></td>
-            <td><code>3</code></td>
-            <td><p>This button represents pausing.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.FACTORY_RESET">
-<td><h3 id="ConsumerControlButton.FACTORY_RESET" class="add-link hide-from-toc">FACTORY_RESET</h3></td>
-            <td><code>4</code></td>
-            <td><p>This button represents factory resetting the host.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.MIC_MUTE">
-<td><h3 id="ConsumerControlButton.MIC_MUTE" class="add-link hide-from-toc">MIC_MUTE</h3></td>
-            <td><code>5</code></td>
-            <td><p>This button represents muting the microphone on the host.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.REBOOT">
-<td><h3 id="ConsumerControlButton.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
-            <td><code>6</code></td>
-            <td><p>This button represents rebooting the host.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.CAMERA_DISABLE">
-<td><h3 id="ConsumerControlButton.CAMERA_DISABLE" class="add-link hide-from-toc">CAMERA_DISABLE</h3></td>
-            <td><code>7</code></td>
-            <td><p>This button represents disabling the camera on the host.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.FUNCTION">
-<td><h3 id="ConsumerControlButton.FUNCTION" class="add-link hide-from-toc">FUNCTION</h3></td>
-            <td><code>8</code></td>
-            <td><p>This button represents a function.</p>
-</td>
-        </tr>
-        <tr id="ConsumerControlButton.POWER">
-<td><h3 id="ConsumerControlButton.POWER" class="add-link hide-from-toc">POWER</h3></td>
-            <td><code>9</code></td>
-            <td><p>This button represents a power button.</p>
-</td>
-        </tr>
-</table>
 
 ### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
@@ -650,7 +512,7 @@ value is measuring in the world.</p>
 ### TouchButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchButton data-text="TouchButton"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=158)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=170)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
@@ -694,7 +556,7 @@ Type: <code>uint8</code>
 ### TouchConfigurationInputMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchConfigurationInputMode data-text="TouchConfigurationInputMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=77)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=89)*
 <p>Input mode indicating which top-level collection should be used for input reporting.
 These values must correspond to the input modes defined in 16.7 of the HID Usage Tables
 for Universal Serial Bus (USB) Spec (https://usb.org/sites/default/files/hut1_22.pdf).</p>
@@ -721,7 +583,7 @@ en-us/windows-hardware/design/component-guidelines/windows-precision-touchpad-re
 ### TouchType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchType data-text="TouchType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=12)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=24)*
 <p>The device type from which the touch originated.</p>
 
 <table>
@@ -737,97 +599,6 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>A touch pad is a pointer device that tracks finger positions.</p>
 </td>
-        </tr>
-</table>
-
-### UnitType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnitType data-text="UnitType"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=12)*
-<p>This provides an easy, standardized way to specify units. New units can
-be added as needed. Each UnitType should be named after a specific unit that
-should be fully distinguished by the name (E.g: Use METERS instead of
-DISTANCE). More complicated units that need to be differentiated should
-begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
-System of Units).</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="UnitType.NONE">
-<td><h3 id="UnitType.NONE" class="add-link hide-from-toc">NONE</h3></td>
-            <td><code>0</code></td>
-            <td><p>The device did not specify units.</p>
-</td>
-        </tr>
-        <tr id="UnitType.OTHER">
-<td><h3 id="UnitType.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
-            <td><code>1</code></td>
-            <td><p>The device specified units that are not convertible to any of the other units.</p>
-</td>
-        </tr>
-        <tr id="UnitType.METERS">
-<td><h3 id="UnitType.METERS" class="add-link hide-from-toc">METERS</h3></td>
-            <td><code>2</code></td>
-            <td><p>A measurement of distance in meters.</p>
-</td>
-        </tr>
-        <tr id="UnitType.GRAMS">
-<td><h3 id="UnitType.GRAMS" class="add-link hide-from-toc">GRAMS</h3></td>
-            <td><code>3</code></td>
-            <td><p>A measurement of mass in grams.</p>
-</td>
-        </tr>
-        <tr id="UnitType.DEGREES">
-<td><h3 id="UnitType.DEGREES" class="add-link hide-from-toc">DEGREES</h3></td>
-            <td><code>4</code></td>
-            <td><p>A measurement of rotation in degrees.</p>
-</td>
-        </tr>
-        <tr id="UnitType.ENGLISH_ANGULAR_VELOCITY">
-<td><h3 id="UnitType.ENGLISH_ANGULAR_VELOCITY" class="add-link hide-from-toc">ENGLISH_ANGULAR_VELOCITY</h3></td>
-            <td><code>5</code></td>
-            <td><p>A measurement of angular velocity in degrees per second.</p>
-</td>
-        </tr>
-        <tr id="UnitType.SI_LINEAR_VELOCITY">
-<td><h3 id="UnitType.SI_LINEAR_VELOCITY" class="add-link hide-from-toc">SI_LINEAR_VELOCITY</h3></td>
-            <td><code>6</code></td>
-            <td><p>A measurement of linear velocity in meters per second.</p>
-</td>
-        </tr>
-        <tr id="UnitType.SI_LINEAR_ACCELERATION">
-<td><h3 id="UnitType.SI_LINEAR_ACCELERATION" class="add-link hide-from-toc">SI_LINEAR_ACCELERATION</h3></td>
-            <td><code>7</code></td>
-            <td><p>A measurement of acceleration in meters per second squared.</p>
-</td>
-        </tr>
-        <tr id="UnitType.WEBERS">
-<td><h3 id="UnitType.WEBERS" class="add-link hide-from-toc">WEBERS</h3></td>
-            <td><code>8</code></td>
-            <td><p>A measure of magnetic flux in webers.</p>
-</td>
-        </tr>
-        <tr id="UnitType.CANDELAS">
-<td><h3 id="UnitType.CANDELAS" class="add-link hide-from-toc">CANDELAS</h3></td>
-            <td><code>9</code></td>
-            <td><p>A measurement of luminous intensity in candelas.</p>
-</td>
-        </tr>
-        <tr id="UnitType.PASCALS">
-<td><h3 id="UnitType.PASCALS" class="add-link hide-from-toc">PASCALS</h3></td>
-            <td><code>10</code></td>
-            <td><p>A measurement of pressure in pascals.</p>
-</td>
-        </tr>
-        <tr id="UnitType.LUX">
-<td><h3 id="UnitType.LUX" class="add-link hide-from-toc">LUX</h3></td>
-            <td><code>11</code></td>
-            <td></td>
-        </tr>
-        <tr id="UnitType.SECONDS">
-<td><h3 id="UnitType.SECONDS" class="add-link hide-from-toc">SECONDS</h3></td>
-            <td><code>12</code></td>
-            <td></td>
         </tr>
 </table>
 
@@ -941,7 +712,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 ### ConsumerControlDescriptor  {#ConsumerControlDescriptor data-text="ConsumerControlDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=51)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=64)*
 <p>A Fuchsia ConsumerControl represents a device thats purpose is to change
 values on the host. Typical controls are Volume, Power, Media Playback.
 (Consider a TV remote to be a typical ConsumerControl).</p>
@@ -961,7 +732,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=43)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=56)*
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
 
@@ -981,7 +752,7 @@ ConsumerControl device to the host.</p>
 ### ConsumerControlInputReport  {#ConsumerControlInputReport data-text="ConsumerControlInputReport"}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=56)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=69)*
 <p>A single report created by a ConsumerControl device.</p>
 
 <table>
@@ -1000,7 +771,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputDescriptor  {#ContactInputDescriptor data-text="ContactInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=20)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=32)*
 <p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 
 <table>
@@ -1060,7 +831,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputReport  {#ContactInputReport data-text="ContactInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=111)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=123)*
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 <table>
@@ -1549,7 +1320,7 @@ to the device.</p>
 ### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=55)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=62)*
 <p>The capabilities of a mouse device.</p>
 
 <table>
@@ -1569,7 +1340,7 @@ to the device.</p>
 ### MouseInputDescriptor  {#MouseInputDescriptor data-text="MouseInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=14)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=21)*
 <p>Describes the format of the input report that will be sent from the mouse
 to the device.</p>
 <p>At least one of the fields below must be present.</p>
@@ -1654,7 +1425,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### MouseInputReport  {#MouseInputReport data-text="MouseInputReport"}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=68)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=75)*
 <p><code>MouseReport</code> gives the relative movement of the mouse and currently
 pressed buttons. Relative means the movement seen between the previous
 report and this report. The client is responsible for tracking this and
@@ -1788,7 +1559,7 @@ Output information typically represents device output to the user
 ### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=197)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=209)*
 <p>Selective Reporting Feature Report indicating which types of input are reported.</p>
 
 <table>
@@ -2070,7 +1841,7 @@ Reports with the same report ID are associated with this descriptor.</p>
 ### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=98)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=110)*
 <p>The capabilities of a touch device.</p>
 
 <table>
@@ -2100,7 +1871,7 @@ Reports with the same report ID are associated with this descriptor.</p>
 ### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=89)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=101)*
 <p>Describes the format of the touchpad configuration's feature report. Feature reports
 can be requested from the touchpad, or sent to the touchpad.</p>
 
@@ -2129,7 +1900,7 @@ can be requested from the touchpad, or sent to the touchpad.</p>
 ### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=209)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=221)*
 <p>A TouchFeatureReport describes the features of a given touch device. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
@@ -2160,7 +1931,7 @@ current configuration.</p>
 ### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=49)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=61)*
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
 
@@ -2210,7 +1981,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=180)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=192)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
@@ -2356,13 +2127,12 @@ to the device.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CONSUMER_CONTROL_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=8">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=15">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
                 <td>
-                    <code>255</code>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#CONSUMER_CONTROL_MAX_NUM_BUTTONS'>CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Hardcoded max sizes for ConsumerControl vectors. These sizes should be increased
-if we ever see a device with more objects than can be represented.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="KEYBOARD_MAX_NUM_KEYS">
@@ -2419,13 +2189,12 @@ different reports are allowed at a time.</p>
 </td>
         </tr>
         <tr id="MOUSE_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=8">MOUSE_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=15">MOUSE_MAX_NUM_BUTTONS</a></td>
                 <td>
-                    <code>32</code>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#MOUSE_MAX_NUM_BUTTONS'>MOUSE_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>A hardcoded number of max mouse buttons. This should be increased in the future
-if we ever see mice with more buttons.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="SENSOR_MAX_VALUES">
@@ -2439,22 +2208,63 @@ if we ever see a sensor with more values.</p>
 </td>
         </tr>
         <tr id="TOUCH_MAX_CONTACTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=8">TOUCH_MAX_CONTACTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=15">TOUCH_MAX_CONTACTS</a></td>
                 <td>
-                    <code>10</code>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_CONTACTS'>TOUCH_MAX_CONTACTS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>A hardcoded number of max contacts per report. This should be increased in the future if
-we see devices with more than the max amount.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="TOUCH_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=9">TOUCH_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=21">TOUCH_MAX_NUM_BUTTONS</a></td>
                 <td>
-                    <code>10</code>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_NUM_BUTTONS'>TOUCH_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+</table>
+
+## **ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Axis">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=96">Axis</a></td>
+            <td>
+                <code>fuchsia.input/Axis</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=52">ConsumerControlButton</a></td>
+            <td>
+                <code>fuchsia.input/ConsumerControlButton</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Range">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=84">Range</a></td>
+            <td>
+                <code>fuchsia.input/Range</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="Unit">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=72">Unit</a></td>
+            <td>
+                <code>fuchsia.input/Unit</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="UnitType">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=59">UnitType</a></td>
+            <td>
+                <code>fuchsia.input/UnitType</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 

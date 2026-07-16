@@ -7,13 +7,157 @@
 
 
 
+## **STRUCTS**
+
+### Axis  {#Axis data-text="Axis"}
+*Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=71)*
+<p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Axis.range">
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Axis.unit">
+            <td><code>unit</code></td>
+            <td>
+                <code><a class='link' href='#Unit'>Unit</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Range  {#Range data-text="Range"}
+*Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=64)*
+<p>Describe a <code>Range</code> of values.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Range.min">
+            <td><code>min</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Range.max">
+            <td><code>max</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Unit  {#Unit data-text="Unit"}
+*Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=57)*
+<p>Describes a given unit by giving the unit and the unit's exponent.
+E.g: Nanometers would have type METERS and exponent -9.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Unit.type">
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#UnitType'>UnitType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="Unit.exponent">
+            <td><code>exponent</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
+
+### ConsumerControlButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsumerControlButton data-text="ConsumerControlButton"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input/button.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/button.fidl;l=14)*
+<p>These ControlButtons represent on/off buttons whose purpose is to change
+the host's configuration.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ConsumerControlButton.VOLUME_UP">
+<td><h3 id="ConsumerControlButton.VOLUME_UP" class="add-link hide-from-toc">VOLUME_UP</h3></td>
+            <td><code>1</code></td>
+            <td><p>This button represents increasing volume.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.VOLUME_DOWN">
+<td><h3 id="ConsumerControlButton.VOLUME_DOWN" class="add-link hide-from-toc">VOLUME_DOWN</h3></td>
+            <td><code>2</code></td>
+            <td><p>This button represents decreasing volume.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.PAUSE">
+<td><h3 id="ConsumerControlButton.PAUSE" class="add-link hide-from-toc">PAUSE</h3></td>
+            <td><code>3</code></td>
+            <td><p>This button represents pausing.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.FACTORY_RESET">
+<td><h3 id="ConsumerControlButton.FACTORY_RESET" class="add-link hide-from-toc">FACTORY_RESET</h3></td>
+            <td><code>4</code></td>
+            <td><p>This button represents factory resetting the host.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.MIC_MUTE">
+<td><h3 id="ConsumerControlButton.MIC_MUTE" class="add-link hide-from-toc">MIC_MUTE</h3></td>
+            <td><code>5</code></td>
+            <td><p>This button represents muting the microphone on the host.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.REBOOT">
+<td><h3 id="ConsumerControlButton.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
+            <td><code>6</code></td>
+            <td><p>This button represents rebooting the host.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.CAMERA_DISABLE">
+<td><h3 id="ConsumerControlButton.CAMERA_DISABLE" class="add-link hide-from-toc">CAMERA_DISABLE</h3></td>
+            <td><code>7</code></td>
+            <td><p>This button represents disabling the camera on the host.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.FUNCTION">
+<td><h3 id="ConsumerControlButton.FUNCTION" class="add-link hide-from-toc">FUNCTION</h3></td>
+            <td><code>8</code></td>
+            <td><p>This button represents a function.</p>
+</td>
+        </tr>
+        <tr id="ConsumerControlButton.POWER">
+<td><h3 id="ConsumerControlButton.POWER" class="add-link hide-from-toc">POWER</h3></td>
+            <td><code>9</code></td>
+            <td><p>This button represents a power button.</p>
+</td>
+        </tr>
+</table>
 
 ### Key [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=16)*
+*Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=21)*
 <p>A Fuchsia key represents a control that can be pressed or released such as a key or
 a button on a keyboard or another input device.</p>
 <p>The ordinal index for enum elements is derived from the USB HID Usage Tables at the
@@ -1219,7 +1363,160 @@ ever applied.</p>
         </tr>
 </table>
 
+### UnitType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnitType data-text="UnitType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=13)*
+<p>This provides an easy, standardized way to specify units. New units can
+be added as needed. Each UnitType should be named after a specific unit that
+should be fully distinguished by the name (E.g: Use METERS instead of
+DISTANCE). More complicated units that need to be differentiated should
+begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
+System of Units).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="UnitType.NONE">
+<td><h3 id="UnitType.NONE" class="add-link hide-from-toc">NONE</h3></td>
+            <td><code>0</code></td>
+            <td><p>The device did not specify units.</p>
+</td>
+        </tr>
+        <tr id="UnitType.OTHER">
+<td><h3 id="UnitType.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
+            <td><code>1</code></td>
+            <td><p>The device specified units that are not convertible to any of the other units.</p>
+</td>
+        </tr>
+        <tr id="UnitType.METERS">
+<td><h3 id="UnitType.METERS" class="add-link hide-from-toc">METERS</h3></td>
+            <td><code>2</code></td>
+            <td><p>A measurement of distance in meters.</p>
+</td>
+        </tr>
+        <tr id="UnitType.GRAMS">
+<td><h3 id="UnitType.GRAMS" class="add-link hide-from-toc">GRAMS</h3></td>
+            <td><code>3</code></td>
+            <td><p>A measurement of mass in grams.</p>
+</td>
+        </tr>
+        <tr id="UnitType.DEGREES">
+<td><h3 id="UnitType.DEGREES" class="add-link hide-from-toc">DEGREES</h3></td>
+            <td><code>4</code></td>
+            <td><p>A measurement of rotation in degrees.</p>
+</td>
+        </tr>
+        <tr id="UnitType.ENGLISH_ANGULAR_VELOCITY">
+<td><h3 id="UnitType.ENGLISH_ANGULAR_VELOCITY" class="add-link hide-from-toc">ENGLISH_ANGULAR_VELOCITY</h3></td>
+            <td><code>5</code></td>
+            <td><p>A measurement of angular velocity in degrees per second.</p>
+</td>
+        </tr>
+        <tr id="UnitType.SI_LINEAR_VELOCITY">
+<td><h3 id="UnitType.SI_LINEAR_VELOCITY" class="add-link hide-from-toc">SI_LINEAR_VELOCITY</h3></td>
+            <td><code>6</code></td>
+            <td><p>A measurement of linear velocity in meters per second.</p>
+</td>
+        </tr>
+        <tr id="UnitType.SI_LINEAR_ACCELERATION">
+<td><h3 id="UnitType.SI_LINEAR_ACCELERATION" class="add-link hide-from-toc">SI_LINEAR_ACCELERATION</h3></td>
+            <td><code>7</code></td>
+            <td><p>A measurement of acceleration in meters per second squared.</p>
+</td>
+        </tr>
+        <tr id="UnitType.WEBERS">
+<td><h3 id="UnitType.WEBERS" class="add-link hide-from-toc">WEBERS</h3></td>
+            <td><code>8</code></td>
+            <td><p>A measure of magnetic flux in webers.</p>
+</td>
+        </tr>
+        <tr id="UnitType.CANDELAS">
+<td><h3 id="UnitType.CANDELAS" class="add-link hide-from-toc">CANDELAS</h3></td>
+            <td><code>9</code></td>
+            <td><p>A measurement of luminous intensity in candelas.</p>
+</td>
+        </tr>
+        <tr id="UnitType.PASCALS">
+<td><h3 id="UnitType.PASCALS" class="add-link hide-from-toc">PASCALS</h3></td>
+            <td><code>10</code></td>
+            <td><p>A measurement of pressure in pascals.</p>
+</td>
+        </tr>
+        <tr id="UnitType.LUX">
+<td><h3 id="UnitType.LUX" class="add-link hide-from-toc">LUX</h3></td>
+            <td><code>11</code></td>
+            <td><p>A measurement of luminous flux in lumens per meter squared.</p>
+</td>
+        </tr>
+        <tr id="UnitType.SECONDS">
+<td><h3 id="UnitType.SECONDS" class="add-link hide-from-toc">SECONDS</h3></td>
+            <td><code>12</code></td>
+            <td><p>A measurement of seconds.</p>
+</td>
+        </tr>
+</table>
 
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CONSUMER_CONTROL_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/button.fidl;l=9">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Hardcoded max sizes for ConsumerControl vectors. These sizes should be increased
+if we ever see a device with more objects than can be represented.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="KEYBOARD_MAX_NUM_KEYS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=9">KEYBOARD_MAX_NUM_KEYS</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A hardcoded number of max keys per report. This should be increased in the future if
+we see devices with more than the max amount.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="MOUSE_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/mouse.fidl;l=9">MOUSE_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A hardcoded number of max mouse buttons. This should be increased in the future
+if we ever see mice with more buttons.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="TOUCH_MAX_CONTACTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/touch.fidl;l=9">TOUCH_MAX_CONTACTS</a></td>
+                <td>
+                    <code>10</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A hardcoded number of max contacts per report. This should be increased in the future if
+we see devices with more than the max amount.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="TOUCH_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/touch.fidl;l=13">TOUCH_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code>10</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of touch buttons per report.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+</table>

@@ -176,7 +176,7 @@ call, and (2) the |Device| is connected.</p>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=86)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=99)*
 <p>A characterization of a device that issues pointer event streams.</p>
 
 <table>
@@ -198,7 +198,7 @@ Type: <code>uint32</code>
 ### DispatchPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DispatchPolicy data-text="DispatchPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=186)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=199)*
 <p>A specification of the UI clients that may have injected events dispatched
 to them in an |Target|. One is specified in |Config|.</p>
 <p>A useful concept is "latching", where one or more clients may start
@@ -277,7 +277,7 @@ accordingly in its own coordinate system.</p>
 ### EventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventPhase data-text="EventPhase"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=14)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=15)*
 <p>The possible states of a pointer event stream's state machine.</p>
 <p>A typical pointer will move through this state machine:
 ADD - CHANGE&#42; - REMOVE</p>
@@ -316,7 +316,7 @@ ADD - CHANGE&#42; - REMOVE</p>
 ### Config [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Config data-text="Config"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=28)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=32)*
 <p>A specification for an injector |Device|.</p>
 <p>All fields required.</p>
 
@@ -389,18 +389,18 @@ as surface occlusion by clients inside and outside of |target|.</p>
 <td><h3 id="Config.scroll_v_range" class="add-link hide-from-toc">7</h3></td>
             <td><code>scroll_v_range</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
             </td>
-            <td><p>Range of vertical scroll values issued by the device.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="Config.scroll_h_range">
 <td><h3 id="Config.scroll_h_range" class="add-link hide-from-toc">8</h3></td>
             <td><code>scroll_h_range</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
             </td>
-            <td><p>Range of horizontal scroll values issued by the device.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="Config.buttons">
@@ -409,17 +409,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
-            <td><p>Mouse button identifiers issued by the device, in priority order.</p>
-<p>The priority order of mouse buttons is a policy choice enacted by the injector.
-This priority order is conveyed verbatim to UI clients via
-<a class='link' href='#fuchsia.ui.pointer.MouseDeviceInfo.buttons'>fuchsia.ui.pointer.MouseDeviceInfo.buttons</a>, so button priority is shared consistently
-between multiple UI clients. For example, to swap the left-side (0x1) and right-side (0x2)
-physical buttons from their traditional roles of primary and secondary mouse buttons, the
-injector can specify [0x2, 0x1, ... ] in this <a class='link' href='#buttons'>buttons</a> vector.</p>
-<p>Note that preserving the physical button ID is also a policy choice. If preserved, a
-discerning UI client can distinguish between the ground truth (which physical button was
-pressed) versus the desired interpretation (what priority does that physical button have, on
-the current system).</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="Config.relative_motion_range">
@@ -436,7 +426,7 @@ the current system).</p>
 ### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=104)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=108)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -485,7 +475,7 @@ component boundaries or abstraction layers.</p>
 ### PointerSample  {#PointerSample data-text="PointerSample"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=34)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=35)*
 <p>A description of each sampled data point for a pointer device.</p>
 
 <table>
@@ -542,7 +532,7 @@ It is unique only to a specific pointer device.</p>
             <td>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
-            <td><p>Identifiers of currently pressed buttons.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="PointerSample.relative_motion">
@@ -591,7 +581,7 @@ on non precision scroll device for smooth scrolling.</p>
 ### Viewport  {#Viewport data-text="Viewport"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=151)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=164)*
 <p>A rectangular region that directs injected events into a target.</p>
 <p>The viewport relates a pointer's position across multiple independent
 coordinate systems: the context, the viewport, and the dispatch clients.
@@ -655,7 +645,7 @@ non-invertible matrix is rejected.</p>
 ## **UNIONS**
 
 ### Context [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Context data-text="Context"}
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=102)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=115)*
 <p>The region from which injection is attempted for injected events. As the
 context, it serves two purposes:
 (1) Scoping. It confirms the |Device|'s authority to inject pointer events
@@ -681,7 +671,7 @@ the viewport's position and size, relative to the target.</p>
 </table>
 
 ### Data [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Data data-text="Data"}
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=74)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=78)*
 <p>A selection of FIFO data sent over the channel.
 Each data may have a different issuance policy.</p>
 <table>
@@ -714,7 +704,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 </table>
 
 ### Target [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Target data-text="Target"}
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=112)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=125)*
 <p>The region in which dispatch is attempted for injected events.
 The particular dispatch policy is specified in |Config|.</p>
 <table>
@@ -755,7 +745,7 @@ The particular dispatch policy is specified in |Config|.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Extents">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=15">Extents</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=16">Extents</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating-point pair of points, representing minimal and maximal extents.</p>
@@ -765,7 +755,7 @@ The particular dispatch policy is specified in |Config|.</p>
 </td>
         </tr>
         <tr id="Mat3">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=19">Mat3</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=20">Mat3</a></td>
             <td>
                 <code>array</code>[<code>9</code>]</td>
             <td><p>A floating-point 3x3 matrix.</p>
@@ -775,7 +765,7 @@ The particular dispatch policy is specified in |Config|.</p>
 </td>
         </tr>
         <tr id="Point2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=11">Point2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=12">Point2</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating-point two-dimensional point.</p>
@@ -785,7 +775,7 @@ The particular dispatch policy is specified in |Config|.</p>
 </td>
         </tr>
         <tr id="RelativeMotion">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=31">RelativeMotion</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=32">RelativeMotion</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The relative motion performed by a mouse device.</p>
@@ -796,13 +786,10 @@ The particular dispatch policy is specified in |Config|.</p>
 </td>
         </tr>
         <tr id="RelativeMotionRange">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=23">RelativeMotionRange</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=27">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
-            <td><p>The valid values of relative motion for a mouse device.</p>
-<ul>
-<li>The ranges are placed in (x, y) order.</li>
-</ul>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>

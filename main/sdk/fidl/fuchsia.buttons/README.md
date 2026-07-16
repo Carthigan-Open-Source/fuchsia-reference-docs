@@ -152,7 +152,7 @@ Type: <code>uint32</code>
 <td><h3 id="Button.types" class="add-link hide-from-toc">1</h3></td>
             <td><code>types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a>&gt;</code>
             </td>
             <td><p>Button Types. A single button may affect multiple things and thus have multiple
 functionalities. For example, a privacy switch that mutes both the camera and mic may map to
