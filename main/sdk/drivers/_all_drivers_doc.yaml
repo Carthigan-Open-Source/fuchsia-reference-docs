@@ -2721,6 +2721,28 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf
+  path: //src/devices/tests/v2/resource_bound_composite
+  short_description: Driver Framework resource-bound-composite integration test leaf
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/resource_bound_composite
+  short_description: Driver Framework resource-bound-composite integration test root
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: crasher
   path: //src/devices/tests/v2/restart-on-crash/driver
   short_description: Driver Framework restart on crash integration test driver
