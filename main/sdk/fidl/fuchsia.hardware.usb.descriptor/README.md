@@ -622,6 +622,15 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="ENDPOINT_TYPE_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=93">ENDPOINT_TYPE_MASK</a></td>
+                <td>
+                    <code>3</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Mask for bits [1:0] of <code>bmAttributes</code> used to extract the <code>EndpointType</code>.</p>
+</td>
+        </tr>
         <tr id="USB_C_BH_PORT_RESET">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/hub.fidl;l=102">USB_C_BH_PORT_RESET</a></td>
                 <td>
