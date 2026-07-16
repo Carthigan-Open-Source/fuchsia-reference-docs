@@ -394,9 +394,78 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr>
 </table>
 
+## Test {#Test}
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=74)*
+
+
+### ConnectSpiLoopback {#Test.ConnectSpiLoopback}
+
+<p>Opens a connection to a SPI device in loopback mode, to be used for testing.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if debugging is not enabled in this build.</p>
+<p>If the SPI implementation driver itself does not support loopback mode, this call will
+succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p>
 
 
 
+#### Request {#Test.ConnectSpiLoopback_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>server</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Device'>Device</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Test.ConnectSpiLoopback_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Test_ConnectSpiLoopback_Result'>Test_ConnectSpiLoopback_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## **STRUCTS**
+
+### Test_ConnectSpiLoopback_Response  {#Test_ConnectSpiLoopback_Response data-text="Test_ConnectSpiLoopback_Response"}
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=83)*
+
+&lt;EMPTY&gt;
+
+
+
+
+## **UNIONS**
+
+### Test_ConnectSpiLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Test_ConnectSpiLoopback_Result data-text="Test_ConnectSpiLoopback_Result"}
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=83)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Test_ConnectSpiLoopback_Result.response">
+<td><h3 id="Test_ConnectSpiLoopback_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Test_ConnectSpiLoopback_Response'>Test_ConnectSpiLoopback_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Test_ConnectSpiLoopback_Result.err">
+<td><h3 id="Test_ConnectSpiLoopback_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 
@@ -438,6 +507,19 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=67">device</a></td>
             <td>
                 <code>fuchsia.hardware.spi/Device</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
+### TestService {#TestService data-text="TestService"}
+
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=86)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="test">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=87">test</a></td>
+            <td>
+                <code>fuchsia.hardware.spi/Test</code>
             </td>
             <td>Channel</td>
         </tr>

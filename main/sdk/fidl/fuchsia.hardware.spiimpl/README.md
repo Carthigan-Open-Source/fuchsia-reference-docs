@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## SpiImpl {#SpiImpl}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=14)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=18)*
 <p>Low-level protocol for spi drivers.</p>
 
 
@@ -436,7 +436,7 @@ has disconnected and the VMOs are no longer needed.</p>
 ## **STRUCTS**
 
 ### SpiImpl_ExchangeVector_Response  {#SpiImpl_ExchangeVector_Response data-text="SpiImpl_ExchangeVector_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=41)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=45)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -451,17 +451,17 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_ExchangeVmo_Response  {#SpiImpl_ExchangeVmo_Response data-text="SpiImpl_ExchangeVmo_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=91)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=95)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_LockBus_Response  {#SpiImpl_LockBus_Response data-text="SpiImpl_LockBus_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=48)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=52)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_ReceiveVector_Response  {#SpiImpl_ReceiveVector_Response data-text="SpiImpl_ReceiveVector_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=32)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=36)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -476,32 +476,32 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_ReceiveVmo_Response  {#SpiImpl_ReceiveVmo_Response data-text="SpiImpl_ReceiveVmo_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=85)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=89)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_RegisterVmo_Response  {#SpiImpl_RegisterVmo_Response data-text="SpiImpl_RegisterVmo_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=62)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=66)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_TransmitVector_Response  {#SpiImpl_TransmitVector_Response data-text="SpiImpl_TransmitVector_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=26)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=30)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_TransmitVmo_Response  {#SpiImpl_TransmitVmo_Response data-text="SpiImpl_TransmitVmo_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=80)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=84)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_UnlockBus_Response  {#SpiImpl_UnlockBus_Response data-text="SpiImpl_UnlockBus_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=53)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=57)*
 
 &lt;EMPTY&gt;
 
 ### SpiImpl_UnregisterVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpiImpl_UnregisterVmo_Response data-text="SpiImpl_UnregisterVmo_Response"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=67)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=71)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -521,7 +521,7 @@ has disconnected and the VMOs are no longer needed.</p>
 ## **UNIONS**
 
 ### SpiImpl_ExchangeVector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_ExchangeVector_Result data-text="SpiImpl_ExchangeVector_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=41)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=45)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_ExchangeVector_Result.response">
@@ -543,7 +543,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_ExchangeVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_ExchangeVmo_Result data-text="SpiImpl_ExchangeVmo_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=91)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_ExchangeVmo_Result.response">
@@ -565,7 +565,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_LockBus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_LockBus_Result data-text="SpiImpl_LockBus_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=48)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=52)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_LockBus_Result.response">
@@ -587,7 +587,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_ReceiveVector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_ReceiveVector_Result data-text="SpiImpl_ReceiveVector_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=32)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=36)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_ReceiveVector_Result.response">
@@ -609,7 +609,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_ReceiveVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_ReceiveVmo_Result data-text="SpiImpl_ReceiveVmo_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=85)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=89)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_ReceiveVmo_Result.response">
@@ -631,7 +631,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_RegisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_RegisterVmo_Result data-text="SpiImpl_RegisterVmo_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=62)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=66)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_RegisterVmo_Result.response">
@@ -653,7 +653,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_TransmitVector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_TransmitVector_Result data-text="SpiImpl_TransmitVector_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=26)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=30)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_TransmitVector_Result.response">
@@ -675,7 +675,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_TransmitVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_TransmitVmo_Result data-text="SpiImpl_TransmitVmo_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=80)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_TransmitVmo_Result.response">
@@ -697,7 +697,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_UnlockBus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SpiImpl_UnlockBus_Result data-text="SpiImpl_UnlockBus_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=53)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=57)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_UnlockBus_Result.response">
@@ -719,7 +719,7 @@ has disconnected and the VMOs are no longer needed.</p>
 </table>
 
 ### SpiImpl_UnregisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpiImpl_UnregisterVmo_Result data-text="SpiImpl_UnregisterVmo_Result"}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=67)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SpiImpl_UnregisterVmo_Result.response">
@@ -742,16 +742,31 @@ has disconnected and the VMOs are no longer needed.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="LOOPBACK_CHIP_SELECT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=13">LOOPBACK_CHIP_SELECT</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>If chip select is set to this value, the SPI driver should enable loopback mode for this
+request.</p>
+</td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=94)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=98)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=95">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spiimpl/spi-impl.fidl;l=99">device</a></td>
             <td>
                 <code>fuchsia.hardware.spiimpl/SpiImpl</code>
             </td>
