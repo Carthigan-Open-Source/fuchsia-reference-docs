@@ -489,6 +489,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: wlanphy
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: wlansoftmac
   path: //src/connectivity/wlan/drivers/wlansoftmac
   short_description: WLAN SoftMAC platform driver
