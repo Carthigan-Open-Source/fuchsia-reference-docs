@@ -3175,6 +3175,16 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Graphics
+  families: []
+  manufacturer: ARM
+  models:
+  - generic
+  name: msd_arm_mali_csf
+  path: //src/graphics/drivers/msd-arm-mali-csf
+  short_description: Magma System for ARM Mali CSF
+  supported_system_configurations: []
+- areas:
+  - Graphics
   families:
   - HD/Iris Graphics 5xx
   - HD/Iris Graphics 6xx
