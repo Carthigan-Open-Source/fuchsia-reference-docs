@@ -16,11 +16,7 @@
 
 ### SimulateKeyEvent {#Keyboard.SimulateKeyEvent}
 
-<p>Simulate a key event by a keyboard input report.</p>
-<p>KeyboardInputReport includes a list of keys that are currently pressing
-down. The report can represent key down / up by comparing with previous
-reports received.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -97,7 +93,7 @@ keys respectively.</p>
 &lt;EMPTY&gt;
 
 ## KeyboardInputListener {#KeyboardInputListener}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=59)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=63)*
 <p>A tool for client applications to report text input to interested parties
 (e.g. a test fixture).</p>
 <p>NOTE: The reporter is the <em>client</em> of this service.</p>
@@ -148,7 +144,7 @@ received by the application.</p>
 
 
 ## MediaButtonsDevice {#MediaButtonsDevice}
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=13)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=14)*
 <p>A tool to inject media button events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -593,7 +589,7 @@ events.</p>
 &lt;EMPTY&gt;
 
 ## TouchInputListener {#TouchInputListener}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=106)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=124)*
 <p>A tool for applications to report touch input to interested parties (e.g. a test
 fixture).</p>
 
@@ -618,7 +614,7 @@ fixture).</p>
 
 
 ## TouchScreen {#TouchScreen}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=18)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=19)*
 <p>A tool to inject touch events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -729,11 +725,7 @@ with a total number of move events equal to <code>move_event_count</code>.</p>
 
 ### SimulateTouchEvent {#TouchScreen.SimulateTouchEvent}
 
-<p>Simulate a touch event by a touch input report.</p>
-<p>TouchInputReport includes a list of contacts that are currently contacting the
-touch surface. The report can represent multiply touch events by comparing with
-previous reports received.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 17</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -744,7 +736,7 @@ previous reports received.</p>
         <tr>
             <td><code>report</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#TouchInputReport'>TouchInputReport</a></code>
+                <code><a class='link' href='#TouchInputReport'>TouchInputReport</a></code>
             </td>
         </tr>
 </table>
@@ -953,10 +945,44 @@ move focus to the <textarea> before inject key events.</p>
 
 ## **TABLES**
 
+### ContactInputReport  {#ContactInputReport data-text="ContactInputReport"}
+
+
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=109)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ContactInputReport.contact_id">
+<td><h3 id="ContactInputReport.contact_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>contact_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputReport.position_x">
+<td><h3 id="ContactInputReport.position_x" class="add-link hide-from-toc">2</h3></td>
+            <td><code>position_x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputReport.position_y">
+<td><h3 id="ContactInputReport.position_y" class="add-link hide-from-toc">3</h3></td>
+            <td><code>position_y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=70)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=74)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -993,15 +1019,15 @@ move focus to the <textarea> before inject key events.</p>
 ### KeyboardSimulateKeyEventRequest  {#KeyboardSimulateKeyEventRequest data-text="KeyboardSimulateKeyEventRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=36)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=40)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="KeyboardSimulateKeyEventRequest.report">
-<td><h3 id="KeyboardSimulateKeyEventRequest.report" class="add-link hide-from-toc">1</h3></td>
-            <td><code>report</code></td>
+        <tr id="KeyboardSimulateKeyEventRequest.pressed_keys">
+<td><h3 id="KeyboardSimulateKeyEventRequest.pressed_keys" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pressed_keys</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#KeyboardInputReport'>KeyboardInputReport</a></code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
             </td>
             <td></td>
         </tr>
@@ -1010,7 +1036,7 @@ move focus to the <textarea> before inject key events.</p>
 ### KeyboardSimulateKeyPressRequest  {#KeyboardSimulateKeyPressRequest data-text="KeyboardSimulateKeyPressRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=42)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=46)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1044,7 +1070,7 @@ move focus to the <textarea> before inject key events.</p>
 ### MediaButtonsDeviceScheduleSimulateButtonPressRequest  {#MediaButtonsDeviceScheduleSimulateButtonPressRequest data-text="MediaButtonsDeviceScheduleSimulateButtonPressRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=34)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=42)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1052,9 +1078,9 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.button" class="add-link hide-from-toc">1</h3></td>
             <td><code>button</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a></code>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a></code>
             </td>
-            <td><p>The button receiving the button press.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.delay">
@@ -1071,7 +1097,7 @@ move focus to the <textarea> before inject key events.</p>
 ### MediaButtonsDeviceSendButtonsStateRequest  {#MediaButtonsDeviceSendButtonsStateRequest data-text="MediaButtonsDeviceSendButtonsStateRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=24)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=28)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1079,9 +1105,9 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="MediaButtonsDeviceSendButtonsStateRequest.buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>buttons</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
             </td>
-            <td><p>The button receiving the button press.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1089,7 +1115,7 @@ move focus to the <textarea> before inject key events.</p>
 ### MediaButtonsDeviceSimulateButtonPressRequest  {#MediaButtonsDeviceSimulateButtonPressRequest data-text="MediaButtonsDeviceSimulateButtonPressRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=16)*
+*Defined in [fuchsia.ui.test.input/media_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/media_buttons.fidl;l=17)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1097,9 +1123,9 @@ move focus to the <textarea> before inject key events.</p>
 <td><h3 id="MediaButtonsDeviceSimulateButtonPressRequest.button" class="add-link hide-from-toc">1</h3></td>
             <td><code>button</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#ConsumerControlButton'>ConsumerControlButton</a></code>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a></code>
             </td>
-            <td><p>The button receiving the button press.</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1532,7 +1558,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### TouchInputListenerReportTouchInputRequest  {#TouchInputListenerReportTouchInputRequest data-text="TouchInputListenerReportTouchInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=108)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=126)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1618,10 +1644,36 @@ is responsible for assembling the fingers as needed</p>
         </tr>
 </table>
 
+### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
+
+
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=116)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchInputReport.contacts">
+<td><h3 id="TouchInputReport.contacts" class="add-link hide-from-toc">1</h3></td>
+            <td><code>contacts</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;:10</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchInputReport.pressed_buttons">
+<td><h3 id="TouchInputReport.pressed_buttons" class="add-link hide-from-toc">2</h3></td>
+            <td><code>pressed_buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:10</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TouchScreenSimulateMultiFingerGestureRequest  {#TouchScreenSimulateMultiFingerGestureRequest data-text="TouchScreenSimulateMultiFingerGestureRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=74)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=75)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1670,7 +1722,7 @@ fixed length, we use this field to know how many fingers in gesture.</p>
 ### TouchScreenSimulateMultiTapRequest  {#TouchScreenSimulateMultiTapRequest data-text="TouchScreenSimulateMultiTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=28)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=29)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1689,7 +1741,7 @@ registration.</p>
 ### TouchScreenSimulateSwipeRequest  {#TouchScreenSimulateSwipeRequest data-text="TouchScreenSimulateSwipeRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=42)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=43)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1740,7 +1792,7 @@ CHANGE_n - wait per step delay - UP.</p>
 ### TouchScreenSimulateTapRequest  {#TouchScreenSimulateTapRequest data-text="TouchScreenSimulateTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=20)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=21)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1764,7 +1816,7 @@ registration.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_FINGERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=13">MAX_FINGERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=14">MAX_FINGERS</a></td>
                 <td>
                     <code>10</code>
                 </td>
