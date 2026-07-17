@@ -2125,6 +2125,15 @@ drivers_documentation:
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
 - areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: hang-on-stop
+  path: //src/devices/tests/hang-on-stop
+  short_description: Test driver that hangs on stop
+  supported_system_configurations: []
+- areas:
   - DriverFramework
   - Test
   families: []
