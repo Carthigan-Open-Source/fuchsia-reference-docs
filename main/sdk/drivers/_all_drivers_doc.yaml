@@ -548,9 +548,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: overnet-usb
-  path: //src/developer/remote-control/usb/overnet-usb
-  short_description: USB function device for host communication
+  name: usb-vsock-service
+  path: //src/developer/remote-control/usb/usb-vsock-service
+  short_description: Provides a vsock implementation over a USB device
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -559,9 +559,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: usb-vsock-service
-  path: //src/developer/remote-control/usb/usb-vsock-service
-  short_description: Provides a vsock implementation over a USB device
+  name: vsock-usb
+  path: //src/developer/remote-control/usb/vsock-usb
+  short_description: USB function device for host communication
   supported_system_configurations: []
 - areas:
   - ACPI
