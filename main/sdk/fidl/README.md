@@ -1099,15 +1099,6 @@ hardware driver implementations.</td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.wlan.phyimpl/index">fuchsia.wlan.phyimpl</a></td>
-    <td>Acronyms <br />
-Iface:  Interface <br />
-Phy:    Physical <br />
-Mac:    Medium Access Control <br />
-Sta:    Station <br />
-Addr:   Address</td>
-</tr>
-<tr>
     <td><a href="fuchsia.wlan.policy/index">fuchsia.wlan.policy</a></td>
     <td></td>
 </tr>

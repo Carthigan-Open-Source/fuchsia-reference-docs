@@ -264,7 +264,7 @@ FullMAC driver.</p>
 <p>On initialization, MLME provides the client end to the WlanFullmacImplIfc protocol. The
 driver must return the SME server end channel, which is used internally by the platform.
 Typically, the SME server end channel is given to the FullMAC driver by
-fuchsia.wlan.phyimpl/WlanPhyImpl.CreateIface.</p>
+fuchsia.wlan.phy/WlanPhy.CreateIface.</p>
 <p>If <code>Init</code> completes successfully, the platform will begin making other WlanFullmacImpl
 requests to the FullMAC driver, and the FullMAC driver is free to make WlanFullmacImplIfc
 requests to the platform. The platform may continue making WlanFullmacImpl requests until
