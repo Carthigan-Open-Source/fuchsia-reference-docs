@@ -132,6 +132,30 @@ FIDL object is decided outside of this function.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="DictionaryValue.str">
+<td><h3 id="DictionaryValue.str" class="add-link hide-from-toc">3</h3></td>
+            <td><code>str</code></td>
+            <td>
+                <code>string:32768</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictionaryValue.str_vec">
+<td><h3 id="DictionaryValue.str_vec" class="add-link hide-from-toc">4</h3></td>
+            <td><code>str_vec</code></td>
+            <td>
+                <code>vector&lt;string:32768&gt;:1024</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictionaryValue.boolean">
+<td><h3 id="DictionaryValue.boolean" class="add-link hide-from-toc">5</h3></td>
+            <td><code>boolean</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### Metadata_GetPersistedMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Metadata_GetPersistedMetadata_Result data-text="Metadata_GetPersistedMetadata_Result"}
