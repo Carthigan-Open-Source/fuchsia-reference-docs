@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=118)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=119)*
 <p>A driver providing high resolution timers support.
 This API is intended for timers that are provided by hardware separate from the CPU
 For instance this driver may abstract hardware provided by an SoC.</p>
@@ -173,6 +173,7 @@ called before calling <code>Start</code>.</p>
 If this method is not supported for the given <code>id</code>, then this call will return
 <code>NOT_SUPPORTED</code>.
 If the driver encounters an internal error, then this call will return <code>INTERNAL_ERROR</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 
 
 
@@ -221,6 +222,7 @@ If the specified <code>resolution</code> is not supported per the <code>resoluti
 If the specified <code>ticks</code> is beyond the range supported for the timer as provided by
 <code>GetProperties</code>, then this call will return <code>INVALID_ARGS</code>.
 If the driver encounters an internal error, then this call will return <code>INTERNAL_ERROR</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 
 
 
@@ -442,7 +444,7 @@ If the driver encounters an internal error, then this call will return <code>INT
 ## **STRUCTS**
 
 ### Device_GetProperties_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetProperties_Response data-text="Device_GetProperties_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=283)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=289)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -457,7 +459,7 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_GetTicksLeft_Response  {#Device_GetTicksLeft_Response data-text="Device_GetTicksLeft_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=189)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=194)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -472,7 +474,7 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_ReadClock_Response  {#Device_ReadClock_Response data-text="Device_ReadClock_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=170)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=175)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -487,7 +489,7 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_ReadTimer_Response  {#Device_ReadTimer_Response data-text="Device_ReadTimer_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=152)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=157)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -502,12 +504,12 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_SetEvent_Response  {#Device_SetEvent_Response data-text="Device_SetEvent_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=209)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=215)*
 
 &lt;EMPTY&gt;
 
 ### Device_StartAndWait2_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_StartAndWait2_Response data-text="Device_StartAndWait2_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=278)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=284)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -522,7 +524,7 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_StartAndWait_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_StartAndWait_Response data-text="Device_StartAndWait_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=241)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=247)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -537,12 +539,12 @@ If the driver encounters an internal error, then this call will return <code>INT
 </table>
 
 ### Device_Start_Response  {#Device_Start_Response data-text="Device_Start_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=136)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=141)*
 
 &lt;EMPTY&gt;
 
 ### Device_Stop_Response  {#Device_Stop_Response data-text="Device_Stop_Response"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=182)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=187)*
 
 &lt;EMPTY&gt;
 
@@ -596,7 +598,7 @@ precondition of the operation is not satisfied.</p>
 ### Properties [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=99)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=100)*
 <p>Driver properties.</p>
 
 <table>
@@ -686,6 +688,7 @@ This will ensure the longest possible wall-clock time passes without a re-progra
             <td><p>If true then the <code>SetEvent</code> method is supported, if false or not present it is not
 supported.</p>
 <p>Optional.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 </td>
         </tr>
         <tr id="TimerProperties.supports_wait">
@@ -716,7 +719,7 @@ false or not present, these methods are not supported.</p>
 ## **UNIONS**
 
 ### Device_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetProperties_Result data-text="Device_GetProperties_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=283)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=289)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetProperties_Result.response">
@@ -738,7 +741,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_GetTicksLeft_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetTicksLeft_Result data-text="Device_GetTicksLeft_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=189)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=194)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetTicksLeft_Result.response">
@@ -768,7 +771,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_ReadClock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadClock_Result data-text="Device_ReadClock_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=170)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ReadClock_Result.response">
@@ -798,7 +801,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_ReadTimer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadTimer_Result data-text="Device_ReadTimer_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=152)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=157)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ReadTimer_Result.response">
@@ -828,7 +831,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_SetEvent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetEvent_Result data-text="Device_SetEvent_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=209)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=215)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetEvent_Result.response">
@@ -858,7 +861,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_StartAndWait2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_StartAndWait2_Result data-text="Device_StartAndWait2_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=278)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=284)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_StartAndWait2_Result.response">
@@ -888,7 +891,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_StartAndWait_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_StartAndWait_Result data-text="Device_StartAndWait_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=241)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_StartAndWait_Result.response">
@@ -918,7 +921,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Start_Result data-text="Device_Start_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=136)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=141)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Start_Result.response">
@@ -948,7 +951,7 @@ false or not present, these methods are not supported.</p>
 </table>
 
 ### Device_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_Stop_Result data-text="Device_Stop_Result"}
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=182)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_Stop_Result.response">
@@ -1023,11 +1026,11 @@ false or not present, these methods are not supported.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=288)*
+*Defined in [fuchsia.hardware.hrtimer/hrtimer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=294)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=289">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hrtimer/hrtimer.fidl;l=295">device</a></td>
             <td>
                 <code>fuchsia.hardware.hrtimer/Device</code>
             </td>
