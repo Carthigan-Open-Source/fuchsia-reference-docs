@@ -45,7 +45,6 @@ fuchsia_package(
 | resources | A list of additional resources to add to this package. These<br>resources will not have debug symbols stripped. | `[]` |
 | tools | Additional tools that should be added to this package. | `[]` |
 | subpackages | Additional subpackages that should be added to this package. | `[]` |
-| subpackages_to_flatten | The list of subpackages included in this package.<br>The packages included in this list will be cracked open and all the<br>components included will be include in the parent package. | `[]` |
 | tags | Forward additional tags to all generated targets. | `[]` |
 | kwargs | extra attributes to pass along to the build rule. | - |
 

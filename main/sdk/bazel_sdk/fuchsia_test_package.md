@@ -15,7 +15,6 @@ See _fuchsia_test_package for additional arguments.
 | name | - | - |
 | test_components | - | `[]` |
 | components | - | `[]` |
-| subpackages_to_flatten | - | `[]` |
 | fuchsia_api_level | - | `None` |
 | platform | - | `None` |
 | kwargs | - | - |
