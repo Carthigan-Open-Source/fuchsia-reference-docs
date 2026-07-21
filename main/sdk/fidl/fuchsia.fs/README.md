@@ -78,6 +78,12 @@ Type: <code>uint32</code>
             <td><code>4268313889</code></td>
             <td></td>
         </tr>
+        <tr id="VfsType.EROFS">
+<td><h3 id="VfsType.EROFS" class="add-link hide-from-toc">EROFS</h3></td>
+            <td><code>1701998438</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
