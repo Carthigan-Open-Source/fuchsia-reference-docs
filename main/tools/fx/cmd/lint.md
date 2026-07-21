@@ -23,6 +23,8 @@ Usage: fx lint
             double quotes with command substitution:
                 fx lint --files="$(find some/path -name '*.cc')"
   --target  Allows the user to specify a gn target.
+  --commit-msg
+            Lints the git commit message of the current branch/commit.
   --git     The default; it uses `git diff` against the newest parent
             commit in the upstream branch (or against HEAD if no such
             commit is found).  Files that are locally modified, staged
