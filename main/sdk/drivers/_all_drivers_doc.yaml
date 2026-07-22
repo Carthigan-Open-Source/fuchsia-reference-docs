@@ -2113,6 +2113,33 @@ drivers_documentation:
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
 - areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: generic-board
+  path: //src/devices/tests/generic-board
+  short_description: Generic Board Driver
+  supported_system_configurations: []
+- areas:
+  - Clock
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-clock
+  path: //src/devices/tests/generic-board/fake-clock
+  short_description: Fake Clock Driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-device
+  path: //src/devices/tests/generic-board/fake-device
+  short_description: Fake Device Driver
+  supported_system_configurations: []
+- areas:
   - Test
   families: []
   manufacturer: ''
