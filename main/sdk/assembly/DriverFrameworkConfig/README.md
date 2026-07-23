@@ -18,6 +18,12 @@ Platform configuration options for driver framework support.
 List of absolute devicetree node paths (always starting with `"/"` and separated by `"/"`).</td>
             <td></td>
         </tr>
+        <tr id="enable_base_drivers_storage">
+            <td><code>enable_base_drivers_storage</code></td>
+            <td><code>bool</code></td>
+            <td>Enables routing storage capabilities to the base-drivers collection.</td>
+            <td></td>
+        </tr>
         <tr id="eager_drivers">
             <td><code>eager_drivers</code></td>
             <td><code>vector</code></td>
