@@ -296,16 +296,4 @@
 
 * [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
 * [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
-* [pci_add_subtract_io_range](pci_add_subtract_io_range.md) - This function is obsolete and should not be used.
-* [pci_cfg_pio_rw](pci_cfg_pio_rw.md) - This function is obsolete and should not be used.
-* [pci_config_read](pci_config_read.md) - This function is obsolete and should not be used.
-* [pci_config_write](pci_config_write.md) - This function is obsolete and should not be used.
-* [pci_enable_bus_master](pci_enable_bus_master.md) - This function is obsolete and should not be used.
-* [pci_get_bar](pci_get_bar.md) - This function is obsolete and should not be used.
-* [pci_get_nth_device](pci_get_nth_device.md) - This function is obsolete and should not be used.
-* [pci_init](pci_init.md) - This function is obsolete and should not be used.
-* [pci_map_interrupt](pci_map_interrupt.md) - This function is obsolete and should not be used.
-* [pci_query_irq_mode](pci_query_irq_mode.md) - This function is obsolete and should not be used.
-* [pci_reset_device](pci_reset_device.md) - This function is obsolete and should not be used.
-* [pci_set_irq_mode](pci_set_irq_mode.md) - This function is obsolete and should not be used.
 
