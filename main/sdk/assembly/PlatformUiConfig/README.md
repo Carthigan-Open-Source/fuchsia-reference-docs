@@ -28,6 +28,14 @@ Platform configuration options for the UI area.
             <td>Only use a dedicated input loop/dispatcher/thread if configured to do so. Otherwise, use the same dispatcher for rendering and input.</td>
             <td>true</td>
         </tr>
+        <tr id="use_flatland2_uberstruct_schema">
+            <td><code>use_flatland2_uberstruct_schema</code></td>
+            <td><code>bool</code></td>
+            <td>Scenic uses the Flatland2 uberstruct schema if true.
+
+WARNING: This is a temporary, internal platform migration knob. Do not use. This field will be deleted when Flatland1 is removed in Step 130.</td>
+            <td></td>
+        </tr>
         <tr id="supported_input_devices">
             <td><code>supported_input_devices</code></td>
             <td><code>vector</code></td>
