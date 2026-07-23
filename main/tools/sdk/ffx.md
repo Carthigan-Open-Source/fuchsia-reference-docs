@@ -13507,7 +13507,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [collaborative-reboot](#ffx_power_collaborative-reboot) | Interact with collaborative reboot
 | [debugcmd](#ffx_power_debugcmd) | Send a debug command to the Power Manager
-| [system-activity](#ffx_power_system-activity) | Manipulate SAG power elements
+| [suspend](#ffx_power_suspend) | Control system suspend behavior
 
 
 
@@ -13591,13 +13591,13 @@ __Options__ | &nbsp;
 
 
 
-### system-activity {#ffx_power_system-activity}
+### suspend {#ffx_power_suspend}
 
-Manipulate SAG power elements
+Control system suspend behavior
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx power system-activity [subcommand...]
+Usage:  ffx power suspend [subcommand...]
 
 ```
 
@@ -13608,7 +13608,8 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [application-activity](#ffx_power_system-activity_application-activity) | Takes and drops leases on activity governor elements.
+| [allow](#ffx_power_suspend_allow) | Allow system to suspend.
+| [prevent](#ffx_power_suspend_prevent) | Prevent system from suspending.
 
 
 
@@ -13617,80 +13618,13 @@ __Subcommands__ | &nbsp;
 
 
 
-#### application-activity {#ffx_power_system-activity_application-activity}
+#### allow {#ffx_power_suspend_allow}
 
-Takes and drops leases on activity governor elements.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx power system-activity application-activity [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [restart](#ffx_power_system-activity_application-activity_restart) | Stop application activity on the target and start it again.
-| [start](#ffx_power_system-activity_application-activity_start) | Start application activity on the target
-| [stop](#ffx_power_system-activity_application-activity_stop) | Stop application activity on the target
-
-
-__Examples__
-
-
-<pre>To change application_activity power level to 1:
-
-    $ power system-activity application-activity start
-
-    To change application_activity power level to 0:
-
-    $ power system-activity application-activity stop</pre>
-
-
-
-__Notes__
-
-* <pre>If the system-activity-governor-controller component is not available, then this command will not
-work properly.</pre>
-
-
-
-
-##### restart {#ffx_power_system-activity_application-activity_restart}
-
-Stop application activity on the target and start it again.
+Allow system to suspend.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx power system-activity application-activity restart [--wait-time <wait-time>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--wait-time</nobr> | the time the system waits before starting application activity again (in nanoseconds). The system is not guaranteed to start again after this time, but on the next wakeup this command will take a lease on application activity. Defaults to 100ms.
-
-
-
-
-
-
-
-
-
-
-##### start {#ffx_power_system-activity_application-activity_start}
-
-Start application activity on the target
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx power system-activity application-activity start
+Usage:  ffx power suspend allow
 
 ```
 
@@ -13707,19 +13641,21 @@ __Options__ | &nbsp;
 
 
 
-##### stop {#ffx_power_system-activity_application-activity_stop}
+#### prevent {#ffx_power_suspend_prevent}
 
-Stop application activity on the target
+Prevent system from suspending.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx power system-activity application-activity stop
+Usage:  ffx power suspend prevent [--restart] [--wait-time <wait-time>]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--restart</nobr> | drop existing lease and re-take it after wait_time.
+| <nobr>--wait-time</nobr> | the duration the system waits before starting application activity again (e.g. 100ms, 5s). The system is not guaranteed to start again after this time, but on the next wakeup this command will take a lease on application activity. Defaults to 100ms.
 
 
 
