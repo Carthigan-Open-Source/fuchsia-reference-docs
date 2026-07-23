@@ -68,7 +68,8 @@ exceptions will also be sent on start whether the task is suspended or not.
 
 ## Rights
 
-*handle* must be of type `ZX_OBJ_TYPE_THREAD` or `ZX_OBJ_TYPE_PROCESS` and have `ZX_RIGHT_WRITE`.
+*handle* must be of type `ZX_OBJ_TYPE_THREAD` or `ZX_OBJ_TYPE_PROCESS` and have
+`ZX_RIGHT_WRITE`.
 
 ## Return value
 
