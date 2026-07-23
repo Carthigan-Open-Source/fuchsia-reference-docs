@@ -271,6 +271,8 @@
 * [interrupt_trigger](interrupt_trigger.md) - Triggers a virtual interrupt object.
 * [interrupt_wait](interrupt_wait.md) - Wait for an interrupt.
 * [iommu_create](iommu_create.md) - Create a new IOMMU object in the kernel.
+* [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
+* [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
 * [pmt_unpin](pmt_unpin.md) - Unpin pages and revoke device access to them.
 * [resource_create](resource_create.md) - Create a resource object.
 * [smc_call](smc_call.md) - Make Secure Monitor Call (SMC) from user space.
@@ -291,9 +293,4 @@
 * [restricted_enter](restricted_enter.md) - Enter restricted mode
 * [restricted_kick](restricted_kick.md) - Kick a thread out of restricted mode.
 * [restricted_unbind_state](restricted_unbind_state.md) - Unbind a restricted state VMO from the current thread.
-
-## Others/Work in progress
-
-* [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
-* [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
 
