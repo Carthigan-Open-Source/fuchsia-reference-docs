@@ -1666,7 +1666,7 @@ by the driver host and never passed to the driver.</p>
                 <code>client_end:<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></code>
             </td>
             <td><p>Log sink channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

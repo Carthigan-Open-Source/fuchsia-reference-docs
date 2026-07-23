@@ -16,7 +16,7 @@
 
 ### SimulateKeyEvent {#Keyboard.SimulateKeyEvent}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -725,7 +725,7 @@ with a total number of move events equal to <code>move_event_count</code>.</p>
 
 ### SimulateTouchEvent {#TouchScreen.SimulateTouchEvent}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -949,7 +949,7 @@ move focus to the <textarea> before inject key events.</p>
 
 
 *Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=109)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1080,7 +1080,7 @@ move focus to the <textarea> before inject key events.</p>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="MediaButtonsDeviceScheduleSimulateButtonPressRequest.delay">
@@ -1107,7 +1107,7 @@ move focus to the <textarea> before inject key events.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -1125,7 +1125,7 @@ move focus to the <textarea> before inject key events.</p>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -1648,7 +1648,7 @@ is responsible for assembling the fingers as needed</p>
 
 
 *Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=116)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

@@ -1259,7 +1259,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.bluetooth.test/'>fuchsia.bluetooth.test</a>/<a class='link' href='../fuchsia.bluetooth.test/#Gatt'>Gatt</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

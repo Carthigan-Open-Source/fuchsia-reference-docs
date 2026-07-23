@@ -331,7 +331,7 @@ on the successfully created node.</p>
 ### DeprecatedOpen {#Directory.DeprecatedOpen}
 
 <p>DEPRECATED - Use <code>fuchsia.io/Directory.Open</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 
 
@@ -664,7 +664,7 @@ the associated value.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span></div>
 
 
 
@@ -1906,7 +1906,7 @@ the associated value.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span></div>
 
 
 
@@ -2893,7 +2893,7 @@ the associated value.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span></div>
 
 
 
@@ -3705,7 +3705,7 @@ the associated value.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span></div>
 
 
 

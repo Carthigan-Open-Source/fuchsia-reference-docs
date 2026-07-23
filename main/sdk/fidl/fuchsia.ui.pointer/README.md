@@ -1114,7 +1114,7 @@ component boundaries or abstraction layers.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=146">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

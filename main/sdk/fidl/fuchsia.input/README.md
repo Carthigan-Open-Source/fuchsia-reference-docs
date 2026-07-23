@@ -12,7 +12,7 @@
 ### Axis  {#Axis data-text="Axis"}
 *Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=71)*
 <p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -37,7 +37,7 @@
 ### Range  {#Range data-text="Range"}
 *Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=64)*
 <p>Describe a <code>Range</code> of values.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -63,7 +63,7 @@
 *Defined in [fuchsia.input/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/units.fidl;l=57)*
 <p>Describes a given unit by giving the unit and the unit's exponent.
 E.g: Nanometers would have type METERS and exponent -9.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -94,7 +94,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.input/button.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/button.fidl;l=14)*
 <p>These ControlButtons represent on/off buttons whose purpose is to change
 the host's configuration.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1373,7 +1373,7 @@ should be fully distinguished by the name (E.g: Use METERS instead of
 DISTANCE). More complicated units that need to be differentiated should
 begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
 System of Units).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1473,7 +1473,7 @@ System of Units).</p>
                 <td><code>uint32</code></td>
             <td><p>Hardcoded max sizes for ConsumerControl vectors. These sizes should be increased
 if we ever see a device with more objects than can be represented.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="KEYBOARD_MAX_NUM_KEYS">
@@ -1484,7 +1484,7 @@ if we ever see a device with more objects than can be represented.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max keys per report. This should be increased in the future if
 we see devices with more than the max amount.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="MOUSE_MAX_NUM_BUTTONS">
@@ -1495,7 +1495,7 @@ we see devices with more than the max amount.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max mouse buttons. This should be increased in the future
 if we ever see mice with more buttons.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="TOUCH_MAX_CONTACTS">
@@ -1506,7 +1506,7 @@ if we ever see mice with more buttons.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max contacts per report. This should be increased in the future if
 we see devices with more than the max amount.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="TOUCH_MAX_NUM_BUTTONS">
@@ -1516,7 +1516,7 @@ we see devices with more than the max amount.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of touch buttons per report.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

@@ -165,7 +165,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>The maximum segment size (MSS) this endpoint can send.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Info.tcpi_rcv_mss">
@@ -175,7 +175,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>The maximum segment size (MSS) this endpoint can receive.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Info.tcpi_last_data_sent_msec">

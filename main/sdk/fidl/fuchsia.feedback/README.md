@@ -651,7 +651,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.SUSPENSION_FAILURE" class="add-link hide-from-toc">SUSPENSION_FAILURE</h3></td>
             <td><code>29</code></td>
             <td><p>The system failed to suspend or resume within the expected time.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="RebootReason.SYSTEM_UPDATE">

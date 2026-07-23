@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.driver
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -12,7 +12,7 @@
 ### WlanWmmAccessCategoryParameters  {#WlanWmmAccessCategoryParameters data-text="WlanWmmAccessCategoryParameters"}
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=64)*
 <p>WFA WMM v1.2, 2.2.2</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -69,7 +69,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 
 ### WlanWmmParameters  {#WlanWmmParameters data-text="WlanWmmParameters"}
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=82)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -122,7 +122,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=20)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -152,7 +152,7 @@ Type: <code>uint8</code>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=92)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -202,7 +202,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=12)*
 <p>Input parameters for a join request. This definition is shared between softmac.fidl
 and wlantap.fidl.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -244,7 +244,7 @@ and wlantap.fidl.</p>
 
 
 *Defined in [fuchsia.wlan.driver/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=28)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -348,7 +348,7 @@ Optional.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.driver/types.fidl;l=117">WlanSoftmacHardwareCapability</a></td>
             <td>
                 <code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

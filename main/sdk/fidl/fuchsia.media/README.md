@@ -2898,7 +2898,7 @@ ParticipateInBufferAllocation for any subsequent buffers. Another way is
 to observe a mismatch in <code>SingleBufferSettings</code> before sending AddBuffer
 and bump to the next odd buffer_lifetime_ordinal value for the
 AddBuffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3021,7 +3021,7 @@ decoder.</p>
 <p>This message is only permitted when
 <code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
 is true.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3079,7 +3079,7 @@ client when this message was not sent by the client.</p>
 <p>This message is only permitted when
 <code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
 is true.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3126,7 +3126,7 @@ buffer_lifetime_ordinal.</p>
 <p>This message is only permitted when
 <code>[fuchsia.mediacodec/CodecFactory.DetailedCodecDescription.supports_dynamic_buffers]</code>
 is true.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3553,7 +3553,7 @@ keep any corresponding real timestamps locally in the client.</p>
 <p>If a client doesn't have any specific reason to pay attention to this
 event, the client should ignore this event. Most clients can completely
 ignore this event with no adverse impact.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3674,7 +3674,7 @@ buffers, potentially while actively processing. See also the
 <code>buffer_lifetime_ordinal</code> field of this message.</p>
 <p>Server implementations may use sysmem to help verify buffer
 compatibility later when buffers are added with AddBuffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -3956,7 +3956,7 @@ other words, no adding buffers under an old buffer_lifetime_ordinal.</p>
 <p>Assuming a valid historical buffer is specified, successful completion
 of this call means the buffer has been fully released by the server and
 won't be referenced in any subsequent OnOutputPacket.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -6256,7 +6256,7 @@ Type: <code>uint32</code>
 messages which can apply to either input or output. For example, the
 <code>StreamProcessor.ParticipateInBufferAllocation</code> message includes a <code>port</code>
 field.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6451,7 +6451,7 @@ client may try again later if that key becomes available.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=233)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 32</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7653,7 +7653,7 @@ goes down, such a client must set force_new_buffers_for_new_dimensions
 passed to CreateDecoder. Otherwise a video decoder is permitted to start
 putting smaller images in the existing larger buffers, with
 OnOutputFormat message(s) indicating this.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="StreamBufferConstraints.size">
@@ -7683,7 +7683,7 @@ ParticipateInBufferAllocation.</p>
 <p>Despite this size indicating a specific width and height, the allocated
 buffers may permit a range of image sizes (for video decoder output or
 video encoder input).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="StreamBufferConstraints.pixel_format">
@@ -7722,7 +7722,7 @@ still succeed. Typical non-test clients will not need or want to
 constrain the sysmem allocation to only allow this pixel format, as that
 would be more likely to fail allocation in comparison to letting sysmem
 pick a format mutually supported by all participants.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -9238,7 +9238,7 @@ Type: <code>uint32</code>
                     <code>3</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="CAPTURE_USAGE2_COUNT">

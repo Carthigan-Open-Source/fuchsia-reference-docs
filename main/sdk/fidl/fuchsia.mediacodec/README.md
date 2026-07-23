@@ -591,7 +591,7 @@ See also
 <code>[fuchsia.mediacodec/DetailedCodecDescription.supports_dynamic_buffers]</code>.</p>
 <p>Support for dynamic buffers doesn't imply support for non-sysmem
 buffers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="CreateDecoder_Params.force_new_buffers_for_new_dimensions">
@@ -639,7 +639,7 @@ consistent with aggregated sysmem constraints); the bytes_per_row can
 also change when the buffer is re-used (consistent with aggregated
 sysmem constraints) - if current buffers are too small (in bytes), new
 buffers will be requested</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="CreateDecoder_Params.codec_specifier">
@@ -659,7 +659,7 @@ have the same codec_specifier iff the underlying implementation is the
 same. A codec implementation may change its codec_specifier(s) each
 boot, whether updated to a new implementation version or not. A
 codec_specifier value is unique per boot and codec implementation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -710,7 +710,7 @@ reported by from <code>[fuchsia.mediacodec/DetailedCodecDescription]</code> can
 have the same codec_specifier iff the underlying implementation is the
 same. A codec implementation may change its codec_specifier(s) each
 boot, whether updated to a new implementation version or not.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -1033,7 +1033,7 @@ of those are required to achieve full bitstream spec compliance with
 some video bitstream formats such as VP9 (when show_existing_frame is
 used in unusual ways).</p>
 <p>This does not imply support for non-sysmem-provided VMOs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="DetailedCodecDescription.dynamic_buffers_input_max">
@@ -1045,7 +1045,7 @@ used in unusual ways).</p>
             <td><p>Having more than this many input buffers added and not yet completely
 removed under the latest buffer_lifetime_ordinal will result in async
 StreamProcessor channel closure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="DetailedCodecDescription.dynamic_buffers_output_max">
@@ -1057,7 +1057,7 @@ StreamProcessor channel closure.</p>
             <td><p>Having more than this many output buffers added and not yet completely
 removed under the latest buffer_lifetime_ordinal will result in async
 StreamProcessor channel closure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="DetailedCodecDescription.dynamic_buffers_video_decoder_output_safe">
@@ -1079,7 +1079,7 @@ wish to first check if the relevant headers in relevant streams are
 actually set, since this can be rare in practice unfortunately, making
 paying attention to buffer_count_for_server_current potentially not
 actually worthwhile, depending on the expected streams' headers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="DetailedCodecDescription.codec_specifier">
@@ -1098,7 +1098,7 @@ a discovered codec to be requested without any ambiguity, but is
 intentionally not a way for clients to hard code which specific codec
 implementation they want to connect to, as codec selection is by
 properties / capabilities, not by specific codec implementation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -1189,7 +1189,7 @@ the server end.</p>
                 <td><code>uint32</code></td>
             <td><p>Constrain the codec_specifier to a size that won't cause problems. Most will be substantially
 shorter.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">

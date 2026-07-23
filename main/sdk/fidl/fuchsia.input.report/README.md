@@ -104,7 +104,7 @@ Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> 
 
 <p>Open a new InputReportsReader on this device. Each reader receives
 their own reports.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 32</span></div>
 
 
 
@@ -125,7 +125,7 @@ their own reports.</p>
 
 <p>Open a new InputReportsReaderV2 on this device. Each reader receives
 the full stream of event reports.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -230,7 +230,7 @@ the device's features.</p>
 When ReadInputReports is called it drains the InputReports FIFO.
 If too many InputReports are created before the FIFO is drained, then
 the oldest InputReport will be silently discarded.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 32</span></div>
 
 
 ### ReadInputReports {#InputReportsReader.ReadInputReports}
@@ -263,7 +263,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 ## InputReportsReaderV2 {#InputReportsReaderV2}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=38)*
 <p>A reader protocol that reports input events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 ### AcknowledgeReports {#InputReportsReaderV2.AcknowledgeReports}
@@ -1298,7 +1298,7 @@ Omitted if the device has no more than one descriptor for each type.</p>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td><p>Optional wake lease for power baton passing.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -2229,7 +2229,7 @@ to the device.</p>
                     <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#CONSUMER_CONTROL_MAX_NUM_BUTTONS'>CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="KEYBOARD_MAX_NUM_KEYS">
@@ -2291,7 +2291,7 @@ different reports are allowed at a time.</p>
                     <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#MOUSE_MAX_NUM_BUTTONS'>MOUSE_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="SENSOR_MAX_VALUES">
@@ -2310,7 +2310,7 @@ if we ever see a sensor with more values.</p>
                     <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_CONTACTS'>TOUCH_MAX_CONTACTS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="TOUCH_MAX_NUM_BUTTONS">
@@ -2319,7 +2319,7 @@ if we ever see a sensor with more values.</p>
                     <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_NUM_BUTTONS'>TOUCH_MAX_NUM_BUTTONS</a></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -2332,35 +2332,35 @@ if we ever see a sensor with more values.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=96">Axis</a></td>
             <td>
                 <code>fuchsia.input/Axis</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="ConsumerControlButton">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=52">ConsumerControlButton</a></td>
             <td>
                 <code>fuchsia.input/ConsumerControlButton</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Range">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=84">Range</a></td>
             <td>
                 <code>fuchsia.input/Range</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Unit">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=72">Unit</a></td>
             <td>
                 <code>fuchsia.input/Unit</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="UnitType">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=59">UnitType</a></td>
             <td>
                 <code>fuchsia.input/UnitType</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

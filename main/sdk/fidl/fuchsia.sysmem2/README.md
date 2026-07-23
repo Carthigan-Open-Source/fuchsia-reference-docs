@@ -4048,7 +4048,7 @@ rather than enumerate the rest.</p>
             <td><code>9</code></td>
             <td><p><code>GetVmoInfo</code> can fail with this error if <code>need_weak</code> is set to true and
 no more strong vmo handles remain to the logical buffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -4159,7 +4159,7 @@ remaining strong vmo handles for the logical buffer (and the sysmem
 server has had a chance to notice that), the request will fail with
 <code>Error.NO_MORE_STRONG_VMO_HANDLES</code>.</p>
 <p>This field is optional. The default is false.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="AllocatorGetVmoInfoRequest.need_single_buffer_settings">
@@ -4186,7 +4186,7 @@ BufferCollectionConstraints (or at least, shouldn't only rely on
 that checking in the client). To have sysmem check, see
 <code>constraints_to_check</code>.</p>
 <p>This field is optional. The default is false.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="AllocatorGetVmoInfoRequest.constraints_to_check">
@@ -4211,7 +4211,7 @@ semantics for sysmem2 fields that this client hasn't opted into, or
 similar). In other words, clients should let sysmem do this check,
 regardless of whether the client also does some checking of its own.</p>
 <p>This field is optional. If un-set, no constraints checking occurs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="AllocatorGetVmoInfoRequest.vmo_settings_to_check">
@@ -4226,7 +4226,7 @@ SingleBufferSettings. This will be true if both are the same VMO,
 will be true if both VMOs are from the same collection, and can also
 be true if two VMOs from different collections have the same
 SingleBufferSettings.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="AllocatorGetVmoInfoRequest.vmo_settings_to_check_ignore_size">
@@ -4239,7 +4239,7 @@ SingleBufferSettings.</p>
 vmo_settings_to_check_ignore_size is set to true, the buffer size
 is ignored when comparing the two buffer's settings. This can be
 useful to set when checking video decoder input buffers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -4357,7 +4357,7 @@ handle had. In most cases, the client should also retain
 <code>close_weak_asap</code> and notice when ZX_EVENTPAIR_PEER_CLOSED is
 signalled and close the <code>weak_vmo</code> (and any handles to child VMOs)
 ASAP.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Allocator_GetVmoInfo_Response.single_buffer_settings">
@@ -4370,7 +4370,7 @@ ASAP.</p>
 the SingleBufferSettings of the vmo's collection. See also
 <code>[fuchsia.sysmem2/Allocator.GetVmoInfo]</code>
 <code>need_single_buffer_settings</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Allocator_GetVmoInfo_Response.constraints_ok">
@@ -4382,7 +4382,7 @@ the SingleBufferSettings of the vmo's collection. See also
             <td><p>Iff <code>constraints_to_check</code> was set, this field will be set. If true,
 the vmo conforms to <code>constraints_to_check</code>. If false, the vmo does
 not conform to <code>constraints_to_check</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Allocator_GetVmoInfo_Response.vmo_settings_match">
@@ -4397,7 +4397,7 @@ SingleBufferSettings. If false, <code>vmo</code> and <code>vmo_settings_to_check
 have different SingleBufferSettings. The reason for not matching may
 not be visible to the client if SingleBufferSettings has a new field
 or similar.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -4788,7 +4788,7 @@ alternative to setting this feild in a few (but not all) situations
 that would otherwise need to set this field.</p>
 <p>In most cases the constraints field should specify all the necessary
 constraints known to the client, and this field should not be set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -5092,7 +5092,7 @@ also be un-set.</p>
 bit set to 1, rest all 0).</p>
 <p>When set, this is the minimum alignment of the base physical address of
 each buffer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>

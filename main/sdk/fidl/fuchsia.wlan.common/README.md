@@ -1265,7 +1265,7 @@ PHY entities.</p>
                     <code>255</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
 </td>
         </tr>
         <tr id="WLAN_MAC_MAX_SUPP_RATES">
@@ -1274,7 +1274,7 @@ PHY entities.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 32</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
 </td>
         </tr>
         <tr id="WLAN_TX_RESULT_MAX_ENTRY">

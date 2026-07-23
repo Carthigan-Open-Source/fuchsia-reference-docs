@@ -53,7 +53,7 @@ returns. Non-compliance results in channel closure.</p>
 <p>Batching: The caller is expected to batch-inject all events that share the
 same timestamp (e.g., multiple finger samples). There may be multiple such
 batches per injection call.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 
 
@@ -391,7 +391,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Config.scroll_h_range">
@@ -400,7 +400,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Config.buttons">
@@ -409,7 +409,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="Config.relative_motion_range">
@@ -532,7 +532,7 @@ It is unique only to a specific pointer device.</p>
             <td>
                 <code>vector&lt;uint8&gt;:32</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
         <tr id="PointerSample.relative_motion">
@@ -789,7 +789,7 @@ The particular dispatch policy is specified in |Config|.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=27">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
