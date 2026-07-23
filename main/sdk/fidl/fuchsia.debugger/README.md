@@ -290,7 +290,7 @@ crashing.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=290)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=295)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -330,6 +330,12 @@ completed.</p>
             <td><code>agent</code></td>
             <td>
                 <code>server_end:<a class='link' href='#DebugAgent'>DebugAgent</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LaunchOptions'>LaunchOptions</a></code>
             </td>
         </tr>
 </table>
@@ -528,7 +534,7 @@ pattern will result in a NO_PATTERN error.</p>
 </table>
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=297)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=303)*
 
 &lt;EMPTY&gt;
 
@@ -826,6 +832,24 @@ false. See ThreadDetailsInterest for descriptions of possible data.</p>
         </tr>
 </table>
 
+### LaunchOptions  {#LaunchOptions data-text="LaunchOptions"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=289)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LaunchOptions.monitor_root_job">
+<td><h3 id="LaunchOptions.monitor_root_job" class="add-link hide-from-toc">1</h3></td>
+            <td><code>monitor_root_job</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### MinidumpOptions  {#MinidumpOptions data-text="MinidumpOptions"}
 
 
@@ -1014,7 +1038,7 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
 </table>
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=297)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=303)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
