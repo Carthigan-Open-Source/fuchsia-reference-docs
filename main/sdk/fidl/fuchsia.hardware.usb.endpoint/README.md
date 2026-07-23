@@ -92,26 +92,32 @@ seen (or failure happens) to return all seen requests to the client.</p>
 
 <p>Submit Requests to queue. Processed starting with the 0th Request. Submitting a vector of
 Requests allows for pre-buffering.</p>
-<p>Clients are responsible for cache management and ensuring cache coherency.</p>
-<p>After read requests:</p>
-<ul>
-<li>Call zx_cache_flush with ZX_CACHE_FLUSH_DATA | ZX_CACHE_FLUSH_INVALIDATE on buffers that
-have been mapped by the client.</li>
-<li>Call zx_vmo_op_range with ZX_VMO_OP_CACHE_CLEAN_INVALIDATE on all other buffers.</li>
-</ul>
-<p>Note that writing to any portion of a buffer before OnCompletion is called for that buffer
-can corrupt the received data.</p>
-<p>Before write requests:</p>
-<ul>
-<li>Call zx_cache_flush with ZX_CACHE_FLUSH_DATA on buffers that have been mapped by the
-client.</li>
-<li>Call zx_vmo_op_range with ZX_VMO_OP_CACHE_CLEAN on all other buffers.</li>
-</ul>
+<p>Clients are responsible for cache management and ensuring cache coherency. The explanation
+to follow concerns VMOs that have been previously registered via RegisterVmos. The following
+rules must be followed:</p>
+<ol>
+<li>
+<p>After writing to VMO-backed buffers, the caller must call zx_cache_flush with
+ZX_CACHE_FLUSH_DATA before invoking QueueRequests, causing the hardware to DMA-process
+the buffer. This avoids both stale buffer data being DMA-read, and a concurrent race
+between the hardware and CPU to update the same addresses.</p>
+</li>
+<li>
+<p>Before reading from VMO-backed buffers, the caller must call zx_cache_flush with
+ZX_CACHE_FLUSH_DATA | ZX_CACHE_FLUSH_INVALIDATE after the buffer contents have been
+DMA-written by the hardware. This implies a non-dirty cache (see #1 above) and ensures
+any subsequent CPU-reads fetch the previously DMA-written data from RAM.</p>
+</li>
+</ol>
+<p>Failing to adhere to these rules will result in the exchange of corrupted and/or stale data.
+If the VMO is not virtually mapped (uncommon), zx_vmo_op_range should be used in lieu of
+zx_cache_flush. If the usb::FidlRequest types are in use, they contain helpers for these
+operations.</p>
 <p>Requests may be pre-buffered. In other words, requests may be queued for data that is not
 present/ready in the buffer yet. The USB Endpoint Server consuming requests does not care
 if the data in the buffer is ready or not and will always process requests on schedule. It
 is the responsibility of the USB Endpoint Client that submits requests to ensure that data
-is ready on schedule.</p>
+is ready on schedule (taking into consideration cache management above).</p>
 <ul>
 <li>Definition of "on schedule" varies for different endpoints and controllers. In general,
 this will be communicated by the <code>lead_time</code> parameter returned by <code>GetInfo</code>.</li>
@@ -212,7 +218,7 @@ VMO IDs that are already are registered to will fail.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=140)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=144)*
 
 &lt;EMPTY&gt;
 
@@ -435,7 +441,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=140)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=144)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
