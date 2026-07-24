@@ -6395,13 +6395,14 @@ Display logs from a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--exclude-regex <exclude-regex...>] [--exclude-regex-file <exclude-regex-file>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--set-severity <set-severity...>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
+Usage:  ffx log [--set-severity <set-severity...>] [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--exclude-regex <exclude-regex...>] [--exclude-regex-file <exclude-regex-file>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect] [subcommand...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated and it's also possible to pass multiple comma-separated strings per invocation. Cannot be used in conjunction with the set-severity subcommand.
 | <nobr>--filter</nobr> | filter for a string in either the message, component or url. May be repeated.
 | <nobr>--moniker</nobr> | DEPRECATED: use --component
 | <nobr>--component</nobr> | fuzzy search for a component by moniker or url. May be repeated.
@@ -6415,27 +6416,26 @@ __Options__ | &nbsp;
 | <nobr>--since</nobr> | show only logs after a certain time (exclusive)
 | <nobr>--since-boot</nobr> | show only logs after a certain time (as a boot timestamp: seconds from the target's boot time).
 | <nobr>--until</nobr> | show only logs until a certain time (exclusive)
-| <nobr>--until-boot</nobr> | show only logs until a certain time (as a a boot timestamp: seconds since the target's boot time).
+| <nobr>--until-boot</nobr> | show only logs until a certain time (as a boot timestamp: seconds since the target's boot time).
 | <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
 | <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
 | <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
-| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter, --exclude, --tag, and --exclude-tag.
+| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter, --exclude, --tag, and --exclude-tags.
 | <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
 | <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
 | <nobr>--prefer-url-component-name</nobr> | if enabled, prefer using the component URL for the component name over the moniker.
 | <nobr>--hide-moniker</nobr> | hide the moniker field from output (does not exclude any log messages)
 | <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
 | <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
-| <nobr>--set-severity</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated and it's also possible to pass multiple comma-separated strings per invocation. Cannot be used in conjunction with --set-severity-persist.
 | <nobr>--pid</nobr> | filters by pid
 | <nobr>--tid</nobr> | filters by tid
-| <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from. This applies to both --set-severity and --set-severity-persist.
+| <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from. This applies to both --set-severity and the set-severity subcommand.
 | <nobr>--disable-reconnect</nobr> | disable automatic reconnect
 
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [dump](#ffx_log_dump) | Dumps all log from a given target's session.
+| [dump](#ffx_log_dump) | Dumps all logs from a given target's session.
 | [set-severity](#ffx_log_set-severity) | Sets the severity, but doesn't view any logs.
 | [watch](#ffx_log_watch) | Watches for and prints logs from a target. Default if no sub-command is specified.
 
@@ -6470,7 +6470,7 @@ Enable DEBUG logs from the "core/audio" component while logs are streaming:
 
 __Notes__
 
-* <pre>Logs are retrieve from the target at the moment this command is called.
+* <pre>Logs are retrieved from the target at the moment this command is called.
 
 You may see some additional information attached to the log line:
 
@@ -6493,11 +6493,11 @@ To learn more about configuring the log viewer, visit https://fuchsia.dev/fuchsi
 
 ### dump {#ffx_log_dump}
 
-Dumps all log from a given target's session.
+Dumps all logs from a given target's session.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log dump [--tail <tail>]
+Usage:  ffx log dump [--tail <tail>] [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--exclude-regex <exclude-regex...>] [--exclude-regex-file <exclude-regex-file>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect]
 
 ```
 
@@ -6505,6 +6505,34 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--tail</nobr> | return only the last N log lines.
+| <nobr>--filter</nobr> | filter for a string in either the message, component or url. May be repeated.
+| <nobr>--moniker</nobr> | DEPRECATED: use --component
+| <nobr>--component</nobr> | fuzzy search for a component by moniker or url. May be repeated.
+| <nobr>--exclude</nobr> | exclude a string in either the message, component or url. May be repeated.
+| <nobr>--exclude-regex</nobr> | exclude logs matching a regular expression. May be repeated.
+| <nobr>--exclude-regex-file</nobr> | path to a file containing regular expressions, one per line, to exclude.
+| <nobr>--tag</nobr> | filter for only logs with a given tag. May be repeated.
+| <nobr>--exclude-tags</nobr> | exclude logs with a given tag. May be repeated.
+| <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
+| <nobr>--kernel</nobr> | outputs only kernel logs, unless combined with --component.
+| <nobr>--since</nobr> | show only logs after a certain time (exclusive)
+| <nobr>--since-boot</nobr> | show only logs after a certain time (as a boot timestamp: seconds from the target's boot time).
+| <nobr>--until</nobr> | show only logs until a certain time (exclusive)
+| <nobr>--until-boot</nobr> | show only logs until a certain time (as a boot timestamp: seconds since the target's boot time).
+| <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
+| <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
+| <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
+| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter, --exclude, --tag, and --exclude-tags.
+| <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
+| <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
+| <nobr>--prefer-url-component-name</nobr> | if enabled, prefer using the component URL for the component name over the moniker.
+| <nobr>--hide-moniker</nobr> | hide the moniker field from output (does not exclude any log messages)
+| <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
+| <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
+| <nobr>--pid</nobr> | filters by pid
+| <nobr>--tid</nobr> | filters by tid
+| <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from. This applies to both --set-severity and the set-severity subcommand.
+| <nobr>--disable-reconnect</nobr> | disable automatic reconnect
 
 
 
@@ -6546,13 +6574,41 @@ Watches for and prints logs from a target. Default if no sub-command is specifie
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx log watch
+Usage:  ffx log watch [--filter <filter...>] [--moniker <moniker...>] [--component <component...>] [--exclude <exclude...>] [--exclude-regex <exclude-regex...>] [--exclude-regex-file <exclude-regex-file>] [--tag <tag...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-boot <since-boot>] [--until <until>] [--until-boot <until-boot>] [--hide-tags] [--hide-file] [--no-color] [--case-sensitive] [--show-metadata] [--show-full-moniker] [--prefer-url-component-name] [--hide-moniker] [--clock <clock>] [--symbolize <symbolize>] [--pid <pid>] [--tid <tid>] [--force-set-severity] [--disable-reconnect]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--filter</nobr> | filter for a string in either the message, component or url. May be repeated.
+| <nobr>--moniker</nobr> | DEPRECATED: use --component
+| <nobr>--component</nobr> | fuzzy search for a component by moniker or url. May be repeated.
+| <nobr>--exclude</nobr> | exclude a string in either the message, component or url. May be repeated.
+| <nobr>--exclude-regex</nobr> | exclude logs matching a regular expression. May be repeated.
+| <nobr>--exclude-regex-file</nobr> | path to a file containing regular expressions, one per line, to exclude.
+| <nobr>--tag</nobr> | filter for only logs with a given tag. May be repeated.
+| <nobr>--exclude-tags</nobr> | exclude logs with a given tag. May be repeated.
+| <nobr>--severity</nobr> | set the minimum severity. Accepted values (from lower to higher) are: trace, debug, info, warn (or warning), error, fatal. This field is case insensitive.
+| <nobr>--kernel</nobr> | outputs only kernel logs, unless combined with --component.
+| <nobr>--since</nobr> | show only logs after a certain time (exclusive)
+| <nobr>--since-boot</nobr> | show only logs after a certain time (as a boot timestamp: seconds from the target's boot time).
+| <nobr>--until</nobr> | show only logs until a certain time (exclusive)
+| <nobr>--until-boot</nobr> | show only logs until a certain time (as a boot timestamp: seconds since the target's boot time).
+| <nobr>--hide-tags</nobr> | hide the tag field from output (does not exclude any log messages)
+| <nobr>--hide-file</nobr> | hide the file and line number field from output (does not exclude any log messages)
+| <nobr>--no-color</nobr> | disable coloring logs according to severity. Note that you can permanently disable this with `ffx config set log_cmd.color false`
+| <nobr>--case-sensitive</nobr> | if enabled, text filtering options are case-sensitive this applies to --filter, --exclude, --tag, and --exclude-tags.
+| <nobr>--show-metadata</nobr> | shows process-id and thread-id in log output
+| <nobr>--show-full-moniker</nobr> | shows the full moniker in log output. By default this is false and only the last segment of the moniker is printed.
+| <nobr>--prefer-url-component-name</nobr> | if enabled, prefer using the component URL for the component name over the moniker.
+| <nobr>--hide-moniker</nobr> | hide the moniker field from output (does not exclude any log messages)
+| <nobr>--clock</nobr> | how to display log timestamps. Options are "utc", "local", or "boot" (i.e. nanos since target boot). Default is boot.
+| <nobr>--symbolize</nobr> | configure symbolization options. Valid options are: - pretty (default): pretty concise symbolization - off: disables all symbolization - classic: traditional, non-prettified symbolization
+| <nobr>--pid</nobr> | filters by pid
+| <nobr>--tid</nobr> | filters by tid
+| <nobr>--force-set-severity</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from. This applies to both --set-severity and the set-severity subcommand.
+| <nobr>--disable-reconnect</nobr> | disable automatic reconnect
 
 
 
