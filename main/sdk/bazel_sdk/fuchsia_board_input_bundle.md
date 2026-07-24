@@ -17,6 +17,7 @@ Generates a board input bundle.
 | bootfs_packages | Bootfs packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_or_base_packages | Bootfs-or-base packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | energy_model_config | Path to energy model configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
+| battery_manager_config | Path to battery_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | cpu_manager_config | Path to cpu_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | power_manager_config | Path to power_manager configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
 | power_metrics_recorder_config | Path to power_metrics_recorder configuration | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
