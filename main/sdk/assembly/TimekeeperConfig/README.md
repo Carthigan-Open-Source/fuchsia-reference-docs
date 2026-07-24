@@ -88,6 +88,12 @@ This is a security sensitive protocol, and very few assemblies are expected to h
             <td>If we receive a UTC reference timestamp that is less than this amount of time away from backstop, we reject it.</td>
             <td>20</td>
         </tr>
+        <tr id="min_acceptable_boot_time_for_utc_update_minutes">
+            <td><code>min_acceptable_boot_time_for_utc_update_minutes</code></td>
+            <td><code>uint64</code></td>
+            <td>If we receive a UTC reference timestamp when boot time is less than this threshold, we reject it.</td>
+            <td>5</td>
+        </tr>
         <tr id="first_sampling_delay_sec">
             <td><code>first_sampling_delay_sec</code></td>
             <td><code>int64</code></td>
