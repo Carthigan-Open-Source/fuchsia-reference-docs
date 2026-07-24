@@ -13,6 +13,8 @@
 Usage of fidlgen_cpp:
   -clang-format-path string
     	path to the clang-format tool.
+  -experiment value
+    	turn on an experiment, one of: api_coverage
   -json string
     	path to the FIDL intermediate representation.
   -root string
