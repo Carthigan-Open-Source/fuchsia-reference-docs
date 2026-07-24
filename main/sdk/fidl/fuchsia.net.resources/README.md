@@ -70,9 +70,10 @@ to access a resource.</p>
 </table>
 
 ### WakeGroupToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WakeGroupToken data-text="WakeGroupToken"}
-*Defined in [fuchsia.net.resources/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.resources/resources.fidl;l=39)*
+*Defined in [fuchsia.net.resources/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.resources/resources.fidl;l=40)*
 <p>A token representing a wake group that can be provided to networking
-resources (such as sockets) to add them to the group.</p>
+resources (such as sockets) to add them to the group, and waited upon to
+receive wake signals.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
