@@ -253,8 +253,6 @@
 * [system_mexec_payload_get](system_mexec_payload_get.md) - Return a ZBI containing ZBI entries necessary to boot this system.
 * [system_powerctl](system_powerctl.md) - TODO(https://fxbug.dev/42108078)
 * [system_set_performance_info](system_set_performance_info.md) - Set CPU performance parameters.
-* [system_set_processor_power_domain](system_set_processor_power_domain.md) - Informs the kernel of the processor power levels within a given power
-* [system_set_processor_power_state](system_set_processor_power_state.md) - Updates the current processor power level state as observed by the kernel.
 * [system_suspend_enter](system_suspend_enter.md) - 
 * [system_watch_memory_stall](system_watch_memory_stall.md) - Retrieve an event that becomes signaled if the memory stall level
 

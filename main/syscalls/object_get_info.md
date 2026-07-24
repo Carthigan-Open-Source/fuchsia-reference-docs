@@ -1283,30 +1283,6 @@ access of the other endpoint, making it possible to determine the access
 of the local and remote handles without knowing which handles were Ep0
 and Ep1 when created.
 
-
-### ZX_INFO_POWER_DOMAINS
-
-Returns information about each registered power domain as an array of
-`zx_power_domain_info_t`
-
-*handle* type: `Resource` (Specifically, the info resource)
-
-*buffer* type: `zx_power_domain_info_t[n]`
-
-```c
- typedef struct zx_power_domain_info {
-    /// CPUs part of this power domain.
-    zx_cpu_set_t cpus;
-    /// Id of the power domain.
-    uint32_t domain_id;
-    /// Number of idle power levels in this power domain.
-    uint8_t idle_power_levels;
-    /// Number of active power levels in this power domain.
-    uint8_t active_power_levels;
-    uint8_t padding1[2];
-} zx_power_domain_info_t;
-```
-
 ### ZX_INFO_MEMORY_STALL
 
 Returns the total stall time measured since boot. The stall timers are
@@ -1397,8 +1373,6 @@ If *topic* is `ZX_INFO_SOCKET`, *handle* must be of type `ZX_OBJ_TYPE_SOCKET` an
 If *topic* is `ZX_INFO_MSI`, *handle* must be of type `ZX_OBJ_TYPE_MSI` and have `ZX_RIGHT_INSPECT`.
 
 If *topic* is `ZX_INFO_TASK_RUNTIME`, *handle* must be of type `ZX_OBJ_TYPE_THREAD`, `ZX_OBJ_TYPE_PROCESS`, or `ZX_OBJ_TYPE_JOB`, and have `ZX_RIGHT_INSPECT`.
-
-If *topic* is `ZX_INFO_POWER_DOMAINS`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_INFO_BASE`.
 
 If *topic* is `ZX_INFO_MEMORY_STALL`, *handle* must have resource kind `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_STALL_BASE`.
 
