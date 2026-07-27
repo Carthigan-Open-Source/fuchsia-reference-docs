@@ -387,6 +387,55 @@ can bind and start have done so, before returning the error.</p>
         </tr>
 </table>
 
+## NodeManager {#NodeManager}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=466)*
+<p>Protocol through which a client can add a Node2 to the driver topology.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### AddNode {#NodeManager.AddNode}
+
+<p>Adds a Node2 to the driver framework.</p>
+
+
+
+#### Request {#NodeManager.AddNode_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='#Node2'>Node2</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#NodeController'>NodeController</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Node'>Node</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#NodeManager.AddNode_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeManager_AddNode_Result'>NodeManager_AddNode_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ResourceController {#ResourceController}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=416)*
 <p>Protocol through which the resource's provider can use to control it.</p>
@@ -506,6 +555,11 @@ values must be the same type.</p>
 
 ### NodeController_RequestBind_Response  {#NodeController_RequestBind_Response data-text="NodeController_RequestBind_Response"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=318)*
+
+&lt;EMPTY&gt;
+
+### NodeManager_AddNode_Response  {#NodeManager_AddNode_Response data-text="NodeManager_AddNode_Response"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=472)*
 
 &lt;EMPTY&gt;
 
@@ -2289,6 +2343,36 @@ the Selector to be considered valid.</p>
         </tr>
         <tr id="NodeController_WaitForDriver_Result.framework_err">
 <td><h3 id="NodeController_WaitForDriver_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### NodeManager_AddNode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodeManager_AddNode_Result data-text="NodeManager_AddNode_Result"}
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=472)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeManager_AddNode_Result.response">
+<td><h3 id="NodeManager_AddNode_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NodeManager_AddNode_Response'>NodeManager_AddNode_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodeManager_AddNode_Result.err">
+<td><h3 id="NodeManager_AddNode_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#NodeError'>NodeError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NodeManager_AddNode_Result.framework_err">
+<td><h3 id="NodeManager_AddNode_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
