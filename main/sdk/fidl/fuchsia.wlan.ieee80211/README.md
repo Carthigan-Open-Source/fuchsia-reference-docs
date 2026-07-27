@@ -65,13 +65,29 @@ or Probe Response frame.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="BssDescription.channel">
-            <td><code>channel</code></td>
+        <tr id="BssDescription.primary">
+            <td><code>primary</code></td>
             <td>
-                <code><a class='link' href='#WlanChannel'>WlanChannel</a></code>
+                <code><a class='link' href='#ChannelNumber'>ChannelNumber</a></code>
             </td>
             <td><p>Channel information for this BSS.</p>
 </td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.bandwidth">
+            <td><code>bandwidth</code></td>
+            <td>
+                <code><a class='link' href='#ChannelBandwidth'>ChannelBandwidth</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="BssDescription.vht_secondary_80_channel">
+            <td><code>vht_secondary_80_channel</code></td>
+            <td>
+                <code><a class='link' href='#ChannelNumber'>ChannelNumber</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
         <tr id="BssDescription.rssi_dbm">
@@ -111,6 +127,31 @@ or Probe Response frame.</p>
             <td><code>data</code></td>
             <td>
                 <code>array&lt;uint8,&nbsp;32&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ChannelNumber  {#ChannelNumber data-text="ChannelNumber"}
+*Defined in [fuchsia.wlan.ieee80211/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/channel.fidl;l=36)*
+<p>Channel information consisting of the frequency band and the channel number.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ChannelNumber.band">
+            <td><code>band</code></td>
+            <td>
+                <code><a class='link' href='#WlanBand'>WlanBand</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="ChannelNumber.number">
+            <td><code>number</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -185,7 +226,7 @@ is received.</p>
 <p>IEEE Std 802.11-2016, 9.4.2.4 - DSSS Parameter Set element
 IEEE Std 802.11-2016, 9.4.2.57 - HT Operation element
 IEEE Std 802.11-2016, 9.4.2.159 - VHT Operation element</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -384,7 +425,7 @@ Type: <code>uint32</code>
 ### GuardInterval [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GuardInterval data-text="GuardInterval"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=236)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=238)*
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
@@ -1476,7 +1517,7 @@ and migrate the platform to use it.</p>
 ### WlanPhyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanPhyType data-text="WlanPhyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=174)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=176)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 
 <table>

@@ -401,11 +401,11 @@ data for just a single antenna.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ConnectionSignalReport.channel">
-<td><h3 id="ConnectionSignalReport.channel" class="add-link hide-from-toc">1</h3></td>
-            <td><code>channel</code></td>
+        <tr id="ConnectionSignalReport.primary">
+<td><h3 id="ConnectionSignalReport.primary" class="add-link hide-from-toc">1</h3></td>
+            <td><code>primary</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#WlanChannel'>WlanChannel</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ChannelNumber'>ChannelNumber</a></code>
             </td>
             <td></td>
         </tr>
@@ -430,6 +430,22 @@ data for just a single antenna.</p>
             <td><code>snr_db</code></td>
             <td>
                 <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionSignalReport.bandwidth">
+<td><h3 id="ConnectionSignalReport.bandwidth" class="add-link hide-from-toc">5</h3></td>
+            <td><code>bandwidth</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ChannelBandwidth'>ChannelBandwidth</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConnectionSignalReport.vht_secondary_80_channel">
+<td><h3 id="ConnectionSignalReport.vht_secondary_80_channel" class="add-link hide-from-toc">6</h3></td>
+            <td><code>vht_secondary_80_channel</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ChannelNumber'>ChannelNumber</a></code>
             </td>
             <td></td>
         </tr>
