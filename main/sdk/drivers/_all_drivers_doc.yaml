@@ -2500,6 +2500,26 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/node_manager
+  short_description: Driver Framework node-manager integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/node_manager
+  short_description: Driver Framework node-manager integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
   families: []
   manufacturer: ''
   models: []
