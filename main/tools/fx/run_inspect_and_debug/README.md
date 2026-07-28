@@ -23,6 +23,7 @@ Command | Description
 [gdb](../cmd/gdb.md) | Run GDB, the GNU DeBugger.
 [gnu](../cmd/gnu.md) | Provides a shortcut to the prebuilt GNU (binutils / GCC) tools
 [llvm](../cmd/llvm.md) | Provides a shortcut to the prebuilt Clang / LLVM tools
+[perf-analyze](../cmd/perf-analyze.md) | Standalone Performance Analysis Tool
 [pprof](../cmd/pprof.md) | pprof wrapper that gives access to local files in symbol-index
 [run-boot-test](../cmd/run-boot-test.md) | Run a ZBI test
 [run-in-build](../cmd/run-in-build.md) | Run a command in the build directory

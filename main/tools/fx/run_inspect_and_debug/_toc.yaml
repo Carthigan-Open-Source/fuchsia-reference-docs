@@ -41,6 +41,8 @@ toc:
   path: /reference/tools/fx/cmd/gnu.md
 - title: "llvm"
   path: /reference/tools/fx/cmd/llvm.md
+- title: "perf-analyze"
+  path: /reference/tools/fx/cmd/perf-analyze.md
 - title: "pprof"
   path: /reference/tools/fx/cmd/pprof.md
 - title: "run-boot-test"
