@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=398)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=405)*
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
@@ -272,21 +272,27 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 </table>
 
 
-### OpenSessionWithOffsetMap {#Block.OpenSessionWithOffsetMap}
+### OpenSessionWithOptions {#Block.OpenSessionWithOptions}
 
-<p>Opens a new FIFO-based session on the block device, providing a mapping which is
-transparently applied to device offsets in block FIFO requests.</p>
+<p>Opens a new FIFO-based session on the block device, with additional options.</p>
+<h1>Mappings</h1>
+<p>The <code>mappings</code> argument is a list of logical -&gt; physical block mappings, which the server
+will transparently apply to device offsets in block FIFO requests within this session.
+The mappings are logically contiguous starting from logical offset 0.</p>
 <p>This interface is intended to be used internally between nested Block implementations, in
 order to provide passthrough I/O.  For example, a fixed partition map (e.g. GPT) will serve
 a Block protocol for each partition, and will respond to OpenSession requests by calling
-OpenSessionWithOffsetMap on the underlying block device, establishing itself as the source
-for translating client block offsets (relative to the partition start) to absolute offsets.
-The client can then communicate directly with the underlying block device, and the partition
-offsets can be transparently applied to requests.</p>
+OpenSessionWithOptions on the underlying block device, providing mappings which translate
+block offsets which are relative to (and bounded by) the partition to absolute offsets on
+the device.</p>
+<p>Mappings can only ever restrict the visible range of a device; servers will reject mappings
+which exceed the range of the device.</p>
+<p>If <code>mappings</code> is empty, the session channel will be closed with epitaph
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
 
 
 
-#### Request {#Block.OpenSessionWithOffsetMap_Request}
+#### Request {#Block.OpenSessionWithOptions_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -297,9 +303,9 @@ offsets can be transparently applied to requests.</p>
             </td>
         </tr>
         <tr>
-            <td><code>mapping</code></td>
+            <td><code>mappings</code></td>
             <td>
-                <code><a class='link' href='#BlockOffsetMapping'>BlockOffsetMapping</a></code>
+                <code>vector&lt;<a class='link' href='#BlockOffsetMapping'>BlockOffsetMapping</a>&gt;:4</code>
             </td>
         </tr>
 </table>
@@ -390,7 +396,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## Session {#Session}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=142)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
 <p>Represents a session with a block device.</p>
 <p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
 is alive iff both ends of the protocol are open. That is:</p>
@@ -486,7 +492,7 @@ status.</p>
 </table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=285)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=292)*
 <p>VolumeManager controls a collection of Volumes.</p>
 
 
@@ -761,7 +767,7 @@ device is instantiated.</p>
 ## **STRUCTS**
 
 ### BlockInfo  {#BlockInfo data-text="BlockInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=194)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=198)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -805,20 +811,13 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </table>
 
 ### BlockOffsetMapping  {#BlockOffsetMapping data-text="BlockOffsetMapping"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=211)*
-<p>Describes a re-mapping of a block range.  See OffsetMap.
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=216)*
+<p>Describes a re-mapping of a block range. The logical offset is implied by its position in the
+list passed to <a class='link' href='#OpenSessionWithOptions'>OpenSessionWithOptions</a>, which is a logically contiguous list of mappings.
 Note that all fields are in <em>blocks</em>, not bytes.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BlockOffsetMapping.source_block_offset">
-            <td><code>source_block_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
         <tr id="BlockOffsetMapping.target_block_offset">
             <td><code>target_block_offset</code></td>
             <td>
@@ -838,7 +837,7 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
 </table>
 
 ### Block_GetInfo_Response  {#Block_GetInfo_Response data-text="Block_GetInfo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=400)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=407)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -853,7 +852,7 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
 </table>
 
 ### Guid  {#Guid data-text="Guid"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=222)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=226)*
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>
 
@@ -870,7 +869,7 @@ a partition.</p>
 </table>
 
 ### Session_AttachVmo_Response  {#Session_AttachVmo_Response data-text="Session_AttachVmo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=155)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=159)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -885,7 +884,7 @@ a partition.</p>
 </table>
 
 ### Session_GetFifo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Response data-text="Session_GetFifo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=150)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -900,7 +899,7 @@ a partition.</p>
 </table>
 
 ### VmoId  {#VmoId data-text="VmoId"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=158)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=162)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -915,7 +914,7 @@ a partition.</p>
 </table>
 
 ### VolumeInfo  {#VolumeInfo data-text="VolumeInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=264)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=271)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -946,7 +945,7 @@ partition had already grown to the current size.</p>
 </table>
 
 ### VolumeManagerInfo  {#VolumeManagerInfo data-text="VolumeManagerInfo"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=242)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=249)*
 <p>VolumeManagerInfo describes the properties of the volume manager and not each individual volume.</p>
 
 <table>
@@ -1004,12 +1003,12 @@ of the physical device (which may be larger or smaller).</p>
 </table>
 
 ### VolumeManager_SetPartitionName_Response  {#VolumeManager_SetPartitionName_Response data-text="VolumeManager_SetPartitionName_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=376)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=383)*
 
 &lt;EMPTY&gt;
 
 ### VsliceRange  {#VsliceRange data-text="VsliceRange"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=387)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=394)*
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
 starting offset, starting from the "index zero" slice.</p>
@@ -1042,7 +1041,7 @@ starting offset, starting from the "index zero" slice.</p>
 ### BlockOpcode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockOpcode data-text="BlockOpcode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=81)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=85)*
 <p>The opcode used in FIFO requests.</p>
 
 <table>
@@ -1089,7 +1088,7 @@ internally.</p>
 ### PartitionInfo  {#PartitionInfo data-text="PartitionInfo"}
 
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=227)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=231)*
 <p>Metadata describing a partition.</p>
 
 <table>
@@ -1124,7 +1123,9 @@ internally.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>start_block_offset will be absent if the partition is a composite of multiple physical
+partitions.  See fuchsia.storage.partitions.OverlayPartition.</p>
+</td>
         </tr>
         <tr id="PartitionInfo.num_blocks">
 <td><h3 id="PartitionInfo.num_blocks" class="add-link hide-from-toc">5</h3></td>
@@ -1144,7 +1145,8 @@ fuchsia.storage.block.Block/GetVolumeInfo.</p>
                 <code>uint64</code>
             </td>
             <td><p>The partition table entry flags (for example, in a GPT partition, the GPT partition table
-entry flags).  Note that this is distinct from the device flags returned in BlockInfo.</p>
+entry flags).  Note that this is distinct from the device flags returned in BlockInfo.  This
+field will be absent for composite partitions.</p>
 </td>
         </tr>
 </table>
@@ -1153,7 +1155,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 ## **UNIONS**
 
 ### Block_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetInfo_Result data-text="Block_GetInfo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=400)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=407)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetInfo_Result.response">
@@ -1175,7 +1177,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 </table>
 
 ### Block_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetMetadata_Result data-text="Block_GetMetadata_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=453)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=470)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetMetadata_Result.response">
@@ -1197,7 +1199,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 </table>
 
 ### Session_AttachVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Session_AttachVmo_Result data-text="Session_AttachVmo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=155)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=159)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_AttachVmo_Result.response">
@@ -1219,7 +1221,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 </table>
 
 ### Session_GetFifo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Session_GetFifo_Result data-text="Session_GetFifo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=150)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Session_GetFifo_Result.response">
@@ -1241,7 +1243,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 </table>
 
 ### VolumeManager_SetPartitionName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VolumeManager_SetPartitionName_Result data-text="VolumeManager_SetPartitionName_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=376)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=383)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="VolumeManager_SetPartitionName_Result.response">
@@ -1268,7 +1270,7 @@ entry flags).  Note that this is distinct from the device flags returned in Bloc
 ### BlockIoFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlockIoFlag data-text="BlockIoFlag"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=102)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=106)*
 <p>Flags which may be attached to FIFO requests.</p>
 
 <table>
@@ -1324,7 +1326,7 @@ Can only be used if the underlying hardware supports inline encryption.</p>
 ### DeviceFlag [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceFlag data-text="DeviceFlag"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=164)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=168)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1380,7 +1382,7 @@ PRE_BARRIER without device support, since this is expensive.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=282">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=289">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -1390,7 +1392,7 @@ will be destroyed on reboot (unless activated by a call to "Activate").</p>
 </td>
         </tr>
         <tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=217">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=221">GUID_LENGTH</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1407,8 +1409,18 @@ will be destroyed on reboot (unless activated by a call to "Activate").</p>
 operations.</p>
 </td>
         </tr>
+        <tr id="MAX_MAPPINGS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=24">MAX_MAPPINGS</a></td>
+                <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of block offset mappings that can be provided when opening a session.
+This limit is arbitrary and can be increased if needed.</p>
+</td>
+        </tr>
         <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=381">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=388">MAX_SLICE_REQUESTS</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1428,7 +1440,7 @@ effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
         <tr id="MAX_TXN_GROUP_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=78">MAX_TXN_GROUP_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=82">MAX_TXN_GROUP_COUNT</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1486,7 +1498,7 @@ device, <code>ZX_ERR_OUT_OF_RANGE</code> is returned.</p>
 </td>
         </tr>
         <tr id="NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=218">NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=222">NAME_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
