@@ -9,32 +9,31 @@
 ## **PROTOCOLS**
 
 ## UsbDci {#UsbDci}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=83)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=88)*
+<p>Protocol implemented by the USB Device Controller Interface (DCI) hardware driver.</p>
+<p>Used by the USB peripheral controller driver (<code>usb-peripheral</code>) to control the hardware
+controller's state and configure physical endpoints.</p>
 
 
 ### AllocEndpoint {#UsbDci.AllocEndpoint}
 
-<p>Requests the DCI driver to allocate a physical endpoint.</p>
-<p>This is used by the peripheral manager to dynamically allocate a physical
-endpoint matching the requested <code>direction</code>, <code>endpoint_type</code>, and
-<code>max_packet_size</code> specified in <a class='link' href='#EndpointAllocationRequest'>EndpointAllocationRequest</a>. This method
-must only be called if <code>GetHardwareInfo</code> reported <code>supports_dynamic_ep_sizing</code>
-as true.</p>
-<p>The allocation is atomic. If the DCI driver cannot satisfy the request,
-it returns an error and no hardware state is modified.</p>
-<p>Closing the <code>UsbDci</code> channel will automatically free all endpoints
-allocated through it.</p>
+<p>Request the DCI driver to allocate a physical endpoint.</p>
+<p>This is used by the peripheral manager to dynamically allocate a physical endpoint matching
+the requested <code>direction</code>, <code>endpoint_type</code>, and <code>max_packet_size</code> specified in
+<a class='link' href='#EndpointAllocationRequest'>EndpointAllocationRequest</a>. This method must only be called if <code>GetHardwareInfo</code> reported
+<code>supports_dynamic_ep_sizing</code> as true.</p>
+<p>The allocation is atomic. If the DCI driver cannot satisfy the request, it returns an error
+and no hardware state is modified.</p>
+<p>Closing the <code>UsbDci</code> channel automatically frees all endpoints allocated through it.</p>
 <ul>
 <li>error:
 <ul>
-<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The DCI controller is not ready to take
-allocation requests (for example, in controller drivers that update hardware
-registers during allocation, if underlying hardware conditions such as power,
-clocks, reset, or MMIO accessibility have not yet been met).</li>
-<li><code>ZX_ERR_NO_RESOURCES</code>: No physical endpoints matching the request
-are available.</li>
-<li><code>ZX_ERR_NOT_SUPPORTED</code>: The DCI driver does not support dynamic
-endpoint allocation.</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code> if the DCI controller is not ready to take allocation requests
+(for example, in controller drivers that update hardware registers during allocation,
+if underlying hardware conditions such as power, clocks, reset, or MMIO accessibility
+prevent register access).</li>
+<li><code>ZX_ERR_NO_RESOURCES</code> if no physical endpoints matching the request are available.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if the DCI driver does not support dynamic endpoint allocation.</li>
 </ul>
 </li>
 </ul>
@@ -69,6 +68,17 @@ endpoint allocation.</li>
 ### CancelAll {#UsbDci.CancelAll}
 
 <p>Cancel all pending transactions for the given endpoint.</p>
+<p>All cancelled transactions are completed with <code>ZX_ERR_CANCELED</code>.</p>
+<p>Must only be called for active/configured endpoints. Calling this when there are no pending
+transfers is a no-op.</p>
+<p>This method replies after hardware FIFOs are flushed and all requests are cancelled.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the endpoint address is invalid.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -99,8 +109,25 @@ endpoint allocation.</li>
 
 ### ConfigureEndpoint {#UsbDci.ConfigureEndpoint}
 
-<p>Configure and endpoint with the given configuration.</p>
-<p>See usb20 9.6.6</p>
+<p>Configure an endpoint with the given configuration parameters.</p>
+<p>See usb20 9.6.6 (Standard Endpoint Descriptor).</p>
+<p>Typically called in response to host <code>SET_CONFIGURATION</code> or <code>SET_INTERFACE</code> control
+requests routed via <code>Control</code>.</p>
+<p>Calling this for an already configured endpoint reconfigures it.</p>
+<p>This method replies after hardware registers for the physical endpoint (direction, type,
+packet size) have been updated and the endpoint is enabled.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the endpoint address or type is invalid (e.g. EP0).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if the endpoint type (e.g. Isochronous) is not supported.</li>
+<li><code>ZX_ERR_NO_RESOURCES</code> if there are insufficient hardware resources (e.g. TX FIFO
+space).</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code> if the controller is powered off.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if the controller is stopped or interface is not bound.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -137,10 +164,22 @@ endpoint allocation.</li>
 
 ### ConnectToEndpoint {#UsbDci.ConnectToEndpoint}
 
-<p>Connects to endpoint. Returns</p>
+<p>Connect to an endpoint.</p>
+<p>Must only be called after <code>SetInterface</code> has successfully bound a callback interface.
+Typically called before <code>StartController</code> to prepare endpoints for configuration, or during
+operation when new interfaces/endpoints are configured.</p>
+<p>If the client closes its end of the <code>ep</code> channel, the DCI server must automatically release
+and unbind the physical endpoint, abort any pending transfers without sending completion
+events, and allow subsequent <code>ConnectToEndpoint</code> calls to succeed.</p>
 <ul>
-<li>ZX_ERR_NOT_FOUND: if endpoint address does not exist.</li>
-<li>ZX_ERR_ALREADY_BOUND: if the endpoint is already bound.</li>
+<li>error:
+<ul>
+<li><code>ZX_ERR_NOT_FOUND</code> if endpoint address does not exist on the controller.</li>
+<li><code>ZX_ERR_ALREADY_BOUND</code> if the endpoint is already connected to another active
+channel.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if called before <code>SetInterface</code>.</li>
+</ul>
+</li>
 </ul>
 
 
@@ -179,6 +218,19 @@ endpoint allocation.</li>
 ### DisableEndpoint {#UsbDci.DisableEndpoint}
 
 <p>Disable the given endpoint.</p>
+<p>Must only be called for endpoints that have been previously configured. Calling this when
+the endpoint is already disabled is a no-op.</p>
+<p>This method replies after hardware has disabled the endpoint and rejected any further host
+tokens on it. All pending transfers on the endpoint are cancelled, sending completion events
+with <code>ZX_ERR_CANCELED</code>.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the endpoint address is invalid.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if the controller is stopped.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -210,7 +262,20 @@ endpoint allocation.</li>
 ### EndpointClearStall {#UsbDci.EndpointClearStall}
 
 <p>Clear stall condition for the given endpoint.</p>
-<p>See usb32 8.5.3.4</p>
+<p>See usb20 8.5.3.4 (Stall Handshakes) / 9.4.5 (Clear Feature).</p>
+<p>Must only be called for endpoints that have been configured via <code>ConfigureEndpoint</code> and
+have not been disabled. Calling this on an endpoint that is not stalled is a no-op.</p>
+<p>As required by USB 2.0 Section 9.4.5, clearing the halt feature also resets the endpoint's
+data toggle bit to <code>DATA0</code> in hardware.</p>
+<p>This method replies after the hardware stall is cleared and the data toggle is reset.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the endpoint address is invalid or not active.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if the controller is stopped.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -241,8 +306,22 @@ endpoint allocation.</li>
 
 ### EndpointSetStall {#UsbDci.EndpointSetStall}
 
-<p>Set stall condition for the given endpoint.</p>
-<p>See usb20 8.5.3.4</p>
+<p>Set stall condition (<code>HALT</code> feature) for the given endpoint.</p>
+<p>See usb20 8.5.3.4 (Stall Handshakes).</p>
+<p>Must only be called for endpoints that have been configured via <code>ConfigureEndpoint</code> and
+have not been disabled. Calling this on an already stalled endpoint is a no-op.</p>
+<p>This method replies after hardware has been configured to return <code>STALL</code> handshakes. All
+pending transfers on the endpoint are cancelled, sending completion events with
+<code>ZX_ERR_CANCELED</code>. Note that setting stall does not modify the endpoint's data toggle bit.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the endpoint address is invalid or not active.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if stall is not supported for this endpoint.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if the controller is stopped.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -273,16 +352,16 @@ endpoint allocation.</li>
 
 ### FreeEndpoint {#UsbDci.FreeEndpoint}
 
-<p>Frees a previously dynamically allocated endpoint.</p>
-<p>Releases the physical endpoint back to the DCI driver's pool. The endpoint
-must be disabled via <code>DisableEndpoint</code> before calling this method.</p>
+<p>Free a previously dynamically allocated endpoint.</p>
+<p>Release the physical endpoint back to the DCI driver's pool. The endpoint must be disabled
+via <code>DisableEndpoint</code> before calling this method.</p>
 <ul>
 <li>error:
 <ul>
-<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The DCI controller is not ready or accessible
-to process endpoint deallocation requests.</li>
-<li><code>ZX_ERR_NOT_FOUND</code>: The endpoint was not dynamically allocated.</li>
-<li><code>ZX_ERR_BAD_STATE</code>: The endpoint is still active or enabled.</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code> if the DCI controller is not ready or accessible to process
+deallocation requests.</li>
+<li><code>ZX_ERR_NOT_FOUND</code> if the endpoint was not dynamically allocated.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if the endpoint is still active or enabled.</li>
 </ul>
 </li>
 </ul>
@@ -316,19 +395,17 @@ to process endpoint deallocation requests.</li>
 
 ### GetHardwareInfo {#UsbDci.GetHardwareInfo}
 
-<p>Queries the DCI driver for hardware-specific endpoint limits.</p>
-<p>This method retrieves the static endpoint configuration and capabilities
-of the DCI controller. It is typically called once by the peripheral
-manager during startup.</p>
+<p>Query the DCI driver for hardware-specific endpoint limits.</p>
+<p>This method retrieves the static endpoint configuration and capabilities of the DCI
+controller. It is typically called once by the peripheral manager during startup.</p>
 <ul>
 <li>error:
 <ul>
-<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The DCI controller is not ready or accessible
-to handle hardware queries (for example, if underlying hardware conditions
-such as power, clock enablement, or MMIO register accessibility have not yet
-been met).</li>
-<li><code>ZX_ERR_NOT_SUPPORTED</code>: The DCI driver does not support hardware
-queries (legacy driver).</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code> if the DCI controller is not ready or accessible to handle
+hardware queries (for example, if underlying hardware conditions such as power, clock
+or reset states prevent safe register access).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if the DCI driver does not support hardware queries (legacy
+drivers).</li>
 </ul>
 </li>
 </ul>
@@ -354,7 +431,25 @@ queries (legacy driver).</li>
 
 ### SetInterface {#UsbDci.SetInterface}
 
-<p>Bind the interface as given by the child node.</p>
+<p>Bind to the callback interface (<code>UsbDciInterface</code>) implemented by <code>usb-peripheral</code>.</p>
+<p>The controller uses this channel to dispatch control transfers and connection events.</p>
+<p>Must be called before <code>StartController</code>.</p>
+<p>If the client closes its end of the <code>interface</code> channel, the DCI server must automatically
+stop the controller if it is running (performing soft disconnect from host if connected),
+disable all endpoints, and abort any pending requests, sending completion events with
+<code>ZX_ERR_CANCELED</code>.</p>
+<p>The DCI driver may call methods on <code>UsbDciInterface</code> at any point after <code>StartController</code> is
+called, up until <code>StopController</code> completes. It does not call <code>UsbDciInterface</code> methods
+synchronously while handling a <code>UsbDci</code> request.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if the interface handle is invalid.</li>
+<li><code>ZX_ERR_ALREADY_BOUND</code> if a callback interface is already bound.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if called while the controller is already running.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -385,8 +480,24 @@ queries (legacy driver).</li>
 
 ### StartController {#UsbDci.StartController}
 
-<p>Start running in peripheral mode. Connects the device to the host. Usually called when all
-functions are ready.</p>
+<p>Start running in peripheral mode.</p>
+<p>Connect the device to the USB host. Called by <code>usb-peripheral</code> once all function drivers
+have bound to their interfaces and are ready to receive host traffic.</p>
+<p>Must only be called after <code>SetInterface</code> has successfully bound a callback interface.</p>
+<p>Calling this when the controller is already running is a no-op and returns <code>ZX_OK</code>.</p>
+<p>This method replies after hardware registers are initialized and the physical D+ pull-up is
+asserted. It does not wait for bus enumeration or configuration from the host to complete.</p>
+<p>After this replies successfully, the controller may begin calling <code>SetConnected</code> and
+<code>SetSpeed</code> on the bound <code>UsbDciInterface</code> as physical bus state changes.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> if called before <code>SetInterface</code> has bound a callback.</li>
+<li><code>ZX_ERR_IO</code> if hardware initialization fails due to a hardware error.</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code> if the controller hardware is not present or powered off.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -409,8 +520,20 @@ functions are ready.</p>
 
 ### StopController {#UsbDci.StopController}
 
-<p>Stop running in peripheral mode. Disconnects the device from the host. Usually called when
-a function is cleared.</p>
+<p>Stop running in peripheral mode.</p>
+<p>Disconnect the device from the host (soft disconnect). Must only be called after
+<code>SetInterface</code> has successfully bound a callback interface.</p>
+<p>Calling this when the controller is already stopped is a no-op and returns <code>ZX_OK</code>.</p>
+<p>This method replies after physical disconnection has been completed (the pull-up is
+deasserted) and endpoints are disabled in hardware.</p>
+<p>This triggers an asynchronous <code>UsbDciInterface::SetConnected(false)</code> event.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_IO</code> if the hardware fails to stop or reset.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -432,16 +555,34 @@ a function is cleared.</p>
 </table>
 
 ## UsbDciInterface {#UsbDciInterface}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=202)*
-<p>Interface for parent (typically DCI driver) to call into its child
-(currently usb-peripheral driver). UsbDci::Use SetInterface() to bind
-client_end in the parent driver.</p>
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=320)*
+<p>Interface for parent (typically DCI driver) to call into its child (currently <code>usb-peripheral</code>
+driver). Use <a class='link' href='#UsbDci.SetInterface'>UsbDci.SetInterface</a> to bind the client end in the parent driver.</p>
 
 
 ### Control {#UsbDciInterface.Control}
 
-<p>Dispatch a control transaction.</p>
-<p>See usb20 8.5.3 and 9.6</p>
+<p>Dispatch a control transaction (EP0 SETUP transfer).</p>
+<p>See usb20 8.5.3 (Control Transfers) and 9.6 (Standard Device Requests).</p>
+<p>Only called by DCI while the controller is running, after a SETUP packet is received on EP0.</p>
+<p>This method replies after the peripheral controller or the target function driver has
+processed the request.</p>
+<p>To comply with USB 2.0 Section 9.2.6 (Request Processing Timing), the peripheral driver must
+process and reply to requests without a data stage (and <code>SET_ADDRESS</code>) within 50 ms. For
+requests with a data stage, it must reply (beginning the data stage) within 500 ms. Both
+drivers must process these requests within these limits to prevent host-side timeouts and
+enumeration failures.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if the request is not recognized.</li>
+<li><code>ZX_ERR_BAD_STATE</code> if called while the controller is stopped or interface is not
+bound.
+Note: For any error returned by this method, the DCI driver stalls EP0 with a <code>STALL</code>
+handshake to signal the failure to the USB host.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -478,7 +619,19 @@ client_end in the parent driver.</p>
 
 ### SetConnected {#UsbDciInterface.SetConnected}
 
-<p>Inform driver of current port connection state.</p>
+<p>Inform driver of current port connection state (physical cable plug in/out).</p>
+<p>Called by DCI while the controller is running, when a physical connection change is
+detected.</p>
+<p>If <code>is_connected</code> is false, it transitions <code>usb-peripheral</code> to an unconfigured state. This
+results in <code>DisableEndpoint</code> and <code>CancelAll</code> calls to <code>UsbDci</code> from the peripheral driver.</p>
+<ul>
+<li>error:
+<ul>
+<li>Any error status indicates the peripheral driver failed to process the event. The DCI
+driver typically logs these errors but takes no further action.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -509,7 +662,19 @@ client_end in the parent driver.</p>
 
 ### SetSpeed {#UsbDciInterface.SetSpeed}
 
-<p>Inform driver of current bus speed.</p>
+<p>Inform driver of current bus speed negotiated with the host.</p>
+<p>Called by DCI while the controller is running, after physical connection is established
+(<code>SetConnected(true)</code>), before routing control requests.</p>
+<p>Record the speed to be used during subsequent descriptor validation and endpoint resource
+allocation.</p>
+<ul>
+<li>error:
+<ul>
+<li>Any error status indicates the peripheral driver failed to process the event. The DCI
+driver typically logs these errors but takes no further action.</li>
+</ul>
+</li>
+</ul>
 
 
 
@@ -542,14 +707,14 @@ client_end in the parent driver.</p>
 ## **STRUCTS**
 
 ### UsbDciInterface_Control_Response  {#UsbDciInterface_Control_Response data-text="UsbDciInterface_Control_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=209)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=345)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="UsbDciInterface_Control_Response.read">
             <td><code>read</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;uint8&gt;:65508</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -557,17 +722,17 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDciInterface_SetConnected_Response  {#UsbDciInterface_SetConnected_Response data-text="UsbDciInterface_SetConnected_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=216)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=362)*
 
 &lt;EMPTY&gt;
 
 ### UsbDciInterface_SetSpeed_Response  {#UsbDciInterface_SetSpeed_Response data-text="UsbDciInterface_SetSpeed_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=221)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=377)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_AllocEndpoint_Response  {#UsbDci_AllocEndpoint_Response data-text="UsbDci_AllocEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=177)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=296)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -582,42 +747,42 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDci_CancelAll_Response  {#UsbDci_CancelAll_Response data-text="UsbDci_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=135)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=260)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_ConfigureEndpoint_Response  {#UsbDci_ConfigureEndpoint_Response data-text="UsbDci_ConfigureEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=111)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=191)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_ConnectToEndpoint_Response  {#UsbDci_ConnectToEndpoint_Response data-text="UsbDci_ConnectToEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=90)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=107)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_DisableEndpoint_Response  {#UsbDci_DisableEndpoint_Response data-text="UsbDci_DisableEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=116)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=207)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_EndpointClearStall_Response  {#UsbDci_EndpointClearStall_Response data-text="UsbDci_EndpointClearStall_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=245)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_EndpointSetStall_Response  {#UsbDci_EndpointSetStall_Response data-text="UsbDci_EndpointSetStall_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=123)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=226)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_FreeEndpoint_Response  {#UsbDci_FreeEndpoint_Response data-text="UsbDci_FreeEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=312)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_GetHardwareInfo_Response  {#UsbDci_GetHardwareInfo_Response data-text="UsbDci_GetHardwareInfo_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=150)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=273)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -632,17 +797,17 @@ client_end in the parent driver.</p>
 </table>
 
 ### UsbDci_SetInterface_Response  {#UsbDci_SetInterface_Response data-text="UsbDci_SetInterface_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=95)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_StartController_Response  {#UsbDci_StartController_Response data-text="UsbDci_StartController_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=99)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=151)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_StopController_Response  {#UsbDci_StopController_Response data-text="UsbDci_StopController_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=103)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=167)*
 
 &lt;EMPTY&gt;
 
@@ -798,7 +963,7 @@ type-specific hardware limits.</p>
 ## **UNIONS**
 
 ### UsbDciInterface_Control_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_Control_Result data-text="UsbDciInterface_Control_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=209)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=345)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_Control_Result.response">
@@ -828,7 +993,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDciInterface_SetConnected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetConnected_Result data-text="UsbDciInterface_SetConnected_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=216)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=362)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetConnected_Result.response">
@@ -858,7 +1023,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDciInterface_SetSpeed_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetSpeed_Result data-text="UsbDciInterface_SetSpeed_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=221)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=377)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetSpeed_Result.response">
@@ -888,7 +1053,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_AllocEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_AllocEndpoint_Result data-text="UsbDci_AllocEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=177)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=296)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_AllocEndpoint_Result.response">
@@ -918,7 +1083,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_CancelAll_Result data-text="UsbDci_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=135)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=260)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_CancelAll_Result.response">
@@ -948,7 +1113,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_ConfigureEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_ConfigureEndpoint_Result data-text="UsbDci_ConfigureEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=111)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=191)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_ConfigureEndpoint_Result.response">
@@ -978,7 +1143,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_ConnectToEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_ConnectToEndpoint_Result data-text="UsbDci_ConnectToEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=90)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=107)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_ConnectToEndpoint_Result.response">
@@ -1008,7 +1173,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_DisableEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_DisableEndpoint_Result data-text="UsbDci_DisableEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=116)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=207)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_DisableEndpoint_Result.response">
@@ -1038,7 +1203,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_EndpointClearStall_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_EndpointClearStall_Result data-text="UsbDci_EndpointClearStall_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=245)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_EndpointClearStall_Result.response">
@@ -1068,7 +1233,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_EndpointSetStall_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_EndpointSetStall_Result data-text="UsbDci_EndpointSetStall_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=123)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=226)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_EndpointSetStall_Result.response">
@@ -1098,7 +1263,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_FreeEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_FreeEndpoint_Result data-text="UsbDci_FreeEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=312)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_FreeEndpoint_Result.response">
@@ -1128,7 +1293,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_GetHardwareInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_GetHardwareInfo_Result data-text="UsbDci_GetHardwareInfo_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=150)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=273)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_GetHardwareInfo_Result.response">
@@ -1158,7 +1323,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_SetInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_SetInterface_Result data-text="UsbDci_SetInterface_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=95)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_SetInterface_Result.response">
@@ -1188,7 +1353,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_StartController_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_StartController_Result data-text="UsbDci_StartController_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=99)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=151)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_StartController_Result.response">
@@ -1218,7 +1383,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_StopController_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_StopController_Result data-text="UsbDci_StopController_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=103)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=167)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_StopController_Result.response">
@@ -1254,7 +1419,7 @@ type-specific hardware limits.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_CONTROL_REQUEST_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=197">MAX_CONTROL_REQUEST_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=316">MAX_CONTROL_REQUEST_LEN</a></td>
                 <td>
                     <code>65508</code>
                 </td>
@@ -1283,11 +1448,11 @@ type-specific hardware limits.</p>
 
 ### UsbDciService {#UsbDciService data-text="UsbDciService"}
 
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=224)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=381)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=225">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=382">device</a></td>
             <td>
                 <code>fuchsia.hardware.usb.dci/UsbDci</code>
             </td>
