@@ -780,7 +780,7 @@ firmware, etc.), beacon loss, access point failure.</p>
         </tr>
 </table>
 
-### NetworkConfigChangeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NetworkConfigChangeError data-text="NetworkConfigChangeError"}
+### NetworkConfigChangeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NetworkConfigChangeError data-text="NetworkConfigChangeError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=264)*
@@ -796,32 +796,38 @@ Type: <code>uint32</code>
         <tr id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR">
 <td><h3 id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR" class="add-link hide-from-toc">NETWORK_CONFIG_MISSING_FIELD_ERROR</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>Error for missing network config field (e.g. id, credential, etc.).</p>
+</td>
         </tr>
         <tr id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR">
 <td><h3 id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR" class="add-link hide-from-toc">NETWORK_CONFIG_WRITE_ERROR</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>Error writing network config to storage.</p>
+</td>
         </tr>
         <tr id="NetworkConfigChangeError.SSID_EMPTY_ERROR">
 <td><h3 id="NetworkConfigChangeError.SSID_EMPTY_ERROR" class="add-link hide-from-toc">SSID_EMPTY_ERROR</h3></td>
             <td><code>4</code></td>
-            <td></td>
+            <td><p>Error for zero length SSID.</p>
+</td>
         </tr>
         <tr id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR">
 <td><h3 id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR" class="add-link hide-from-toc">CREDENTIAL_LEN_ERROR</h3></td>
             <td><code>6</code></td>
-            <td></td>
+            <td><p>Error for invalid credential length.</p>
+</td>
         </tr>
         <tr id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR">
 <td><h3 id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR" class="add-link hide-from-toc">INVALID_SECURITY_CREDENTIAL_ERROR</h3></td>
             <td><code>7</code></td>
-            <td></td>
+            <td><p>Error for invalid security credential for a security type.</p>
+</td>
         </tr>
         <tr id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR">
 <td><h3 id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR" class="add-link hide-from-toc">UNSUPPORTED_CREDENTIAL_ERROR</h3></td>
             <td><code>8</code></td>
-            <td></td>
+            <td><p>Error for an invalid credential type.</p>
+</td>
         </tr>
 </table>
 
