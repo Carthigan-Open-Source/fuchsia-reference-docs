@@ -126,6 +126,12 @@ WARNING: This is a temporary, internal platform migration knob. Do not use. This
             <td>The constraints on the display mode</td>
             <td></td>
         </tr>
+        <tr id="display_composition_enable_heuristics">
+            <td><code>display_composition_enable_heuristics</code></td>
+            <td><code>bool</code></td>
+            <td>Enables direct-to-display check config heuristics in Scenic.</td>
+            <td></td>
+        </tr>
         <tr id="display_composition">
             <td><code>display_composition</code></td>
             <td><code>bool</code></td>
