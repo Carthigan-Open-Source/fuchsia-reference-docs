@@ -8,9 +8,6 @@ Builds a fuchsia package.
 This rule produces a fuchsia package which can be published to a package
 server and loaded on a device.
 
-The rule will return both package manifest json file which can be used later
-in the build system and an archive (.far) of the package which can be shared.
-
 This macro will expand out into several fuchsia tasks that can be run by a
 bazel invocation. Given a package definition, the following targets will be
 created.
@@ -37,16 +34,20 @@ fuchsia_package(
 | Name  | Description | Default |
 | :------------- | :------------- | :------------- |
 | name | The target name. | - |
-| package_name | An optional name to use for this package, defaults to name. | `None` |
-| archive_name | An option name for the far file. | `None` |
+| package_name | An optional name to use for this package, defaults to `name`. | `None` |
+| archive_name | An optional name for the generated archive. The extension `.far` will be<br>appended if the name does not already end in this. Defaults to `package_name`. | `None` |
+| package_repository_name | Optional name of the repository to place this package in. | `None` |
+| disable_repository_name | Optional name of the repository that contains the pre-existing<br>driver we want to disable. This is only used when we want to disable a pre-existing driver<br>so we can register another driver. | `None` |
 | platform | Optionally override the platform to build the package for. | `None` |
 | fuchsia_api_level | The API level to build for. | `None` |
 | components | A list of components to add to this package. The dependencies<br>of these targets will have their debug symbols stripped and added to<br>the build-id directory. | `[]` |
 | resources | A list of additional resources to add to this package. These<br>resources will not have debug symbols stripped. | `[]` |
 | tools | Additional tools that should be added to this package. | `[]` |
 | subpackages | Additional subpackages that should be added to this package. | `[]` |
-| tags | Forward additional tags to all generated targets. | `[]` |
-| kwargs | extra attributes to pass along to the build rule. | - |
+| tags | Standard meaning. | `[]` |
+| testonly | Standard meaning. | `None` |
+| visibility | Standard meaning. | `None` |
+| kwargs | Extra attributes to pass along to the build rule. | - |
 
 
 

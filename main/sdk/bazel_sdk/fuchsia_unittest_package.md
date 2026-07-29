@@ -24,7 +24,7 @@ See fuchsia_test_package for additional arguments.
 | :------------- | :------------- | :------------- |
 | name | This target name. | - |
 | unit_tests | The unit_test targets. These targets must have a generated<br>fuchsia_test_component with the name &lt;name&gt;.unittest_component. | - |
-| kwargs | Arguments to forward to the fuchsia_test_package. | - |
+| kwargs | Extra attributes to pass along to the `fuchsia_test_package`. | - |
 
 
 
