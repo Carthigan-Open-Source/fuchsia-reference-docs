@@ -3,7 +3,7 @@
 
 # fuchsia_unstripped_binary
 
-Rule-based constructor for a FuchsiaUnstrippedBinaryInfo value.
+A rule that provides FuchsiaUnstrippedBinaryInfo wrapping the given files.
 
 ## **ATTRIBUTES**
 
