@@ -19,7 +19,7 @@ See `fuchsia_component` for more information.
 | bind_bytecode | The driver bind bytecode needed for binding the driver. | - |
 | component_name | The name of the component. | `None` |
 | deps | A list of targets that this component depends on. | `[]` |
-| tags | Typical meaning in Bazel. By default this target is manual. | `["manual"]` |
+| tags | Standard meaning. Defaults to `["manual"]`. | `["manual"]` |
 | kwargs | Extra attributes to forward to the build rule. | - |
 
 

@@ -20,10 +20,10 @@ to its dependencies.
 | :------------- | :------------- | :------------- |
 | name | The target name. | - |
 | death_unittest | Whether this test is a gtest unittest that uses ASSERT_DEATH. | `False` |
-| tags | Tags to set for all generated targets. This type of target is marked "manual" by default. | `["manual"]` |
-| visibility | The visibility of all generated targets. | `None` |
-| deps | Typical bazel meaning. | `[]` |
-| features | The normal bazel meaning. | `[]` |
+| tags | Standard meaning. Defaults to `["manual"]`. | `["manual"]` |
+| visibility | Standard meaning. | `None` |
+| deps | Standard meaning. | `[]` |
+| features | Standard meaning. | `[]` |
 | transitive_features | A list of feature flag names that apply to this target and all<br>its transitive dependencies. Each name can be prefixed with "-" to disable the<br>feature instead of enabling it. | `[]` |
 | cc_test_kwargs | Arguments to forward to `cc_test`. | - |
 
