@@ -3707,6 +3707,30 @@ drivers_documentation:
   - Ft
   manufacturer: Focaltech
   models:
+  - Ft3x27
+  - Ft5336
+  - Ft6336
+  name: focaltech
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft5726
+  name: focaltech-sherlock
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver for Sherlock
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
   - Ft5726
   name: focaltech-sherlock
   path: //src/ui/input/drivers/focaltech
