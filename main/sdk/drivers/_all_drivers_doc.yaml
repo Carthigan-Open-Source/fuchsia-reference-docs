@@ -3145,7 +3145,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: virtio-gpu-display-rust
+  name: virtio-gpu-display
   path: //src/graphics/display/drivers/virtio-gpu-display
   short_description: Virtio emulation GPU driver
   supported_system_configurations: []
