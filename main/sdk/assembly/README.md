@@ -819,6 +819,10 @@ VisualDebuggingLevel used to enable visualized debug features. It has 3 level fo
 How to configure the filesystem volume. Some systems may configure this without actually generating filesystem images in order to configure fshost without needing an actual filesystem.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/VulkanIcd">VulkanIcd</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/WeaveConfig">WeaveConfig</a></td>
     <td>Platform configuration options to use for the weave area.</td>
 </tr>
