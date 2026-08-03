@@ -52,6 +52,12 @@ NOTE: An error will be thrown if this is set and Netstack2 is selected as the sy
             <td>Whether to include network-tun.</td>
             <td></td>
         </tr>
+        <tr id="http_client_tcp_receive_buffer_size">
+            <td><code>http_client_tcp_receive_buffer_size</code></td>
+            <td><code>uint64</code></td>
+            <td>Controls the TCP receive buffer size (SO_RCVBUF) in bytes for HTTP client sockets.</td>
+            <td></td>
+        </tr>
         <tr id="http_client_stop_on_idle_timeout_millis">
             <td><code>http_client_stop_on_idle_timeout_millis</code></td>
             <td><code>int64</code></td>
