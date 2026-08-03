@@ -939,7 +939,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.mmio" class="add-link hide-from-toc">6</h3></td>
             <td><code>mmio</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Mmio'>Mmio</a>&gt;:10</code>
+                <code>vector&lt;<a class='link' href='#Mmio'>Mmio</a>&gt;:32</code>
             </td>
             <td><p>MMIO regions.</p>
 </td>
@@ -1380,7 +1380,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
         <tr id="MAX_MMIO">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=16">MAX_MMIO</a></td>
                 <td>
-                    <code>10</code>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
