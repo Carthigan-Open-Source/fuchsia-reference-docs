@@ -930,6 +930,16 @@ drivers_documentation:
 - areas:
   - Board
   families: []
+  manufacturer: Khadas
+  models:
+  - Vim3
+  name: vim3-dml
+  path: //src/devices/board/drivers/vim3-dml
+  short_description: Vim3 DML board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
   manufacturer: ''
   models: []
   name: platform-bus-x86
@@ -3008,6 +3018,17 @@ drivers_documentation:
   name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus/tests/virtual-bus-tester-function
   short_description: USB virtual test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-zero-function
+  path: //src/devices/usb/drivers/usb-zero-function
+  short_description: USB Zero Function driver
   supported_system_configurations: []
 - areas:
   - USB
