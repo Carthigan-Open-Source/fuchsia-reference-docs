@@ -20796,9 +20796,9 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [batch-config](#ffx_wlan_client_batch-config) | Allows WLAN credentials to be extracted and restored.
 | [connect](#ffx_wlan_client_connect) | Connect to the specified WLAN network
+| [forget-network](#ffx_wlan_client_forget-network) | WLAN policy network storage container
 | [list-saved-networks](#ffx_wlan_client_list-saved-networks) | Lists all networks saved by the WLAN policy layer.
 | [listen](#ffx_wlan_client_listen) | Listens for policy client connections updates
-| [remove-network](#ffx_wlan_client_remove-network) | WLAN policy network storage container
 | [save-network](#ffx_wlan_client_save-network) | WLAN policy network storage container
 | [scan](#ffx_wlan_client_scan) | Scan for nearby WLAN networks.
 | [start](#ffx_wlan_client_start) | Allows wlancfg to automate WLAN client operation
@@ -20944,6 +20944,45 @@ __Notes__
 
 
 
+#### forget-network {#ffx_wlan_client_forget-network}
+
+WLAN policy network storage container
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx wlan client forget-network [--ssid <ssid>] [--security-type <security-type>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--ssid</nobr> | WLAN network name
+| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
+
+
+
+
+__Examples__
+
+
+<pre>To forget a WLAN network
+
+    $ffx wlan client forget-network
+
+        --ssid TestNetwork
+
+        --security-type wpa2</pre>
+
+
+
+__Notes__
+
+* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
+
+
+
+
 #### list-saved-networks {#ffx_wlan_client_list-saved-networks}
 
 Lists all networks saved by the WLAN policy layer.
@@ -21004,51 +21043,6 @@ __Examples__
 
 
 
-
-
-
-
-#### remove-network {#ffx_wlan_client_remove-network}
-
-WLAN policy network storage container
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx wlan client remove-network [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--ssid</nobr> | WLAN network name
-| <nobr>--security-type</nobr> | one of None, WEP, WPA, WPA2, WPA3
-| <nobr>--credential-type</nobr> | one of None, PSK, Password
-| <nobr>--credential</nobr> | WLAN Password or PSK
-
-
-
-
-__Examples__
-
-
-<pre>To remove a WLAN network
-
-    $ffx wlan client remove-network
-
-        --ssid TestNetwork
-
-        --security-type wpa2
-
-        --credential-type password
-
-        --credential "Your very secure password here"</pre>
-
-
-
-__Notes__
-
-* <pre>Only one application at a time can interact with the WLAN policy layer.</pre>
 
 
 
