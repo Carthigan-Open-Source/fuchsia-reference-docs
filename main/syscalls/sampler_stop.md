@@ -50,4 +50,4 @@ stopped
  - [`zx_sampler_start()`]
 
 [`zx_sampler_create()`]: sampler_create.md
-[`zx_sampler_start()`]: sampler_stop.md
+[`zx_sampler_start()`]: sampler_start.md
