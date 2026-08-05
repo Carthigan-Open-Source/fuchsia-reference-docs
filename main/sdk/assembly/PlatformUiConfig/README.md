@@ -34,7 +34,7 @@ Platform configuration options for the UI area.
             <td>Scenic uses the Flatland2 uberstruct schema if true.
 
 WARNING: This is a temporary, internal platform migration knob. Do not use. This field will be deleted when Flatland1 is removed in Step 130.</td>
-            <td></td>
+            <td>true</td>
         </tr>
         <tr id="supported_input_devices">
             <td><code>supported_input_devices</code></td>
