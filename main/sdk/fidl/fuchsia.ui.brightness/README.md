@@ -76,13 +76,14 @@ to the screen's color adjustment matrix.</p>
 
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=14)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=44)*
 <p>Control provides an interface to manage the brightness component.</p>
 
 
 ### GetMaxAbsoluteBrightness {#Control.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -210,6 +211,7 @@ target brightness will be set.</p>
 
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -234,6 +236,7 @@ This call implements the Hanging Get protocol.</p>
 
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -260,6 +263,7 @@ This call implements the Hanging Get protocol.</p>
 This result is valid for both manual and auto-brightness modes
 and is typically used to show the current brightness on a slider.
 This call implements the Hanging Get protocol.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -280,11 +284,114 @@ This call implements the Hanging Get protocol.</p>
         </tr>
 </table>
 
+## Reader {#Reader}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=15)*
+<p>Reader provides read-only access to current brightness settings and state.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### GetMaxAbsoluteBrightness {#Reader.GetMaxAbsoluteBrightness}
+
+<p>Gets the maximum supported backlight brightness in nits, if known.</p>
+
+
+
+#### Request {#Reader.GetMaxAbsoluteBrightness_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Reader.GetMaxAbsoluteBrightness_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Reader_GetMaxAbsoluteBrightness_Result'>Reader_GetMaxAbsoluteBrightness_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchAutoBrightness {#Reader.WatchAutoBrightness}
+
+<p>Requests the current auto-brightness mode.
+This call implements the Hanging Get protocol.</p>
+
+
+
+#### Request {#Reader.WatchAutoBrightness_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Reader.WatchAutoBrightness_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchAutoBrightness_Result'>Reader_WatchAutoBrightness_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchAutoBrightnessAdjustment {#Reader.WatchAutoBrightnessAdjustment}
+
+<p>Gets the current auto brightness adjustment.
+This call implements the Hanging Get protocol.</p>
+
+
+
+#### Request {#Reader.WatchAutoBrightnessAdjustment_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Reader.WatchAutoBrightnessAdjustment_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchAutoBrightnessAdjustment_Result'>Reader_WatchAutoBrightnessAdjustment_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchCurrentBrightness {#Reader.WatchCurrentBrightness}
+
+<p>Gets the current brightness in the range 0.0 to 1.0.
+This result is valid for both manual and auto-brightness modes
+and is typically used to show the current brightness on a slider.
+This call implements the Hanging Get protocol.</p>
+
+
+
+#### Request {#Reader.WatchCurrentBrightness_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Reader.WatchCurrentBrightness_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchCurrentBrightness_Result'>Reader_WatchCurrentBrightness_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### BrightnessPoint  {#BrightnessPoint data-text="BrightnessPoint"}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=77)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=111)*
 <p>A tuple representing a point on the auto-brightness curve
 Ambient_lux and nits must be positive values.</p>
 
@@ -309,7 +416,7 @@ Ambient_lux and nits must be positive values.</p>
 </table>
 
 ### BrightnessTable  {#BrightnessTable data-text="BrightnessTable"}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=84)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=118)*
 <p>A set of points defining the auto-brightness curve.
 The ambient_lux values must be monotonically increasing.</p>
 
@@ -331,7 +438,7 @@ The ambient_lux values must be monotonically increasing.</p>
 &lt;EMPTY&gt;
 
 ### Control_GetMaxAbsoluteBrightness_Response  {#Control_GetMaxAbsoluteBrightness_Response data-text="Control_GetMaxAbsoluteBrightness_Response"}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=104)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -339,6 +446,66 @@ The ambient_lux values must be monotonically increasing.</p>
             <td><code>max_brightness</code></td>
             <td>
                 <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Reader_GetMaxAbsoluteBrightness_Response  {#Reader_GetMaxAbsoluteBrightness_Response data-text="Reader_GetMaxAbsoluteBrightness_Response"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=37)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Reader_GetMaxAbsoluteBrightness_Response.max_brightness">
+            <td><code>max_brightness</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Reader_WatchAutoBrightnessAdjustment_Response  {#Reader_WatchAutoBrightnessAdjustment_Response data-text="Reader_WatchAutoBrightnessAdjustment_Response"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=32)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Reader_WatchAutoBrightnessAdjustment_Response.adjustment">
+            <td><code>adjustment</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Reader_WatchAutoBrightness_Response  {#Reader_WatchAutoBrightness_Response data-text="Reader_WatchAutoBrightness_Response"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=18)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Reader_WatchAutoBrightness_Response.enabled">
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Reader_WatchCurrentBrightness_Response  {#Reader_WatchCurrentBrightness_Response data-text="Reader_WatchCurrentBrightness_Response"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=26)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Reader_WatchCurrentBrightness_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#brightness'>brightness</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -396,7 +563,7 @@ This field may be omitted to disable color adjustment.</p>
 </table>
 
 ### Control_GetMaxAbsoluteBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Control_GetMaxAbsoluteBrightness_Result data-text="Control_GetMaxAbsoluteBrightness_Result"}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=104)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Control_GetMaxAbsoluteBrightness_Result.response">
@@ -412,6 +579,102 @@ This field may be omitted to disable color adjustment.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Reader_GetMaxAbsoluteBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetMaxAbsoluteBrightness_Result data-text="Reader_GetMaxAbsoluteBrightness_Result"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=37)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Reader_GetMaxAbsoluteBrightness_Result.response">
+<td><h3 id="Reader_GetMaxAbsoluteBrightness_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Reader_GetMaxAbsoluteBrightness_Response'>Reader_GetMaxAbsoluteBrightness_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_GetMaxAbsoluteBrightness_Result.err">
+<td><h3 id="Reader_GetMaxAbsoluteBrightness_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_GetMaxAbsoluteBrightness_Result.framework_err">
+<td><h3 id="Reader_GetMaxAbsoluteBrightness_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Reader_WatchAutoBrightnessAdjustment_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchAutoBrightnessAdjustment_Result data-text="Reader_WatchAutoBrightnessAdjustment_Result"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=32)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Reader_WatchAutoBrightnessAdjustment_Result.response">
+<td><h3 id="Reader_WatchAutoBrightnessAdjustment_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchAutoBrightnessAdjustment_Response'>Reader_WatchAutoBrightnessAdjustment_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_WatchAutoBrightnessAdjustment_Result.framework_err">
+<td><h3 id="Reader_WatchAutoBrightnessAdjustment_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Reader_WatchAutoBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchAutoBrightness_Result data-text="Reader_WatchAutoBrightness_Result"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=18)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Reader_WatchAutoBrightness_Result.response">
+<td><h3 id="Reader_WatchAutoBrightness_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchAutoBrightness_Response'>Reader_WatchAutoBrightness_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_WatchAutoBrightness_Result.framework_err">
+<td><h3 id="Reader_WatchAutoBrightness_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Reader_WatchCurrentBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchCurrentBrightness_Result data-text="Reader_WatchCurrentBrightness_Result"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=26)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Reader_WatchCurrentBrightness_Result.response">
+<td><h3 id="Reader_WatchCurrentBrightness_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Reader_WatchCurrentBrightness_Response'>Reader_WatchCurrentBrightness_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Reader_WatchCurrentBrightness_Result.framework_err">
+<td><h3 id="Reader_WatchCurrentBrightness_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
