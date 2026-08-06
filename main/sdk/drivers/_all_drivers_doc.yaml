@@ -3293,7 +3293,7 @@ drivers_documentation:
   families: []
   manufacturer: Verisilicon
   models: []
-  name: libmsd_vsi
+  name: msd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Magma Service Driver for Verisilicon ML
   supported_system_configurations: []
