@@ -7,7 +7,7 @@ Platform configuration options for the graphics are.
         <tr id="vulkan_icd">
             <td><code>vulkan_icd</code></td>
             <td><code><a class='link' href="../VulkanIcd">VulkanIcd</code></td>
-            <td>Which Vulkan ICD to use.</td>
+            <td>Which Vulkan ICDs to allow.</td>
             <td></td>
         </tr>
         <tr id="virtual_console">

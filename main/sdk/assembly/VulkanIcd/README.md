@@ -3,11 +3,23 @@
 no description
 
 <table>
-    <tr><th>Variant</th></tr>
-        <tr id="&quot;default&quot;">
-            <td><code>&quot;default&quot;</code></td>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="allow_magma">
+            <td><code>allow_magma</code></td>
+            <td><code>\[bool]</code></td>
+            <td></td>
+            <td></td>
         </tr>
-        <tr id="&quot;lavapipe&quot;">
-            <td><code>&quot;lavapipe&quot;</code></td>
+        <tr id="allow_lavapipe">
+            <td><code>allow_lavapipe</code></td>
+            <td><code>\[bool]</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="allow_goldfish">
+            <td><code>allow_goldfish</code></td>
+            <td><code>\[bool]</code></td>
+            <td></td>
+            <td></td>
         </tr>
 </table>
