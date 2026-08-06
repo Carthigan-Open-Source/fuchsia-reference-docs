@@ -267,7 +267,7 @@ Type: <code>uint32</code>
             <td>
                 <code>string</code>
             </td>
-            <td><p>Voltage regulator name. This will be set as fuchsia.regulator.NAME property on the child
+            <td><p>Voltage regulator name. This will be set as fuchsia.NAME property on the child
 device to which regulator consumers can bind to.</p>
 </td>
         </tr>
