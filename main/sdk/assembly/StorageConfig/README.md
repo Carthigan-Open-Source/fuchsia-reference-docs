@@ -52,4 +52,10 @@ Platform configuration options for storage support.
             <td></td>
             <td></td>
         </tr>
+        <tr id="auto_slot_committer">
+            <td><code>auto_slot_committer</code></td>
+            <td><code>bool</code></td>
+            <td>If set, include the auto-slot-committer component.</td>
+            <td></td>
+        </tr>
 </table>
