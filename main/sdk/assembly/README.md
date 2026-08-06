@@ -807,6 +807,10 @@ no description</td>
     <td>Platform configuration options for the virtual console</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/VirtualAudioConfig">VirtualAudioConfig</a></td>
+    <td>Configuration for virtual audio drivers (`virtual-audio` / `virtual-audio-legacy`) and CLI utils.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/VisualDebuggingLevel">VisualDebuggingLevel</a></td>
     <td>Failed to generate docs for complex VisualDebuggingLevel enum: b/332348955 or b/436293725
 
