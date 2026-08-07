@@ -16,4 +16,10 @@ Platform configuration options for the graphics are.
             <td>Configuration for the virtual console</td>
             <td></td>
         </tr>
+        <tr id="fake_display">
+            <td><code>fake_display</code></td>
+            <td><code><a class='link' href="../FakeDisplayConfig">FakeDisplayConfig</code></td>
+            <td>Configuration for fake display.</td>
+            <td></td>
+        </tr>
 </table>

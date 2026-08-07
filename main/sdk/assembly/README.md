@@ -221,6 +221,16 @@ The data format to use inside the fvm.</td>
     <td>Platform configuration options for the factory store providers</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/FakeDisplayConfig">FakeDisplayConfig</a></td>
+    <td>Failed to generate docs for complex FakeDisplayConfig enum: b/332348955 or b/436293725
+
+Allows using a default "off" setting, enabling the fake display AIB with default values, or enabling the AIB with customized dimensions.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/FakeDisplayValues">FakeDisplayValues</a></td>
+    <td>Requires supplying both width and height when customizing.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/FeatureControl">FeatureControl</a></td>
     <td>Options for features that may either be forced on, forced off, or allowed to be either on or off. Features default to disabled.</td>
 </tr>
