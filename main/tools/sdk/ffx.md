@@ -45,10 +45,11 @@ __Subcommands__ | &nbsp;
 | [component](#ffx_component) | Discover and manage components
 | [config](#ffx_config) | View and switch default and user configurations
 | [coverage](#ffx_coverage) | Show coverage from test outputs
+| [daemon](#ffx_daemon) | Interact with/control the ffx daemon
 | [debug](#ffx_debug) | Start a debugging session.
 | [doctor](#ffx_doctor) | Run common checks for the ffx tool and host environment
 | [driver](#ffx_driver) | Support driver development workflows
-| [echo](#ffx_echo) | run echo test against the target
+| [echo](#ffx_echo) | run echo test against the daemon
 | [efi](#ffx_efi) | Manipulate efi partition
 | [emu](#ffx_emu) | Start and manage Fuchsia emulators.
 | [forward](#ffx_forward) | Forward connections between host and target device.
@@ -3646,6 +3647,235 @@ __Options__ | &nbsp;
 
 
 
+## daemon {#ffx_daemon}
+
+Interact with/control the ffx daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [crash](#ffx_daemon_crash) | crash the daemon
+| [disconnect](#ffx_daemon_disconnect) | Disconnect from a target
+| [echo](#ffx_daemon_echo) | run echo test against the daemon
+| [hang](#ffx_daemon_hang) | hang the daemon
+| [log](#ffx_daemon_log) | Dumps the daemon log
+| [socket](#ffx_daemon_socket) | query information about the daemon socket without connecting to it
+| [start](#ffx_daemon_start) | run as daemon -- normally unnecessary, as the daemon is automatically started on demand. Used primarily for debugging
+| [stop](#ffx_daemon_stop) | stops a running daemon
+
+
+
+
+
+
+
+
+### crash {#ffx_daemon_crash}
+
+crash the daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon crash
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### disconnect {#ffx_daemon_disconnect}
+
+Disconnect from a target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon disconnect
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+__Notes__
+
+* <pre>Tells the daemon to disconnect from the specified target.
+Useful when the client knows the connection is no longer valid, e.g.
+in a test in which the target has been rebooted.</pre>
+
+
+
+
+### echo {#ffx_daemon_echo}
+
+run echo test against the daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon echo [text]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### hang {#ffx_daemon_hang}
+
+hang the daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon hang
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### log {#ffx_daemon_log}
+
+Dumps the daemon log
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon log [-f] [-l <line-count>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-f, --follow</nobr> | print appended logs as they happen
+| <nobr>-l, --line-count</nobr> | display most recent log lines.
+
+
+
+
+
+
+
+
+
+
+### socket {#ffx_daemon_socket}
+
+query information about the daemon socket without connecting to it
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon socket
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### start {#ffx_daemon_start}
+
+run as daemon -- normally unnecessary, as the daemon is automatically started on demand. Used primarily for debugging
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon start [--path <path>] [-b]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--path</nobr> | override the path the socket will be bound to
+| <nobr>-b, --background</nobr> | runs the daemon in the background. Returns after verifying daemon connection. No-op if the daemon is already running.
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_daemon_stop}
+
+stops a running daemon
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx daemon stop [-w] [--no-wait] [-t <timeout-ms>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-w, --wait</nobr> | wait indefinitely for the daemon to stop before exiting (should not be used in automated systems)
+| <nobr>--no-wait</nobr> | do not wait for daemon to stop (default behavior -- eventually to be deprecated)
+| <nobr>-t, --timeout-ms</nobr> | optional timeout (in milliseconds) to wait for the daemon to stop. Will try killing the daemon if it does not exit on its own.
+
+
+
+
+
+
+
+
+
+
 ## debug {#ffx_debug}
 
 Start a debugging session.
@@ -5191,7 +5421,7 @@ __Errors__ | &nbsp;
 
 ## echo {#ffx_echo}
 
-run echo test against the target
+run echo test against the daemon
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
