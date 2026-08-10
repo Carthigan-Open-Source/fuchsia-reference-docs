@@ -3783,8 +3783,8 @@ drivers_documentation:
   manufacturer: Goodix
   models:
   - Gt6853
-  name: gt6853
-  path: //src/ui/input/drivers/gt6853
+  name: goodix-gt6853
+  path: //src/ui/input/drivers/goodix-gt6853
   short_description: Goodix Gt6853 touch controller driver
   supported_system_configurations: []
 - areas:
@@ -3793,8 +3793,8 @@ drivers_documentation:
   manufacturer: Goodix
   models:
   - Gt6853
-  name: gt6853
-  path: //src/ui/input/drivers/gt6853
+  name: goodix-gt6853
+  path: //src/ui/input/drivers/goodix-gt6853
   short_description: Goodix Gt6853 touch controller driver
   supported_system_configurations: []
 - areas:
