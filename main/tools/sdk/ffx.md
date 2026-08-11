@@ -16222,6 +16222,7 @@ __Subcommands__ | &nbsp;
 | [bootfs](#ffx_scrutiny_verify_bootfs) | Verifies list of files in bootfs inside a product bundle against a golden file
 | [component-resolvers](#ffx_scrutiny_verify_component-resolvers) | Verifies that component configured to use custom component resolvers are permitted by an allowlist.
 | [kernel-cmdline](#ffx_scrutiny_verify_kernel-cmdline) | Verifies that kernel cmdline arguments match golden files.
+| [ota](#ffx_scrutiny_verify_ota) | Runs OTA verification checks. Starting from a given update package hash, this fetches blobs from a delivery blob repository over HTTP. It follows the packages.json and packages' metadata to verify the presence and integrity of the full set of blobs that constitutes an update.
 | [pre-signing](#ffx_scrutiny_verify_pre-signing) | Runs assorted checks to ensure a build is okay to sign
 | [route-sources](#ffx_scrutiny_verify_route-sources) | Verifies that routes to designated components are routed from designated sources.
 | [routes](#ffx_scrutiny_verify_routes) | Verifies capability routes in the component tree
@@ -16336,6 +16337,41 @@ __Examples__
     $ ffx scrutiny verify kernel-cmdline \
         --product-bundle $(fx get-build-dir)/obj/build/images/fuchsia/product_bundle \
         --golden path/to/golden</pre>
+
+
+
+
+
+
+
+#### ota {#ffx_scrutiny_verify_ota}
+
+Runs OTA verification checks. Starting from a given update package hash, this fetches blobs from a delivery blob repository over HTTP. It follows the packages.json and packages' metadata to verify the presence and integrity of the full set of blobs that constitutes an update.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx scrutiny verify ota --update-package <update-package> --blob-server-url <blob-server-url> [--delivery-blob-type <delivery-blob-type>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--update-package</nobr> | the merkle hash of the update package
+| <nobr>--blob-server-url</nobr> | url of the blob server to fetch artifacts from
+| <nobr>--delivery-blob-type</nobr> | optional delivery blob type to use (e.g. 1)
+
+
+
+
+__Examples__
+
+
+<pre>To run the OTA verification checks against a build:
+
+    $ ffx scrutiny verify ota \
+        --update-package <merkle-hash-of-update-package> \
+        --blob-server-url <url-of-blob-server></pre>
 
 
 
