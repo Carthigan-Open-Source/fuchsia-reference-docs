@@ -3759,26 +3759,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
-  families:
-  - Gt92xx
-  manufacturer: Goodix
-  models: []
-  name: goodix
-  path: //src/ui/input/drivers/goodix
-  short_description: Goodix Gt92xx touch controller driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - Gt92xx
-  manufacturer: Goodix
-  models: []
-  name: goodix
-  path: //src/ui/input/drivers/goodix
-  short_description: Goodix Gt92xx touch controller driver
-  supported_system_configurations: []
-- areas:
-  - Input
   families: []
   manufacturer: Goodix
   models:
@@ -3796,6 +3776,26 @@ drivers_documentation:
   name: goodix-gt6853
   path: //src/ui/input/drivers/goodix-gt6853
   short_description: Goodix Gt6853 touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Gt92xx
+  manufacturer: Goodix
+  models: []
+  name: goodix-gt92xx
+  path: //src/ui/input/drivers/goodix-gt92xx
+  short_description: Goodix Gt92xx touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Gt92xx
+  manufacturer: Goodix
+  models: []
+  name: goodix-gt92xx
+  path: //src/ui/input/drivers/goodix-gt92xx
+  short_description: Goodix Gt92xx touch controller driver
   supported_system_configurations: []
 - areas:
   - Input
