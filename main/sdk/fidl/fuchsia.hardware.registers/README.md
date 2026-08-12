@@ -506,7 +506,7 @@ If absent, interpreted as true.</p>
             <td>
                 <code>string:32</code>
             </td>
-            <td><p>Name for binding purposes (BIND_REGISTER_NAME device property).</p>
+            <td><p>Name for binding purposes (fuchsia.NAME device property).</p>
 </td>
         </tr>
         <tr id="RegistersMetadataEntry.mmio_id">
