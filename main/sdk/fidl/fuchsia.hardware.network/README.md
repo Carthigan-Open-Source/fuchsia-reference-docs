@@ -1232,7 +1232,7 @@ decommit.</p>
 ### DelegatedRxLease [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLease data-text="DelegatedRxLease"}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=220)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=222)*
 <p>An acquired lease that is propagated up to applications.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1606,9 +1606,10 @@ and trailer bytes for whatever protocols this port supports.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#DataVmo'>DataVmo</a>&gt;:32</code>
             </td>
-            <td><p>VMOs containing frame data. Required</p>
+            <td><p>VMOs containing frame data. Required.</p>
 <p>Descriptors contain byte-offsets and vmo ids that are used to index regions
 in data VMOs.</p>
+<p>For Rx VMOs managed by the device interface, VMOs are committed in ID order.</p>
 </td>
         </tr>
         <tr id="SessionInfo.descriptor_version">
@@ -1660,7 +1661,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DelegatedRxLeaseHandle [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DelegatedRxLeaseHandle data-text="DelegatedRxLeaseHandle"}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=242)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=244)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DelegatedRxLeaseHandle.channel">

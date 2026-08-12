@@ -161,7 +161,7 @@ is only provided (though it can still be empty) when <code>mode</code> is
 &lt;EMPTY&gt;
 
 ## NetworkDeviceIfc {#NetworkDeviceIfc}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=328)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=347)*
 
 
 ### AddPort {#NetworkDeviceIfc.AddPort}
@@ -424,7 +424,7 @@ buffer management.</p>
 </table>
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=558)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=577)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -912,7 +912,7 @@ memory.</p>
 </table>
 
 ### NetworkDeviceIfc_UpdateRxBufferParams_Response  {#NetworkDeviceIfc_UpdateRxBufferParams_Response data-text="NetworkDeviceIfc_UpdateRxBufferParams_Response"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=428)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=447)*
 
 &lt;EMPTY&gt;
 
@@ -1034,8 +1034,9 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
             </td>
             <td><p>This is used to calculate the arrival rate:
 <code>Rate_n = alpha &#42; Sample_n + (1 - alpha) &#42; Rate_(n-1)</code>
-The bigger this value, the more sensitive it is to the latest sample.
-Must be in the range [0, 1].</p>
+The bigger this value, the more sensitive it is to the latest sample.</p>
+<p>Must be in the range (0, 1]. Defaults to server-assigned value if zero
+or unset.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1060,6 +1061,32 @@ sense to go any bigger than that and you can decrease it and monitor
 for packet drops. You can compare the value against common interrupt
 coalescing configurations for reference.</li>
 </ol>
+<p>Defaults to server-assigned value if zero or unset.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Simple.sample_interval">
+            <td><code>sample_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The sampling interval for estimating packet arrival rate.</p>
+<p>Determines how frequently the arrival rate is sampled and updated.</p>
+<p>Defaults to server-assigned value if zero or unset.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="Simple.variance_threshold">
+            <td><code>variance_threshold</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The multiple of variance to consider when triggering immediate
+buffer requests.</p>
+<p>When the current packet arrival rate exceeds the average arrival
+rate by more than <code>variance_threshold</code> times the variance, the
+queue will immediately request additional buffers.</p>
+<p>Must be positive. Defaults to server-assigned value if zero or unset.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1214,7 +1241,7 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### DeviceImplInfo  {#DeviceImplInfo data-text="DeviceImplInfo"}
 
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=460)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=479)*
 <p>Static device information.
 <code>DeviceImplInfo</code> must not change for the entire lifetime of a device.</p>
 
@@ -1412,7 +1439,7 @@ Optional, interpreted as zero if absent.</p>
 ## **UNIONS**
 
 ### NetworkDeviceIfc_UpdateRxBufferParams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NetworkDeviceIfc_UpdateRxBufferParams_Result data-text="NetworkDeviceIfc_UpdateRxBufferParams_Result"}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=428)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=447)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NetworkDeviceIfc_UpdateRxBufferParams_Result.response">
@@ -1545,7 +1572,7 @@ header + 16 for the vector), so we selected the maximum N where 32</p>
 </td>
         </tr>
         <tr id="MAX_RX_SPACE_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=554">MAX_RX_SPACE_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=573">MAX_RX_SPACE_BUFFERS</a></td>
                 <td>
                     <code>2047</code>
                 </td>
@@ -1561,7 +1588,7 @@ FIDL message header + 16 for the vector), so we selected the maximum N where
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=543">MAX_TX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=562">MAX_TX_BUFFERS</a></td>
                 <td>
                     <code>454</code>
                 </td>
@@ -1613,11 +1640,11 @@ between interface and implementation.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=689)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=708)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="network_device_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=690">network_device_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=709">network_device_impl</a></td>
             <td>
                 <code>fuchsia.hardware.network.driver/NetworkDeviceImpl</code>
             </td>
