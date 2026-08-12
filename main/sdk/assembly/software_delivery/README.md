@@ -16,6 +16,12 @@ A representative struct of all the configurable details of the software delivery
             <td></td>
             <td></td>
         </tr>
+        <tr id="trust_store">
+            <td><code>trust_store</code></td>
+            <td><code><a class='link' href="../SwdTrustStore">SwdTrustStore</code></td>
+            <td></td>
+            <td></td>
+        </tr>
         <tr id="policy">
             <td><code>policy</code></td>
             <td><code><a class='link' href="../PolicyLabels">PolicyLabels</code></td>

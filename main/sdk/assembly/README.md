@@ -709,6 +709,10 @@ If set, this field specifies the name of the volume which the main Starnix compo
     <td>Platform-provided tools for the development and debugging of storage.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/SwdTrustStore">SwdTrustStore</a></td>
+    <td>The trust store to use for SWD.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/SystemRecovery">SystemRecovery</a></td>
     <td>Failed to generate docs for complex SystemRecovery enum: b/332348955 or b/436293725
 
