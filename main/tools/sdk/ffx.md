@@ -46,6 +46,7 @@ __Subcommands__ | &nbsp;
 | [config](#ffx_config) | View and switch default and user configurations
 | [coverage](#ffx_coverage) | Show coverage from test outputs
 | [debug](#ffx_debug) | Start a debugging session.
+| [devices](#ffx_devices) | List all targets (alias for ffx target list)
 | [doctor](#ffx_doctor) | Run common checks for the ffx tool and host environment
 | [driver](#ffx_driver) | Support driver development workflows
 | [echo](#ffx_echo) | run echo test against the target
@@ -4112,6 +4113,88 @@ __Options__ | &nbsp;
 
 
 
+
+
+## devices {#ffx_devices}
+
+List all targets (alias for ffx target list)
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx devices [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-f, --format</nobr> | determines the output format for the list operation
+| <nobr>--no-ipv4</nobr> | do not return IPv4 addresses (deprecated, use --allow-addrs/--deny-addrs)
+| <nobr>--no-ipv6</nobr> | do not return IPv6 addresses (deprecated, use --allow-addrs/--deny-addrs)
+| <nobr>--allow-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "all" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
+| <nobr>--deny-addrs</nobr> | list of address types to show in the output. Value is a comma-separated list of address types. Use 'ipv4', 'ip4', or '4' for IPv4 addresses, 'ipv6', 'ip6' or '6' for IPv6 addresses, 'usb' for USB addresses (e.g. "usb:cid:4"), and 'vsock' for VSOCK addresses (e.g. "vsock:cid:4"). You can also use "none" to accept any addresses, which is the default. --allow-addrs applies before --deny-addrs.
+| <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
+| <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
+| <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
+
+
+
+
+__Examples__
+
+
+<pre>To list targets in short form:
+
+    $ ffx devices --format s
+    fe80::4415:3606:fb52:e2bc%zx-f80ff974f283 pecan-guru-clerk-rhyme
+
+To list targets with only their addresses:
+
+    $ ffx devices --format a
+    fe80::4415:3606:fb52:e2bc%zx-f80ff974f283</pre>
+
+
+
+__Notes__
+
+* <pre>List all targets.
+
+In daemon mode (default), this lists targets that the daemon currently has in memory. This includes
+manually added targets. The daemon also proactively discovers targets as
+they come online. Use `ffx devices` to always get the latest list
+of targets. Targets are sorted by name.
+
+In direct mode, this lists targets discovered by searching the local network (mDNS) and USB connections.
+
+The default target is marked with a '*' next to the node name. The table
+has the following columns:
+
+    NAME = The name of the target.
+    SERIAL = The serial number of the target.
+    TYPE = The product type of the target.
+    STATE = The high-level state of the target.
+    ADDRS/IP = The discovered and known addresses of the target.
+    RCS = Indicates if the Remote Control Service is running on the target.
+
+The NAME column shows the target's advertised name. When the target is
+in early boot state such as fastboot, the NAME column may be `<unknown>` with
+a STATE being `fastboot` and a SERIAL attribute.
+
+By default, the `list` command outputs in a tabular format. To override
+the format, pass `--format` and can take the following options: 'simple|s'
+, 'tabular|table|tab|t', 'addresses|addrs|addr|a', 'name-only|n', 'json|JSON|j' or
+'serials'.
+
+By default, Zedboot discovery is disabled.  To enable discovery of Zedboot
+targets run:
+
+    $ ffx config set discovery.zedboot.enabled true
+</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 2 | If a nodename is supplied, an error code of 2 will be returned if the nodename cannot be resolved
 
 
 ## doctor {#ffx_doctor}
