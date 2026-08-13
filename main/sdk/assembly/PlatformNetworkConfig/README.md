@@ -34,6 +34,12 @@ Platform default will be used if unspecified.
 NOTE: An error will be thrown if this is set and Netstack2 is selected as the system netstack.</td>
             <td></td>
         </tr>
+        <tr id="netstack_multi_vmo">
+            <td><code>netstack_multi_vmo</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to enable multi-VMO data path for network device sessions in Netstack3.</td>
+            <td></td>
+        </tr>
         <tr id="netstack_config_path">
             <td><code>netstack_config_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
