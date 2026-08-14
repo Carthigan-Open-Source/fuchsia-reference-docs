@@ -18,4 +18,10 @@ Configuration options for the Persistence component.
 This is privacy and security sensitive, rarely used, and always set to false on user builds.</td>
             <td></td>
         </tr>
+        <tr id="persistence_period_seconds">
+            <td><code>persistence_period_seconds</code></td>
+            <td><code>int64</code></td>
+            <td>Controls the duration in between snapshots on fuchsia.diagnostics.ArchiveAccessor.previous_boot that get recorded to disk.</td>
+            <td></td>
+        </tr>
 </table>
