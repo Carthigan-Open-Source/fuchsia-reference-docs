@@ -63,8 +63,6 @@ this syscall to kill itself, this syscall does not return.
 `ZX_ERR_ACCESS_DENIED`  *handle* does not have the `ZX_RIGHT_DESTROY`
 right.
 
-`ZX_ERR_NOT_SUPPORTED`  *handle* is a thread handle.
-
 ## See also
 
  - [`zx_job_create()`]
