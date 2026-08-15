@@ -129,12 +129,21 @@ channel_id.</p>
             <td><p>Channel name.</p>
 </td>
         </tr>
+        <tr id="AdcChannel.id">
+<td><h3 id="AdcChannel.id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=18)*
+*Defined in [fuchsia.hardware.adcimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adcimpl/metadata.fidl;l=21)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
