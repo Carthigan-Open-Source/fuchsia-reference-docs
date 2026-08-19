@@ -4203,7 +4203,7 @@ Run common checks for the ffx tool and host environment
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx doctor [--record] [--no-config] [--retry-count <retry-count>] [--retry-delay <retry-delay>] [--restart-daemon] [-v] [--output-dir <output-dir>] [--repair-keys]
+Usage:  ffx doctor [--record] [--no-config] [--retry-delay <retry-delay>] [-v] [--output-dir <output-dir>] [--repair-keys]
 
 ```
 
@@ -4212,9 +4212,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--record</nobr> | generates an output zip file with logs
 | <nobr>--no-config</nobr> | do not include the ffx configuration file
-| <nobr>--retry-count</nobr> | number of times to retry failed connection attempts
 | <nobr>--retry-delay</nobr> | timeout delay in ms during connection attempt
-| <nobr>--restart-daemon</nobr> | force restart the daemon, even if the connection is working
 | <nobr>-v, --verbose</nobr> | verbose, display all steps
 | <nobr>--output-dir</nobr> | override the default output directory for doctor records
 | <nobr>--repair-keys</nobr> | checks SSH key consistency and repairs them if needed. This may cause any devices to be reflashed.
@@ -4247,9 +4245,7 @@ __Notes__
 * <pre>The `doctor` subcommand automatically attempts to repair common target
 interaction issues and provides useful diagnostic information to the user.
 
-By default, running `ffx doctor` attempts to establish a connection with
-the daemon, and restarts the daemon if there is no connection. The default
-`retry_count` is '3' and the default 'retry_delay` is '2000' milliseconds.</pre>
+The default `retry_delay` is '2000' milliseconds.</pre>
 
 
 
