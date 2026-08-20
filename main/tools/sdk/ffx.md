@@ -3621,7 +3621,7 @@ Show coverage from test outputs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx coverage --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-json <export-json>] [--export-lcov <export-lcov>] [--path-remappings <path-remappings...>] [--compilation-dir <compilation-dir>] [-v] [src_files...]
+Usage:  ffx coverage --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-json <export-json>] [--export-lcov <export-lcov>] [--path-remappings <path-remappings...>] [--compilation-dir <compilation-dir>] [--include-filename-regex <include-filename-regex>] [--ignore-filename-regex <ignore-filename-regex>] [-v] [src_files...]
 
 ```
 
@@ -3636,6 +3636,8 @@ __Options__ | &nbsp;
 | <nobr>--export-lcov</nobr> | path to export LCOV file to
 | <nobr>--path-remappings</nobr> | a "<from>,<to>" remapping of source file paths passed through to llvm-cov
 | <nobr>--compilation-dir</nobr> | path to the directory used as a base for relative coverage mapping paths, passed through to llvm-cov
+| <nobr>--include-filename-regex</nobr> | regular expression pattern to only include matching source files
+| <nobr>--ignore-filename-regex</nobr> | regular expression pattern to skip matching source files
 | <nobr>-v, --verbose</nobr> | if set, print verbose information about each command being run, for debugging
 
 
