@@ -18140,7 +18140,7 @@ __Subcommands__ | &nbsp;
 | [ssh](#ffx_target_ssh) | SSH to a target device
 | [status](#ffx_target_status) | Run status checks step by step to determine a device's state
 | [update](#ffx_target_update) | Update base system software on target
-| [wait](#ffx_target_wait) | Wait until able to establish a remote control connection to the target.
+| [wait](#ffx_target_wait) | Wait for a target to reach a specific state.
 | [wipe](#ffx_target_wipe) | Performs a factory data reset
 
 
@@ -19901,11 +19901,11 @@ __Options__ | &nbsp;
 
 ### wait {#ffx_target_wait}
 
-Wait until able to establish a remote control connection to the target.
+Wait for a target to reach a specific state.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target wait [-t <timeout>] [-d]
+Usage:  ffx target wait [-t <timeout>] [-d] [--state <state>]
 
 ```
 
@@ -19914,6 +19914,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-t, --timeout</nobr> | the timeout in seconds \[default = 120]. A value of 0 implies no timeout.
 | <nobr>-d, --down</nobr> | wait for target to go down
+| <nobr>--state</nobr> | wait for the target to reach a specific state ('down', 'up', 'fastboot', 'product')
 
 
 
@@ -19924,7 +19925,7 @@ __Options__ | &nbsp;
 
 __Errors__ | &nbsp;
 ----------- | ------
-| 1 | Timeout while getting ssh address
+| 1 | Timeout while waiting for target
 
 
 ### wipe {#ffx_target_wipe}
