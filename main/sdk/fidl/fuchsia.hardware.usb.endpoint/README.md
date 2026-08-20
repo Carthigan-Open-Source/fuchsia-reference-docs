@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=77)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=107)*
 <p>Endpoint Interface.
 Pre-registered VMOs associated with the Endpoint are tied to the lifetime of the Endpoint. When
 the Endpoint is closed, all outstanding registered VMOs are unregistered, references to their
@@ -91,7 +91,10 @@ seen (or failure happens) to return all seen requests to the client.</p>
 ### QueueRequests {#Endpoint.QueueRequests}
 
 <p>Submit Requests to queue. Processed starting with the 0th Request. Submitting a vector of
-Requests allows for pre-buffering.</p>
+Requests allows for pre-buffering. On endpoints where <code>supports_scatter_gather</code> is false,
+each request must consist of a single VMO that resides entirely within a single physically
+contiguous range of memory (i.e. cannot span non-contiguous physical pages or multiple
+buffer regions).</p>
 <p>Clients are responsible for cache management and ensuring cache coherency. The explanation
 to follow concerns VMOs that have been previously registered via RegisterVmos. The following
 rules must be followed:</p>
@@ -218,12 +221,12 @@ VMO IDs that are already are registered to will fail.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=144)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=177)*
 
 &lt;EMPTY&gt;
 
 ### Endpoint_GetInfo_Response  {#Endpoint_GetInfo_Response data-text="Endpoint_GetInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=79)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=109)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -249,12 +252,24 @@ VMO IDs that are already are registered to will fail.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BulkEndpointInfo.supports_scatter_gather">
+<td><h3 id="BulkEndpointInfo.supports_scatter_gather" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supports_scatter_gather</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the endpoint controller supports multi-page / multi-TRB scatter-gather chaining.
+If false, each request must consist of a single VMO that resides entirely within a single
+physically contiguous range of memory (i.e. cannot span non-contiguous physical pages or
+multiple buffer regions).</p>
+</td>
+        </tr>
 </table>
 
 ### Completion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Completion data-text="Completion"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=61)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78)*
 <p>Completion</p>
 
 <table>
@@ -274,7 +289,22 @@ VMO IDs that are already are registered to will fail.</li>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
-            <td><p>Completion status.</p>
+            <td><p>Completion status. Common return status codes include:</p>
+<ul>
+<li><code>ZX_OK</code>: Success.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: The requested operation or feature is unsupported (e.g. the
+request requires scatter-gather on an endpoint where <code>supports_scatter_gather</code> is
+false, such as spanning non-contiguous physical pages or multiple buffer regions).</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The device is no longer present.</li>
+<li><code>ZX_ERR_INVALID_ARGS</code>: Invalid request parameters.</li>
+<li><code>ZX_ERR_BAD_STATE</code>: Driver is in an invalid state.</li>
+<li><code>ZX_ERR_IO_REFUSED</code>: The device refused the transfer.</li>
+<li><code>ZX_ERR_NO_MEMORY</code>: Memory allocation failed.</li>
+<li><code>ZX_ERR_INTERNAL</code>: Internal driver error.</li>
+<li><code>ZX_ERR_IO_MISSED_DEADLINE</code>: The transfer missed its deadline.</li>
+<li><code>ZX_ERR_IO</code>: General I/O error.</li>
+<li><code>ZX_ERR_IO_INVALID</code>: Invalid I/O operation.</li>
+</ul>
 </td>
         </tr>
         <tr id="Completion.transfer_size">
@@ -300,7 +330,7 @@ VMO IDs that are already are registered to will fail.</li>
 ### ControlEndpointInfo  {#ControlEndpointInfo data-text="ControlEndpointInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=14)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=20)*
 <p>Control Endpoint Information</p>
 
 <table>
@@ -310,17 +340,29 @@ VMO IDs that are already are registered to will fail.</li>
 ### InterruptEndpointInfo  {#InterruptEndpointInfo data-text="InterruptEndpointInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=23)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=34)*
 <p>Interrupt Endpoint Information</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="InterruptEndpointInfo.supports_scatter_gather">
+<td><h3 id="InterruptEndpointInfo.supports_scatter_gather" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supports_scatter_gather</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the endpoint controller supports multi-page / multi-TRB scatter-gather chaining.
+If false, each request must consist of a single VMO that resides entirely within a single
+physically contiguous range of memory (i.e. cannot span non-contiguous physical pages or
+multiple buffer regions).</p>
+</td>
+        </tr>
 </table>
 
 ### IsochronousEndpointInfo  {#IsochronousEndpointInfo data-text="IsochronousEndpointInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=17)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=23)*
 <p>Isochronous Endpoint Information</p>
 
 <table>
@@ -334,12 +376,24 @@ VMO IDs that are already are registered to will fail.</li>
             <td><p>Lead time described in number of transfers.</p>
 </td>
         </tr>
+        <tr id="IsochronousEndpointInfo.supports_scatter_gather">
+<td><h3 id="IsochronousEndpointInfo.supports_scatter_gather" class="add-link hide-from-toc">2</h3></td>
+            <td><code>supports_scatter_gather</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the endpoint controller supports multi-page / multi-TRB scatter-gather chaining.
+If false, each request must consist of a single VMO that resides entirely within a single
+physically contiguous range of memory (i.e. cannot span non-contiguous physical pages or
+multiple buffer regions).</p>
+</td>
+        </tr>
 </table>
 
 ### VmoHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoHandle data-text="VmoHandle"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=53)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=70)*
 <p>VMO handle returned for registered VMOs. Only used as a return value for <code>UnregisterVmos()</code> to
 associate a VMO handle with the VmoId it was registered to.</p>
 
@@ -368,7 +422,7 @@ associate a VMO handle with the VmoId it was registered to.</p>
 ### VmoInfo  {#VmoInfo data-text="VmoInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=44)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=61)*
 <p>VMO information for registering VMOs. Only used for <code>RegisterVmos()</code> to convey the ID to register
 a VMO to and its size.</p>
 
@@ -398,7 +452,7 @@ a VMO to and its size.</p>
 ## **UNIONS**
 
 ### EndpointInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EndpointInfo data-text="EndpointInfo"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=26)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=43)*
 <p>Endpoint Information</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -441,7 +495,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=144)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=177)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
@@ -463,7 +517,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetInfo_Result data-text="Endpoint_GetInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=79)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetInfo_Result.response">
@@ -491,7 +545,7 @@ a VMO to and its size.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="REQUEST_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=40">REQUEST_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=57">REQUEST_MAX</a></td>
                 <td>
                     <code>300</code>
                 </td>
@@ -500,7 +554,7 @@ a VMO to and its size.</p>
 </td>
         </tr>
         <tr id="VMO_VECTOR_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=38">VMO_VECTOR_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=55">VMO_VECTOR_MAX</a></td>
                 <td>
                     <code>300</code>
                 </td>
