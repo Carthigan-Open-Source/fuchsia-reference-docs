@@ -6629,6 +6629,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [capture](#ffx_net_capture) | Subcommands available for capture. Manage rolling packet captures
 | [dhcp](#ffx_net_dhcp) | commands for an interfaces dhcp client
 | [dhcpd](#ffx_net_dhcpd) | commands to control a dhcp server
 | [dns](#ffx_net_dns) | commands to control the dns resolver
@@ -6640,6 +6641,85 @@ __Subcommands__ | &nbsp;
 | [neigh](#ffx_net_neigh) | commands for neighbor tables
 | [route](#ffx_net_route) | commands for routing tables
 | [rule](#ffx_net_rule) | commands for policy-based-routing rules
+
+
+
+
+
+
+
+
+### capture {#ffx_net_capture}
+
+Subcommands available for capture. Manage rolling packet captures
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net capture [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [start-rolling](#ffx_net_capture_start-rolling) | Arguments for the `start-rolling` subcommand. Start a rolling packet capture
+| [stop-rolling](#ffx_net_capture_stop-rolling) | Arguments for the `stop-rolling` subcommand. Stop and download a packet capture
+
+
+
+
+
+
+
+
+#### start-rolling {#ffx_net_capture_start-rolling}
+
+Arguments for the `start-rolling` subcommand. Start a rolling packet capture
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net capture start-rolling [--name <name>] [--snap-len <snap-len>] [--capture-size <capture-size>] interface [pcap_filter]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name to assign to this rolling packet capture upon detaching (maximum 64 characters) If omitted, a default name will be used.
+| <nobr>--snap-len</nobr> | number of bytes from the start of each packet to save Defaults to 262144 (256 KiB) if 0 or absent.
+| <nobr>--capture-size</nobr> | buffer size in bytes for the rolling capture Must be between 262144 (256 KiB) and 16777216 (16 MiB). Defaults to 2097152 (2 MiB) if 0 or absent.
+
+
+
+
+
+
+
+
+
+
+#### stop-rolling {#ffx_net_capture_stop-rolling}
+
+Arguments for the `stop-rolling` subcommand. Stop and download a packet capture
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx net capture stop-rolling [--name <name>] [--output <output>] [--skip-download]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the detached rolling packet capture to stop If omitted, the default name will be used.
+| <nobr>--output</nobr> | destination file path to save the pcapng file If omitted, defaults to `/tmp/pcap/&#123;&#123;name&#125;&#125;.pcapng`. Cannot be used with --skip-download.
+| <nobr>--skip-download</nobr> | stop the capture and discard the data without downloading Cannot be used with --output.
+
+
 
 
 
