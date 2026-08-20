@@ -47,10 +47,10 @@ BufferCollection as their backing memory.</p>
 </table>
 
 ## ChildViewWatcher {#ChildViewWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=196)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=199)*
 <p>A protocol that provides information about a particular child View which is attached to the
 Viewport owned by the parent client; connections to this protocol are estabished in
-<a class='link' href='#CreateViewport'>CreateViewport</a>.  Since a Flatland instance may contain any number of Viewports, each of
+<a class='link' href='#CreateViewport'>CreateViewport</a>.  Since a Flatland session may contain any number of Viewports, each of
 which may or may not be attached to a transform, the client can maintain connections to an
 equal number of ChildViewWatcher instances.</p>
 <p>Each ChildViewWatcher instance will remain connected as long as the corresponding child View
@@ -126,12 +126,12 @@ a ViewRef for that View.</p>
 </table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=445)*
-<p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=448)*
+<p>Each Flatland session contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
 content to some kind of output -- usually, a display.</p>
-<p>Flatland Graphs are both hierarchical, and distributed. Graphs from different Flatland instances
+<p>Flatland Graphs are both hierarchical, and distributed. Graphs from different Flatland sessions
 may be connected together, allowing multiple processes to be involved in authoring content for a
 particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
@@ -184,7 +184,10 @@ View and Viewports without returning the associated Token to the caller.</p>
 
 <p>Creates a solid-color rectangle. By default a filled-rect does not have a defined
 color or size. It is necessary to call |SetSolidFill| to specify a color and size
-before a filled rect can be used for rendering. Not doing so will result the</p>
+before a filled rect can be used for rendering. Not doing so will result the
+rectangle having a default size of (0,0) and so it will not show up when rendering.</p>
+<p><code>rect_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -210,8 +213,8 @@ constraints.</p>
 <p>The Image must reference a valid VMO index and must have ImageProperties that fall within
 the constraints specified by the backing BufferCollection (i.e. width and height within a
 valid range, etc.)</p>
-<p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
-use for another piece of Content (see <a class='link' href='#ReleaseImage'>ReleaseImage</a> for more details).</p>
+<p><code>image_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -246,6 +249,101 @@ use for another piece of Content (see <a class='link' href='#ReleaseImage'>Relea
 </table>
 
 
+### CreateImage2 {#Flatland.CreateImage2}
+
+<p>Creates an Image resource.</p>
+<p><code>image_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland.CreateImage2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>import_token</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>vmo_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ImageProperties'>ImageProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateLayer {#Flatland.CreateLayer}
+
+<p>A Layer is a type of <code>Content</code> that composites either a single <code>Image</code> or a solid
+color. It separates visual properties (such as size, flip, opacity, and blending)
+from the raw pixel data.</p>
+<p>Unlike typical <code>Content</code> items which represent a static visual resource, a Layer is designed
+to be a dynamic container for an image sequence. Typical usage involves setting the layer's
+visual properties and image metadata infrequently, and then rapidly swapping the active
+<code>Image</code> (e.g. on every frame) with another image of matching metadata.</p>
+<p>This separation allows a single <code>Image</code> resource to be reused across multiple layers with
+different visual configurations simultaneously.</p>
+<p>To use a Layer:</p>
+<ol>
+<li>Create a <code>Layer</code> using <a class='link' href='#CreateLayer'>CreateLayer</a>.</li>
+<li>Set properties on the <code>Layer</code> via <a class='link' href='#SetLayerProperties'>SetLayerProperties</a>, including the
+composition mode.</li>
+<li>For an image layer, associate an <code>Image</code> with the <code>Layer</code> via <a class='link' href='#SetLayerImage'>SetLayerImage</a>.</li>
+<li>Add the <code>Layer</code> to a <code>LayerStack</code> via <a class='link' href='#SetStackLayers'>SetStackLayers</a>.</li>
+<li>Set the <code>LayerStack</code> as the content of a node via <a class='link' href='#SetTransformContent'>SetTransformContent</a>.</li>
+</ol>
+<p><code>layer_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland.CreateLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateLayerStack {#Flatland.CreateLayerStack}
+
+<p>Creates a new layer stack with the specified <code>stack_id</code>.</p>
+<p><code>stack_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland.CreateLayerStack_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### CreateTransform {#Flatland.CreateTransform}
 
 <p>Creates a new Transform node. Transforms are a hierarchical piece of a Flatland graph. They
@@ -255,7 +353,7 @@ descendants can be rendered to a display.</p>
 unreleased Transform, or the Root Transform.</p>
 <p>Each Transform can have a single piece of attached Content. Common types of Content include
 bitmaps, asynchronous streams of images, and Viewports to Views hosted in other Flatland
-instances.</p>
+sessions.</p>
 <p>Transforms have attributes. Child Transforms inherit the combined attributes of their
 parents. Content attached to a Transform is also affected by that Transform's attributes.</p>
 <p>When a sub-graph of Transforms is rendered, Content will be rendered back-to-front, starting
@@ -281,15 +379,15 @@ in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for mo
 
 ### CreateView {#Flatland.CreateView}
 
-<p>Two Flatland instances may be connected in a parent-child relationship. The parent endpoint
+<p>Two Flatland sessions may be connected in a parent-child relationship. The parent endpoint
 is held in a Viewport, and the child endpoint is held in a View. The parent Flatland
-instance that creates a Viewport has control over how the child's View is integrated into
+session that creates a Viewport has control over how the child's View is integrated into
 its own View.</p>
 <p>The lifecycle of a parent-child connection starts with two endpoints of a channel object:
 a ViewportCreationToken and a ViewCreationToken. Out-of-band protocols pass the
 ViewportCreationToken to the parent, which calls <a class='link' href='#CreateViewport'>CreateViewport</a>, and the
 ViewCreationToken to the child, which calls <a class='link' href='#CreateView'>CreateView</a>.</p>
-<p>Only nodes connected to the Root Transform in this Flatland instance will be rendered into
+<p>Only nodes connected to the Root Transform in this Flatland session will be rendered into
 the parent's Viewport.</p>
 <p>Calling <a class='link' href='#CreateView'>CreateView</a> a second time will disconnect the Root Transform from the existing
 parent's Viewport, and attach it to a new parent's Viewport. In other words, each View can
@@ -372,7 +470,7 @@ view-bound protocols.</p>
 ### CreateViewport {#Flatland.CreateViewport}
 
 <p>The Viewport and View pair, together, represent the connection between two Flatland
-instances. The Viewport is created in the parent, and the View is created in the child. The
+sessions. The Viewport is created in the parent, and the View is created in the child. The
 parent has control over how the child's View is integrated into its own View.</p>
 <p>Any illegal operations on ChildViewWatcher will cause both ChildViewWatcher channel and this
 Flatland channel to be torn down.</p>
@@ -382,11 +480,11 @@ subsequent changes to the logical_size will have no effect on the Content size.<
 <p><code>ViewportProperties</code> may have inset field not set. In that case, the default value of
 (0, 0, 0, 0) is used.</p>
 <p>The logical_size must have positive X and Y components.</p>
-<p>Zero is not a valid ContentId. All other values are valid, assuming they are not already
-in use for another piece of Content (see <a class='link' href='#ReleaseViewport'>ReleaseViewport</a> for more details).</p>
 <p>Lifecycle note. The lifetime of the ChildViewWatcher channel is bound by the peer
 ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
 destroyed.</p>
+<p><code>viewport_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -398,6 +496,44 @@ destroyed.</p>
             <td><code>viewport_id</code></td>
             <td>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>child_view_watcher</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateViewport2 {#Flatland.CreateViewport2}
+
+<p>Creates a Viewport resource.</p>
+<p><code>viewport_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland.CreateViewport2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
             </td>
         </tr>
         <tr>
@@ -543,6 +679,8 @@ on what arguments are passed in and their role.</p>
 rendering. |rect_id| must have been instantiated with a call to
 |CreateFilledRect|. Once released, the ID immediately goes out of scope and is free
 to be used again.</p>
+<p><code>rect_id</code> must refer to a valid, unreleased filled rectangle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -569,6 +707,7 @@ any pending rendering that references the Image is complete.</p>
 reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Image).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -580,6 +719,35 @@ construct a new Image).</p>
             <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseImage2 {#Flatland.ReleaseImage2}
+
+<p>Released Images will be garbage collected by the system once they are no longer necessary
+for rendering. For Images, this means:</p>
+<ul>
+<li>the Image is no longer bound to any Layer, and</li>
+<li>any pending rendering that references the Image is complete.</li>
+</ul>
+<p>The <code>image_id</code> value is freed for reuse immediately by the client (identifier uniqueness
+is instantaneous).</p>
+<p>Note: Per-binding release fences (passed to <code>SetLayerImage</code>) are unaffected by this call.
+They track the lifecycle of individual layer bindings, not the client's <code>image_id</code>.</p>
+<p><code>image_id</code> must refer to a valid, unreleased Image.</p>
+
+
+
+#### Request {#Flatland.ReleaseImage2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
             </td>
         </tr>
 </table>
@@ -599,6 +767,76 @@ construct a new Image).</p>
             <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseImageImmediately2 {#Flatland.ReleaseImageImmediately2}
+
+<p>Releases an Image immediately, without waiting for the next present. This is a trusted
+memory-eviction path.</p>
+<p>The Image is forcibly unbound from any Layers that currently reference it. Those Layers
+behave as if their image was simply never set (they are invisible, but retain their image
+properties) until their next <code>SetLayerImage()</code>.</p>
+<p>Any pending release fences for the evicted Image's bindings will signal at the earliest
+safe point.</p>
+<p>This method is only available if Flatland2 is enabled and the session is trusted.</p>
+
+
+
+#### Request {#Flatland.ReleaseImageImmediately2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseLayer {#Flatland.ReleaseLayer}
+
+<p>Released Layers will be garbage collected by the system once they are no longer necessary
+for rendering. For Layers, this means:</p>
+<ul>
+<li>the Layer is no longer referenced by any LayerStack, and</li>
+<li>any pending rendering that references the Layer is complete.</li>
+</ul>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland.ReleaseLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseLayerStack {#Flatland.ReleaseLayerStack}
+
+<p>Releases the layer stack with the specified <code>stack_id</code>.</p>
+
+
+
+#### Request {#Flatland.ReleaseLayerStack_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
             </td>
         </tr>
 </table>
@@ -631,6 +869,13 @@ construct a new Transform).</p>
 
 ### ReleaseView {#Flatland.ReleaseView}
 
+<p>Releases the View, which disconnects this Flatland session from its parent Viewport in
+another Flatland session.</p>
+<p>To clear the existing content from the screen without releasing the current View, use
+SetRootTransform(0) instead.</p>
+<p>Despite having a return type, this function is still feed-forward Like <a class='link' href='#CreateView'>CreateView</a> and
+requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewCreationToken will be returned after
+the presented operations have been executed.</p>
 
 
 
@@ -648,6 +893,7 @@ Unlike other resources, Viewports are garbage collected by the system during the
 <p>Despite having a return type, this function is still feed-forward like <a class='link' href='#CreateView'>CreateView</a> and
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewportCreationToken will be returned
 after the presented operations have been executed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -665,6 +911,37 @@ after the presented operations have been executed.</p>
 
 
 #### Response {#Flatland.ReleaseViewport_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr>
+</table>
+
+### ReleaseViewport2 {#Flatland.ReleaseViewport2}
+
+<p>Releases a Viewport from the scene.</p>
+
+
+
+#### Request {#Flatland.ReleaseViewport2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Flatland.ReleaseViewport2_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -731,13 +1008,36 @@ closure.</p>
 </table>
 
 
+### ResetLayer {#Flatland.ResetLayer}
+
+<p>Unbinds any Image bound to the layer and clears every stored <a class='link' href='#LayerProperties'>LayerProperties</a>
+field, returning the layer to its freshly-created state (composition mode
+<code>INVISIBLE</code>, all properties at their documented defaults). This is the only
+operation which forgets stored layer properties.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland.ResetLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetClipBoundary {#Flatland.SetClipBoundary}
 
 <p>Sets the bounds, expressed in the local coordinate space of the transform, that
 constrains the region that content attached to this transform can be rendered to.
 If the content's area exceeds the clip bounds, the area outside the bounds will
 not be rendered. These bounds are valid for all children of this transform node as
-well, which includes nested Flatland instances and their node hierarchies.
+well, which includes nested Flatland sessions and their node hierarchies.
 If a child transform attempts to set clip bounds larger than that of its parent,
 it will be clipped to the parent's clip bounds. The default state is for a transform
 to be unclipped, meaning it will not have any bounds placed on its render region.
@@ -775,6 +1075,8 @@ function on a Transform that already has Content will replace that Content.</p>
 <p>A Content may be set on more than one Transform.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
+<p><code>content_id</code> must refer to a valid, unreleased Content object, or 0 to clear.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -822,7 +1124,7 @@ current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
 
 <p>Sets the interactive areas for a Transform. By default, Content is not interactive; hit
 regions must be placed for a user to interact with the Content in a View. Because hit
-regions are described in the Flatland protocol, a Flatland instance can synchronize Content
+regions are described in the Flatland protocol, a Flatland session can synchronize Content
 and hit regions.</p>
 <p>Each hit region is placed in the coordinate space of the owning Transform, and may or may
 not interact with different types of hit testing, depending on its <a class='link' href='#HitTestInteraction'>HitTestInteraction</a>
@@ -845,7 +1147,7 @@ can cause confusing behavior.</p>
 precedence over those behind. This follows the expected reverse "render order" of
 Transforms (described in <a class='link' href='#CreateTransform'>CreateTransform</a>), where a user expects to interact with
 Content that is visible, or front-most.</p>
-<p>Across Flatland instances, for a given hit test, the front-most instance's front-most
+<p>Across Flatland sessions, for a given hit test, the front-most session's front-most
 Transform's hit regions take precedence over those behind. This follows the expected
 reverse "render order" of views, where a user expects to interact with the View that is
 visible, or front-most. For example, if a child View owns Content that is rendered over
@@ -879,7 +1181,7 @@ the parent View, the user expects to interact with the child's Content.</p>
 a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
 that are available, please refer to the BlendMode2 enum. If this function is not called,
 the default blendmode is BlendMode2::REPLACE.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -909,6 +1211,7 @@ the default blendmode is BlendMode2::REPLACE.</p>
 a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
 that are available, please refer to the BlendMode enum. If this function is not called, then
 the default blendmode is BlendMode::SRC.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -940,6 +1243,7 @@ rendered on the display.</p>
 <p>If this method is not called, the default image destination size is the width and height set
 at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>. The destination size will be affected by scaling if
 <a class='link' href='#SetScale'>SetScale</a> is used on the attached Transform or its parents.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -969,6 +1273,7 @@ successful |CreateImage| call. If an invalid |image_id| is supplied, the channel
 closed due to FlatlandError::BAD_OPERATION. This flip will be applied to the Image before
 parent Transform Orientations. If this function is not called, then the default flip value
 is ImageFlip::NONE.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -995,6 +1300,7 @@ is ImageFlip::NONE.</p>
 
 <p>Sets an opacity in linear space to be applied to a flatland image. Opacity values must
 be in the range [0.0, 1.0].</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -1029,6 +1335,8 @@ other words, the region specifed by <a class='link' href='#rect'>rect</a> must n
 image_height) or if any of the values are negative, this will result in an error.</p>
 <p>If this method is not called, the default sample region is the rectangle with origin at
 (0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
+<p><code>image_id</code> must refer to a valid, unreleased Image.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -1077,6 +1385,103 @@ Transform to "no hit testing": send an empty vector with <a class='link' href='#
             <td><code>hit_test</code></td>
             <td>
                 <code><a class='link' href='#HitTestInteraction'>HitTestInteraction</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetLayerImage {#Flatland.SetLayerImage}
+
+<p>Associates an Image with the Layer.</p>
+<p>The binding is legal in any composition mode, and is sticky: it survives composition
+mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
+<a class='link' href='#ResetLayer'>ResetLayer</a>). The image is displayed only while the layer's composition mode is
+<code>IMAGE</code>.</p>
+<p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
+checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
+<a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.
+<code>image_id</code> must refer to a valid, unreleased Image.
+<code>acquire_fence</code> is an optional fence that must be signaled before the image is displayed.
+<code>release_fence</code> is an optional fence, signaled by Scenic when <em>this binding</em> no
+longer references the image. It is per-binding, not per-image: an image bound to
+several layers has one such fence per binding, and the image is safe to write only
+once every one of them has signaled.</p>
+<p>A binding is ended by:</p>
+<ul>
+<li>being superseded by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> on the same layer</li>
+<li><a class='link' href='#ResetLayer'>ResetLayer</a></li>
+<li>the layer ref-count reaching zero, either via <a class='link' href='#ReleaseLayer'>ReleaseLayer</a> or by being released
+by a layer stack</li>
+<li>destruction of the session, which ends every binding it holds</li>
+</ul>
+<p>For a binding ended while the session is alive, Scenic signals at the first frame
+retire after that point. Bindings that never reached the screen (e.g. one superseded
+within a single batch, or one lost when several
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> calls are squashed into a single
+frame) signal at that same retire rather than immediately. The signal is
+therefore conservative by at most one frame; it is never early.</p>
+
+
+
+#### Request {#Flatland.SetLayerImage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>acquire_fence</code></td>
+            <td>
+                <code><a class='link' href='#WaitFence'>WaitFence</a>?</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>release_fence</code></td>
+            <td>
+                <code><a class='link' href='#SignalFence'>SignalFence</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetLayerProperties {#Flatland.SetLayerProperties}
+
+<p>Sets properties of the Layer.</p>
+<p>The provided <code>properties</code> table is merged into the layer's stored properties: fields
+which are unset in <code>properties</code> retain their previously stored values. Stored
+properties are sticky; see <a class='link' href='#LayerProperties'>LayerProperties</a> for the full persistence semantics.</p>
+<p>Values are stored as given; validation which depends on other state (notably
+<code>sample_rect</code> against the bound image) happens at
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>. See <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland.SetLayerProperties_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#LayerProperties'>LayerProperties</a></code>
             </td>
         </tr>
 </table>
@@ -1228,6 +1633,8 @@ floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%
 that do not conform to these specifications will cause the channel to close.
 The rectangle's top left corner will be at (0, 0) in its transform's coordinate space.
 Hence, its bottom right corner will be at (size.width, size.height).</p>
+<p><code>rect_id</code> must refer to a valid, unreleased filled rectangle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -1251,6 +1658,66 @@ Hence, its bottom right corner will be at (size.width, size.height).</p>
             <td><code>size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetStackLayers {#Flatland.SetStackLayers}
+
+<p>Sets the layers in the stack. The order of layers in the vector determines their Z-order,
+with the first element being the back-most and the last element being the front-most.</p>
+<p><code>stack_id</code> must refer to a valid, unreleased LayerStack. Each element of <code>layers</code>
+must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland.SetStackLayers_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>layers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LayerId'>LayerId</a>&gt;:32</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetTransformContent {#Flatland.SetTransformContent}
+
+<p>Sets (or clears) the content of a Transform.</p>
+<p>The same content may be attached to more than one Transform; each attachment composites
+that content again under its own Transform's matrix, clip, and opacity, so a single
+LayerStack or Viewport can appear repeatedly in a scene without the client duplicating the
+underlying resources.</p>
+<p>A Transform's content can be cleared by not providing the optional <code>content</code>.</p>
+<p>If <code>content</code> is set, it must refer to a valid, unreleased LayerStack or Viewport.
+Unlike classic <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</a>, a zero id does not clear the content.</p>
+
+
+
+#### Request {#Flatland.SetTransformContent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>content</code></td>
+            <td>
+                <code><a class='link' href='#TransformContent'>TransformContent</a>?</code>
             </td>
         </tr>
 </table>
@@ -1303,6 +1770,7 @@ addressed above.</p>
 <p>Transforms are usually sufficient to change how Content is presented. Viewports, however,
 have special properties that are not part of the Transform hierarchy. Those properties can
 be set using this function.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 
 
@@ -1325,8 +1793,513 @@ be set using this function.</p>
 </table>
 
 
+### SetViewportProperties2 {#Flatland.SetViewportProperties2}
+
+<p>Sets the properties of a Viewport.</p>
+
+
+
+#### Request {#Flatland.SetViewportProperties2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## Flatland2 {#Flatland2}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=289)*
+<p>This protocol is composed into the "classic" <a class='link' href='#Flatland'>Flatland</a> protocol, and
+cleans up some "warts" in the original design.</p>
+<p>All methods defined in this protocol are ONLY available when Flatland2 is enabled
+(e.g. via <a class='link' href='#TrustedFlatlandConfig.use_flatland2_api'>TrustedFlatlandConfig.use_flatland2_api</a>). Calling these methods
+when Flatland2 is not enabled will result in a channel closure.</p>
+<p>Broadly speaking, the "warts" involve properties that are set on images when they shouldn't be.
+For example, it should be possible to display two copies of the same image side by side, with
+one image flipped <code>LEFT_RIGHT</code> to reflect the other.  This is impossible in the classic Flatland
+API, because the flip is a property of the image.  In Flatland2, the flip is a property of
+the layer, and the client's goal is easily achieved with two layers with the same image and
+different flips.</p>
+<p>Certain "classic" Flatland methods are disabled/illegal when Flatland2 is enabled.
+Eventually these methods will be removed; Flatland2 will be the standard way to display
+images in Flatland.  Until then, this "opt in" approach provides clients with a convenient way
+to migrate to this modernized API.  The disabled methods are:</p>
+<ul>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateFilledRect'>Flatland.CreateFilledRect</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateImage'>Flatland.CreateImage</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateViewport'>Flatland.CreateViewport</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.ReleaseFilledRect'>Flatland.ReleaseFilledRect</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.ReleaseImage'>Flatland.ReleaseImage</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.ReleaseViewport'>Flatland.ReleaseViewport</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetContent'>Flatland.SetContent</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageBlendingFunction'>Flatland.SetImageBlendingFunction</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageBlendMode'>Flatland.SetImageBlendMode</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageDestinationSize'>Flatland.SetImageDestinationSize</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageFlip'>Flatland.SetImageFlip</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageOpacity'>Flatland.SetImageOpacity</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetSolidFill'>Flatland.SetSolidFill</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageSampleRegion'>Flatland.SetImageSampleRegion</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetViewportProperties'>Flatland.SetViewportProperties</a></li>
+<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatland.ReleaseImageImmediately'>TrustedFlatland.ReleaseImageImmediately</a></li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### CreateImage2 {#Flatland2.CreateImage2}
+
+<p>Creates an Image resource.</p>
+<p><code>image_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland2.CreateImage2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>import_token</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>vmo_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ImageProperties'>ImageProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateLayer {#Flatland2.CreateLayer}
+
+<p>A Layer is a type of <code>Content</code> that composites either a single <code>Image</code> or a solid
+color. It separates visual properties (such as size, flip, opacity, and blending)
+from the raw pixel data.</p>
+<p>Unlike typical <code>Content</code> items which represent a static visual resource, a Layer is designed
+to be a dynamic container for an image sequence. Typical usage involves setting the layer's
+visual properties and image metadata infrequently, and then rapidly swapping the active
+<code>Image</code> (e.g. on every frame) with another image of matching metadata.</p>
+<p>This separation allows a single <code>Image</code> resource to be reused across multiple layers with
+different visual configurations simultaneously.</p>
+<p>To use a Layer:</p>
+<ol>
+<li>Create a <code>Layer</code> using <a class='link' href='#CreateLayer'>CreateLayer</a>.</li>
+<li>Set properties on the <code>Layer</code> via <a class='link' href='#SetLayerProperties'>SetLayerProperties</a>, including the
+composition mode.</li>
+<li>For an image layer, associate an <code>Image</code> with the <code>Layer</code> via <a class='link' href='#SetLayerImage'>SetLayerImage</a>.</li>
+<li>Add the <code>Layer</code> to a <code>LayerStack</code> via <a class='link' href='#SetStackLayers'>SetStackLayers</a>.</li>
+<li>Set the <code>LayerStack</code> as the content of a node via <a class='link' href='#SetTransformContent'>SetTransformContent</a>.</li>
+</ol>
+<p><code>layer_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland2.CreateLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateLayerStack {#Flatland2.CreateLayerStack}
+
+<p>Creates a new layer stack with the specified <code>stack_id</code>.</p>
+<p><code>stack_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland2.CreateLayerStack_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateViewport2 {#Flatland2.CreateViewport2}
+
+<p>Creates a Viewport resource.</p>
+<p><code>viewport_id</code> must satisfy the identifier rules documented on <a class='link' href='#LayerId'>LayerId</a>.</p>
+
+
+
+#### Request {#Flatland2.CreateViewport2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>child_view_watcher</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseImage2 {#Flatland2.ReleaseImage2}
+
+<p>Released Images will be garbage collected by the system once they are no longer necessary
+for rendering. For Images, this means:</p>
+<ul>
+<li>the Image is no longer bound to any Layer, and</li>
+<li>any pending rendering that references the Image is complete.</li>
+</ul>
+<p>The <code>image_id</code> value is freed for reuse immediately by the client (identifier uniqueness
+is instantaneous).</p>
+<p>Note: Per-binding release fences (passed to <code>SetLayerImage</code>) are unaffected by this call.
+They track the lifecycle of individual layer bindings, not the client's <code>image_id</code>.</p>
+<p><code>image_id</code> must refer to a valid, unreleased Image.</p>
+
+
+
+#### Request {#Flatland2.ReleaseImage2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseLayer {#Flatland2.ReleaseLayer}
+
+<p>Released Layers will be garbage collected by the system once they are no longer necessary
+for rendering. For Layers, this means:</p>
+<ul>
+<li>the Layer is no longer referenced by any LayerStack, and</li>
+<li>any pending rendering that references the Layer is complete.</li>
+</ul>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland2.ReleaseLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseLayerStack {#Flatland2.ReleaseLayerStack}
+
+<p>Releases the layer stack with the specified <code>stack_id</code>.</p>
+
+
+
+#### Request {#Flatland2.ReleaseLayerStack_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### ReleaseViewport2 {#Flatland2.ReleaseViewport2}
+
+<p>Releases a Viewport from the scene.</p>
+
+
+
+#### Request {#Flatland2.ReleaseViewport2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Flatland2.ReleaseViewport2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr>
+</table>
+
+### ResetLayer {#Flatland2.ResetLayer}
+
+<p>Unbinds any Image bound to the layer and clears every stored <a class='link' href='#LayerProperties'>LayerProperties</a>
+field, returning the layer to its freshly-created state (composition mode
+<code>INVISIBLE</code>, all properties at their documented defaults). This is the only
+operation which forgets stored layer properties.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland2.ResetLayer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetLayerImage {#Flatland2.SetLayerImage}
+
+<p>Associates an Image with the Layer.</p>
+<p>The binding is legal in any composition mode, and is sticky: it survives composition
+mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
+<a class='link' href='#ResetLayer'>ResetLayer</a>). The image is displayed only while the layer's composition mode is
+<code>IMAGE</code>.</p>
+<p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
+checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
+<a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.
+<code>image_id</code> must refer to a valid, unreleased Image.
+<code>acquire_fence</code> is an optional fence that must be signaled before the image is displayed.
+<code>release_fence</code> is an optional fence, signaled by Scenic when <em>this binding</em> no
+longer references the image. It is per-binding, not per-image: an image bound to
+several layers has one such fence per binding, and the image is safe to write only
+once every one of them has signaled.</p>
+<p>A binding is ended by:</p>
+<ul>
+<li>being superseded by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> on the same layer</li>
+<li><a class='link' href='#ResetLayer'>ResetLayer</a></li>
+<li>the layer ref-count reaching zero, either via <a class='link' href='#ReleaseLayer'>ReleaseLayer</a> or by being released
+by a layer stack</li>
+<li>destruction of the session, which ends every binding it holds</li>
+</ul>
+<p>For a binding ended while the session is alive, Scenic signals at the first frame
+retire after that point. Bindings that never reached the screen (e.g. one superseded
+within a single batch, or one lost when several
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> calls are squashed into a single
+frame) signal at that same retire rather than immediately. The signal is
+therefore conservative by at most one frame; it is never early.</p>
+
+
+
+#### Request {#Flatland2.SetLayerImage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>acquire_fence</code></td>
+            <td>
+                <code><a class='link' href='#WaitFence'>WaitFence</a>?</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>release_fence</code></td>
+            <td>
+                <code><a class='link' href='#SignalFence'>SignalFence</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetLayerProperties {#Flatland2.SetLayerProperties}
+
+<p>Sets properties of the Layer.</p>
+<p>The provided <code>properties</code> table is merged into the layer's stored properties: fields
+which are unset in <code>properties</code> retain their previously stored values. Stored
+properties are sticky; see <a class='link' href='#LayerProperties'>LayerProperties</a> for the full persistence semantics.</p>
+<p>Values are stored as given; validation which depends on other state (notably
+<code>sample_rect</code> against the bound image) happens at
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>. See <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland2.SetLayerProperties_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#LayerProperties'>LayerProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetStackLayers {#Flatland2.SetStackLayers}
+
+<p>Sets the layers in the stack. The order of layers in the vector determines their Z-order,
+with the first element being the back-most and the last element being the front-most.</p>
+<p><code>stack_id</code> must refer to a valid, unreleased LayerStack. Each element of <code>layers</code>
+must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland2.SetStackLayers_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>stack_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>layers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LayerId'>LayerId</a>&gt;:32</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetTransformContent {#Flatland2.SetTransformContent}
+
+<p>Sets (or clears) the content of a Transform.</p>
+<p>The same content may be attached to more than one Transform; each attachment composites
+that content again under its own Transform's matrix, clip, and opacity, so a single
+LayerStack or Viewport can appear repeatedly in a scene without the client duplicating the
+underlying resources.</p>
+<p>A Transform's content can be cleared by not providing the optional <code>content</code>.</p>
+<p>If <code>content</code> is set, it must refer to a valid, unreleased LayerStack or Viewport.
+Unlike classic <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</a>, a zero id does not clear the content.</p>
+
+
+
+#### Request {#Flatland2.SetTransformContent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>content</code></td>
+            <td>
+                <code><a class='link' href='#TransformContent'>TransformContent</a>?</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetViewportProperties2 {#Flatland2.SetViewportProperties2}
+
+<p>Sets the properties of a Viewport.</p>
+
+
+
+#### Request {#Flatland2.SetViewportProperties2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1071)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1114)*
 <p>This API connects to the singleton "primary display", and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -1429,10 +2402,10 @@ endpoint.</p>
 </table>
 
 ## ParentViewportWatcher {#ParentViewportWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=144)*
-<p>A protocol that provides information about the parent Viewport attached to a Flatland instance's
-sole View.  Although Flatland instances can have at most one view, it is possible to have
-multiple ParentViewportWatchers during the brief transition period when replacing the instance's
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=147)*
+<p>A protocol that provides information about the parent Viewport attached to a Flatland session's
+sole View.  Although Flatland sessions can have at most one view, it is possible to have
+multiple ParentViewportWatchers during the brief transition period when replacing the session's
 View with another, e.g. via <a class='link' href='#CreateView'>CreateView</a>.  During this period, certain updates may be
 duplicated and sent to each ParentViewportWatcher connection.</p>
 <p>A ParentViewportWatcher will remain connected as long as the corresponding parent Viewport
@@ -1445,7 +2418,7 @@ without using it to create a Viewport.</p>
 <p>A hanging get for receiving layout information. Clients may receive layout information
 before the ParentViewportWatcher operation has been presented. This allows children to
 layout their content before their first call to <a class='link' href='#Present'>Present</a>. In transition cases where two
-ParentViewportWatcher channels exist at the same time, both protocol instances will be
+ParentViewportWatcher channels exist at the same time, both protocol sessions will be
 receiving different layout information.</p>
 <p>This hanging get will only fire when the LayoutInfo is different than the previously
 returned LayoutInfo. Note that, since LayoutInfo is a table, only some fields may have
@@ -1726,7 +2699,7 @@ as is the case for ffx tools.</p>
 </table>
 
 ## TrustedFlatland {#TrustedFlatland}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=74)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=83)*
 <p>A privileged protocol for trusted Flatland sessions that require special capabilities.</p>
 <p>This protocol is composed into the [Flatland] protocol. Methods in this protocol
 are only available if the Flatland session was created via [TrustedFlatlandFactory].</p>
@@ -1752,8 +2725,34 @@ are only available if the Flatland session was created via [TrustedFlatlandFacto
 </table>
 
 
+### ReleaseImageImmediately2 {#TrustedFlatland.ReleaseImageImmediately2}
+
+<p>Releases an Image immediately, without waiting for the next present. This is a trusted
+memory-eviction path.</p>
+<p>The Image is forcibly unbound from any Layers that currently reference it. Those Layers
+behave as if their image was simply never set (they are invisible, but retain their image
+properties) until their next <code>SetLayerImage()</code>.</p>
+<p>Any pending release fences for the evicted Image's bindings will signal at the earliest
+safe point.</p>
+<p>This method is only available if Flatland2 is enabled and the session is trusted.</p>
+
+
+
+#### Request {#TrustedFlatland.ReleaseImageImmediately2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## TrustedFlatlandFactory {#TrustedFlatlandFactory}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=54)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=63)*
 <p>A privileged factory for creating Flatland sessions with special configurations.</p>
 <p>This protocol is intended for trusted clients that require fine-grained control over
 Flatland's behavior for performance-critical applications. It is not intended for
@@ -1842,7 +2841,7 @@ collection.</p>
 </table>
 
 ### ColorRgba  {#ColorRgba data-text="ColorRgba"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=70)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=73)*
 <p>Represents a color with alpha channel.
 Values are unorm (i.e. the valid range is [0,1]), and are in linear color
 space. They are not gamma-corrected nor premultiplied.</p>
@@ -1884,7 +2883,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 </table>
 
 ### ContentId  {#ContentId data-text="ContentId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=267)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=270)*
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. <a class='link' href='#CreateViewport'>CreateViewport</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
 
@@ -1906,7 +2905,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 &lt;EMPTY&gt;
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=423)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=426)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
 <table>
@@ -1933,6 +2932,67 @@ To specify "no interaction at all", remove this hit region from the owning Trans
         </tr>
 </table>
 
+### ImageId  {#ImageId data-text="ImageId"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=41)*
+<p>A user-defined identifier for a particular image created with <a class='link' href='#Flatland.CreateImage2'>Flatland.CreateImage2</a>.</p>
+<p>Zero is never a valid <code>ImageId</code>; the shared identifier rules documented on
+<a class='link' href='#LayerId'>LayerId</a> also apply.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ImageId.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LayerId  {#LayerId data-text="LayerId"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=19)*
+<p><strong>Zero identifiers</strong>: zero is never a valid identifier, for any of these types; each
+<code>Create&#42;</code> method rejects it. Unlike the classic API (where, e.g., <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</a>
+accepts id 0 to clear a Transform's content), Flatland2 never uses a zero id to express
+clearing; where clearing is possible, it is expressed by omitting an optional field
+(see <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransformContent</a>).</p>
+<p>A user-defined identifier for a particular layer. See <a class='link' href='#Flatland.CreateLayer'>Flatland.CreateLayer</a> and
+<a class='link' href='#Flatland.ReleaseLayer'>Flatland.ReleaseLayer</a> for more information.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="LayerId.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LayerStackId  {#LayerStackId data-text="LayerStackId"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=28)*
+<p>A user-defined identifier for a particular layer stack created with <a class='link' href='#Flatland.CreateLayerStack'>Flatland.CreateLayerStack</a>.</p>
+<p>Zero is never a valid <code>LayerStackId</code>; the shared identifier rules documented on
+<a class='link' href='#LayerId'>LayerId</a> also apply.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="LayerStackId.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ScreenCapture_Configure_Response  {#ScreenCapture_Configure_Response data-text="ScreenCapture_Configure_Response"}
 *Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=101)*
 
@@ -1944,7 +3004,7 @@ To specify "no interaction at all", remove this hit region from the owning Trans
 &lt;EMPTY&gt;
 
 ### TransformId  {#TransformId data-text="TransformId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=257)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=260)*
 <p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
 
@@ -1961,9 +3021,28 @@ To specify "no interaction at all", remove this hit region from the owning Trans
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Response  {#TrustedFlatlandFactory_CreateFlatland_Response data-text="TrustedFlatlandFactory_CreateFlatland_Response"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=66)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=75)*
 
 &lt;EMPTY&gt;
+
+### ViewportId  {#ViewportId data-text="ViewportId"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=50)*
+<p>A user-defined identifier for a particular viewport created with <a class='link' href='#Flatland.CreateViewport2'>Flatland.CreateViewport2</a>.</p>
+<p>Zero is never a valid <code>ViewportId</code>; the shared identifier rules documented on
+<a class='link' href='#LayerId'>LayerId</a> also apply.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ViewportId.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 ## **ENUMS**
@@ -1971,9 +3050,10 @@ To specify "no interaction at all", remove this hit region from the owning Trans
 ### BlendMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlendMode data-text="BlendMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=41)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=40)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1996,7 +3076,7 @@ that is displayed is calculated as: C_src + (1.0 - alpha_src) &#42; C_dst).</p>
 ### BlendMode2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BlendMode2 data-text="BlendMode2"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=53)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=52)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
@@ -2006,8 +3086,12 @@ be composited on top of other images.</p>
         <tr id="BlendMode2.REPLACE">
 <td><h3 id="BlendMode2.REPLACE" class="add-link hide-from-toc">REPLACE</h3></td>
             <td><code>1</code></td>
-            <td><p>Indicates that the source pixels replace the destination pixels. In other words,
-the source pixels are treated as opaque, regardless of what alpha values are set.</p>
+            <td><p>Indicates that the source pixels replace the destination pixels: source pixel
+values, including alpha, are written into the output as-is, without blending
+against the destination. A source pixel with partial or zero alpha is stamped
+into the output with that alpha intact; it is not treated as opaque.
+(This describes the blend function itself; a layer's <code>opacity</code> can demote this
+mode. See <a class='link' href='#LayerProperties.blend_mode'>LayerProperties.blend_mode</a>.)</p>
 </td>
         </tr>
         <tr id="BlendMode2.PREMULTIPLIED_ALPHA">
@@ -2029,19 +3113,49 @@ displayed is calculated as: alpha_src &#42; C_src + (1.0 - alpha_src) &#42; C_ds
 ### ChildViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChildViewStatus data-text="ChildViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=177)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=180)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ChildViewStatus.CONTENT_HAS_PRESENTED">
 <td><h3 id="ChildViewStatus.CONTENT_HAS_PRESENTED" class="add-link hide-from-toc">CONTENT_HAS_PRESENTED</h3></td>
             <td><code>1</code></td>
-            <td><p>The underlying Flatland instance has connected its View, called <a class='link' href='#Present'>Present</a>, and the
+            <td><p>The underlying Flatland session has connected its View, called <a class='link' href='#Present'>Present</a>, and the
 acquisition fences of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some
 content ready to be displayed, and NOT that the child content has actually been shown on the
 screen (a common use case is for the parent to wait for the child content to be ready before
 attaching the child to the global scene graph).</p>
 </td>
+        </tr>
+</table>
+
+### CompositionMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositionMode data-text="CompositionMode"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=75)*
+<p>Selects what a Layer composites: an image, a solid color, or nothing at all.</p>
+<p><code>INVISIBLE</code> is the freshly-created state. An <code>INVISIBLE</code> layer keeps its place in any
+<code>LayerStack</code> which references it, but contributes nothing to the frame. Because layer
+properties are sticky (see <a class='link' href='#LayerProperties'>LayerProperties</a>), passing through <code>INVISIBLE</code> and back
+loses nothing.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CompositionMode.INVISIBLE">
+<td><h3 id="CompositionMode.INVISIBLE" class="add-link hide-from-toc">INVISIBLE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="CompositionMode.IMAGE">
+<td><h3 id="CompositionMode.IMAGE" class="add-link hide-from-toc">IMAGE</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="CompositionMode.SOLID_COLOR">
+<td><h3 id="CompositionMode.SOLID_COLOR" class="add-link hide-from-toc">SOLID_COLOR</h3></td>
+            <td><code>3</code></td>
+            <td></td>
         </tr>
 </table>
 
@@ -2102,7 +3216,7 @@ that is not the client's fault.</p>
 ### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction data-text="HitTestInteraction"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=411)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=414)*
 <p>The kind of hit test interaction expected for a hit region.</p>
 
 <table>
@@ -2127,9 +3241,10 @@ semantic tree data, which describes UI elements in a View.</p>
 ### ImageFlip [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageFlip data-text="ImageFlip"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=80)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=83)*
 <p>The set of possible image flip functions to choose from when determining how the image texture
 should be displayed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2161,7 +3276,7 @@ coordinate is reflected across H. The x coordinates remain constant. For instanc
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation data-text="Orientation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=31)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=30)*
 <p>In Flatland, the +X axis is to the right and +Y axis is down. There is no notion of a Z axis.
 Due to the lack of a Z axis, there is no mathematical notion of "handedness" (either right or
 left) with respect to rotation. Thus, we define a counter-clockwise rotation in the same way
@@ -2195,7 +3310,7 @@ moving in a CCW motion from the POV of the observer.</p>
 ### ParentViewportStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ParentViewportStatus data-text="ParentViewportStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=130)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=133)*
 <p>ParentViewportWatchers will be informed when they are actively attached to a output display
 (either directly, or through a chain of parent Viewports) and when they are not. Until they are
 connected to a display, some pieces of information (such as pixel scale) may be unavailable.</p>
@@ -2358,8 +3473,8 @@ Type: <code>uint8</code>
 ### TrustedFlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TrustedFlatlandFactoryError data-text="TrustedFlatlandFactoryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=41)*
-<p>An error that can occur when using the [TrustedFlatlandFactory.</p>
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=50)*
+<p>An error that can occur when using the [TrustedFlatlandFactory].</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2438,7 +3553,7 @@ Defaults to false.</p>
 ### ImageProperties  {#ImageProperties data-text="ImageProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=250)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=253)*
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
 
@@ -2455,12 +3570,176 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
         </tr>
 </table>
 
+### LayerProperties  {#LayerProperties data-text="LayerProperties"}
+
+
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=100)*
+<p>Stateful properties associated with a Layer.</p>
+<p>All fields are sticky: <a class='link' href='#SetLayerProperties'>SetLayerProperties</a> merges the provided table into the
+layer's stored properties, and stored values persist across <a class='link' href='#SetLayerImage'>SetLayerImage</a> calls
+and across composition mode changes. Fields not used by the current composition mode
+keep their values, and take effect again when a mode that uses them is re-entered.
+Nothing is cleared implicitly; <a class='link' href='#ResetLayer'>ResetLayer</a> is the only operation that forgets
+stored properties.</p>
+<p>&#42;&#42;Hints (Safety and Performance Semantics)&#42;&#42;:
+Hints (such as <a class='link' href='#hint_damage_rects'>hint_damage_rects</a> and <a class='link' href='#hint_visible_rects'>hint_visible_rects</a>) are optional
+optimization details provided by the client.</p>
+<ul>
+<li><strong>Ignorable by Design</strong>: The implementation is free to ignore these hints. If ignored,
+rendering remains fully correct, though possibly less optimal.</li>
+<li><strong>Correct Hints</strong>: Yield the identical visual result but may improve performance (e.g.,
+by allowing composition shortcuts or partial updates).</li>
+<li><strong>Incorrect Hints</strong>: May result in rendering artifacts, stale regions, or incorrect
+pixels on the display, as the implementation might optimize based on false assumptions.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LayerProperties.display_rect">
+<td><h3 id="LayerProperties.display_rect" class="add-link hide-from-toc">1</h3></td>
+            <td><code>display_rect</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectU'>RectU</a></code>
+            </td>
+            <td><p>The rectangle where the layer content will be displayed in its local coordinate space.</p>
+<p>For image layers, visual properties are applied in the following order:</p>
+<ol>
+<li><strong>Sample</strong>: The region specified by <code>sample_rect</code> is extracted from the image.</li>
+<li><strong>Transform</strong>: The sampled region is flipped and rotated as specified by <code>transform</code>.</li>
+<li><strong>Scale/Fit</strong>: Transformed content is implicitly scaled to fit the <code>display_rect</code>.</li>
+</ol>
+<p>Hardware image scaling is requested implicitly when the dimensions of the transformed
+<code>sample_rect</code> differ from the extent of the <code>display_rect</code>. Not all display hardware supports
+scaling, or may have limitations.</p>
+<p>The dimensions of <code>display_rect</code> must account for image dimension changes caused by rotations
+to avoid implicit scaling or distortion. For example, rotating a 600x300 pixel region
+by 90 degrees would require specifying 300x600 dimensions here to maintain the aspect ratio.</p>
+<p><strong>Note</strong>: This rectangle is specified in the local space of the LayerStack (or the Transform
+the LayerStack is attached to). Any scaling applied by parent transforms in the Flatland scene
+graph will further affect the final size on the physical display.</p>
+<p>Default: (0,0,0,0). The layer will not be visible until a rectangle with non-zero
+width and height is set.</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.opacity">
+<td><h3 id="LayerProperties.opacity" class="add-link hide-from-toc">2</h3></td>
+            <td><code>opacity</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The opacity of the layer, in the range [0..1].</p>
+<p>Multiplies with opacity inherited from <code>Transform</code>s above the layer's <code>LayerStack</code>
+(see <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetOpacity'>Flatland.SetOpacity</a>) to give the layer's <em>effective
+opacity</em>. The layer renders as if its content's own alpha (image pixels' alpha, or
+<code>color.alpha</code> for a solid-color layer) were scaled by the effective opacity; since
+this requires blending, a <code>REPLACE</code> layer with effective opacity below 1.0 renders
+as <code>PREMULTIPLIED_ALPHA</code> (see <a class='link' href='#blend_mode'>blend_mode</a>). A layer with effective opacity 0.0
+is invisible.</p>
+<p>Default: 1.0 (the content's own alpha applies unmodified).</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.blend_mode">
+<td><h3 id="LayerProperties.blend_mode" class="add-link hide-from-toc">3</h3></td>
+            <td><code>blend_mode</code></td>
+            <td>
+                <code><a class='link' href='#BlendMode2'>BlendMode2</a></code>
+            </td>
+            <td><p>The blend mode used to composite the layer over the content beneath it.</p>
+<p><code>REPLACE</code> is honored only while the layer's effective opacity is 1.0 (see <a class='link' href='#opacity'>opacity</a>);
+at lower effective opacity the layer renders as <code>PREMULTIPLIED_ALPHA</code>, so that opacity
+always fades the layer. To write exact sub-unity alpha values into the output (e.g.
+punching a hole for an underlay), author them in the content itself (the image's own
+pixels, or <code>color.alpha</code> for a solid-color layer) and leave <code>opacity</code> at 1.0.</p>
+<p><code>STRAIGHT_ALPHA</code> names a content <em>encoding</em>, and is meaningful for image
+content. A solid-color layer's encoding is fixed by the API (<code>color</code> is straight
+RGBA regardless of <code>blend_mode</code>), so for solid-color content <code>STRAIGHT_ALPHA</code> is
+accepted and composites identically to <code>PREMULTIPLIED_ALPHA</code>.</p>
+<p>Default: <code>BlendMode2.REPLACE</code>.</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.color">
+<td><h3 id="LayerProperties.color" class="add-link hide-from-toc">4</h3></td>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='#ColorRgba'>ColorRgba</a></code>
+            </td>
+            <td><p>The color to fill the layer with, as straight (non-premultiplied) RGBA regardless
+of <code>blend_mode</code>. The compositor performs any conversion needed for rendering.</p>
+<p>Default: opaque white (1.0, 1.0, 1.0, 1.0).</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.sample_rect">
+<td><h3 id="LayerProperties.sample_rect" class="add-link hide-from-toc">5</h3></td>
+            <td><code>sample_rect</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
+            </td>
+            <td><p>Describes the region inside the image to sample from, in unnormalized coordinates
+(rect width/height match image width/height).</p>
+<p>Default: (0,0,0,0), which is interpreted as the entire image region.  A client can
+reset to the full image by setting this field to (0,0,0,0).</p>
+<p>Must lie within the bounds of the bound image. This is checked during
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, and only for layers whose
+<code>composition_mode</code> is <code>IMAGE</code>, so the order of calls within a batch does not
+matter: a rect and an image of matching size may be set in either order, and a
+rect set while no image is bound (or while another mode is in effect) is stored
+without complaint. A violation at <code>Present</code> closes the connection with
+<code>BAD_OPERATION</code>.</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.transform">
+<td><h3 id="LayerProperties.transform" class="add-link hide-from-toc">6</h3></td>
+            <td><code>transform</code></td>
+            <td>
+                <code><a class='link' href='#FlipThenRotate'>FlipThenRotate</a></code>
+            </td>
+            <td><p>Specifies image transform.</p>
+<p>Default: No transformation (identity).</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.hint_damage_rects">
+<td><h3 id="LayerProperties.hint_damage_rects" class="add-link hide-from-toc">7</h3></td>
+            <td><code>hint_damage_rects</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectU'>RectU</a>&gt;</code>
+            </td>
+            <td><p>A hint describing the region of the source image that has changed since the last frame.
+Specified in the coordinate space of the source image (buffer).</p>
+<p>Default: Empty vector (interpreted as the entire sample rect being damaged).</p>
+<p>Refer to <a class='link' href='#LayerProperties'>LayerProperties</a> for the general safety and performance semantics of hints.</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.hint_visible_rects">
+<td><h3 id="LayerProperties.hint_visible_rects" class="add-link hide-from-toc">8</h3></td>
+            <td><code>hint_visible_rects</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectU'>RectU</a>&gt;</code>
+            </td>
+            <td><p>A hint describing the visible region of the layer on the screen.
+Specified in the local coordinate space of the Layer (matching <code>display_rect</code>).</p>
+<p>Default: Empty vector (interpreted as the entire <code>display_rect</code> being visible).</p>
+<p>Refer to <a class='link' href='#LayerProperties'>LayerProperties</a> for the general safety and performance semantics of hints.</p>
+</td>
+        </tr>
+        <tr id="LayerProperties.composition_mode">
+<td><h3 id="LayerProperties.composition_mode" class="add-link hide-from-toc">9</h3></td>
+            <td><code>composition_mode</code></td>
+            <td>
+                <code><a class='link' href='#CompositionMode'>CompositionMode</a></code>
+            </td>
+            <td><p>Selects which of the property groups above is in effect; see <a class='link' href='#CompositionMode'>CompositionMode</a>.</p>
+<p>Default: <code>CompositionMode.INVISIBLE</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### LayoutInfo  {#LayoutInfo data-text="LayoutInfo"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=98)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=101)*
 <p>The return type of <a class='link' href='#GetLayout'>GetLayout</a>. This table contains most of the information necessary
-for a client to decide how to layout their content in a Flatland instance. This data may be
+for a client to decide how to layout their content in a Flatland session. This data may be
 provided to the client before the command that creates the View is presented, so that the
 client may lay out content properly before their first call to <a class='link' href='#Present'>Present</a>.</p>
 
@@ -2514,7 +3793,7 @@ coordinate system. The HiDPI-aware clients should scale this by <code>device_pix
 ### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=373)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=376)*
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
 
@@ -2546,7 +3825,7 @@ precise scheduling behavior.</p>
 ### PresentArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PresentArgs data-text="PresentArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=278)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=281)*
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
 
@@ -2578,7 +3857,7 @@ enqueued operations associated with all squashable calls to <a class='link' href
             <td>
                 <code>vector&lt;handle&lt;event&gt;&gt;:16</code>
             </td>
-            <td><p>Flatland will wait until all of a Flatland instance's <code>acquire_fences</code> are ready before it
+            <td><p>Flatland will wait until all of a Flatland session's <code>acquire_fences</code> are ready before it
 will execute the presented commands. Not signaling <code>acquire_fences</code> will block the current
 <a class='link' href='#Present'>Present</a> as well as the following ones even if their <code>acquire_fences</code> are signaled.</p>
 <p>The default <code>acquire_fences</code> value is the empty vector.</p>
@@ -2953,12 +4232,25 @@ will ignore present credits, instead relying on their own flow control system.</
 <p>If absent, <code>skips_on_frame_presented</code> is false.</p>
 </td>
         </tr>
+        <tr id="TrustedFlatlandConfig.use_flatland2_api">
+<td><h3 id="TrustedFlatlandConfig.use_flatland2_api" class="add-link hide-from-toc">5</h3></td>
+            <td><code>use_flatland2_api</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, clients may use the <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland2'>Flatland2</a> protocol, which is
+composed into the "classic" <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a> protocol.</p>
+<p>Note: some "classic" Flatland methods are disabled when Flatland2 is enabled; see the
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland2'>Flatland2</a> documentation for details.</p>
+<p>If absent, <code>use_flatland2_api</code> is false.</p>
+</td>
+        </tr>
 </table>
 
 ### ViewBoundProtocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewBoundProtocols data-text="ViewBoundProtocols"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=385)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=388)*
 <p>The protocol endpoints bound to a Flatland ViewCreationToken. These protocols operate on the
 View that ViewCreationToken created in the Flatland session.</p>
 
@@ -3011,7 +4303,7 @@ used in View creation as the "requestor" ViewRef.</p>
 ### ViewportProperties  {#ViewportProperties data-text="ViewportProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=238)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=241)*
 <p>The properties of a Viewport as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the View of the Viewport.
 <code>ViewportProperties</code> must have <code>logical_size</code> set at least once. This is the initial size that
@@ -3155,8 +4447,62 @@ equal to 0.</p>
         </tr>
 </table>
 
+### SignalFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SignalFence data-text="SignalFence"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=246)*
+<p>A fence that will be signaled by Scenic when some condition becomes true.
+For more details, refer to the method the fence appears in.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SignalFence.basic">
+<td><h3 id="SignalFence.basic" class="add-link hide-from-toc">1</h3></td>
+            <td><code>basic</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td><p>A basic handle (e.g., EVENT or EVENTPAIR).</p>
+</td>
+        </tr>
+        <tr id="SignalFence.timestamp">
+<td><h3 id="SignalFence.timestamp" class="add-link hide-from-toc">2</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code>handle&lt;counter&gt;</code>
+            </td>
+            <td><p>Before Scenic signals the fence, it will write the timestamp of
+the corresponding event into the counter.</p>
+</td>
+        </tr>
+</table>
+
+### TransformContent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TransformContent data-text="TransformContent"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=227)*
+<p>Content that can be attached to a Transform when Flatland2 is enabled.</p>
+<p>This union defines the types of content that can be attached to a Transform
+using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransformContent</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="TransformContent.layer_stack">
+<td><h3 id="TransformContent.layer_stack" class="add-link hide-from-toc">1</h3></td>
+            <td><code>layer_stack</code></td>
+            <td>
+                <code><a class='link' href='#LayerStackId'>LayerStackId</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TransformContent.viewport">
+<td><h3 id="TransformContent.viewport" class="add-link hide-from-toc">2</h3></td>
+            <td><code>viewport</code></td>
+            <td>
+                <code><a class='link' href='#ViewportId'>ViewportId</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TrustedFlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TrustedFlatlandFactory_CreateFlatland_Result data-text="TrustedFlatlandFactory_CreateFlatland_Result"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=66)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TrustedFlatlandFactory_CreateFlatland_Result.response">
@@ -3177,8 +4523,66 @@ equal to 0.</p>
         </tr>
 </table>
 
+### WaitFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WaitFence data-text="WaitFence"}
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=235)*
+<p>A fence that will be signaled when the associated resource is ready for Scenic to use.
+For context-specific usage info, refer to the method the fence appears in.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="WaitFence.basic">
+<td><h3 id="WaitFence.basic" class="add-link hide-from-toc">1</h3></td>
+            <td><code>basic</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td><p>A basic handle (e.g., EVENT or EVENTPAIR).</p>
+</td>
+        </tr>
+        <tr id="WaitFence.timestamp">
+<td><h3 id="WaitFence.timestamp" class="add-link hide-from-toc">2</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code>handle&lt;counter&gt;</code>
+            </td>
+            <td><p>At the time the fence is signalled, the timestamp of the
+corresponding event will have been written into the counter.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **BITS**
+
+### FlipThenRotate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FlipThenRotate data-text="FlipThenRotate"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=57)*
+<p>Bitset which supports all permutations of flips and rotations.  Flips (if any) are performed
+first, followed by rotation (if any).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="FlipThenRotate.FLIP_H">
+<td><h3 id="FlipThenRotate.FLIP_H" class="add-link hide-from-toc">FLIP_H</h3></td>
+            <td>1</td>
+            <td><p>Flip the image horizontally (across the Y-axis).</p>
+</td>
+        </tr>
+        <tr id="FlipThenRotate.FLIP_V">
+<td><h3 id="FlipThenRotate.FLIP_V" class="add-link hide-from-toc">FLIP_V</h3></td>
+            <td>2</td>
+            <td><p>Flip the image vertically (across the X-axis).</p>
+</td>
+        </tr>
+        <tr id="FlipThenRotate.ROTATE_90">
+<td><h3 id="FlipThenRotate.ROTATE_90" class="add-link hide-from-toc">ROTATE_90</h3></td>
+            <td>4</td>
+            <td><p>Rotate the image 90 degrees clockwise.</p>
+</td>
+        </tr>
+</table>
 
 ### RegisterBufferCollectionUsages [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsages data-text="RegisterBufferCollectionUsages"}
 Type: <code>uint16</code>
@@ -3209,7 +4613,7 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=274">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=277">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -3217,7 +4621,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="MAX_CHILD_TRANSFORMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=263">MAX_CHILD_TRANSFORMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=266">MAX_CHILD_TRANSFORMS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3227,7 +4631,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 </td>
         </tr>
         <tr id="MAX_HIT_REGION_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=408">MAX_HIT_REGION_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=411">MAX_HIT_REGION_COUNT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3236,12 +4640,22 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 </td>
         </tr>
         <tr id="MAX_PRESENT_ARGS_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=272">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=275">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
                 <td>
                     <code>16</code>
                 </td>
                 <td><code>int32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_STACK_LAYERS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=34">MAX_STACK_LAYERS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>int32</code></td>
+            <td><p>A maximum of 32 layers per stack is enough for the expected usage of these APIs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
@@ -3250,7 +4664,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=369">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=372">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
