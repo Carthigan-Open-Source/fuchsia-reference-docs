@@ -1377,6 +1377,57 @@ for the tree of Flatland content that are attached to this display. See
 </table>
 
 
+## FlatlandFactory {#FlatlandFactory}
+*Defined in [fuchsia.ui.composition/flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland_factory.fidl;l=28)*
+<p>Factory protocol for spawning regular (untrusted) Flatland sessions.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### CreateFlatland {#FlatlandFactory.CreateFlatland}
+
+<p>Creates a new Flatland session with the specified configuration.</p>
+<p>Clients should optimistically assume connection success and immediately begin pipelining
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a> requests without waiting for this method to return.
+If session creation fails, the <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FlatlandFactory'>FlatlandFactory</a> server closes the
+<code>Flatland</code> session channel and returns a <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FlatlandFactoryError'>FlatlandFactoryError</a>.
+Clients should asynchronously handle this failure and discard their <code>Flatland</code> client
+endpoint.</p>
+<h2>Error</h2>
+<p>Returns a <code>FlatlandFactoryError</code> if the operation fails.</p>
+
+
+
+#### Request {#FlatlandFactory.CreateFlatland_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Flatland'>Flatland</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#FlatlandConfig'>FlatlandConfig</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FlatlandFactory.CreateFlatland_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#FlatlandFactory_CreateFlatland_Result'>FlatlandFactory_CreateFlatland_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ParentViewportWatcher {#ParentViewportWatcher}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=144)*
 <p>A protocol that provides information about the parent Viewport attached to a Flatland instance's
@@ -1849,6 +1900,11 @@ space. They are not gamma-corrected nor premultiplied.</p>
         </tr>
 </table>
 
+### FlatlandFactory_CreateFlatland_Response  {#FlatlandFactory_CreateFlatland_Response data-text="FlatlandFactory_CreateFlatland_Response"}
+*Defined in [fuchsia.ui.composition/flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland_factory.fidl;l=46)*
+
+&lt;EMPTY&gt;
+
 ### HitRegion  {#HitRegion data-text="HitRegion"}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=423)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
@@ -2015,6 +2071,30 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 <td><h3 id="FlatlandError.BAD_HANGING_GET" class="add-link hide-from-toc">BAD_HANGING_GET</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates that the client has overwritten hanging gets in the protocols returned.</p>
+</td>
+        </tr>
+</table>
+
+### FlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FlatlandFactoryError data-text="FlatlandFactoryError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.composition/flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland_factory.fidl;l=16)*
+<p>An error that can occur when using <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FlatlandFactory.CreateFlatland'>FlatlandFactory.CreateFlatland</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="FlatlandFactoryError.INVALID_ARGS">
+<td><h3 id="FlatlandFactoryError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>1</code></td>
+            <td><p>Client provided an invalid configuration, so no Flatland session could be created.</p>
+</td>
+        </tr>
+        <tr id="FlatlandFactoryError.INTERNAL">
+<td><h3 id="FlatlandFactoryError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+            <td><code>2</code></td>
+            <td><p>The server was unable to establish the Flatland session for an unspecified reason
+that is not the client's fault.</p>
 </td>
         </tr>
 </table>
@@ -2295,6 +2375,27 @@ is invalid or if the system is unable to create a new Flatland session.</p>
 
 
 ## **TABLES**
+
+### FlatlandConfig  {#FlatlandConfig data-text="FlatlandConfig"}
+
+
+*Defined in [fuchsia.ui.composition/flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland_factory.fidl;l=8)*
+<p>Configuration parameters for instantiating a regular Flatland session.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FlatlandConfig.use_flatland2">
+<td><h3 id="FlatlandConfig.use_flatland2" class="add-link hide-from-toc">1</h3></td>
+            <td><code>use_flatland2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, opts the session into the Flatland2 API surface and layer data model.
+Defaults to false.</p>
+</td>
+        </tr>
+</table>
 
 ### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
 
@@ -2961,6 +3062,28 @@ equal to 0.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegisterBufferCollectionError'>RegisterBufferCollectionError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### FlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FlatlandFactory_CreateFlatland_Result data-text="FlatlandFactory_CreateFlatland_Result"}
+*Defined in [fuchsia.ui.composition/flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland_factory.fidl;l=46)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="FlatlandFactory_CreateFlatland_Result.response">
+<td><h3 id="FlatlandFactory_CreateFlatland_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FlatlandFactory_CreateFlatland_Response'>FlatlandFactory_CreateFlatland_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="FlatlandFactory_CreateFlatland_Result.err">
+<td><h3 id="FlatlandFactory_CreateFlatland_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FlatlandFactoryError'>FlatlandFactoryError</a></code>
             </td>
             <td></td>
         </tr>
