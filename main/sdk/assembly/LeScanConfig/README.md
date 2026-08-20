@@ -4,6 +4,12 @@ Platform configuration for Bluetooth Low Energy scanning.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="offload_filters_enabled">
+            <td><code>offload_filters_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether offloaded packet filtering is enabled for scanning; bt-host checks for firmware support before actually using the feature. This flag only enables the feature if the firmware also supports it.</td>
+            <td></td>
+        </tr>
         <tr id="active_window">
             <td><code>active_window</code></td>
             <td><code>uint16</code></td>
