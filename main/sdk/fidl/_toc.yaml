@@ -401,6 +401,9 @@ toc:
   - title: fuchsia.hardware.usb.endpoint
     path: /reference/fidl/fuchsia.hardware.usb.endpoint
     version_added: "HEAD"
+  - title: fuchsia.hardware.usb.peripheral
+    path: /reference/fidl/fuchsia.hardware.usb.peripheral
+    version_added: "HEAD"
   - title: fuchsia.hardware.usb.phy
     path: /reference/fidl/fuchsia.hardware.usb.phy
     version_added: "HEAD"

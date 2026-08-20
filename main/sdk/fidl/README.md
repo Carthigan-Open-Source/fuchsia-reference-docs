@@ -544,6 +544,10 @@ by calling <code>OpenClient</code>.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.peripheral/index">fuchsia.hardware.usb.peripheral</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.phy/index">fuchsia.hardware.usb.phy</a></td>
     <td></td>
 </tr>
