@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## MouseSource {#MouseSource}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=26)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=39)*
 <p>A method for a client to receive mouse pointer events.</p>
 <p>The position of a pointer event is defined in the context of a viewport,
 situated in the view. The dimensions of the view and viewport, and their
@@ -65,8 +65,92 @@ parameters apply to successive |MousePointerSample|s until the next
         </tr>
 </table>
 
+## MouseSourceV2 {#MouseSourceV2}
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=89)*
+<p>A push-based reader protocol for a client to receive mouse pointer events.</p>
+<p>Streaming begins automatically on connection. Scenic dispatches mouse
+events in hover fragments, starting with <code>ENTERED</code> and ending with <code>EXITED</code>
+when the cursor leaves a view.</p>
+<p>Flow control and acknowledgment rules:</p>
+<ul>
+<li>The server will not push more than
+<code>MOUSE_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a product-configured
+maximum) events without receiving an acknowledgment from the client.
+The server (Scenic) will throttle event delivery when unacknowledged
+events in flight reach this limit.</li>
+<li>Clients should send acknowledgments periodically (e.g. before reaching
+the limit, such as within 20 remaining credits) to avoid being throttled.</li>
+<li>No head-of-line blocking: Because channels and credit limits are
+independent per-view, a slow client that fails to acknowledge <code>EXITED</code>
+events only blocks its own channel. Scenic can immediately start pushing
+events to the newly hovered client on its own channel.</li>
+</ul>
+<p>The position of a pointer event is defined in the context of a viewport,
+situated in the view, identical to <a class='link' href='#MouseSource'>MouseSource</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### AcknowledgeEvents {#MouseSourceV2.AcknowledgeEvents}
+
+<p>Acknowledges receipt of events up to <code>last_acknowledged_event_stamp</code>.</p>
+<p>This grants the server "credits" to send more events. All events sent
+with a <code>last_event_stamp</code> less than or equal to
+<code>last_acknowledged_event_stamp</code> are considered acknowledged.</p>
+<p>The server (Scenic) will throttle event delivery when unacknowledged
+events in flight reach <code>MOUSE_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a
+product-configured maximum). Clients should send acknowledgments
+periodically (e.g. before reaching the limit, such as within 20
+remaining credits) to avoid being throttled.</p>
+<p><code>last_acknowledged_event_stamp</code> must be strictly increasing.
+Non-compliance results in channel closure.</p>
+
+
+
+#### Request {#MouseSourceV2.AcknowledgeEvents_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>last_acknowledged_event_stamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+### OnMouseEvents {#MouseSourceV2.OnMouseEvents}
+
+<p>Pushes mouse pointer events from the server to the client.</p>
+<p>Streaming begins automatically on connection. The server will not push
+more than <code>MOUSE_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a
+product-configured maximum) events without receiving an acknowledgment.
+The server will throttle event delivery when unacknowledged events in
+flight reach this limit.</p>
+
+
+
+
+#### Response {#MouseSourceV2.OnMouseEvents_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MouseEvent'>MouseEvent</a>&gt;:128</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>last_event_stamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
 ## TouchSource {#TouchSource}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=25)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=38)*
 <p>A method for a client to receive touch events and respond in a global
 gesture disambiguation protocol.</p>
 <p>The position of a touch event is defined in the context of a viewport,
@@ -185,11 +269,108 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
         </tr>
 </table>
 
+## TouchSourceV2 {#TouchSourceV2}
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=142)*
+<p>A push-based reader protocol for a client to receive touch events.</p>
+<p>Does not support cooperative gesture disambiguation (always-consume model).
+If Scenic has a mix of V1 and V2 clients contesting the same touch
+interaction in the view tree, Scenic's gesture arena will implicitly treat
+the V2 client as if it immediately responded <code>YES</code> (claim ownership) to all
+pointer samples. Gesture ownership is then resolved using standard priority
+rules against other V1 clients' explicit responses (like <code>YES</code>, <code>MAYBE</code>, or
+<code>HOLD</code>).</p>
+<p>Clients requiring cooperative gesture disambiguation or augmentation (such
+as the accessibility subsystem using <code>LocalHit</code>) must continue using the
+pull-based <a class='link' href='#TouchSource'>TouchSource</a> protocol instead.</p>
+<p>Flow control and acknowledgment rules:</p>
+<ul>
+<li>The server will not push more than
+<code>TOUCH_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a product-configured
+maximum) events without receiving an acknowledgment from the client.
+The server (Scenic) will throttle event delivery when unacknowledged
+events in flight reach this limit.</li>
+<li>Clients should send acknowledgments periodically (e.g. before reaching
+the limit, such as within 20 remaining credits) to avoid being throttled.</li>
+<li>No head-of-line blocking: Because channels and credit limits are
+independent per-view, a slow client that fails to acknowledge terminal
+events only blocks its own channel. Scenic can immediately start pushing
+events to other views on their own channels.</li>
+</ul>
+<p>Like <a class='link' href='#TouchSource'>TouchSource</a>, Scenic only dispatches touch events to the
+<code>TouchSourceV2</code> channel if the touch coordinate successfully intersects one
+of the view's active hit regions (determined via Scenic's global hit
+testing). If the hit test fails or targets a different view, no touch events
+are routed to this client's <code>TouchSourceV2</code> channel, preserving the security
+containment boundaries of the Fuchsia UI system.</p>
+<p>The position of a touch event is defined in the context of a viewport,
+situated in the view, identical to <a class='link' href='#TouchSource'>TouchSource</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### AcknowledgeEvents {#TouchSourceV2.AcknowledgeEvents}
+
+<p>Acknowledges receipt of events up to <code>last_acknowledged_event_stamp</code>.</p>
+<p>This grants the server "credits" to send more events. All events sent
+with a <code>last_event_stamp</code> less than or equal to
+<code>last_acknowledged_event_stamp</code> are considered acknowledged.</p>
+<p>The server (Scenic) will throttle event delivery when unacknowledged
+events in flight reach <code>TOUCH_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a
+product-configured maximum). Clients should send acknowledgments
+periodically (e.g. before reaching the limit, such as within 20
+remaining credits) to avoid being throttled.</p>
+<p><code>last_acknowledged_event_stamp</code> must be strictly increasing.
+Non-compliance results in channel closure.</p>
+
+
+
+#### Request {#TouchSourceV2.AcknowledgeEvents_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>last_acknowledged_event_stamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+### OnTouchEvents {#TouchSourceV2.OnTouchEvents}
+
+<p>Pushes touch events from the server to the client.</p>
+<p>Streaming begins automatically on connection. The server will not push
+more than <code>TOUCH_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</code> (or a
+product-configured maximum) events without receiving an acknowledgment.
+The server will throttle event delivery when unacknowledged events in
+flight reach this limit.</p>
+
+
+
+
+#### Response {#TouchSourceV2.OnTouchEvents_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TouchEvent'>TouchEvent</a>&gt;:128</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>last_event_stamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=220)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=289)*
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
@@ -217,7 +398,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 </table>
 
 ### MouseSourceWatchResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseSourceWatchResponse data-text="MouseSourceWatchResponse"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=60)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=129)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -268,7 +449,7 @@ coordinates.</li>
 </table>
 
 ### TouchInteractionId  {#TouchInteractionId data-text="TouchInteractionId"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=204)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=288)*
 <p>A unique identifier for a "interaction" of touch events in an event stream.
 Touch events are observed as a succession of interactions, as fingers engage
 and disengage with the display.</p>
@@ -322,7 +503,7 @@ most one open interaction at a time.</p>
 </table>
 
 ### TouchInteractionResult  {#TouchInteractionResult data-text="TouchInteractionResult"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=234)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=318)*
 <p>The result of gesture disambiguation for a interaction of touch events, sent
 from server to client.</p>
 
@@ -349,7 +530,7 @@ from server to client.</p>
 </table>
 
 ### TouchSourceWatchResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchSourceWatchResponse data-text="TouchSourceWatchResponse"}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=98)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=182)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -475,7 +656,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus data-text="MouseViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=230)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=299)*
 <p>A description of mouse event stream's relationship to this view.</p>
 
 <table>
@@ -497,7 +678,7 @@ Type: <code>uint32</code>
 ### TouchInteractionStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchInteractionStatus data-text="TouchInteractionStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=244)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=328)*
 <p>A description of the interaction's relationship to this client.</p>
 
 <table>
@@ -519,7 +700,7 @@ Type: <code>uint32</code>
 ### TouchResponseType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchResponseType data-text="TouchResponseType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=273)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=357)*
 <p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
 <p>The responses are based on the idea of an ownership claim on a interaction.
@@ -618,7 +799,7 @@ priority over lower-priority "yes" claims.</p>
 ### MouseDeviceInfo  {#MouseDeviceInfo data-text="MouseDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=218)*
 <p>Information about a device that issues a mouse event stream.</p>
 
 <table>
@@ -674,7 +855,7 @@ Required.</p>
 ### MouseEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MouseEvent data-text="MouseEvent"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=103)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=172)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -767,7 +948,7 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample  {#MousePointerSample data-text="MousePointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=179)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=248)*
 <p>A description of each sampled data point in a mouse event stream.</p>
 <p><code>MousePointerSample</code> may bundle multiple state changes into one event.
 For example, if user scrolls mouse wheel and presses the left buttton
@@ -870,7 +1051,7 @@ on non precision scroll device for smooth scrolling.</p>
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=176)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=260)*
 <p>Information about a device that issues touch event streams.</p>
 
 <table>
@@ -892,7 +1073,7 @@ Required.</p>
 ### TouchEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchEvent data-text="TouchEvent"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=138)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=222)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -983,7 +1164,7 @@ component boundaries or abstraction layers.</p>
 ### TouchPointerSample  {#TouchPointerSample data-text="TouchPointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=221)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=305)*
 <p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
 
@@ -1021,7 +1202,7 @@ All fields are required.</p>
 ### TouchResponse  {#TouchResponse data-text="TouchResponse"}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=256)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=340)*
 <p>A feedback event per |Event|, sent from client to server.</p>
 <p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
 the server expects an empty |TouchResponse| table.</p>
@@ -1065,6 +1246,23 @@ component boundaries or abstraction layers.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+        <tr id="MOUSE_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=23">MOUSE_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</a></td>
+                <td>
+                    <code>150</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The default maximum number of unacknowledged events allowed in flight for
+<a class='link' href='#MouseSourceV2'>MouseSourceV2</a>.</p>
+<p>Reflects approximately 0.625 seconds (625ms) of buffered events for a typical
+240Hz sensor sampling rate.</p>
+<p>The server (Scenic) will throttle event delivery when unacknowledged events
+in flight reach this limit. Clients should send acknowledgments periodically
+(e.g. before reaching the limit, such as within 20 remaining credits) to
+avoid being throttled.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="TOUCH_MAX_EVENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=8">TOUCH_MAX_EVENT</a></td>
                 <td>
@@ -1072,6 +1270,23 @@ component boundaries or abstraction layers.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="TOUCH_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=21">TOUCH_SOURCE_V2_MAX_UNACKNOWLEDGED_EVENTS</a></td>
+                <td>
+                    <code>150</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The default maximum number of unacknowledged events allowed in flight for
+<a class='link' href='#TouchSourceV2'>TouchSourceV2</a>.</p>
+<p>Reflects approximately 0.625 seconds (625ms) of buffered events for a typical
+240Hz touch sensor sampling rate.</p>
+<p>The server (Scenic) will throttle event delivery when unacknowledged events
+in flight reach this limit. Clients should send acknowledgments periodically
+(e.g. before reaching the limit, such as within 20 remaining credits) to
+avoid being throttled.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
 </table>
 
@@ -1100,7 +1315,7 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotion">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=170">RelativeMotion</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=239">RelativeMotion</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The relative motion performed by a mouse device.</p>
@@ -1111,7 +1326,7 @@ component boundaries or abstraction layers.</p>
 </td>
         </tr>
         <tr id="RelativeMotionRange">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=146">RelativeMotionRange</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=215">RelativeMotionRange</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>

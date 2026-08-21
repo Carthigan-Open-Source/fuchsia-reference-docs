@@ -126,7 +126,7 @@ a ViewRef for that View.</p>
 </table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=448)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=464)*
 <p>Each Flatland session contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
@@ -2299,7 +2299,7 @@ Unlike classic <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1114)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1130)*
 <p>This API connects to the singleton "primary display", and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -2905,7 +2905,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 &lt;EMPTY&gt;
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=426)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=442)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
 <table>
@@ -3216,7 +3216,7 @@ that is not the client's fault.</p>
 ### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction data-text="HitTestInteraction"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=414)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=430)*
 <p>The kind of hit test interaction expected for a hit region.</p>
 
 <table>
@@ -4286,7 +4286,9 @@ used in View creation as the "requestor" ViewRef.</p>
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a></code>
             </td>
-            <td><p>Receive touch events that are associated with a View.</p>
+            <td><p>Receive touch events that are associated with a View.
+Mutually exclusive with <code>touch_source_v2</code>. Providing both will result in
+a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
 </td>
         </tr>
         <tr id="ViewBoundProtocols.mouse_source">
@@ -4295,7 +4297,33 @@ used in View creation as the "requestor" ViewRef.</p>
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a></code>
             </td>
-            <td><p>Receive mouse events that are associated with a View.</p>
+            <td><p>Receive mouse events that are associated with a View.
+Mutually exclusive with <code>mouse_source_v2</code>. Providing both will result in
+a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
+</td>
+        </tr>
+        <tr id="ViewBoundProtocols.touch_source_v2">
+<td><h3 id="ViewBoundProtocols.touch_source_v2" class="add-link hide-from-toc">5</h3></td>
+            <td><code>touch_source_v2</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSourceV2'>TouchSourceV2</a></code>
+            </td>
+            <td><p>Receive touch events that are associated with a View.
+Mutually exclusive with <code>touch_source</code>. Providing both will result in
+a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="ViewBoundProtocols.mouse_source_v2">
+<td><h3 id="ViewBoundProtocols.mouse_source_v2" class="add-link hide-from-toc">6</h3></td>
+            <td><code>mouse_source_v2</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSourceV2'>MouseSourceV2</a></code>
+            </td>
+            <td><p>Receive mouse events that are associated with a View.
+Mutually exclusive with <code>mouse_source</code>. Providing both will result in
+a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -4631,7 +4659,7 @@ beyond this limit using <a class='link' href='#AddChild'>AddChild</a>.</p>
 </td>
         </tr>
         <tr id="MAX_HIT_REGION_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=411">MAX_HIT_REGION_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=427">MAX_HIT_REGION_COUNT</a></td>
                 <td>
                     <code>64</code>
                 </td>
