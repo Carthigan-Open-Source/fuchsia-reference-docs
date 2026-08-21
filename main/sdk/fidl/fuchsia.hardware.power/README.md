@@ -520,12 +520,30 @@ Type: <code>uint32</code>
 Used to associate power consumers that belong to the same power domain.</p>
 </td>
         </tr>
+        <tr id="Domain.name">
+<td><h3 id="Domain.name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="Domain.global_id">
+<td><h3 id="Domain.global_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>global_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DomainMetadata  {#DomainMetadata data-text="DomainMetadata"}
 
 
-*Defined in [fuchsia.hardware.power/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/metadata.fidl;l=16)*
+*Defined in [fuchsia.hardware.power/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/metadata.fidl;l=22)*
 <p>Passed to the power core driver in metadata.</p>
 
 <table>
