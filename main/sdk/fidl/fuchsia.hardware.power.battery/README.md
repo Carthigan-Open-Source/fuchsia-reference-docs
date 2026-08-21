@@ -65,6 +65,10 @@ Charging operations are managed separately via <a class='link' href='../fuchsia.
 
 <p>Hanging get for status updates.
 See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Source.Watch'>Source.Watch</a> for semantics.</p>
+<h1>Errors</h1>
+<ul>
+<li><code>ALREADY_BOUND</code> if <code>Watch</code> is called before the previous call completes.</li>
+</ul>
 
 
 
@@ -139,7 +143,7 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 </table>
 
 ### Battery_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Battery_Watch_Response data-text="Battery_Watch_Response"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=89)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=93)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -448,7 +452,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Battery_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Battery_Watch_Result data-text="Battery_Watch_Result"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=89)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=93)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Battery_Watch_Result.response">
@@ -456,6 +460,14 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Battery_Watch_Response'>Battery_Watch_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Battery_Watch_Result.err">
+<td><h3 id="Battery_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -476,18 +488,18 @@ Type: <code>uint32</code>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=95)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=99)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="battery">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=96">battery</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=100">battery</a></td>
             <td>
                 <code>fuchsia.hardware.power.battery/Battery</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="power_source">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=97">power_source</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=101">power_source</a></td>
             <td>
                 <code>fuchsia.hardware.power.source/Source</code>
             </td>

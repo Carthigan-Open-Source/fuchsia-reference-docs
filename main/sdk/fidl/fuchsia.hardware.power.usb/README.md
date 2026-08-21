@@ -93,6 +93,10 @@
 
 <p>Hanging get for status updates.
 See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Source.Watch'>Source.Watch</a> for semantics.</p>
+<h1>Errors</h1>
+<ul>
+<li><code>ALREADY_BOUND</code> if <code>Watch</code> is called before the previous call completes.</li>
+</ul>
 
 
 
@@ -172,7 +176,7 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 &lt;EMPTY&gt;
 
 ### UsbSource_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#UsbSource_Watch_Response data-text="UsbSource_Watch_Response"}
-*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=47)*
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=51)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -339,7 +343,7 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 </table>
 
 ### UsbSource_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#UsbSource_Watch_Result data-text="UsbSource_Watch_Result"}
-*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=47)*
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=51)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbSource_Watch_Result.response">
@@ -347,6 +351,14 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#UsbSource_Watch_Response'>UsbSource_Watch_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="UsbSource_Watch_Result.err">
+<td><h3 id="UsbSource_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -367,18 +379,18 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=53)*
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=57)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="usb">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=54">usb</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=58">usb</a></td>
             <td>
                 <code>fuchsia.hardware.power.usb/UsbSource</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="power_source">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=55">power_source</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=59">power_source</a></td>
             <td>
                 <code>fuchsia.hardware.power.source/Source</code>
             </td>

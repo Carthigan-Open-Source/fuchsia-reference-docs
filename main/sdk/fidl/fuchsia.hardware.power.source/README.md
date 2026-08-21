@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=79)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=81)*
 
 
 ### GetSpec {#Source.GetSpec}
@@ -132,6 +132,10 @@ process a critical power event.</li>
 <li><code>wake_lease</code>: An optional lease token provided if the change triggered
 a <code>wake_on</code> condition and the server is maintaining system state.</li>
 </ul>
+<p>Errors:</p>
+<ul>
+<li><code>ALREADY_BOUND</code>: If the source is already being watched.</li>
+</ul>
 
 
 
@@ -176,7 +180,7 @@ a <code>wake_on</code> condition and the server is maintaining system state.</li
 ## **STRUCTS**
 
 ### Source_GetSpec_Response  {#Source_GetSpec_Response data-text="Source_GetSpec_Response"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=81)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=83)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -191,7 +195,7 @@ a <code>wake_on</code> condition and the server is maintaining system state.</li
 </table>
 
 ### Source_GetStatus_Response  {#Source_GetStatus_Response data-text="Source_GetStatus_Response"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=86)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=88)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -206,12 +210,12 @@ a <code>wake_on</code> condition and the server is maintaining system state.</li
 </table>
 
 ### Source_SetRole_Response  {#Source_SetRole_Response data-text="Source_SetRole_Response"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=98)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
 ### Source_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Source_Watch_Response data-text="Source_Watch_Response"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=140)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=145)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -260,6 +264,12 @@ Type: <code>uint32</code>
 <td><h3 id="Error.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>3</code></td>
             <td><p>One or more arguments provided to the method were invalid.</p>
+</td>
+        </tr>
+        <tr id="Error.ALREADY_BOUND">
+<td><h3 id="Error.ALREADY_BOUND" class="add-link hide-from-toc">ALREADY_BOUND</h3></td>
+            <td><code>4</code></td>
+            <td><p>Source is already being watched.</p>
 </td>
         </tr>
 </table>
@@ -353,7 +363,7 @@ Type: <code>uint32</code>
 ### Spec  {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=53)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=55)*
 <p>Static hardware characteristics of a power source.</p>
 
 <table>
@@ -408,7 +418,7 @@ Type: <code>uint32</code>
 ### Status  {#Status data-text="Status"}
 
 
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=67)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=69)*
 <p>Dynamic status of a power source.</p>
 
 <table>
@@ -499,7 +509,7 @@ Positive means flowing out (if Source) or in (if Sink).</p>
 </table>
 
 ### Source_GetSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Source_GetSpec_Result data-text="Source_GetSpec_Result"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=81)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=83)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Source_GetSpec_Result.response">
@@ -529,7 +539,7 @@ Positive means flowing out (if Source) or in (if Sink).</p>
 </table>
 
 ### Source_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Source_GetStatus_Result data-text="Source_GetStatus_Result"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=86)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=88)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Source_GetStatus_Result.response">
@@ -559,7 +569,7 @@ Positive means flowing out (if Source) or in (if Sink).</p>
 </table>
 
 ### Source_SetRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Source_SetRole_Result data-text="Source_SetRole_Result"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=98)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Source_SetRole_Result.response">
@@ -589,7 +599,7 @@ Positive means flowing out (if Source) or in (if Sink).</p>
 </table>
 
 ### Source_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Source_Watch_Result data-text="Source_Watch_Result"}
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=140)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Source_Watch_Result.response">
@@ -597,6 +607,14 @@ Positive means flowing out (if Source) or in (if Sink).</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Source_Watch_Response'>Source_Watch_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Source_Watch_Result.err">
+<td><h3 id="Source_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
@@ -617,11 +635,11 @@ Positive means flowing out (if Source) or in (if Sink).</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=146)*
+*Defined in [fuchsia.hardware.power.source/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=151)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="source">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=147">source</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.source/source.fidl;l=152">source</a></td>
             <td>
                 <code>fuchsia.hardware.power.source/Source</code>
             </td>
