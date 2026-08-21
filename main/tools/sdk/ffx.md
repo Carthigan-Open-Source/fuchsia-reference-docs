@@ -78,6 +78,7 @@ __Subcommands__ | &nbsp;
 | [test](#ffx_test) | Run test suite
 | [trace](#ffx_trace) | Collect, aggregate, and visualize traces
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
+| [usb](#ffx_usb) | Collect and view telemetry for USB controllers and devices
 | [usb-driver](#ffx_usb-driver) | Drive USB devices to/from ffx
 | [verify-ssh-keys](#ffx_verify-ssh-keys) | Check target access keys in $FUCHSIA_DIR, ~/.ssh, or agent.
 | [version](#ffx_version) | Print out ffx tool and daemon versions
@@ -20413,6 +20414,29 @@ __Options__ | &nbsp;
 | <nobr>--data</nobr> | path to snapshot.zip or uncompressed dir
 | <nobr>--tag</nobr> | adds an action tags to include
 | <nobr>--exclude-tag</nobr> | adds an action tags to exclude
+
+
+
+
+
+
+
+
+
+
+## usb {#ffx_usb}
+
+Collect and view telemetry for USB controllers and devices
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx usb
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
 
 
 
