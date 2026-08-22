@@ -20430,13 +20430,42 @@ Collect and view telemetry for USB controllers and devices
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx usb
+Usage:  ffx usb [subcommand...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [diagnostics](#ffx_usb_diagnostics) | Inspect USB health and diagnostics on the target device
+
+
+
+
+
+
+
+
+### diagnostics {#ffx_usb_diagnostics}
+
+Inspect USB health and diagnostics on the target device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx usb diagnostics [-H] [-i] [-a]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-H, --health</nobr> | query and print the fuchsia.usb.policy.Health report (default mode if no flags are specified)
+| <nobr>-i, --inspect</nobr> | query and print device-side USB Inspect diagnostics
+| <nobr>-a, --all</nobr> | query and print all available USB diagnostics (both health and inspect)
 
 
 
