@@ -20456,7 +20456,7 @@ Inspect USB health and diagnostics on the target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx usb diagnostics [-H] [-i] [-a]
+Usage:  ffx usb diagnostics [-H] [-i] [-a] [-v]
 
 ```
 
@@ -20466,6 +20466,7 @@ __Options__ | &nbsp;
 | <nobr>-H, --health</nobr> | query and print the fuchsia.usb.policy.Health report (default mode if no flags are specified)
 | <nobr>-i, --inspect</nobr> | query and print device-side USB Inspect diagnostics
 | <nobr>-a, --all</nobr> | query and print all available USB diagnostics (both health and inspect)
+| <nobr>-v, --verbose</nobr> | print verbose health details
 
 
 
