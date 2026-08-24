@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=101)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=106)*
 
 
 ### ConnectGpio {#Debug.ConnectGpio}
@@ -97,7 +97,7 @@
 </table>
 
 ## Pin {#Pin}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=63)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=68)*
 
 
 ### Configure {#Pin.Configure}
@@ -137,7 +137,7 @@ without making any changes.</p>
 </table>
 
 ## PinStates {#PinStates}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=79)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=84)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -183,22 +183,22 @@ leaving the pins in a partially configured state.</li>
 ## **STRUCTS**
 
 ### Debug_ConnectGpio_Response  {#Debug_ConnectGpio_Response data-text="Debug_ConnectGpio_Response"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=117)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=122)*
 
 &lt;EMPTY&gt;
 
 ### Debug_ConnectPin_Response  {#Debug_ConnectPin_Response data-text="Debug_ConnectPin_Response"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=112)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
 ### PinStates_SelectState_Response  {#PinStates_SelectState_Response data-text="PinStates_SelectState_Response"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=89)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=94)*
 
 &lt;EMPTY&gt;
 
 ### Pin_Configure_Response  {#Pin_Configure_Response data-text="Pin_Configure_Response"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=73)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=78)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -358,12 +358,23 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 </td>
         </tr>
+        <tr id="Configuration.drive_strength">
+<td><h3 id="Configuration.drive_strength" class="add-link hide-from-toc">9</h3></td>
+            <td><code>drive_strength</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The pin drive strength. Interpretation is controller dependent. Either <code>drive_strength_ua</code>
+or <code>drive_strength</code> can be specified, but not both.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### DebugGetPropertiesResponse  {#DebugGetPropertiesResponse data-text="DebugGetPropertiesResponse"}
 
 
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=103)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=108)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -391,7 +402,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 ## **UNIONS**
 
 ### Debug_ConnectGpio_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ConnectGpio_Result data-text="Debug_ConnectGpio_Result"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=117)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Debug_ConnectGpio_Result.response">
@@ -413,7 +424,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 </table>
 
 ### Debug_ConnectPin_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ConnectPin_Result data-text="Debug_ConnectPin_Result"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=112)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Debug_ConnectPin_Result.response">
@@ -435,7 +446,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 </table>
 
 ### PinStates_SelectState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PinStates_SelectState_Result data-text="PinStates_SelectState_Result"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=89)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=94)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PinStates_SelectState_Result.response">
@@ -457,7 +468,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 </table>
 
 ### Pin_Configure_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Pin_Configure_Result data-text="Pin_Configure_Result"}
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=73)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Pin_Configure_Result.response">
@@ -519,11 +530,11 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=120)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=125)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=121">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=126">device</a></td>
             <td>
                 <code>fuchsia.hardware.pin/Debug</code>
             </td>
@@ -532,11 +543,11 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 </table>
 ### PinStatesService {#PinStatesService data-text="PinStatesService"}
 
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=97)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=102)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=98">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=103">device</a></td>
             <td>
                 <code>fuchsia.hardware.pin/PinStates</code>
             </td>
@@ -545,11 +556,11 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=92)*
+*Defined in [fuchsia.hardware.pin/pin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=97)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=93">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pin/pin.fidl;l=98">device</a></td>
             <td>
                 <code>fuchsia.hardware.pin/Pin</code>
             </td>
