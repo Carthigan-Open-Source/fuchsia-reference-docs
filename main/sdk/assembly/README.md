@@ -593,10 +593,6 @@ This also includes configuration for those packages:
     <td>The Product-provided configuration details.</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/ProprietaryTee">ProprietaryTee</a></td>
-    <td>Configuration of TEE stack with product-provided components that use custom proprietary TEE protocols.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/RecoveryConfig">RecoveryConfig</a></td>
     <td>Platform configuration options for recovery.</td>
 </tr>
