@@ -24,4 +24,10 @@ This is privacy and security sensitive, rarely used, and always set to false on 
             <td>Controls the duration in between snapshots on fuchsia.diagnostics.ArchiveAccessor.previous_boot that get recorded to disk.</td>
             <td></td>
         </tr>
+        <tr id="low_battery_threshold_percent">
+            <td><code>low_battery_threshold_percent</code></td>
+            <td><code>uint64</code></td>
+            <td>Battery percentage threshold to trigger an inspect snapshot.</td>
+            <td></td>
+        </tr>
 </table>
