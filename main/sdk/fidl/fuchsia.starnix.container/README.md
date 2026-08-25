@@ -208,6 +208,34 @@ as components with the <code>starnix_container</code> runner.</p>
 </table>
 
 
+## Info {#Info}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=113)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetJobKoid {#Info.GetJobKoid}
+
+<p>Returns the Zircon job KOID of the container.</p>
+
+
+
+#### Request {#Info.GetJobKoid_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Info.GetJobKoid_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Info_GetJobKoid_Result'>Info_GetJobKoid_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -521,6 +549,23 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### Info_GetJobKoid_Response  {#Info_GetJobKoid_Response data-text="Info_GetJobKoid_Response"}
+
+
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=115)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Info_GetJobKoid_Response.koid">
+<td><h3 id="Info_GetJobKoid_Response.koid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### VmoReference  {#VmoReference data-text="VmoReference"}
 
 
@@ -718,6 +763,28 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Controller_SpawnConsole_Result.framework_err">
 <td><h3 id="Controller_SpawnConsole_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Info_GetJobKoid_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Info_GetJobKoid_Result data-text="Info_GetJobKoid_Result"}
+*Defined in [fuchsia.starnix.container/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.container/controller.fidl;l=115)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Info_GetJobKoid_Result.response">
+<td><h3 id="Info_GetJobKoid_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Info_GetJobKoid_Response'>Info_GetJobKoid_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Info_GetJobKoid_Result.framework_err">
+<td><h3 id="Info_GetJobKoid_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
