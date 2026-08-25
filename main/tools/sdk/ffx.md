@@ -3282,7 +3282,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#ffx_config_add) | add config value the end of an array
 | [analytics](#ffx_config_analytics) | enable or disable analytics
-| [check-ssh-keys](#ffx_config_check-ssh-keys) | check the ssh key configuration and create keys if needed.
+| [check-ssh-keys](#ffx_config_check-ssh-keys) | check the ssh key configuration.
 | [env](#ffx_config_env) | list environment settings
 | [get](#ffx_config_get) | display config values
 | [remove](#ffx_config_remove) | remove user level config values
@@ -3444,17 +3444,18 @@ __Options__ | &nbsp;
 
 ### check-ssh-keys {#ffx_config_check-ssh-keys}
 
-check the ssh key configuration and create keys if needed.
+check the ssh key configuration.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx config check-ssh-keys
+Usage:  ffx config check-ssh-keys [--create]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--create</nobr> | create ssh keys if they do not exist
 
 
 
