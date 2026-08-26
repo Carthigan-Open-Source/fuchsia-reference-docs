@@ -948,40 +948,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Bus
-  - PCI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bus-pci
-  path: //src/devices/bus/drivers/pci
-  short_description: PCI bus driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - PCI
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: pci_fake
-  path: //src/devices/bus/drivers/pci/test
-  short_description: PCI fake test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - PCI
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: pci_protocol_test_driver
-  path: //src/devices/bus/drivers/pci/test
-  short_description: PCI protocol test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
   - Platform
   families: []
   manufacturer: ''
@@ -1485,6 +1451,40 @@ drivers_documentation:
   name: skip-block
   path: //src/devices/nand/drivers/skip-block
   short_description: NAND skip bad blocks driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bus-pci
+  path: //src/devices/pci/drivers/pci
+  short_description: PCI bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: pci_fake
+  path: //src/devices/pci/drivers/pci/test
+  short_description: PCI fake test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: pci_protocol_test_driver
+  path: //src/devices/pci/drivers/pci/test
+  short_description: PCI protocol test driver
   supported_system_configurations: []
 - areas:
   - Power
