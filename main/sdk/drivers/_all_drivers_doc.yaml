@@ -2043,6 +2043,15 @@ drivers_documentation:
   short_description: Driver Framework driver runtime test driver
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: debug_fidl
+  path: //src/devices/tests/eval/debug_fidl_connection
+  short_description: Driver to serve FIDL for debugging test
+  supported_system_configurations: []
+- areas:
   - Test
   families:
   - test
@@ -2063,6 +2072,17 @@ drivers_documentation:
   name: fake-board
   path: //src/devices/tests/eval/devicetree/fake-board
   short_description: Fake board driver for devicetree evaluation
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Google
+  models:
+  - probe-gpio
+  name: probe_gpio_driver
+  path: //src/devices/tests/eval/probe_gpio_driver
+  short_description: Probe GPIO Driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
