@@ -637,7 +637,7 @@ Type: <code>uint8</code>
 ### ApfPacketFilterSupport  {#ApfPacketFilterSupport data-text="ApfPacketFilterSupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=147)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=151)*
 <p>Android Packet Filter (APF) support.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
 
@@ -735,7 +735,7 @@ fuchsia.hardware.ethernet/EthernetFeature.</p>
 ### DfsFeature  {#DfsFeature data-text="DfsFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=131)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=135)*
 <p>Dynamic Frequency Selection.
 See IEEE 802.11-2016 11.9.
 This is a spectrum management feature, usable for fullmac or softmac.</p>
@@ -866,7 +866,7 @@ See IEEE 802.11-2016 10.</p>
 ### MfpFeature  {#MfpFeature data-text="MfpFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=107)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=111)*
 <p>Management Frame Protection.
 See IEEE 802.11-2016 4.5.4.9.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -886,7 +886,7 @@ This is a security feature, usable for fullmac or softmac.</p>
 ### OweFeature  {#OweFeature data-text="OweFeature"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=115)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=119)*
 <p>Opportunistic Wireless Encryption.
 See RFC 8110.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -985,6 +985,17 @@ This is a security feature, usable for fullmac or softmac.</p>
 In the SME handler case, this just means passing through SAE frames
 with the SAE_HASH_TO_ELEMENT status code.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
+</td>
+        </tr>
+        <tr id="SaeFeature.pmksa_caching_supported">
+<td><h3 id="SaeFeature.pmksa_caching_supported" class="add-link hide-from-toc">4</h3></td>
+            <td><code>pmksa_caching_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the driver enables PMKSA caching during SAE, in which
+case it will append a new PMKID to the RSNE in the association request.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1170,7 +1181,7 @@ of the match sets will be reported.</p>
 ### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=121)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=125)*
 <p>Features related to security / access control and data confidentiality.
 See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 
@@ -1206,7 +1217,7 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 ### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
 
 
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=141)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=145)*
 <p>Features related to spectrum management.
 See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
