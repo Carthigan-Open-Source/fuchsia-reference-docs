@@ -451,6 +451,49 @@ transport.</p>
         </tr>
 </table>
 
+### CreateVmo {#FDomain.CreateVmo}
+
+<p>Create a new VMO in this FDomain.</p>
+
+
+
+#### Request {#FDomain.CreateVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#VmoOptions'>VmoOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.CreateVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_CreateVmo_Result'>Vmo_CreateVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Duplicate {#FDomain.Duplicate}
 
 <p>Duplicate a handle.</p>
@@ -554,6 +597,68 @@ fuchsia.io.Directory. Can be used to "bootstrap" the FDomain.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#FDomain_GetNamespace_Result'>FDomain_GetNamespace_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetVmoSize {#FDomain.GetVmoSize}
+
+<p>Get the size of a VMO in bytes.</p>
+
+
+
+#### Request {#FDomain.GetVmoSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.GetVmoSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoSize_Result'>Vmo_GetVmoSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetVmoStreamSize {#FDomain.GetVmoStreamSize}
+
+<p>Get the stream size of a VMO in bytes.</p>
+
+
+
+#### Request {#FDomain.GetVmoStreamSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.GetVmoStreamSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoStreamSize_Result'>Vmo_GetVmoStreamSize_Result</a></code>
             </td>
         </tr>
 </table>
@@ -809,6 +914,49 @@ event indicates the handle is closed.</p>
         </tr>
 </table>
 
+### ReadVmo {#FDomain.ReadVmo}
+
+<p>Read data from a VMO.</p>
+
+
+
+#### Request {#FDomain.ReadVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.ReadVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_ReadVmo_Result'>Vmo_ReadVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Replace {#FDomain.Replace}
 
 <p>Close a handle and replace it with a new one with possibly different
@@ -892,6 +1040,80 @@ rights.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Socket_SetSocketDisposition_Result'>Socket_SetSocketDisposition_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetVmoSize {#FDomain.SetVmoSize}
+
+<p>Set the size of a VMO in bytes.</p>
+
+
+
+#### Request {#FDomain.SetVmoSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.SetVmoSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoSize_Result'>Vmo_SetVmoSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetVmoStreamSize {#FDomain.SetVmoStreamSize}
+
+<p>Set the stream size of a VMO in bytes.</p>
+
+
+
+#### Request {#FDomain.SetVmoStreamSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.SetVmoStreamSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoStreamSize_Result'>Vmo_SetVmoStreamSize_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1100,6 +1322,49 @@ occurred.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Socket_WriteSocket_Result'>Socket_WriteSocket_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WriteVmo {#FDomain.WriteVmo}
+
+<p>Write data to a VMO.</p>
+
+
+
+#### Request {#FDomain.WriteVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#FDomain.WriteVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_WriteVmo_Result'>Vmo_WriteVmo_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1357,6 +1622,277 @@ occurred.</p>
         </tr>
 </table>
 
+## Vmo {#Vmo}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=17)*
+<p>FDomain operations on VMOs (Virtual Memory Objects).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### CreateVmo {#Vmo.CreateVmo}
+
+<p>Create a new VMO in this FDomain.</p>
+
+
+
+#### Request {#Vmo.CreateVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#VmoOptions'>VmoOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#NewHandleId'>NewHandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.CreateVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_CreateVmo_Result'>Vmo_CreateVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetVmoSize {#Vmo.GetVmoSize}
+
+<p>Get the size of a VMO in bytes.</p>
+
+
+
+#### Request {#Vmo.GetVmoSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.GetVmoSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoSize_Result'>Vmo_GetVmoSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetVmoStreamSize {#Vmo.GetVmoStreamSize}
+
+<p>Get the stream size of a VMO in bytes.</p>
+
+
+
+#### Request {#Vmo.GetVmoStreamSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.GetVmoStreamSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoStreamSize_Result'>Vmo_GetVmoStreamSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ReadVmo {#Vmo.ReadVmo}
+
+<p>Read data from a VMO.</p>
+
+
+
+#### Request {#Vmo.ReadVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.ReadVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_ReadVmo_Result'>Vmo_ReadVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetVmoSize {#Vmo.SetVmoSize}
+
+<p>Set the size of a VMO in bytes.</p>
+
+
+
+#### Request {#Vmo.SetVmoSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.SetVmoSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoSize_Result'>Vmo_SetVmoSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### SetVmoStreamSize {#Vmo.SetVmoStreamSize}
+
+<p>Set the stream size of a VMO in bytes.</p>
+
+
+
+#### Request {#Vmo.SetVmoStreamSize_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.SetVmoStreamSize_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoStreamSize_Result'>Vmo_SetVmoStreamSize_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WriteVmo {#Vmo.WriteVmo}
+
+<p>Write data to a VMO.</p>
+
+
+
+#### Request {#Vmo.WriteVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#HandleId'>HandleId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Vmo.WriteVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_WriteVmo_Result'>Vmo_WriteVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -1451,17 +1987,17 @@ occurred.</p>
 &lt;EMPTY&gt;
 
 ### FDomain_Close_Response  {#FDomain_Close_Response data-text="FDomain_Close_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=146)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Duplicate_Response  {#FDomain_Duplicate_Response data-text="FDomain_Duplicate_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=151)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=153)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_GetKoid_Response  {#FDomain_GetKoid_Response data-text="FDomain_GetKoid_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=188)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=190)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1476,27 +2012,27 @@ occurred.</p>
 </table>
 
 ### FDomain_GetNamespace_Response  {#FDomain_GetNamespace_Response data-text="FDomain_GetNamespace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=139)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=141)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Replace_Response  {#FDomain_Replace_Response data-text="FDomain_Replace_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=159)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=161)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_SignalPeer_Response  {#FDomain_SignalPeer_Response data-text="FDomain_SignalPeer_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=173)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=175)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_Signal_Response  {#FDomain_Signal_Response data-text="FDomain_Signal_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=166)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=168)*
 
 &lt;EMPTY&gt;
 
 ### FDomain_WaitForSignals_Response  {#FDomain_WaitForSignals_Response data-text="FDomain_WaitForSignals_Response"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=180)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=182)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1770,6 +2306,71 @@ but we passed the same <code>NewHandleId</code> to the method twice.</p>
 
 ### StreamingReadInProgress  {#StreamingReadInProgress data-text="StreamingReadInProgress"}
 *Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=69)*
+
+&lt;EMPTY&gt;
+
+### Vmo_CreateVmo_Response  {#Vmo_CreateVmo_Response data-text="Vmo_CreateVmo_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=23)*
+
+&lt;EMPTY&gt;
+
+### Vmo_GetVmoSize_Response  {#Vmo_GetVmoSize_Response data-text="Vmo_GetVmoSize_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=44)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Vmo_GetVmoSize_Response.size">
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Vmo_GetVmoStreamSize_Response  {#Vmo_GetVmoStreamSize_Response data-text="Vmo_GetVmoStreamSize_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=57)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Vmo_GetVmoStreamSize_Response.size">
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Vmo_ReadVmo_Response  {#Vmo_ReadVmo_Response data-text="Vmo_ReadVmo_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=30)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Vmo_ReadVmo_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Vmo_SetVmoSize_Response  {#Vmo_SetVmoSize_Response data-text="Vmo_SetVmoSize_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=52)*
+
+&lt;EMPTY&gt;
+
+### Vmo_SetVmoStreamSize_Response  {#Vmo_SetVmoStreamSize_Response data-text="Vmo_SetVmoStreamSize_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=65)*
+
+&lt;EMPTY&gt;
+
+### Vmo_WriteVmo_Response  {#Vmo_WriteVmo_Response data-text="Vmo_WriteVmo_Response"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=39)*
 
 &lt;EMPTY&gt;
 
@@ -2244,7 +2845,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Close_Result data-text="FDomain_Close_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=144)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Close_Result.response">
@@ -2274,7 +2875,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_Duplicate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Duplicate_Result data-text="FDomain_Duplicate_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=151)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=153)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Duplicate_Result.response">
@@ -2304,7 +2905,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_GetKoid_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_GetKoid_Result data-text="FDomain_GetKoid_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=188)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_GetKoid_Result.response">
@@ -2334,7 +2935,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_GetNamespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_GetNamespace_Result data-text="FDomain_GetNamespace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=139)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=141)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_GetNamespace_Result.response">
@@ -2364,7 +2965,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_Replace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Replace_Result data-text="FDomain_Replace_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=159)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=161)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Replace_Result.response">
@@ -2394,7 +2995,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_SignalPeer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_SignalPeer_Result data-text="FDomain_SignalPeer_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=173)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_SignalPeer_Result.response">
@@ -2424,7 +3025,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_Signal_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_Signal_Result data-text="FDomain_Signal_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=166)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=168)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_Signal_Result.response">
@@ -2454,7 +3055,7 @@ rights that weren't understood.</p>
 </table>
 
 ### FDomain_WaitForSignals_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FDomain_WaitForSignals_Result data-text="FDomain_WaitForSignals_Result"}
-*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=180)*
+*Defined in [fuchsia.fdomain/protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/protocol.fidl;l=182)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="FDomain_WaitForSignals_Result.response">
@@ -2731,6 +3332,216 @@ duplicate).</p>
         </tr>
 </table>
 
+### Vmo_CreateVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_CreateVmo_Result data-text="Vmo_CreateVmo_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=23)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_CreateVmo_Result.response">
+<td><h3 id="Vmo_CreateVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_CreateVmo_Response'>Vmo_CreateVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_CreateVmo_Result.err">
+<td><h3 id="Vmo_CreateVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_CreateVmo_Result.framework_err">
+<td><h3 id="Vmo_CreateVmo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_GetVmoSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_GetVmoSize_Result data-text="Vmo_GetVmoSize_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=44)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_GetVmoSize_Result.response">
+<td><h3 id="Vmo_GetVmoSize_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoSize_Response'>Vmo_GetVmoSize_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_GetVmoSize_Result.err">
+<td><h3 id="Vmo_GetVmoSize_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_GetVmoSize_Result.framework_err">
+<td><h3 id="Vmo_GetVmoSize_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_GetVmoStreamSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_GetVmoStreamSize_Result data-text="Vmo_GetVmoStreamSize_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=57)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_GetVmoStreamSize_Result.response">
+<td><h3 id="Vmo_GetVmoStreamSize_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_GetVmoStreamSize_Response'>Vmo_GetVmoStreamSize_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_GetVmoStreamSize_Result.err">
+<td><h3 id="Vmo_GetVmoStreamSize_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_GetVmoStreamSize_Result.framework_err">
+<td><h3 id="Vmo_GetVmoStreamSize_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_ReadVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_ReadVmo_Result data-text="Vmo_ReadVmo_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=30)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_ReadVmo_Result.response">
+<td><h3 id="Vmo_ReadVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_ReadVmo_Response'>Vmo_ReadVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_ReadVmo_Result.err">
+<td><h3 id="Vmo_ReadVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_ReadVmo_Result.framework_err">
+<td><h3 id="Vmo_ReadVmo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_SetVmoSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_SetVmoSize_Result data-text="Vmo_SetVmoSize_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=52)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_SetVmoSize_Result.response">
+<td><h3 id="Vmo_SetVmoSize_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoSize_Response'>Vmo_SetVmoSize_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_SetVmoSize_Result.err">
+<td><h3 id="Vmo_SetVmoSize_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_SetVmoSize_Result.framework_err">
+<td><h3 id="Vmo_SetVmoSize_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_SetVmoStreamSize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_SetVmoStreamSize_Result data-text="Vmo_SetVmoStreamSize_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=65)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_SetVmoStreamSize_Result.response">
+<td><h3 id="Vmo_SetVmoStreamSize_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_SetVmoStreamSize_Response'>Vmo_SetVmoStreamSize_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_SetVmoStreamSize_Result.err">
+<td><h3 id="Vmo_SetVmoStreamSize_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_SetVmoStreamSize_Result.framework_err">
+<td><h3 id="Vmo_SetVmoStreamSize_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Vmo_WriteVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Vmo_WriteVmo_Result data-text="Vmo_WriteVmo_Result"}
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=39)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Vmo_WriteVmo_Result.response">
+<td><h3 id="Vmo_WriteVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Vmo_WriteVmo_Response'>Vmo_WriteVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_WriteVmo_Result.err">
+<td><h3 id="Vmo_WriteVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Vmo_WriteVmo_Result.framework_err">
+<td><h3 id="Vmo_WriteVmo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### WriteChannelError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WriteChannelError data-text="WriteChannelError"}
 *Defined in [fuchsia.fdomain/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/channel.fidl;l=10)*
 <p>Result from a channel write operation.</p>
@@ -2754,5 +3565,33 @@ duplicate).</p>
         </tr>
 </table>
 
+
+## **BITS**
+
+### VmoOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoOptions data-text="VmoOptions"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.fdomain/vmo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fdomain/vmo.fidl;l=8)*
+<p>Options for creating a VMO.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="VmoOptions.RESIZABLE">
+<td><h3 id="VmoOptions.RESIZABLE" class="add-link hide-from-toc">RESIZABLE</h3></td>
+            <td>2</td>
+            <td></td>
+        </tr>
+        <tr id="VmoOptions.TRAP_DIRTY">
+<td><h3 id="VmoOptions.TRAP_DIRTY" class="add-link hide-from-toc">TRAP_DIRTY</h3></td>
+            <td>8</td>
+            <td></td>
+        </tr>
+        <tr id="VmoOptions.UNBOUNDED">
+<td><h3 id="VmoOptions.UNBOUNDED" class="add-link hide-from-toc">UNBOUNDED</h3></td>
+            <td>16</td>
+            <td></td>
+        </tr>
+</table>
 
 
