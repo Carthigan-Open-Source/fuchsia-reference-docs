@@ -27,15 +27,22 @@
             </td>
             <td>Channel</td>
         </tr>
+        <tr id="mapper">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=13">mapper</a></td>
+            <td>
+                <code>fuchsia.storage.block/Mapper</code>
+            </td>
+            <td>Channel</td>
+        </tr>
         <tr id="inline_encryption">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=13">inline_encryption</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=14">inline_encryption</a></td>
             <td>
                 <code>fuchsia.hardware.inlineencryption/Device</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="token">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=14">token</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=15">token</a></td>
             <td>
                 <code>fuchsia.driver.token/NodeToken</code>
             </td>
