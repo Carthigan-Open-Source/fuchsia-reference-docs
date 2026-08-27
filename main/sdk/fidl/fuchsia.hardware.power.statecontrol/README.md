@@ -845,6 +845,13 @@ including within an automated test.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
+        <tr id="ShutdownReason.CRITICAL_DRIVER_FAILURE">
+<td><h3 id="ShutdownReason.CRITICAL_DRIVER_FAILURE" class="add-link hide-from-toc">CRITICAL_DRIVER_FAILURE</h3></td>
+            <td><code>19</code></td>
+            <td><p>A critical driver has failed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
