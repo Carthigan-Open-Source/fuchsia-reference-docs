@@ -52,6 +52,14 @@ NOTE: An error will be thrown if this is set and Netstack2 is selected as the sy
             <td></td>
             <td></td>
         </tr>
+        <tr id="max_rolling_capture_buffer_size">
+            <td><code>max_rolling_capture_buffer_size</code></td>
+            <td><code>uint32</code></td>
+            <td>Maximum size of the rolling packet capture buffer in bytes.
+
+Platform default (16MB) will be used if unspecified.</td>
+            <td></td>
+        </tr>
         <tr id="include_tun">
             <td><code>include_tun</code></td>
             <td><code>bool</code></td>
