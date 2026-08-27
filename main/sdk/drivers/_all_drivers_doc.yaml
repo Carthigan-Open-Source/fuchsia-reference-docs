@@ -122,7 +122,7 @@ drivers_documentation:
   models:
   - generic
   name: bt-transport-uart
-  path: //src/connectivity/bluetooth/hci/transport/uart
+  path: //src/connectivity/bluetooth/hci/transport/uart/cpp
   short_description: Bluetooth HCI UART driver
   supported_system_configurations: []
 - areas:
