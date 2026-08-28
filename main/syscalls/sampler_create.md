@@ -95,8 +95,7 @@ last handle is closed the session will stop and be destroyed.
 ## Errors
 
 `ZX_ERR_NOT_SUPPORTED`  `kernel.enable-debugging-syscalls` is not set to `true`
-on the kernel command line or the experimental_thread_sampler_enabled
-build param is not set to true.
+on the kernel command line.
 
 `ZX_ERR_PERMISION_DENIED` *rsrc* is not  resource kind
 `ZX_RSRC_KIND_SYSTEM` with base `ZX_RSRC_SYSTEM_DEBUG_BASE`.

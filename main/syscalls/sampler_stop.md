@@ -36,8 +36,7 @@ an error, but will not modify the session.
 ## Errors
 
 `ZX_ERR_NOT_SUPPORTED`  `kernel.enable-debugging-syscalls` is not set to `true`
-on the kernel command line or the experimental_thread_sampler_enabled
-build param is not set to true.
+on the kernel command line.
 
 `ZX_ERR_PERMISION_DENIED` *iobuffer* is not an IOBuffer returned by zx_sampler_create.
 
