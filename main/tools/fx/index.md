@@ -131,6 +131,7 @@ Command | Category | Description
 ------- | -------- | -----------
 [add-host-test](cmd/add-host-test.md) | [Build](build/README.md) | add a GN label to args.gn and regen
 [add-test](cmd/add-test.md) | [Build](build/README.md) | add a GN label to args.gn and regen
+[agents](cmd/agents.md) | [Developer tools](developer_tools/README.md) | Manage AI coding agent configuration, permissions, and developer workflows.
 [arm-esr](cmd/arm-esr.md) | [Other](other/README.md) | decode ARM Exception Syndrome Register values
 [bazel2gn](cmd/bazel2gn.md) | [Source tree](source_tree/README.md) | Syncs BUILD.gn and BUILD.bazel for targets that are dual-building in both.
 [bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | run the bind program compiler and debugger
