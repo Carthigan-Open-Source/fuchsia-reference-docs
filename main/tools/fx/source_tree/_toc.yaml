@@ -7,6 +7,8 @@ toc:
   path: /reference/tools/fx/cmd/format-code.md
 - title: "jiri"
   path: /reference/tools/fx/cmd/jiri.md
+- title: "lint"
+  path: /reference/tools/fx/cmd/lint.md
 - title: "rfc"
   path: /reference/tools/fx/cmd/rfc.md
 - title: "sync-to"

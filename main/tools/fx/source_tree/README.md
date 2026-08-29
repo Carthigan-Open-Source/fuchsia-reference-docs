@@ -6,6 +6,7 @@ Command | Description
 [create](../cmd/create.md) | Scaffold new projects
 [format-code](../cmd/format-code.md) | runs source formatters on modified files
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.
+[lint](../cmd/lint.md) | runs static analysis checks on modified files
 [rfc](../cmd/rfc.md) | Scaffold new RFCs
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [worktree](../cmd/worktree.md) | Manage Fuchsia worktrees
@@ -15,7 +16,7 @@ Command | Description
 [dtsfmt](../cmd/dtsfmt.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
 [grep](../cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
-[lint](../cmd/lint.md) | runs source linters on modified files
+[lint](../cmd/lint.md) | DEPRECATED: use `fx lint` instead
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [pending-commits](../cmd/pending-commits.md) | view commits not yet published to global integration
 [set-petal](../cmd/set-petal.md) | configure jiri to manage a specific petal

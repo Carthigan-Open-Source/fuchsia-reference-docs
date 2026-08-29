@@ -63,6 +63,7 @@ Command | Category | Description
 [jq](cmd/jq.md) | [Other](other/README.md) | jq is a utility for manipulating JSON on the command-line.
 [jq5](cmd/jq5.md) | [Build](build/README.md) | Extends the functionality of jq to json5 objects.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | listen for kernel logs
+[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs static analysis checks on modified files
 [list-boards](cmd/list-boards.md) | [Build](build/README.md) | list boards available for building
 [list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery/README.md) | list all nearby devices (excluding those on zedboot)
@@ -187,7 +188,7 @@ Command | Category | Description
 [grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
-[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs source linters on modified files
+[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | DEPRECATED: use `fx lint` instead
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [list-packages](cmd/list-packages.md) | [Build](build/README.md) | List which packages are built.
 [llvm](cmd/llvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt Clang / LLVM tools
