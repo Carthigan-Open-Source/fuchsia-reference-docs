@@ -4271,9 +4271,9 @@ reporting focus movement on/off this View.</p>
                 <code>server_end:<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a></code>
             </td>
             <td><p>Enable a View to request focus transfer to a child (target) View.</p>
-<p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the "requestor" ViewRef
+<p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the "requester" ViewRef
 explicitly, only the "target" ViewRef. Instead, the server implementation uses the ViewRef
-used in View creation as the "requestor" ViewRef.</p>
+used in View creation as the "requester" ViewRef.</p>
 </td>
         </tr>
         <tr id="ViewBoundProtocols.touch_source">

@@ -11,14 +11,14 @@
 ## Focuser {#Focuser}
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=20)*
 <p>A method of programmatically transferring View focus.</p>
-<p>The protocol client has implicit access to a requestor ViewRef, which is
+<p>The protocol client has implicit access to a requester ViewRef, which is
 used as the basis for request authority.</p>
 
 
 ### RequestFocus {#Focuser.RequestFocus}
 
 <p>Asks the server to transfer focus to the View specified by <code>view_ref</code>,
-with the authority of the requestor ViewRef. Such a request may be
+with the authority of the requester ViewRef. Such a request may be
 honored or denied.</p>
 <p>If the request was honored, and it triggers a focus change, a FocusEvent
 (with focused=true) is issued to the newly-focused View, and a
@@ -30,8 +30,8 @@ FocusEvent in time.</p>
 <ul>
 <li>if <code>view_ref</code> is invalid</li>
 <li>if there is no View backed by <code>view_ref</code></li>
-<li>if there is no requestor ViewRef accessible to Focuser</li>
-<li>if the requestor ViewRef lacks authority over <code>view_ref</code>'s View</li>
+<li>if there is no requester ViewRef accessible to Focuser</li>
+<li>if the requester ViewRef lacks authority over <code>view_ref</code>'s View</li>
 <li>if <code>view_ref</code>'s View is not hittable or may not receive focus
 etc. A denied request is indicated with a Error.</li>
 </ul>
