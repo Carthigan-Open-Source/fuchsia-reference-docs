@@ -61,8 +61,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_driver_tool.md
     - title: fuchsia_elf_sizes
       path: /reference/bazel_sdk/fuchsia_elf_sizes.md
-    - title: fuchsia_fidl_bind_library
-      path: /reference/bazel_sdk/fuchsia_fidl_bind_library.md
     - title: fuchsia_fidl_hlcpp_library
       path: /reference/bazel_sdk/fuchsia_fidl_hlcpp_library.md
     - title: fuchsia_fidl_library
