@@ -35,7 +35,7 @@ Type: <code>uint32</code>
 ### SpiBusMetadata  {#SpiBusMetadata data-text="SpiBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.spi.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi.businfo/businfo.fidl;l=43)*
+*Defined in [fuchsia.hardware.spi.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi.businfo/businfo.fidl;l=45)*
 <p>Passed to the spi driver in platform device metadata.</p>
 
 <table>
@@ -156,6 +156,15 @@ nodes added by the SPI core driver.</p>
                 <code>uint32</code>
             </td>
             <td><p>Maximum bus frequency in Hz.</p>
+</td>
+        </tr>
+        <tr id="SpiChannel.global_id">
+<td><h3 id="SpiChannel.global_id" class="add-link hide-from-toc">11</h3></td>
+            <td><code>global_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Unique identifier for the SPI channel.</p>
 </td>
         </tr>
 </table>
