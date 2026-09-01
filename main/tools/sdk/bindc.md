@@ -31,7 +31,6 @@ __SUBCOMMANDS:__
   compile
   debug
   test
-  generate-bind  Generate a Bind Library based on the input FIDL IR file
   generate-cpp   Generate a C++ header file based on the input Bind Library file
   generate-rust  Generate a Rust file based on the input Bind Library file
   help           Print this message or the help of the given subcommand(s)
@@ -88,30 +87,6 @@ __OPTIONS:__
   -l, --lint                         Check inputs for style guide violations
   -d, --debug <DEVICE_FILE>          A file containing the properties of a specific device, as a list of key-value pairs. This will be used as the input to the bind rules debugger
   -h, --help                         Print help
-
-```
-
-## generate-bind
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Generate a Bind Library based on the input FIDL IR file
-
-Usage: bindc generate-bind [OPTIONS] <INPUT>
-
-Arguments:
-  <INPUT>  The FIDL IR input file. This should be generated from a FIDL library by the FIDL compiler at //tools/fidl/fidlc using the $fidl_toolchain suffix
-
-
-```
-
-__OPTIONS:__
-
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output <OUTPUT>  Output Bind Library file
-  -h, --help             Print help
 
 ```
 
