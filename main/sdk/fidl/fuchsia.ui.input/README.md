@@ -8,6 +8,106 @@
 
 ## **PROTOCOLS**
 
+## DeviceIterator {#DeviceIterator}
+*Defined in [fuchsia.ui.input/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_listener.fidl;l=33)*
+<p>Protocol for iterating over the initial set of active devices.</p>
+<p>This iterator is returned upon registering a listener and is used to bootstrap
+the client's state with the devices that are already present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetNext {#DeviceIterator.GetNext}
+
+<p>Returns the next batch of active devices.</p>
+<p>Returns an empty vector when all existing devices have been iterated
+through. The client should then close this channel and rely on the
+<code>DeviceListener</code> for subsequent events.</p>
+
+
+
+#### Request {#DeviceIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DeviceIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeviceEvent'>DeviceEvent</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+## DeviceListener {#DeviceListener}
+*Defined in [fuchsia.ui.input/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_listener.fidl;l=64)*
+<p>Callback protocol implemented by clients to receive live device change events.</p>
+<p>Events are sent to this listener only for changes occurring after registration
+is complete.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OnDeviceChanged {#DeviceListener.OnDeviceChanged}
+
+<p>Called when a device change event occurs.</p>
+
+
+
+#### Request {#DeviceListener.OnDeviceChanged_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#DeviceEvent'>DeviceEvent</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## DeviceListenerRegistry {#DeviceListenerRegistry}
+*Defined in [fuchsia.ui.input/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_listener.fidl;l=47)*
+<p>Registry service that allows clients to monitor input device changes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### RegisterListener {#DeviceListenerRegistry.RegisterListener}
+
+<p>Registers a listener to receive future device change events.</p>
+<p>Returns a <code>DeviceIterator</code> which the client MUST use to drain the list
+of devices that were already active at the time of registration.</p>
+
+
+
+#### Request {#DeviceListenerRegistry.RegisterListener_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#DeviceListener'>DeviceListener</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DeviceListenerRegistry.RegisterListener_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#DeviceIterator'>DeviceIterator</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ImeService {#ImeService}
 *Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=8)*
 <p>The service provided by an IME</p>
@@ -326,70 +426,6 @@
         </tr>
 </table>
 
-### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=268)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DeviceDescriptor.device_info">
-            <td><code>device_info</code></td>
-            <td>
-                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.keyboard">
-            <td><code>keyboard</code></td>
-            <td>
-                <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.media_buttons">
-            <td><code>media_buttons</code></td>
-            <td>
-                <code><a class='link' href='#MediaButtonsDescriptor'>MediaButtonsDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.mouse">
-            <td><code>mouse</code></td>
-            <td>
-                <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.stylus">
-            <td><code>stylus</code></td>
-            <td>
-                <code><a class='link' href='#StylusDescriptor'>StylusDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.touchscreen">
-            <td><code>touchscreen</code></td>
-            <td>
-                <code><a class='link' href='#TouchscreenDescriptor'>TouchscreenDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="DeviceDescriptor.sensor">
-            <td><code>sensor</code></td>
-            <td>
-                <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=259)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
@@ -526,22 +562,6 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             </td>
             <td></td>
             <td>0</td>
-        </tr>
-</table>
-
-### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=67)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="KeyboardDescriptor.keys">
-            <td><code>keys</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
         </tr>
 </table>
 
@@ -705,54 +725,6 @@ is being pressed. A single report should be sent on every state change.</p>
             <td><code>camera_disable</code></td>
             <td>
                 <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=84)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="MouseDescriptor.rel_x">
-            <td><code>rel_x</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="MouseDescriptor.rel_y">
-            <td><code>rel_y</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="MouseDescriptor.vscroll">
-            <td><code>vscroll</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="MouseDescriptor.hscroll">
-            <td><code>hscroll</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="MouseDescriptor.buttons">
-            <td><code>buttons</code></td>
-            <td>
-                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1000,64 +972,26 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=218)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+### SensorAxis  {#SensorAxis data-text="SensorAxis"}
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=65)*
+<p>A <code>SensorAxis</code> is a normal <code>Axis</code> with an additional <code>SensorType</code> to describe what the
+axis is measuring.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SensorDescriptor.type">
+        <tr id="SensorAxis.axis">
+            <td><code>axis</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="SensorAxis.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SensorType'>SensorType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.loc">
-            <td><code>loc</code></td>
-            <td>
-                <code><a class='link' href='#SensorLocation'>SensorLocation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.min_sampling_freq">
-            <td><code>min_sampling_freq</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.max_sampling_freq">
-            <td><code>max_sampling_freq</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.fifo_max_event_count">
-            <td><code>fifo_max_event_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.phys_min">
-            <td><code>phys_min</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SensorDescriptor.phys_max">
-            <td><code>phys_max</code></td>
-            <td>
-                <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1429,6 +1363,35 @@ painting the caret.</p>
 
 ## **ENUMS**
 
+### Action [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Action data-text="Action"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_listener.fidl;l=8)*
+<p>Describes the type of change that occurred to an input device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Action.ADDED">
+<td><h3 id="Action.ADDED" class="add-link hide-from-toc">ADDED</h3></td>
+            <td><code>1</code></td>
+            <td><p>A new device was added.</p>
+</td>
+        </tr>
+        <tr id="Action.UPDATED">
+<td><h3 id="Action.UPDATED" class="add-link hide-from-toc">UPDATED</h3></td>
+            <td><code>2</code></td>
+            <td><p>An existing device was updated (e.g., properties changed).</p>
+</td>
+        </tr>
+        <tr id="Action.REMOVED">
+<td><h3 id="Action.REMOVED" class="add-link hide-from-toc">REMOVED</h3></td>
+            <td><code>3</code></td>
+            <td><p>A device was removed.</p>
+</td>
+        </tr>
+</table>
+
 ### AxisScale [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale data-text="AxisScale"}
 Type: <code>uint32</code>
 
@@ -1602,6 +1565,42 @@ calendar widget on the side, to aid in date time entry.</p>
         </tr>
 </table>
 
+### LedType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LedType data-text="LedType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=28)*
+<p>An LedType represents an LED on a device that can be turned on or off.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LedType.NUM_LOCK">
+<td><h3 id="LedType.NUM_LOCK" class="add-link hide-from-toc">NUM_LOCK</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="LedType.CAPS_LOCK">
+<td><h3 id="LedType.CAPS_LOCK" class="add-link hide-from-toc">CAPS_LOCK</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="LedType.SCROLL_LOCK">
+<td><h3 id="LedType.SCROLL_LOCK" class="add-link hide-from-toc">SCROLL_LOCK</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="LedType.COMPOSE">
+<td><h3 id="LedType.COMPOSE" class="add-link hide-from-toc">COMPOSE</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="LedType.KANA">
+<td><h3 id="LedType.KANA" class="add-link hide-from-toc">KANA</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase data-text="PointerEventPhase"}
 Type: <code>uint32</code>
 
@@ -1726,29 +1725,76 @@ Type: <code>uint32</code>
 ### SensorType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType data-text="SensorType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=200)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=46)*
+<p>Each sensor value has a corresponding SensorType, which explains what the
+value is measuring in the world.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="SensorType.ACCELEROMETER">
-<td><h3 id="SensorType.ACCELEROMETER" class="add-link hide-from-toc">ACCELEROMETER</h3></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="SensorType.GYROSCOPE">
-<td><h3 id="SensorType.GYROSCOPE" class="add-link hide-from-toc">GYROSCOPE</h3></td>
+        <tr id="SensorType.ACCELEROMETER_X">
+<td><h3 id="SensorType.ACCELEROMETER_X" class="add-link hide-from-toc">ACCELEROMETER_X</h3></td>
             <td><code>1</code></td>
             <td></td>
         </tr>
-        <tr id="SensorType.MAGNETOMETER">
-<td><h3 id="SensorType.MAGNETOMETER" class="add-link hide-from-toc">MAGNETOMETER</h3></td>
+        <tr id="SensorType.ACCELEROMETER_Y">
+<td><h3 id="SensorType.ACCELEROMETER_Y" class="add-link hide-from-toc">ACCELEROMETER_Y</h3></td>
             <td><code>2</code></td>
             <td></td>
         </tr>
-        <tr id="SensorType.LIGHTMETER">
-<td><h3 id="SensorType.LIGHTMETER" class="add-link hide-from-toc">LIGHTMETER</h3></td>
+        <tr id="SensorType.ACCELEROMETER_Z">
+<td><h3 id="SensorType.ACCELEROMETER_Z" class="add-link hide-from-toc">ACCELEROMETER_Z</h3></td>
             <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.MAGNETOMETER_X">
+<td><h3 id="SensorType.MAGNETOMETER_X" class="add-link hide-from-toc">MAGNETOMETER_X</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.MAGNETOMETER_Y">
+<td><h3 id="SensorType.MAGNETOMETER_Y" class="add-link hide-from-toc">MAGNETOMETER_Y</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.MAGNETOMETER_Z">
+<td><h3 id="SensorType.MAGNETOMETER_Z" class="add-link hide-from-toc">MAGNETOMETER_Z</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.GYROSCOPE_X">
+<td><h3 id="SensorType.GYROSCOPE_X" class="add-link hide-from-toc">GYROSCOPE_X</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.GYROSCOPE_Y">
+<td><h3 id="SensorType.GYROSCOPE_Y" class="add-link hide-from-toc">GYROSCOPE_Y</h3></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.GYROSCOPE_Z">
+<td><h3 id="SensorType.GYROSCOPE_Z" class="add-link hide-from-toc">GYROSCOPE_Z</h3></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.LIGHT_ILLUMINANCE">
+<td><h3 id="SensorType.LIGHT_ILLUMINANCE" class="add-link hide-from-toc">LIGHT_ILLUMINANCE</h3></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.LIGHT_RED">
+<td><h3 id="SensorType.LIGHT_RED" class="add-link hide-from-toc">LIGHT_RED</h3></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.LIGHT_GREEN">
+<td><h3 id="SensorType.LIGHT_GREEN" class="add-link hide-from-toc">LIGHT_GREEN</h3></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr>
+        <tr id="SensorType.LIGHT_BLUE">
+<td><h3 id="SensorType.LIGHT_BLUE" class="add-link hide-from-toc">LIGHT_BLUE</h3></td>
+            <td><code>13</code></td>
             <td></td>
         </tr>
 </table>
@@ -1828,8 +1874,370 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### TouchType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchType data-text="TouchType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=38)*
+<p>The device type from which the touch originated.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TouchType.TOUCHSCREEN">
+<td><h3 id="TouchType.TOUCHSCREEN" class="add-link hide-from-toc">TOUCHSCREEN</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="TouchType.TOUCHPAD">
+<td><h3 id="TouchType.TOUCHPAD" class="add-link hide-from-toc">TOUCHPAD</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
+
+### ConsumerControlDescriptor  {#ConsumerControlDescriptor data-text="ConsumerControlDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=200)*
+<p>A Fuchsia ConsumerControl represents a device that changes values on the host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConsumerControlDescriptor.input">
+<td><h3 id="ConsumerControlDescriptor.input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#ConsumerControlInputDescriptor'>ConsumerControlInputDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=194)*
+<p>Describes the format of the input report that will be sent from the
+ConsumerControl device to the host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConsumerControlInputDescriptor.buttons">
+<td><h3 id="ConsumerControlInputDescriptor.buttons" class="add-link hide-from-toc">1</h3></td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#ConsumerControlButton'>ConsumerControlButton</a>&gt;:255</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ContactInputDescriptor  {#ContactInputDescriptor data-text="ContactInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=159)*
+<p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ContactInputDescriptor.position_x">
+<td><h3 id="ContactInputDescriptor.position_x" class="add-link hide-from-toc">1</h3></td>
+            <td><code>position_x</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputDescriptor.position_y">
+<td><h3 id="ContactInputDescriptor.position_y" class="add-link hide-from-toc">2</h3></td>
+            <td><code>position_y</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputDescriptor.pressure">
+<td><h3 id="ContactInputDescriptor.pressure" class="add-link hide-from-toc">3</h3></td>
+            <td><code>pressure</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputDescriptor.contact_width">
+<td><h3 id="ContactInputDescriptor.contact_width" class="add-link hide-from-toc">4</h3></td>
+            <td><code>contact_width</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ContactInputDescriptor.contact_height">
+<td><h3 id="ContactInputDescriptor.contact_height" class="add-link hide-from-toc">5</h3></td>
+            <td><code>contact_height</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=219)*
+<p><code>DeviceDescriptor</code> describes a physical input device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceDescriptor.device_information">
+<td><h3 id="DeviceDescriptor.device_information" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p>Identifies the physical device.</p>
+</td>
+        </tr>
+        <tr id="DeviceDescriptor.mouse">
+<td><h3 id="DeviceDescriptor.mouse" class="add-link hide-from-toc">2</h3></td>
+            <td><code>mouse</code></td>
+            <td>
+                <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a></code>
+            </td>
+            <td><p>Describes the mouse part of the device.</p>
+</td>
+        </tr>
+        <tr id="DeviceDescriptor.sensor">
+<td><h3 id="DeviceDescriptor.sensor" class="add-link hide-from-toc">3</h3></td>
+            <td><code>sensor</code></td>
+            <td>
+                <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a></code>
+            </td>
+            <td><p>Describes the sensor part of the device.</p>
+</td>
+        </tr>
+        <tr id="DeviceDescriptor.touch">
+<td><h3 id="DeviceDescriptor.touch" class="add-link hide-from-toc">4</h3></td>
+            <td><code>touch</code></td>
+            <td>
+                <code><a class='link' href='#TouchDescriptor'>TouchDescriptor</a></code>
+            </td>
+            <td><p>Describes the touch part of the device.</p>
+</td>
+        </tr>
+        <tr id="DeviceDescriptor.keyboard">
+<td><h3 id="DeviceDescriptor.keyboard" class="add-link hide-from-toc">5</h3></td>
+            <td><code>keyboard</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a></code>
+            </td>
+            <td><p>Describes the keyboard part of the device.</p>
+</td>
+        </tr>
+        <tr id="DeviceDescriptor.consumer_control">
+<td><h3 id="DeviceDescriptor.consumer_control" class="add-link hide-from-toc">6</h3></td>
+            <td><code>consumer_control</code></td>
+            <td>
+                <code><a class='link' href='#ConsumerControlDescriptor'>ConsumerControlDescriptor</a></code>
+            </td>
+            <td><p>Describes the consumer control part of the device.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceEvent  {#DeviceEvent data-text="DeviceEvent"}
+
+
+*Defined in [fuchsia.ui.input/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_listener.fidl;l=19)*
+<p>Represents an event associated with a change in the input devices.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceEvent.action">
+<td><h3 id="DeviceEvent.action" class="add-link hide-from-toc">1</h3></td>
+            <td><code>action</code></td>
+            <td>
+                <code><a class='link' href='#Action'>Action</a></code>
+            </td>
+            <td><p>The action that triggered this event.</p>
+</td>
+        </tr>
+        <tr id="DeviceEvent.device_id">
+<td><h3 id="DeviceEvent.device_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The unique identifier of the device.</p>
+</td>
+        </tr>
+        <tr id="DeviceEvent.descriptor">
+<td><h3 id="DeviceEvent.descriptor" class="add-link hide-from-toc">3</h3></td>
+            <td><code>descriptor</code></td>
+            <td>
+                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
+            </td>
+            <td><p>The descriptor containing detailed information about the device.</p>
+</td>
+        </tr>
+</table>
+
+### DeviceInformation  {#DeviceInformation data-text="DeviceInformation"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=74)*
+<p>DeviceInformation provides more information about the device and lets a
+client distinguish between devices (e.g between two touchscreens that come
+from different vendors).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DeviceInformation.vendor_id">
+<td><h3 id="DeviceInformation.vendor_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.product_id">
+<td><h3 id="DeviceInformation.product_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>product_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Required.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.version">
+<td><h3 id="DeviceInformation.version" class="add-link hide-from-toc">3</h3></td>
+            <td><code>version</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Optional.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.polling_rate">
+<td><h3 id="DeviceInformation.polling_rate" class="add-link hide-from-toc">4</h3></td>
+            <td><code>polling_rate</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The time interval between each poll of the device.</p>
+<p>Optional.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.manufacturer_name">
+<td><h3 id="DeviceInformation.manufacturer_name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>manufacturer_name</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Human-readable name of the manufacturer. Optional.
+Must be non-empty if present.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.product_name">
+<td><h3 id="DeviceInformation.product_name" class="add-link hide-from-toc">6</h3></td>
+            <td><code>product_name</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Human-readable name of the product. Optional.
+Must be non-empty if present.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.serial_number">
+<td><h3 id="DeviceInformation.serial_number" class="add-link hide-from-toc">7</h3></td>
+            <td><code>serial_number</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Serial number of the device. Optional.
+Must be non-empty if present.</p>
+</td>
+        </tr>
+</table>
+
+### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=152)*
+<p>The capabilities of a keyboard device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="KeyboardDescriptor.input">
+<td><h3 id="KeyboardDescriptor.input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardInputDescriptor'>KeyboardInputDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="KeyboardDescriptor.output">
+<td><h3 id="KeyboardDescriptor.output" class="add-link hide-from-toc">2</h3></td>
+            <td><code>output</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### KeyboardInputDescriptor  {#KeyboardInputDescriptor data-text="KeyboardInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=138)*
+<p>Describes the format of the input report that will be sent from the keyboard
+to the device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="KeyboardInputDescriptor.keys">
+<td><h3 id="KeyboardInputDescriptor.keys" class="add-link hide-from-toc">1</h3></td>
+            <td><code>keys</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;:256</code>
+            </td>
+            <td><p>The list of keys that this keyboard contains.</p>
+</td>
+        </tr>
+</table>
+
+### KeyboardOutputDescriptor  {#KeyboardOutputDescriptor data-text="KeyboardOutputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=145)*
+<p>Describes the format of the output report that can be sent to the keyboard.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="KeyboardOutputDescriptor.leds">
+<td><h3 id="KeyboardOutputDescriptor.leds" class="add-link hide-from-toc">1</h3></td>
+            <td><code>leds</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;:256</code>
+            </td>
+            <td><p>The list of keyboard LEDs that can be toggled.</p>
+</td>
+        </tr>
+</table>
 
 ### MediaButtonsEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MediaButtonsEvent data-text="MediaButtonsEvent"}
 
@@ -1915,6 +2323,140 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=130)*
+<p>The capabilities of a mouse device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MouseDescriptor.input">
+<td><h3 id="MouseDescriptor.input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#MouseInputDescriptor'>MouseInputDescriptor</a></code>
+            </td>
+            <td><p>Describes the input capabilities of the device.</p>
+</td>
+        </tr>
+</table>
+
+### MouseInputDescriptor  {#MouseInputDescriptor data-text="MouseInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=105)*
+<p>Describes the format of the input report that will be sent from the mouse
+to the device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MouseInputDescriptor.movement_x">
+<td><h3 id="MouseInputDescriptor.movement_x" class="add-link hide-from-toc">1</h3></td>
+            <td><code>movement_x</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of relative X movement.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.movement_y">
+<td><h3 id="MouseInputDescriptor.movement_y" class="add-link hide-from-toc">2</h3></td>
+            <td><code>movement_y</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of relative Y movement.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.scroll_v">
+<td><h3 id="MouseInputDescriptor.scroll_v" class="add-link hide-from-toc">3</h3></td>
+            <td><code>scroll_v</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of relative vertical scroll.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.scroll_h">
+<td><h3 id="MouseInputDescriptor.scroll_h" class="add-link hide-from-toc">4</h3></td>
+            <td><code>scroll_h</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of relative horizontal scroll.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.buttons">
+<td><h3 id="MouseInputDescriptor.buttons" class="add-link hide-from-toc">5</h3></td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:32</code>
+            </td>
+            <td><p>IDs of the mouse buttons.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.position_x">
+<td><h3 id="MouseInputDescriptor.position_x" class="add-link hide-from-toc">6</h3></td>
+            <td><code>position_x</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the position of X.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.position_y">
+<td><h3 id="MouseInputDescriptor.position_y" class="add-link hide-from-toc">7</h3></td>
+            <td><code>position_y</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the position of Y.</p>
+</td>
+        </tr>
+</table>
+
+### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=213)*
+<p>The capabilities of a sensor device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SensorDescriptor.input">
+<td><h3 id="SensorDescriptor.input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SensorInputDescriptor  {#SensorInputDescriptor data-text="SensorInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=207)*
+<p>Describes the format of the input report that will be sent from the sensor
+to the device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SensorInputDescriptor.values">
+<td><h3 id="SensorInputDescriptor.values" class="add-link hide-from-toc">1</h3></td>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;:100</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TouchButtonsEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchButtonsEvent data-text="TouchButtonsEvent"}
 
 
@@ -1967,6 +2509,33 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=186)*
+<p>The capabilities of a touch device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchDescriptor.input">
+<td><h3 id="TouchDescriptor.input" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#TouchInputDescriptor'>TouchInputDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchDescriptor.feature">
+<td><h3 id="TouchDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
+            <td><code>feature</code></td>
+            <td>
+                <code><a class='link' href='#TouchFeatureDescriptor'>TouchFeatureDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
@@ -1985,6 +2554,77 @@ Type: <code>uint32</code>
             <td><p>An identifier for the touch device that issues touch events.
 Required.</p>
 </td>
+        </tr>
+</table>
+
+### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=179)*
+<p>Describes the format of the touchpad configuration's feature report.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchFeatureDescriptor.supports_input_mode">
+<td><h3 id="TouchFeatureDescriptor.supports_input_mode" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supports_input_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchFeatureDescriptor.supports_selective_reporting">
+<td><h3 id="TouchFeatureDescriptor.supports_selective_reporting" class="add-link hide-from-toc">2</h3></td>
+            <td><code>supports_selective_reporting</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
+
+
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=170)*
+<p>Describes the format of the input report that will be sent from the touch device
+to the host.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchInputDescriptor.contacts">
+<td><h3 id="TouchInputDescriptor.contacts" class="add-link hide-from-toc">1</h3></td>
+            <td><code>contacts</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;:10</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchInputDescriptor.max_contacts">
+<td><h3 id="TouchInputDescriptor.max_contacts" class="add-link hide-from-toc">2</h3></td>
+            <td><code>max_contacts</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchInputDescriptor.touch_type">
+<td><h3 id="TouchInputDescriptor.touch_type" class="add-link hide-from-toc">3</h3></td>
+            <td><code>touch_type</code></td>
+            <td>
+                <code><a class='link' href='#TouchType'>TouchType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="TouchInputDescriptor.buttons">
+<td><h3 id="TouchInputDescriptor.buttons" class="add-link hide-from-toc">4</h3></td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TouchButton'>TouchButton</a>&gt;:10</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -2092,6 +2732,78 @@ Required.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CONSUMER_CONTROL_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=22">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#CONSUMER_CONTROL_MAX_NUM_BUTTONS'>CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="KEYBOARD_MAX_NUM_KEYS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=14">KEYBOARD_MAX_NUM_KEYS</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="KEYBOARD_MAX_NUM_LEDS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=16">KEYBOARD_MAX_NUM_LEDS</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=10">MAX_NAME_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="MOUSE_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=12">MOUSE_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#MOUSE_MAX_NUM_BUTTONS'>MOUSE_MAX_NUM_BUTTONS</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="SENSOR_MAX_VALUES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=24">SENSOR_MAX_VALUES</a></td>
+                <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="TOUCH_MAX_CONTACTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=18">TOUCH_MAX_CONTACTS</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_CONTACTS'>TOUCH_MAX_CONTACTS</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="TOUCH_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=20">TOUCH_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#TOUCH_MAX_NUM_BUTTONS'>TOUCH_MAX_NUM_BUTTONS</a></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="kModifierAlt">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=28">kModifierAlt</a></td>
                 <td>
