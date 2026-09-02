@@ -27,7 +27,7 @@
 </table>
 
 ### Ipv4AddressWithPrefix  {#Ipv4AddressWithPrefix data-text="Ipv4AddressWithPrefix"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=67)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=69)*
 <p>An IPv4 address with its subnet prefix length.</p>
 
 <table>
@@ -80,7 +80,7 @@
 </table>
 
 ### Ipv6Address  {#Ipv6Address data-text="Ipv6Address"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=39)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=40)*
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 ("ff" in the address "ff02::1") will be at index 0.</p>
 
@@ -97,7 +97,7 @@
 </table>
 
 ### Ipv6AddressWithPrefix  {#Ipv6AddressWithPrefix data-text="Ipv6AddressWithPrefix"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=76)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=78)*
 <p>An IPv6 address with its subnet prefix length.</p>
 
 <table>
@@ -164,7 +164,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress  {#MacAddress data-text="MacAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=85)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=87)*
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
 <table>
@@ -180,7 +180,7 @@ interface identifier.</p>
 </table>
 
 ### Subnet  {#Subnet data-text="Subnet"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=54)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=56)*
 <p>An IP address with its subnet prefix length.</p>
 
 <table>
@@ -233,7 +233,7 @@ Type: <code>uint32</code>
 ### MarkDomain [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MarkDomain data-text="MarkDomain"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=96)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=99)*
 <p>Domains for a mark. This allows multiple marks to be set and retrieved
 independently.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -258,7 +258,7 @@ independently.</p>
 ### Marks  {#Marks data-text="Marks"}
 
 
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=116)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=119)*
 <p>Includes all the marks the platform supports.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -288,7 +288,7 @@ independently.</p>
 ## **UNIONS**
 
 ### IpAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=46)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=48)*
 <p>Represents an IP address that may be either v4 or v6.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -340,7 +340,7 @@ independently.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MARK_DOMAIN_SOCKET_UID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=111">MARK_DOMAIN_SOCKET_UID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=114">MARK_DOMAIN_SOCKET_UID</a></td>
             <td><p>Fuchsia does not have UIDs, we use the <code>MARK_2</code> domain mark to store the
 UID of the process that created the sockets when the socket was created
 by a process running in Starnix. This mark should be left unset otherwise.</p>
@@ -348,7 +348,7 @@ by a process running in Starnix. This mark should be left unset otherwise.</p>
 </td>
         </tr>
         <tr id="MARK_DOMAIN_SO_MARK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=105">MARK_DOMAIN_SO_MARK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=108">MARK_DOMAIN_SO_MARK</a></td>
             <td><p><code>MARK_1</code> domain is used to store the <code>SO_MARK</code> value set by Starnix
 processes. If a mark in this domain is absent, it will be reported to
 applications as a <code>0</code> since that is the default mark value on Linux.</p>
@@ -391,7 +391,7 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
 </td>
         </tr>
         <tr id="Mark">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=91">Mark</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=94">Mark</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>A mark that is used to make route decisions and can be attached to packets.</p>
@@ -399,7 +399,7 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
 </td>
         </tr>
         <tr id="RouteMetric">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=124">RouteMetric</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=127">RouteMetric</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The metric of a route. Lower metrics indicate higher priority.</p>
