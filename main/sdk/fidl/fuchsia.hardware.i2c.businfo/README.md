@@ -14,7 +14,7 @@
 ### I2CBusMetadata  {#I2CBusMetadata data-text="I2CBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=43)*
+*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=41)*
 <p>Provided by the i2c platform device as metadata.</p>
 
 <table>
@@ -128,15 +128,6 @@ TODO(https://fxbug.dev/42158297): remove this once x86 uses ACPI properly.</p>
             </td>
             <td><p>Friendly name for this bus. Will default to the empty string if not
 specified.</p>
-</td>
-        </tr>
-        <tr id="I2CChannel.global_id">
-<td><h3 id="I2CChannel.global_id" class="add-link hide-from-toc">10</h3></td>
-            <td><code>global_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Unique identifier for the I2C channel.</p>
 </td>
         </tr>
 </table>
