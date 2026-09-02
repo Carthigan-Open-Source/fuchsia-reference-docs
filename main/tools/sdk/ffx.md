@@ -11943,6 +11943,9 @@ The list of supported parameters are:
   ipv6.ndp.slaac.temporary_address_enabled
     bool
     Whether temporary addresses should be generated.
+  ipv6.ndp.dad.transmits
+    u16
+    Number of DAD transmissions before an address is considered available for use.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -18603,13 +18606,14 @@ Flash subcommand
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target fastboot flash partition file
+Usage:  ffx target fastboot flash [-S <max-download-size>] partition file
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>-S, --max-download-size</nobr> | overriding the maximum download size
 
 
 
