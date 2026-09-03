@@ -20151,6 +20151,7 @@ __Subcommands__ | &nbsp;
 | [status](#ffx_trace_status) | Gets status of all running traces.
 | [stop](#ffx_trace_stop) | Stops an active running trace.
 | [symbolize](#ffx_trace_symbolize) | Symbolizes the provided ordinal
+| [upload](#ffx_trace_upload) | Upload a trace file to GCS and display the Perfetto Trace Viewer URL.
 
 
 __Examples__
@@ -20356,7 +20357,7 @@ Stops an active running trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl] [--abort] [--upload] [--reupload <reupload>] [--bucket <bucket>]
+Usage:  ffx trace stop [--output <output>] [-v] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl] [--abort] [--upload] [--bucket <bucket>]
 
 ```
 
@@ -20370,7 +20371,6 @@ __Options__ | &nbsp;
 | <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
 | <nobr>--abort</nobr> | stop the currently running background trace session. Discard the trace data. Defaults to false.
 | <nobr>--upload</nobr> | upload the trace file to GCS and display the Perfetto Trace Viewer URL. Defaults to false.
-| <nobr>--reupload</nobr> | upload an existing trace file to GCS and display the Perfetto Trace Viewer URL.
 | <nobr>--bucket</nobr> | GCS bucket to upload the trace file to.
 
 
@@ -20400,6 +20400,30 @@ __Options__ | &nbsp;
 | <nobr>--outfile</nobr> | symbolized file path. Defaults to overwriting the input file.
 | <nobr>--ir-path</nobr> | additional IR files to use for symbolization. Path provided must be absolute or relative to $FUCHSIA_BUILD_DIR. If not provided, only the files listed in $FUCHSIA_BUILD_DIR/all_fidl_json.txt will be checked.
 | <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
+
+
+
+
+
+
+
+
+
+
+### upload {#ffx_trace_upload}
+
+Upload a trace file to GCS and display the Perfetto Trace Viewer URL.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace upload [--bucket <bucket>] [trace_file]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--bucket</nobr> | GCS bucket to upload the trace file to.
 
 
 
