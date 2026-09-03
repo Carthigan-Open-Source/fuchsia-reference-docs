@@ -147,7 +147,7 @@ Command | Category | Description
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory
 [cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Print the gerrit review URL and attempts to open it in the user's default browser.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree/README.md) | runs clang-tidy on specified files
-[clippy](cmd/clippy.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment under the lock
+[clippy](cmd/clippy.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic/README.md) | 
 [compdb](cmd/compdb.md) | [Build](build/README.md) | DEPRECATED
 [core-tests](cmd/core-tests.md) | [Test](test/README.md) | run zircon core-tests
@@ -212,7 +212,7 @@ Command | Category | Description
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Remotely build a ZBI test, fetch and run it
-[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment under the lock
+[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rust-3p-outdated](cmd/rust-3p-outdated.md) | [Diagnostic](diagnostic/README.md) | 
 [rustdoc-link](cmd/rustdoc-link.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [rustdoc-link](cmd/rustdoc-link.md) | [Documentation](documentation/README.md) | Link generated documentation for Rust code. Replaces `fx rustdoc`

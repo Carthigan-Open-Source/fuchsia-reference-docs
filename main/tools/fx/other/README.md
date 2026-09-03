@@ -23,7 +23,7 @@ Command | Description
 [vendor](../cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [arm-esr](../cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](../cmd/bisect-rustc.md) | 
-[clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment under the lock
+[clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment
 [download-baseline](../cmd/download-baseline.md) | Finds the most recent successful sample build for a given builder and downloads its metrics.
 [download-metrics](../cmd/download-metrics.md) | Downloads metrics artifacts from CAS.
 [enable-ffx-usb](../cmd/enable-ffx-usb.md) | Enable support for ffx's USB protocol
@@ -42,7 +42,7 @@ Command | Description
 [refresh-bazel-compdb](../cmd/refresh-bazel-compdb.md) | 
 [roll-compiler](../cmd/roll-compiler.md) | 
 [run-boot-test.py](../cmd/run-boot-test.py.md) | 
-[rust-3p-outdated](../cmd/rust-3p-outdated.md) | Runs a Rust helper script inside the fx environment under the lock
+[rust-3p-outdated](../cmd/rust-3p-outdated.md) | Runs a Rust helper script inside the fx environment
 [rustdoc-link](../cmd/rustdoc-link.md) | Runs a Rust helper script inside the fx environment
 [set-relay](../cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](../cmd/setup-go.md) | Set up the checkout for Go development.
