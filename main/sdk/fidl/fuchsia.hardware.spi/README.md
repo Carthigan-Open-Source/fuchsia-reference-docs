@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=56)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=57)*
 
 
 ### OpenSession {#Controller.OpenSession}
@@ -34,7 +34,7 @@ closed with <code>ZX_ERR_ALREADY_BOUND</code> if a session already exists.</p>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=13)*
 
 
 ### AssertCs {#Device.AssertCs}
@@ -395,7 +395,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ## Test {#Test}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=74)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=75)*
 
 
 ### ConnectSpiLoopback {#Test.ConnectSpiLoopback}
@@ -432,11 +432,33 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
         </tr>
 </table>
 
+### Get {#Test.Get}
+
+
+
+
+#### Request {#Test.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Test.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.token/'>fuchsia.driver.token</a>/<a class='link' href='../fuchsia.driver.token/#NodeToken_Get_Result'>NodeToken_Get_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
 ### Test_ConnectSpiLoopback_Response  {#Test_ConnectSpiLoopback_Response data-text="Test_ConnectSpiLoopback_Response"}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=83)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=84)*
 
 &lt;EMPTY&gt;
 
@@ -446,7 +468,7 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
 ## **UNIONS**
 
 ### Test_ConnectSpiLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Test_ConnectSpiLoopback_Result data-text="Test_ConnectSpiLoopback_Result"}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=83)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Test_ConnectSpiLoopback_Result.response">
@@ -474,7 +496,7 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=10">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=11">MAX_TRANSFER_SIZE</a></td>
                 <td>
                     <code>8196</code>
                 </td>
@@ -487,11 +509,11 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
 
 ### ControllerService {#ControllerService data-text="ControllerService"}
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=70)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=71)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=71">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=72">device</a></td>
             <td>
                 <code>fuchsia.hardware.spi/Controller</code>
             </td>
@@ -500,11 +522,11 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=66)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=67)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=67">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=68">device</a></td>
             <td>
                 <code>fuchsia.hardware.spi/Device</code>
             </td>
@@ -513,11 +535,11 @@ succeed, but calls to the Device will fail with ZX_ERR_NOT_SUPPORTED instead.</p
 </table>
 ### TestService {#TestService data-text="TestService"}
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=86)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=89)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="test">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=87">test</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=90">test</a></td>
             <td>
                 <code>fuchsia.hardware.spi/Test</code>
             </td>
