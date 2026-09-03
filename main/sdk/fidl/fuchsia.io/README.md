@@ -829,8 +829,10 @@ offset reaches the end, <code>dirents</code> will be empty.</p>
   char name[0];
 }
 </code></pre>
-<p>This method does not require any rights, since one could always probe for
-directory contents by triggering name conflicts during file creation.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+</ul>
 
 
 
@@ -966,7 +968,10 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
 ### Rewind {#Directory.Rewind}
 
 <p>Resets the directory seek offset.</p>
-<p>This method does not require any rights, similar to ReadDirents.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+</ul>
 
 
 
@@ -1201,7 +1206,10 @@ the intent to update the corresponding attribute.</li>
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
 <p>Options must be zero; it is reserved.</p>
-<p>This method does not require any rights, similar to ReadDirents.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+</ul>
 
 
 
@@ -4151,17 +4159,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_CreateSymlink_Response  {#Directory_CreateSymlink_Response data-text="Directory_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=639)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=642)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=593)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=596)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=561)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=564)*
 
 &lt;EMPTY&gt;
 
@@ -5270,7 +5278,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=554)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=557)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5338,7 +5346,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_CreateSymlink_Result data-text="Directory_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=639)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=642)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_CreateSymlink_Result.response">
@@ -5360,7 +5368,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=593)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=596)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Rename_Result.response">
@@ -5382,7 +5390,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=561)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=564)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Unlink_Result.response">
@@ -6698,16 +6706,19 @@ only to certain node types (e.g. <a class='link' href='#Operations.MODIFY_DIRECT
         <tr id="Operations.TRAVERSE">
 <td><h3 id="Operations.TRAVERSE" class="add-link hide-from-toc">TRAVERSE</h3></td>
             <td>128</td>
-            <td><p>Opening a node from a directory. Must be specified with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>, as directory
-contents can be probed by opening children.</p>
+            <td><p>Opening a node from a directory.</p>
+<p>Note: It is recommended to pair this with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> (directory contents can be
+probed by opening children), e.g. by using <a class='link' href='#PERM_READABLE'>PERM_READABLE</a>. If strict isolation
+is required, consider routing discrete capabilities instead.</p>
 </td>
         </tr>
         <tr id="Operations.MODIFY_DIRECTORY">
 <td><h3 id="Operations.MODIFY_DIRECTORY" class="add-link hide-from-toc">MODIFY_DIRECTORY</h3></td>
             <td>256</td>
-            <td><p>Modifying the list of nodes in a directory, e.g. creating, renaming, link/unlink, etc...
-Must be specified with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>, as directory contents can be probed via name
-conflicts during node creation.</p>
+            <td><p>Modifying the list of nodes in a directory, e.g. creating, renaming, link/unlink, etc...</p>
+<p>Note: It is recommended to pair this with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> (directory contents can be
+probed via name conflicts during node creation), e.g. by using <a class='link' href='#PERM_WRITABLE'>PERM_WRITABLE</a>. If
+strict isolation is required, consider routing discrete capabilities instead.</p>
 </td>
         </tr>
 </table>
@@ -6715,7 +6726,7 @@ conflicts during node creation.</p>
 ### UnlinkFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=555)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=558)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7036,17 +7047,17 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="RW_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=46">RW_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=51">RW_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias rw&#42;</p>
 </td>
         </tr>
         <tr id="RX_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=50">RX_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=55">RX_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias rx&#42;</p>
 </td>
         </tr>
         <tr id="R_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=42">R_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=47">R_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias r&#42;</p>
 </td>
         </tr>
@@ -7066,12 +7077,12 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=54">W_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=59">W_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias w&#42;</p>
 </td>
         </tr>
         <tr id="X_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=58">X_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=63">X_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias x&#42;</p>
 </td>
         </tr>
@@ -7082,7 +7093,7 @@ byte vectors.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Abilities">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=72">Abilities</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=77">Abilities</a></td>
             <td>
                 <code>fuchsia.io/Operations</code></td>
             <td><p>Abilities are properties intrinsic to a node. They specify which operations are supported by it.</p>
@@ -7158,7 +7169,7 @@ before using it as a path.</p>
 </td>
         </tr>
         <tr id="Rights">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=66">Rights</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=71">Rights</a></td>
             <td>
                 <code>fuchsia.io/Operations</code></td>
             <td><p>Rights are properties specific to a connection. They limit which operations are allowed on a
