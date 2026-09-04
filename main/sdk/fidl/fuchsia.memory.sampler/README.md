@@ -9,13 +9,13 @@
 ## **PROTOCOLS**
 
 ## Sampler {#Sampler}
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=40)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=64)*
 <p>Interface used to exfiltrate process allocation information.</p>
 
 
 ### RecordAllocation {#Sampler.RecordAllocation}
 
-<p>Record an allocation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -26,7 +26,7 @@
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#SamplerRecordAllocationRequest'>SamplerRecordAllocationRequest</a></code>
+                <code><a class='link' href='#RecordAllocationEvent'>RecordAllocationEvent</a></code>
             </td>
         </tr>
 </table>
@@ -34,7 +34,7 @@
 
 ### RecordDeallocation {#Sampler.RecordDeallocation}
 
-<p>Record a deallocation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 
@@ -45,7 +45,7 @@
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#SamplerRecordDeallocationRequest'>SamplerRecordDeallocationRequest</a></code>
+                <code><a class='link' href='#RecordDeallocationEvent'>RecordDeallocationEvent</a></code>
             </td>
         </tr>
 </table>
@@ -54,10 +54,6 @@
 ### SetProcessInfo {#Sampler.SetProcessInfo}
 
 <p>Communicate relevant process information to facilitate symbolization.</p>
-<p>If called several times, the last <code>process_name</code> prevails, but the
-<code>module_map</code> is added to the existing map for the process. If a client
-needs to send a <code>module_map</code> that does not fit in a single message, they
-can split it and send it across several messages.</p>
 
 
 
@@ -69,6 +65,26 @@ can split it and send it across several messages.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#SamplerSetProcessInfoRequest'>SamplerSetProcessInfoRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetSharedSocket {#Sampler.SetSharedSocket}
+
+<p>Provide a socket for sending allocation records.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Sampler.SetSharedSocket_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
             </td>
         </tr>
 </table>
@@ -146,15 +162,16 @@ the profiler. The main use case for this map is the symbolization of stack trace
         </tr>
 </table>
 
-### SamplerRecordAllocationRequest  {#SamplerRecordAllocationRequest data-text="SamplerRecordAllocationRequest"}
+### RecordAllocationEvent  {#RecordAllocationEvent data-text="RecordAllocationEvent"}
 
 
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=42)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=39)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SamplerRecordAllocationRequest.address">
-<td><h3 id="SamplerRecordAllocationRequest.address" class="add-link hide-from-toc">1</h3></td>
+        <tr id="RecordAllocationEvent.address">
+<td><h3 id="RecordAllocationEvent.address" class="add-link hide-from-toc">1</h3></td>
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
@@ -162,22 +179,17 @@ the profiler. The main use case for this map is the symbolization of stack trace
             <td><p>Address of the allocation, to uniquely identify it.</p>
 </td>
         </tr>
-        <tr id="SamplerRecordAllocationRequest.stack_trace">
-<td><h3 id="SamplerRecordAllocationRequest.stack_trace" class="add-link hide-from-toc">2</h3></td>
+        <tr id="RecordAllocationEvent.stack_trace">
+<td><h3 id="RecordAllocationEvent.stack_trace" class="add-link hide-from-toc">2</h3></td>
             <td><code>stack_trace</code></td>
             <td>
                 <code><a class='link' href='#StackTrace'>StackTrace</a></code>
             </td>
             <td><p>Stack frames collected at the allocation point.</p>
-<p>A client is free to truncate their stack traces to a size below the
-maximum size of a message that can be sent over the channel. If a
-client sends a StackTrace that causes to exceed the maximum size of
-the message, then the record will be dropped until RFC-0196 is
-implemented.</p>
 </td>
         </tr>
-        <tr id="SamplerRecordAllocationRequest.size">
-<td><h3 id="SamplerRecordAllocationRequest.size" class="add-link hide-from-toc">3</h3></td>
+        <tr id="RecordAllocationEvent.size">
+<td><h3 id="RecordAllocationEvent.size" class="add-link hide-from-toc">3</h3></td>
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -187,15 +199,16 @@ implemented.</p>
         </tr>
 </table>
 
-### SamplerRecordDeallocationRequest  {#SamplerRecordDeallocationRequest data-text="SamplerRecordDeallocationRequest"}
+### RecordDeallocationEvent  {#RecordDeallocationEvent data-text="RecordDeallocationEvent"}
 
 
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=57)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=49)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SamplerRecordDeallocationRequest.address">
-<td><h3 id="SamplerRecordDeallocationRequest.address" class="add-link hide-from-toc">1</h3></td>
+        <tr id="RecordDeallocationEvent.address">
+<td><h3 id="RecordDeallocationEvent.address" class="add-link hide-from-toc">1</h3></td>
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
@@ -203,18 +216,13 @@ implemented.</p>
             <td><p>Address of the deallocation, to uniquely identify it.</p>
 </td>
         </tr>
-        <tr id="SamplerRecordDeallocationRequest.stack_trace">
-<td><h3 id="SamplerRecordDeallocationRequest.stack_trace" class="add-link hide-from-toc">2</h3></td>
+        <tr id="RecordDeallocationEvent.stack_trace">
+<td><h3 id="RecordDeallocationEvent.stack_trace" class="add-link hide-from-toc">2</h3></td>
             <td><code>stack_trace</code></td>
             <td>
                 <code><a class='link' href='#StackTrace'>StackTrace</a></code>
             </td>
             <td><p>Stack frames collected at the deallocation point.</p>
-<p>A client is free to truncate their stack traces to a size below the
-maximum size of a message that can be sent over the channel. If a
-client sends a StackTrace that causes to exceed the maximum size of
-the message, then the record will be dropped until RFC-0196 is
-implemented.</p>
 </td>
         </tr>
 </table>
@@ -222,7 +230,7 @@ implemented.</p>
 ### SamplerSetProcessInfoRequest  {#SamplerSetProcessInfoRequest data-text="SamplerSetProcessInfoRequest"}
 
 
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=75)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=87)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -232,8 +240,7 @@ implemented.</p>
             <td>
                 <code>string:32</code>
             </td>
-            <td><p>Name of the instrumented process.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="SamplerSetProcessInfoRequest.module_map">
 <td><h3 id="SamplerSetProcessInfoRequest.module_map" class="add-link hide-from-toc">2</h3></td>
@@ -241,8 +248,7 @@ implemented.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#ModuleMap'>ModuleMap</a>&gt;</code>
             </td>
-            <td><p>Current module layout, for symbolization.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -265,6 +271,31 @@ implemented.</p>
         </tr>
 </table>
 
+
+## **UNIONS**
+
+### SamplerDatagram [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SamplerDatagram data-text="SamplerDatagram"}
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=57)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SamplerDatagram.record_allocation">
+<td><h3 id="SamplerDatagram.record_allocation" class="add-link hide-from-toc">1</h3></td>
+            <td><code>record_allocation</code></td>
+            <td>
+                <code><a class='link' href='#RecordAllocationEvent'>RecordAllocationEvent</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SamplerDatagram.record_deallocation">
+<td><h3 id="SamplerDatagram.record_deallocation" class="add-link hide-from-toc">2</h3></td>
+            <td><code>record_deallocation</code></td>
+            <td>
+                <code><a class='link' href='#RecordDeallocationEvent'>RecordDeallocationEvent</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 
 
