@@ -1664,6 +1664,15 @@ drivers_documentation:
   short_description: AMLogic serial driver
   supported_system_configurations: []
 - areas:
+  - UART
+  families: []
+  manufacturer: Synopsys
+  models: []
+  name: dw-apb-uart
+  path: //src/devices/serial/drivers/dw-apb-uart
+  short_description: DesignWare APB serial driver
+  supported_system_configurations: []
+- areas:
   - Misc
   families: []
   manufacturer: ''
