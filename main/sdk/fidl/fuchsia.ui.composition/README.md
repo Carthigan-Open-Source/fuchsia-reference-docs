@@ -1668,7 +1668,8 @@ Hence, its bottom right corner will be at (size.width, size.height).</p>
 <p>Sets the layers in the stack. The order of layers in the vector determines their Z-order,
 with the first element being the back-most and the last element being the front-most.</p>
 <p><code>stack_id</code> must refer to a valid, unreleased LayerStack. Each element of <code>layers</code>
-must refer to a valid, unreleased Layer.</p>
+must refer to a valid, unreleased Layer. Duplicate layers within <code>layers</code> are
+disallowed.</p>
 
 
 
@@ -2218,7 +2219,8 @@ properties are sticky; see <a class='link' href='#LayerProperties'>LayerProperti
 <p>Sets the layers in the stack. The order of layers in the vector determines their Z-order,
 with the first element being the back-most and the last element being the front-most.</p>
 <p><code>stack_id</code> must refer to a valid, unreleased LayerStack. Each element of <code>layers</code>
-must refer to a valid, unreleased Layer.</p>
+must refer to a valid, unreleased Layer. Duplicate layers within <code>layers</code> are
+disallowed.</p>
 
 
 
