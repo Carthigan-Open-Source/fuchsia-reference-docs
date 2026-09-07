@@ -14,6 +14,42 @@
 for reading and writing.</p>
 
 
+### ConnectMapper {#Block.ConnectMapper}
+
+<p>Connects to the device's Mapper protocol, allowing read-only mapped page-in.
+Since the caller already holds a handle to Block (which grants full read/write access
+to the device), this method provides a direct way to obtain the corresponding Mapper
+protocol without requiring an out-of-band channel or separate capability routing.</p>
+<p>If the device or driver does not support the Mapper protocol, ZX_ERR_NOT_SUPPORTED
+is returned.</p>
+
+
+
+#### Request {#Block.ConnectMapper_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Mapper'>Mapper</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Block.ConnectMapper_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Block_ConnectMapper_Result'>Block_ConnectMapper_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Destroy {#Block.Destroy}
 
 <p>Destroys the current volume, removing it from the VolumeManager, and
@@ -396,7 +432,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## Mapper {#Mapper}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=532)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=543)*
 <p>Exposed by the block driver, routed via fshost to pkg-cache.</p>
 
 
@@ -450,7 +486,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## MapperSession {#MapperSession}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=546)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=557)*
 <p>Represents an active driver mapping session.</p>
 
 
@@ -981,6 +1017,11 @@ Note that all fields are in <em>blocks</em>, not bytes.</p>
         </tr>
 </table>
 
+### Block_ConnectMapper_Response  {#Block_ConnectMapper_Response data-text="Block_ConnectMapper_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=454)*
+
+&lt;EMPTY&gt;
+
 ### Block_GetInfo_Response  {#Block_GetInfo_Response data-text="Block_GetInfo_Response"}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=408)*
 
@@ -1014,12 +1055,12 @@ a partition.</p>
 </table>
 
 ### MapperSession_OpenChildSession_Response  {#MapperSession_OpenChildSession_Response data-text="MapperSession_OpenChildSession_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=561)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=572)*
 
 &lt;EMPTY&gt;
 
 ### Mapper_OpenSession_Response  {#Mapper_OpenSession_Response data-text="Mapper_OpenSession_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=542)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=553)*
 
 &lt;EMPTY&gt;
 
@@ -1309,6 +1350,28 @@ field will be absent for composite partitions.</p>
 
 ## **UNIONS**
 
+### Block_ConnectMapper_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_ConnectMapper_Result data-text="Block_ConnectMapper_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=454)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Block_ConnectMapper_Result.response">
+<td><h3 id="Block_ConnectMapper_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Block_ConnectMapper_Response'>Block_ConnectMapper_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Block_ConnectMapper_Result.err">
+<td><h3 id="Block_ConnectMapper_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Block_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetInfo_Result data-text="Block_GetInfo_Result"}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=408)*
 <table>
@@ -1332,7 +1395,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### Block_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Block_GetMetadata_Result data-text="Block_GetMetadata_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=471)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=482)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Block_GetMetadata_Result.response">
@@ -1354,7 +1417,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_OpenChildSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_OpenChildSession_Result data-text="MapperSession_OpenChildSession_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=561)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=572)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_OpenChildSession_Result.response">
@@ -1384,7 +1447,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### Mapper_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Mapper_OpenSession_Result data-text="Mapper_OpenSession_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=542)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=553)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Mapper_OpenSession_Result.response">
