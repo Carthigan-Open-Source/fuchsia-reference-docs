@@ -10,6 +10,12 @@ no description
             <td>UID for the file (optional)</td>
             <td></td>
         </tr>
+        <tr id="seclabel">
+            <td><code>seclabel</code></td>
+            <td><code>\[string]</code></td>
+            <td>Security label (SELinux context) for the file (optional)</td>
+            <td></td>
+        </tr>
         <tr id="operation">
             <td><code>operation</code></td>
             <td><code><a class='link' href="../StarnixFileOperation">StarnixFileOperation</code></td>
