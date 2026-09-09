@@ -27,7 +27,9 @@ Note that this flag will only be used as the reboot reason for spontaneous reboo
         <tr id="remote_device_id_provider">
             <td><code>remote_device_id_provider</code></td>
             <td><code>bool</code></td>
-            <td>If true, Feedback will retrieve the device ID via the fuchsia.feedback.DeviceIdProvider FIDL protocol rather than using its local implementation.</td>
+            <td>If true, Feedback will retrieve the device ID via the fuchsia.feedback.DeviceIdProvider FIDL protocol rather than using its local implementation.
+
+NOTE: Deprecated. Remote device ID provider is inferred based on whether `component_url_for_remote_feedback_id` is specified.</td>
             <td></td>
         </tr>
         <tr id="large_disk">
@@ -45,7 +47,17 @@ Note that this flag will only be used as the reboot reason for spontaneous reboo
         <tr id="feedback_id_component_url">
             <td><code>feedback_id_component_url</code></td>
             <td><code><a class='link' href="../FeedbackIdComponentUrl">FeedbackIdComponentUrl</code></td>
-            <td>The URL of the component, if any, that exposes the fuchsia.feedback.DeviceIdProvider protocol and should be added to the core realm.</td>
+            <td>The URL of the component, if any, that exposes the fuchsia.feedback.DeviceIdProvider protocol and should be added to the core realm.
+
+NOTE: Deprecated. Use `component_url_for_remote_feedback_id` instead.</td>
+            <td></td>
+        </tr>
+        <tr id="component_url_for_remote_feedback_id">
+            <td><code>component_url_for_remote_feedback_id</code></td>
+            <td><code><a class='link' href="../FeedbackIdComponentUrl">FeedbackIdComponentUrl</code></td>
+            <td>The URL of the component, if any, that exposes the fuchsia.feedback.DeviceIdProvider protocol and should be added to the core realm.
+
+Specifying this flag will tell Feedback to retrieve the device ID via the fuchsia.feedback.DeviceIdProvider FIDL protocol rather than using its local implementation.</td>
             <td></td>
         </tr>
 </table>
