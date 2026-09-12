@@ -54,6 +54,7 @@ __Subcommands__ | &nbsp;
 | [emu](#ffx_emu) | Start and manage Fuchsia emulators.
 | [forward](#ffx_forward) | Forward connections between host and target device.
 | [fuzz](#ffx_fuzz) | Start and manage fuzzers.
+| [gce](#ffx_gce) | Start and manage Fuchsia instances directly on Google Compute Engine (GCE).
 | [inspect](#ffx_inspect) | Query data exposed by components via the Inspect API.
 | [log](#ffx_log) | Display logs from a target device
 | [monitor](#ffx_monitor) | Start a local server to monitor status.
@@ -6066,6 +6067,60 @@ __Options__ | &nbsp;
 | <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
 | <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+
+
+
+
+
+
+
+
+## gce {#ffx_gce}
+
+Start and manage Fuchsia instances directly on Google Compute Engine (GCE).
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#ffx_gce_list) | List Fuchsia GCE virtual machine instances.
+
+
+
+
+__Notes__
+
+* <pre>The `gce` command is used to start up, manage, and shut down Fuchsia instances running natively as GCE guest virtual machines without QEMU or nested virtualization.</pre>
+
+
+
+
+### list {#ffx_gce_list}
+
+List Fuchsia GCE virtual machine instances.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce list [--project <project>] [--zone <zone>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
+| <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
 
 
 
