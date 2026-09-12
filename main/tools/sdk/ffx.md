@@ -6095,6 +6095,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_gce_list) | List Fuchsia GCE virtual machine instances.
+| [show](#ffx_gce_show) | Show detailed information about a Fuchsia GCE virtual machine instance.
 
 
 
@@ -6113,6 +6114,31 @@ List Fuchsia GCE virtual machine instances.
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx gce list [--project <project>] [--zone <zone>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
+| <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+
+
+
+
+
+
+
+
+
+
+### show {#ffx_gce_show}
+
+Show detailed information about a Fuchsia GCE virtual machine instance.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce show [--project <project>] [--zone <zone>] name
 
 ```
 
