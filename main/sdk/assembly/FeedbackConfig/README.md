@@ -35,7 +35,9 @@ NOTE: Deprecated. Remote device ID provider is inferred based on whether `compon
         <tr id="large_disk">
             <td><code>large_disk</code></td>
             <td><code>bool</code></td>
-            <td>If true, Feedback will persist snapshots to disk if the network is unavailable.</td>
+            <td>If true, Feedback will persist snapshots to disk if the network is unavailable.
+
+NOTE: Deprecated. Use `disk_size` instead.</td>
             <td></td>
         </tr>
         <tr id="include_kernel_logs_in_last_reboot_info">
@@ -50,6 +52,12 @@ NOTE: Deprecated. Remote device ID provider is inferred based on whether `compon
             <td>The URL of the component, if any, that exposes the fuchsia.feedback.DeviceIdProvider protocol and should be added to the core realm.
 
 NOTE: Deprecated. Use `component_url_for_remote_feedback_id` instead.</td>
+            <td></td>
+        </tr>
+        <tr id="disk_size">
+            <td><code>disk_size</code></td>
+            <td><code><a class='link' href="../DiskSize">DiskSize</code></td>
+            <td>The disk size tier of the device. This affects report and snapshot persistence limits, as well as on-disk log buffer size.</td>
             <td></td>
         </tr>
         <tr id="component_url_for_remote_feedback_id">

@@ -189,6 +189,10 @@ The data format to use inside the fvm.</td>
     <td>Diagnostics configuration options for the diagnostics area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/DiskSize">DiskSize</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DisplayModeConfig">DisplayModeConfig</a></td>
     <td>no description</td>
 </tr>
