@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=107)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=114)*
 <p>Endpoint Interface.
 Pre-registered VMOs associated with the Endpoint are tied to the lifetime of the Endpoint. When
 the Endpoint is closed, all outstanding registered VMOs are unregistered, references to their
@@ -221,12 +221,12 @@ VMO IDs that are already are registered to will fail.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=177)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=184)*
 
 &lt;EMPTY&gt;
 
 ### Endpoint_GetInfo_Response  {#Endpoint_GetInfo_Response data-text="Endpoint_GetInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=109)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=116)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -295,10 +295,17 @@ multiple buffer regions).</p>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The requested operation or feature is unsupported (e.g. the
 request requires scatter-gather on an endpoint where <code>supports_scatter_gather</code> is
 false, such as spanning non-contiguous physical pages or multiple buffer regions).</li>
-<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The device is no longer present.</li>
+<li><code>ZX_ERR_IO_NOT_PRESENT</code>: The device is no longer present (e.g. physically
+disconnected or powered off). When received, callers should terminate
+transfer loops without re-queuing.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code>: Invalid request parameters.</li>
 <li><code>ZX_ERR_BAD_STATE</code>: Driver is in an invalid state.</li>
-<li><code>ZX_ERR_IO_REFUSED</code>: The device refused the transfer.</li>
+<li><code>ZX_ERR_IO_REFUSED</code>: The device or controller refused or halted the
+transfer (e.g. the endpoint was halted/stalled by host
+<code>SET_FEATURE(ENDPOINT_HALT)</code> or hardware transfer abort). Buffers may be
+re-queued/recycled once the halt condition is cleared.</li>
+<li><code>ZX_ERR_CANCELED</code>: The transfer was explicitly canceled by client software
+(e.g. via <code>CancelAll</code>).</li>
 <li><code>ZX_ERR_NO_MEMORY</code>: Memory allocation failed.</li>
 <li><code>ZX_ERR_INTERNAL</code>: Internal driver error.</li>
 <li><code>ZX_ERR_IO_MISSED_DEADLINE</code>: The transfer missed its deadline.</li>
@@ -495,7 +502,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=177)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
@@ -517,7 +524,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetInfo_Result data-text="Endpoint_GetInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=109)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=116)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetInfo_Result.response">
