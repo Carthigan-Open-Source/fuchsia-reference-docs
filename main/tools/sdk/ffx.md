@@ -6095,6 +6095,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [list](#ffx_gce_list) | List Fuchsia GCE virtual machine instances.
+| [serial](#ffx_gce_serial) | Read or stream serial port output from a Fuchsia GCE virtual machine.
 | [show](#ffx_gce_show) | Show detailed information about a Fuchsia GCE virtual machine instance.
 
 
@@ -6122,6 +6123,34 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
 | <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+
+
+
+
+
+
+
+
+
+
+### serial {#ffx_gce_serial}
+
+Read or stream serial port output from a Fuchsia GCE virtual machine.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce serial [--project <project>] [--zone <zone>] [--port <port>] [--follow] [--start <start>] name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
+| <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+| <nobr>--port</nobr> | port number. Defaults to 1 (UART COM1).
+| <nobr>--follow</nobr> | follow/stream output continuously as it becomes available.
+| <nobr>--start</nobr> | start byte offset for reading output.
 
 
 
