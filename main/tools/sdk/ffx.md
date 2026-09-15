@@ -6097,6 +6097,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_gce_list) | List Fuchsia GCE virtual machine instances.
 | [serial](#ffx_gce_serial) | Read or stream serial port output from a Fuchsia GCE virtual machine.
 | [show](#ffx_gce_show) | Show detailed information about a Fuchsia GCE virtual machine instance.
+| [stop](#ffx_gce_stop) | Stop or delete a running Fuchsia GCE virtual machine instance.
 
 
 
@@ -6176,6 +6177,32 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
 | <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+
+
+
+
+
+
+
+
+
+
+### stop {#ffx_gce_stop}
+
+Stop or delete a running Fuchsia GCE virtual machine instance.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce stop [--project <project>] [--zone <zone>] [--keep] name
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
+| <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+| <nobr>--keep</nobr> | if true, only stop the instance without deleting it.
 
 
 
