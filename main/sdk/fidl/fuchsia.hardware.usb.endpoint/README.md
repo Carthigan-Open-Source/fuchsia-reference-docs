@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=122)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=114)*
 <p>Endpoint Interface.
 Pre-registered VMOs associated with the Endpoint are tied to the lifetime of the Endpoint. When
 the Endpoint is closed, all outstanding registered VMOs are unregistered, references to their
@@ -68,11 +68,10 @@ handles dropped and any necessary actions for DisableEndpoint will be called.</p
 
 ### OnCompletion {#Endpoint.OnCompletion}
 
-<p>Called on a completion to notify the device driver of a completion event.
-Note that if more than MAX_COMPLETIONS_PER_EVENT successful requests with
-defer_completion == true have been seen, driver may call OnCompletion multiple times
-when defer_completion == false is seen (or failure happens) to return all seen requests
-to the client.</p>
+<p>Called on a completion to notify the device driver of an completion event.
+Note that if more than REQUEST_MAX successful requests with defer_completion == true have
+been seen, driver may call OnCompletion multiple times when defer_completion == false is
+seen (or failure happens) to return all seen requests to the client.</p>
 
 
 
@@ -84,7 +83,7 @@ to the client.</p>
         <tr>
             <td><code>completion</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Completion'>Completion</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='#Completion'>Completion</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -136,7 +135,7 @@ this will be communicated by the <code>lead_time</code> parameter returned by <c
         <tr>
             <td><code>req</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#Request'>Request</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#Request'>Request</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -159,7 +158,7 @@ VMO IDs that are already are registered to will fail.</li>
         <tr>
             <td><code>vmo_ids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#VmoInfo'>VmoInfo</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='#VmoInfo'>VmoInfo</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -172,7 +171,7 @@ VMO IDs that are already are registered to will fail.</li>
         <tr>
             <td><code>vmos</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#VmoHandle'>VmoHandle</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='#VmoHandle'>VmoHandle</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -194,7 +193,7 @@ VMO IDs that are already are registered to will fail.</li>
         <tr>
             <td><code>vmo_ids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#VmoId'>VmoId</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#VmoId'>VmoId</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -207,13 +206,13 @@ VMO IDs that are already are registered to will fail.</li>
         <tr>
             <td><code>failed_vmo_ids</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#VmoId'>VmoId</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#VmoId'>VmoId</a>&gt;:300</code>
             </td>
         </tr>
         <tr>
             <td><code>errors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a>&gt;:300</code>
             </td>
         </tr>
 </table>
@@ -222,12 +221,12 @@ VMO IDs that are already are registered to will fail.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=184)*
 
 &lt;EMPTY&gt;
 
 ### Endpoint_GetInfo_Response  {#Endpoint_GetInfo_Response data-text="Endpoint_GetInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=124)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=116)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -270,7 +269,7 @@ multiple buffer regions).</p>
 ### Completion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Completion data-text="Completion"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=86)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78)*
 <p>Completion</p>
 
 <table>
@@ -401,7 +400,7 @@ multiple buffer regions).</p>
 ### VmoHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoHandle data-text="VmoHandle"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=70)*
 <p>VMO handle returned for registered VMOs. Only used as a return value for <code>UnregisterVmos()</code> to
 associate a VMO handle with the VmoId it was registered to.</p>
 
@@ -430,7 +429,7 @@ associate a VMO handle with the VmoId it was registered to.</p>
 ### VmoInfo  {#VmoInfo data-text="VmoInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=69)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=61)*
 <p>VMO information for registering VMOs. Only used for <code>RegisterVmos()</code> to convey the ID to register
 a VMO to and its size.</p>
 
@@ -503,7 +502,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
@@ -525,7 +524,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetInfo_Result data-text="Endpoint_GetInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=124)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=116)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetInfo_Result.response">
@@ -552,35 +551,22 @@ a VMO to and its size.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_COMPLETIONS_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=65">MAX_COMPLETIONS_PER_EVENT</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Limit on the number of completions delivered in a single <code>OnCompletion</code> event to avoid
-exceeding the Zircon channel message size limit (<code>ZX_CHANNEL_MAX_MSG_BYTES</code> = 64KB) even with
-scatter-gather buffer chaining.</p>
-</td>
-        </tr>
         <tr id="REQUEST_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=60">REQUEST_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=57">REQUEST_MAX</a></td>
                 <td>
-                    <code>64</code>
+                    <code>300</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Limit on the number of Requests in one call to <code>QueueRequests()</code>.</p>
+            <td><p>Arbitrary limit on the number of Requests in one call to <code>QueueRequest()</code>.</p>
 </td>
         </tr>
         <tr id="VMO_VECTOR_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=57">VMO_VECTOR_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=55">VMO_VECTOR_MAX</a></td>
                 <td>
-                    <code>64</code>
+                    <code>300</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Limit on the number of VMOs in one call to <code>RegisterVmos()</code> or <code>UnregisterVmos()</code>.
-Bounded by the Zircon channel handle limit (<code>ZX_CHANNEL_MAX_MSG_HANDLES</code> = 64) since
-<code>RegisterVmos()</code> returns a vector of VMO handles.</p>
+            <td><p>Arbitrary limit on the number of VMOs in one call to <code>RegisterVmos()</code> or <code>UnregisterVmos()</code>.</p>
 </td>
         </tr>
 </table>
