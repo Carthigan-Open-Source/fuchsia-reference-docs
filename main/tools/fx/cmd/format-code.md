@@ -45,7 +45,7 @@ Usage: fx format-code
             to filter what files are affected. For example, to format all
             rust source files use `fx format-code --all -- "*.rs"`
 
-Supported Languages: C, C++, cml, Dart, FIDL, GN, Go, Python, Rust, JSON
+Supported Languages: C, C++, cml, dml, Dart, FIDL, GN, Go, Python, Rust, JSON
 ```
 
 [format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/format-code)
