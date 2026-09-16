@@ -11,7 +11,7 @@
 ## Connector {#Connector}
 *Defined in [fuchsia.hardware.audio.signalprocessing/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/connector.fidl;l=8)*
 <p>For an overview of the signal processing protocols see
-<a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing.md">Audio Signal Processing</a></p>
+<a href="//docs/development/audio/drivers/signal-processing.md">Audio Signal Processing</a></p>
 
 
 ### SignalProcessingConnect {#Connector.SignalProcessingConnect}
@@ -44,11 +44,11 @@ improved clarity.</p>
 
 
 ## Reader {#Reader}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=423)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=426)*
 <p>This protocol is required for Composite audio drivers, and unsupported for other audio driver
 types (Codec, Dai, StreamConfig).</p>
 <p>For an overview see
-<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/signal-processing">Signal Processing Interface</a>.</p>
 
 
 ### GetElements {#Reader.GetElements}
@@ -174,11 +174,11 @@ method is called again while there is already a pending <code>WatchTopology</cod
 </table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=352)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=355)*
 <p>This protocol is required for Composite audio drivers, and unsupported for other audio driver
 types (Codec, Dai, StreamConfig).</p>
 <p>For an overview see
-<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
+<a href="https://fuchsia.dev/fuchsia-src/development/audio/drivers/signal-processing">Signal Processing Interface</a>.</p>
 
 
 ### GetElements {#SignalProcessing.GetElements}
@@ -239,8 +239,8 @@ Topology.</p>
 <p>Controls the processing element specified by <code>processing_element_id</code>, a unique ElementId
 returned by <code>GetElements</code>.
 The <code>state</code> specified in calls to <code>SetElementState</code> is a <code>SettableElementState</code>. This is a
-subset of <code>ElementState</code> because some fields returned by <code>WatchElementState</code> (e.g. <code>latency</code>
-or <code>plug_state</code>) can only be observed (not set) by the client.</p>
+subset of <code>ElementState</code> because some fields returned by <code>WatchElementState</code> (e.g.
+<code>processing_delay</code> or <code>plug_state</code>) can only be observed (not set) by the client.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>processing_element_id</code> does not match a known ElementId
 returned by <code>GetElements</code>, or if <code>state</code> is not valid for the element. This entails any
 violation of the rules specified in this protocol.</p>
@@ -417,7 +417,7 @@ method is called again while there is already a pending <code>WatchTopology</cod
 ## **STRUCTS**
 
 ### EdgePair  {#EdgePair data-text="EdgePair"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=303)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=306)*
 <p>Edge pairs between processing elements, used to specify how audio flows sequentially through
 a collection of processing element arrangements.</p>
 
@@ -442,7 +442,7 @@ a collection of processing element arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=426)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=429)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -457,7 +457,7 @@ a collection of processing element arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=456)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=459)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -472,7 +472,7 @@ a collection of processing element arrangements.</p>
 </table>
 
 ### Reader_WatchTopology_Response  {#Reader_WatchTopology_Response data-text="Reader_WatchTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=471)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -487,12 +487,12 @@ a collection of processing element arrangements.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Response  {#SignalProcessing_SetElementState_Response data-text="SignalProcessing_SetElementState_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=415)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=418)*
 
 &lt;EMPTY&gt;
 
 ### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=372)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=375)*
 
 &lt;EMPTY&gt;
 
@@ -808,8 +808,8 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the external delay beyond this DAI endpoint, as the pipeline
-is currently configured.</p>
+            <td><p>The driver's best estimate of the external delay beyond this DAI interconnect, as the
+pipeline is currently configured.</p>
 <p><code>external_delay</code> must be taken into account by the client when determining the requirements
 for minimum lead time (during playback) and minimum capture delay (during capture).</p>
 <p>If not included, <code>external_delay</code> is unknown; the client may treat it however it chooses
@@ -1121,7 +1121,8 @@ protocol lifespan, i.e. until the channel associated with the protocol is closed
             <td><p>Type-specific parameters for the processing element.</p>
 <p>Required for <code>ElementType</code>s DAI_INTERCONNECT, DYNAMICS, EQUALIZER, GAIN, VENDOR_SPECIFIC.
 Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER,
-CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
+CONNECTION_POINT, DELAY, MUTE, PACKET_STREAM, RING_BUFFER or
+SAMPLE_RATE_CONVERSION.</p>
 </td>
         </tr>
         <tr id="Element.description">
@@ -1153,8 +1154,8 @@ If not included or false, the processing element is always started.</p>
             </td>
             <td><p>If true, the processing element can be bypassed via <code>SetElementState</code>.
 If not included or false, the processing element cannot be bypassed.
-By definition, elements of type DAI_INTERCONNECT or RING_BUFFER cannot be bypassed and
-must never set this field to true.</p>
+By definition, elements of type DAI_INTERCONNECT, RING_BUFFER, or PACKET_STREAM cannot
+be bypassed and must never set this field to true.</p>
 <p>Optional.</p>
 </td>
         </tr>
@@ -1163,7 +1164,7 @@ must never set this field to true.</p>
 ### ElementState  {#ElementState data-text="ElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=154)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=155)*
 <p>The current state of an element, as returned from the driver. Note that this table contains
 fields that are not present in <code>SettableElementState</code>, since they cannot be changed by clients.</p>
 
@@ -1181,7 +1182,8 @@ type-specific state is only informational (e.g. the state of a stopped element, 
 to be re-started without also providing additional superceding state information).</p>
 <p>Required for DAI_INTERCONNECT, DYNAMICS, EQUALIZER, GAIN and VENDOR_SPECIFIC elements.
 Invalid if specified for elements of type AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER,
-CONNECTION_POINT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION.</p>
+CONNECTION_POINT, DELAY, MUTE, PACKET_STREAM, RING_BUFFER or
+SAMPLE_RATE_CONVERSION.</p>
 </td>
         </tr>
         <tr id="ElementState.vendor_specific_data">
@@ -1502,7 +1504,7 @@ its enclosing equalizer processing element must be both started and not bypassed
             </td>
             <td><p>The states of the bands in this equalizer processing element.</p>
 <p>The number of elements of the <code>band_states</code> vector must be equal or smaller than the
-number of elements of the <code>bands</code> returned in returned in the corresponding
+number of elements of the <code>bands</code> returned in the corresponding
 <code>Equalizer</code>. <code>band_states</code> must have at least one element.
 The bands controlled by <code>band_states</code> are determined by each <code>band.id</code>.</p>
 <p>Required. Must contain at least one entry.</p>
@@ -1630,7 +1632,7 @@ Cannot be negative.</p>
 ### SettableElementState  {#SettableElementState data-text="SettableElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=256)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=258)*
 <p>Processing element state that can be set by clients.</p>
 
 <table>
@@ -1647,7 +1649,8 @@ are purely informational and take no effect until the element is enabled.</p>
 <p>If not set, then the element's previous <code>type_specific</code> state is preserved.</p>
 <p>Optional for DYNAMICS, EQUALIZER, GAIN and VENDOR_SPECIFIC types.
 Invalid if specified for AUTOMATIC_GAIN_CONTROL, AUTOMATIC_GAIN_LIMITER, CONNECTION_POINT,
-DAI_INTERCONNECT, DELAY, MUTE, RING_BUFFER or SAMPLE_RATE_CONVERSION elements.</p>
+DAI_INTERCONNECT, DELAY, MUTE, PACKET_STREAM, RING_BUFFER or
+SAMPLE_RATE_CONVERSION elements.</p>
 </td>
         </tr>
         <tr id="SettableElementState.vendor_specific_data">
@@ -1699,7 +1702,7 @@ If not set, then the element's previous <code>bypassed</code> state will be unch
 ### Topology  {#Topology data-text="Topology"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=309)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=312)*
 <p>A <code>Topology</code> specifies how processing elements are arranged within the hardware.</p>
 
 <table>
@@ -1731,13 +1734,13 @@ client, return multiple <code>Topology</code> entries in <code>GetTopologies</co
 required to include every Element. However, every element must be included in at least one
 Topology.</p>
 <p>Within each Topology, every sequence of connected elements must begin with an element
-of type DAI_INTERCONNECT or RING_BUFFER, and must end with an element of type
-DAI_INTERCONNECT or RING_BUFFER.</p>
-<p>An DAI_INTERCONNECT element is <em>permitted</em> to be the endpoint for an element sequence, but a
-RING_BUFFER is <em>required</em> to be one. If a certain RING_BUFFER element is listed in an
-EdgeList entry as a <code>processing_element_id_from</code>, then within that Topology this same
-element must NOT be listed in another EdgeList entry as a <code>processing_element_id_to</code> (and
-vice versa).</p>
+of type DAI_INTERCONNECT, RING_BUFFER, or PACKET_STREAM, and must end with an element
+of type DAI_INTERCONNECT, RING_BUFFER, or PACKET_STREAM.</p>
+<p>A DAI_INTERCONNECT element is <em>permitted</em> to start or end an element sequence, but a
+RING_BUFFER or PACKET_STREAM is <em>required</em> to start or end one.
+If a certain RING_BUFFER or PACKET_STREAM element is listed in an EdgePair as a
+<code>processing_element_id_from</code>, then within that Topology this same element must NOT be
+listed in another EdgePair as a <code>processing_element_id_to</code> (and vice versa).</p>
 <p>As a special case, a DAI_INTERCONNECT element can refer to itself; i.e. an EdgePair may
 contain <code>processing_element_id_from</code> and <code>processing_element_id_to</code> values that are equal.
 However, this element must not <em>also</em> connect to <em>other</em> elements within the Topology (this
@@ -1771,7 +1774,7 @@ EdgePair must be the only one in <code>processing_elements_edge_pairs</code> to 
 ## **UNIONS**
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=426)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=429)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1793,7 +1796,7 @@ EdgePair must be the only one in <code>processing_elements_edge_pairs</code> to 
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=456)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=459)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
@@ -1815,7 +1818,7 @@ EdgePair must be the only one in <code>processing_elements_edge_pairs</code> to 
 </table>
 
 ### Reader_WatchTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_WatchTopology_Result data-text="Reader_WatchTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=468)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=471)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_WatchTopology_Result.response">
@@ -1837,7 +1840,7 @@ EdgePair must be the only one in <code>processing_elements_edge_pairs</code> to 
 </table>
 
 ### SettableTypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SettableTypeSpecificElementState data-text="SettableTypeSpecificElementState"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=241)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=243)*
 <p>Type-specific processing element state that can be set by clients.
 The type of processing element control is defined by the type of parameters provided in this
 union. This type-specific variant must match the <code>ElementType</code> entry in the corresponding
@@ -1879,7 +1882,7 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
 </table>
 
 ### SignalProcessing_SetElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetElementState_Result data-text="SignalProcessing_SetElementState_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=415)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=418)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetElementState_Result.response">
@@ -1901,7 +1904,7 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
 </table>
 
 ### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=372)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=375)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetTopology_Result.response">
@@ -1970,7 +1973,7 @@ union. This type-specific variant must match the <code>ElementType</code> entry 
 </table>
 
 ### TypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TypeSpecificElementState data-text="TypeSpecificElementState"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=135)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=136)*
 <p>Type-specific processing element state, as returned from the driver.
 The type of processing element control is defined by the type of parameters provided in this
 union. This type-specific variant must match the <code>ElementType</code> entry in the corresponding
