@@ -9,8 +9,13 @@
 ## **PROTOCOLS**
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=9)*
+*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=15)*
 <p>Provides snapshots of reachability state.</p>
+<p>On multi-network systems, <a class='link' href='#Snapshot'>Snapshot</a> reflects the reachability and
+validation state of the system's active default network, through which
+ambient, unbound network traffic is routed. Applications requiring
+visibility into specific or non-default networks should use
+<code>fuchsia.net.policy.properties/Networks</code>.</p>
 
 
 ### SetOptions {#Monitor.SetOptions}
@@ -82,7 +87,7 @@ closing the channel.</p>
 ### MonitorOptions  {#MonitorOptions data-text="MonitorOptions"}
 
 
-*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=21)*
+*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=27)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -91,7 +96,7 @@ closing the channel.</p>
 ### Snapshot  {#Snapshot data-text="Snapshot"}
 
 
-*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=44)*
+*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=50)*
 <p>Information about network configuration and apparent reachability status
 of external networks.</p>
 
