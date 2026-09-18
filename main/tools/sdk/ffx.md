@@ -14558,6 +14558,7 @@ __Subcommands__ | &nbsp;
 | [memory](#ffx_profile_memory) | Query memory related information
 | [network](#ffx_profile_network) | Access network activity information
 | [power](#ffx_profile_power) | Access power-related information
+| [stacktrack](#ffx_profile_stacktrack) | Dump stack traces
 | [temperature](#ffx_profile_temperature) | Access temperature-related information
 
 
@@ -15252,6 +15253,32 @@ Usage:  ffx profile power logger stop
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### stacktrack {#ffx_profile_stacktrack}
+
+Dump stack traces
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx profile stacktrack [--collector <collector>] [--by-name <by-name>] [--by-koid <by-koid>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--collector</nobr> | moniker of the collector to be queried (default: autodetect)
+| <nobr>--by-name</nobr> | select process by name
+| <nobr>--by-koid</nobr> | select process by koid
 
 
 
