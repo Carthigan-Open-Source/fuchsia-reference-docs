@@ -661,18 +661,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: block.core
-  path: //src/devices/block/drivers/core
-  short_description: Core block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: cqhci
   path: //src/devices/block/drivers/cqhci
   short_description: CQHCI driver
