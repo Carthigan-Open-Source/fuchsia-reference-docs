@@ -486,7 +486,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## MapperSession {#MapperSession}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=557)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=564)*
 <p>Represents an active driver mapping session.</p>
 
 
@@ -515,6 +515,50 @@ status.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### CreateVmo {#MapperSession.CreateVmo}
+
+<p>Creates a pager-backed VMO of <code>size</code> bytes associated with <code>key</code>.
+Page faults on this VMO are handled directly by the driver mapper.</p>
+
+
+
+#### Request {#MapperSession.CreateVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#CreateVmoOptions'>CreateVmoOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#MapperSession.CreateVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_CreateVmo_Result'>MapperSession_CreateVmo_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1054,8 +1098,23 @@ a partition.</p>
         </tr>
 </table>
 
+### MapperSession_CreateVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Response data-text="MapperSession_CreateVmo_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=573)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="MapperSession_CreateVmo_Response.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### MapperSession_OpenChildSession_Response  {#MapperSession_OpenChildSession_Response data-text="MapperSession_OpenChildSession_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=572)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=589)*
 
 &lt;EMPTY&gt;
 
@@ -1416,8 +1475,38 @@ field will be absent for composite partitions.</p>
         </tr>
 </table>
 
+### MapperSession_CreateVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Result data-text="MapperSession_CreateVmo_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=573)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="MapperSession_CreateVmo_Result.response">
+<td><h3 id="MapperSession_CreateVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_CreateVmo_Response'>MapperSession_CreateVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_CreateVmo_Result.err">
+<td><h3 id="MapperSession_CreateVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_CreateVmo_Result.framework_err">
+<td><h3 id="MapperSession_CreateVmo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### MapperSession_OpenChildSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_OpenChildSession_Result data-text="MapperSession_OpenChildSession_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=572)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=589)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_OpenChildSession_Result.response">
@@ -1597,6 +1686,23 @@ ordering guarantees relative to the other requests in the same group.</p>
             <td>32</td>
             <td><p>Use the <code>slot</code> and <code>dun</code> inline encryption (write) or decryption (read) parameters.
 Can only be used if the underlying hardware supports inline encryption.</p>
+</td>
+        </tr>
+</table>
+
+### CreateVmoOptions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CreateVmoOptions data-text="CreateVmoOptions"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=557)*
+<p>Options for <code>MapperSession.CreateVmo</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CreateVmoOptions.SUPPLY_ZEROES_ON_ERROR">
+<td><h3 id="CreateVmoOptions.SUPPLY_ZEROES_ON_ERROR" class="add-link hide-from-toc">SUPPLY_ZEROES_ON_ERROR</h3></td>
+            <td>1</td>
+            <td><p>If set, I/O errors during page faults supply zero-filled pages and assert
+<code>ZX_USER_SIGNAL_0</code> on the VMO instead of failing the page request with <code>ZX_ERR_IO</code>.</p>
 </td>
         </tr>
 </table>
