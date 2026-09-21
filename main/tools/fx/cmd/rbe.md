@@ -39,6 +39,9 @@ usage:
      Ensure credentials for using remote build services is valid,
      and prompt the user to re-auth if deemed necessary.
 
+ fx rbe diagnose
+     Diagnose connection and latency issues with RBE/BES services.
+
  fx rbe version
      Reports re-client version.
 ```
