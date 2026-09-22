@@ -947,6 +947,25 @@ This is a MAC sublayer extension, expected to be used for softmac only.</p>
         </tr>
 </table>
 
+### RssiMonitorSupport  {#RssiMonitorSupport data-text="RssiMonitorSupport"}
+
+
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=161)*
+<p>Firmware RSSI threshold monitoring offload support.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RssiMonitorSupport.supported">
+<td><h3 id="RssiMonitorSupport.supported" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SaeFeature  {#SaeFeature data-text="SaeFeature"}
 
 
