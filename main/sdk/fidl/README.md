@@ -222,6 +222,10 @@ This API is not to be used within the Fuchsia tree.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.debug/index">fuchsia.driver.debug</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.driver.development/index">fuchsia.driver.development</a></td>
     <td></td>
 </tr>
