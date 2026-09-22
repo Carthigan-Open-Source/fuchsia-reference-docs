@@ -99,6 +99,12 @@ optional arguments:
   --skip-auth-check        Bypass pre-flight build service authentication
                            checks.
 
+  --resultstore[=VAL]      Enable uploading build events to ResultStore.
+                           VAL can be 'all', 'ninja', 'bazel', or 'none'.
+                           If VAL is omitted, 'all' is assumed.
+
+  --no-resultstore         Disable uploading build events to ResultStore.
+
   --verbose                Print extra information, such as the list of
                            Ninja targets corresponding to the input GN labels
                            to build. This does *not* enable Ninja --verbose flag,
