@@ -20419,7 +20419,7 @@ Record a trace.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--on-boot] [--trigger <trigger...>] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl] [--nocompress] [--upload] [--bucket <bucket>]
+Usage:  ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [-v] [--on-boot] [--trigger <trigger...>] [--no-symbolize] [--no-verify-trace] [--retain-raw-fidl] [--upload] [--bucket <bucket>]
 
 ```
 
@@ -20438,7 +20438,6 @@ __Options__ | &nbsp;
 | <nobr>--no-symbolize</nobr> | prevent symbolization of the trace file. Defaults to false. If the 'kernel:ipc' category is not included in tracing, this flag does nothing. Otherwise this flag will prevent the symbolization of the kernel IPC traces, leaving the ordinals as is in the trace. This flag is only used if tracing is manually stopped.
 | <nobr>--no-verify-trace</nobr> | prevent checking the trace data when stopping tracing. Defaults to false. If this flag is enabled, trace result analysis will not be triggered.
 | <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
-| <nobr>--nocompress</nobr> | disable zstd compression during transfer. Defaults to false.
 | <nobr>--upload</nobr> | upload the trace file to GCS and display the Perfetto Trace Viewer URL. Defaults to false.
 | <nobr>--bucket</nobr> | GCS bucket to upload the trace file to.
 
