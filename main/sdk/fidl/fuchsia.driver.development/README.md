@@ -837,6 +837,39 @@ with mock or test power tokens.</p>
 </table>
 
 
+## **ENUMS**
+
+### DispatcherState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DispatcherState data-text="DispatcherState"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=113)*
+<p>The lifecycle state of a dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DispatcherState.RUNNING">
+<td><h3 id="DispatcherState.RUNNING" class="add-link hide-from-toc">RUNNING</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="DispatcherState.SHUTTING_DOWN">
+<td><h3 id="DispatcherState.SHUTTING_DOWN" class="add-link hide-from-toc">SHUTTING_DOWN</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="DispatcherState.SHUTDOWN">
+<td><h3 id="DispatcherState.SHUTDOWN" class="add-link hide-from-toc">SHUTDOWN</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="DispatcherState.DESTROYED">
+<td><h3 id="DispatcherState.DESTROYED" class="add-link hide-from-toc">DESTROYED</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -896,10 +929,48 @@ with mock or test power tokens.</p>
         </tr>
 </table>
 
+### DispatcherDebugStats  {#DispatcherDebugStats data-text="DispatcherDebugStats"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=141)*
+<p>Request and inlining statistics for a dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DispatcherDebugStats.num_total_requests">
+<td><h3 id="DispatcherDebugStats.num_total_requests" class="add-link hide-from-toc">1</h3></td>
+            <td><code>num_total_requests</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Total number of requests processed by this dispatcher.</p>
+</td>
+        </tr>
+        <tr id="DispatcherDebugStats.num_inlined_requests">
+<td><h3 id="DispatcherDebugStats.num_inlined_requests" class="add-link hide-from-toc">2</h3></td>
+            <td><code>num_inlined_requests</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of requests that were inlined.</p>
+</td>
+        </tr>
+        <tr id="DispatcherDebugStats.non_inlined">
+<td><h3 id="DispatcherDebugStats.non_inlined" class="add-link hide-from-toc">3</h3></td>
+            <td><code>non_inlined</code></td>
+            <td>
+                <code><a class='link' href='#NonInlinedRequestStats'>NonInlinedRequestStats</a></code>
+            </td>
+            <td><p>Breakdown of reasons why requests were not inlined.</p>
+</td>
+        </tr>
+</table>
+
 ### DispatcherInfo  {#DispatcherInfo data-text="DispatcherInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=113)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=169)*
 <p>Contains information for a dispatcher.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -941,12 +1012,112 @@ with mock or test power tokens.</p>
             <td><p>The scheduler role of the dispatcher.</p>
 </td>
         </tr>
+        <tr id="DispatcherInfo.dispatcher_ptr">
+<td><h3 id="DispatcherInfo.dispatcher_ptr" class="add-link hide-from-toc">5</h3></td>
+            <td><code>dispatcher_ptr</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the dispatcher in the driver host process.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.driver_ptr">
+<td><h3 id="DispatcherInfo.driver_ptr" class="add-link hide-from-toc">6</h3></td>
+            <td><code>driver_ptr</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the driver owner in the driver host process.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.synchronized">
+<td><h3 id="DispatcherInfo.synchronized" class="add-link hide-from-toc">7</h3></td>
+            <td><code>synchronized</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the dispatcher is synchronized.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.allow_sync_calls">
+<td><h3 id="DispatcherInfo.allow_sync_calls" class="add-link hide-from-toc">8</h3></td>
+            <td><code>allow_sync_calls</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the dispatcher allows blocking synchronous calls.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.state">
+<td><h3 id="DispatcherInfo.state" class="add-link hide-from-toc">9</h3></td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#DispatcherState'>DispatcherState</a></code>
+            </td>
+            <td><p>Current lifecycle state of the dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.destroy_context">
+<td><h3 id="DispatcherInfo.destroy_context" class="add-link hide-from-toc">10</h3></td>
+            <td><code>destroy_context</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Name of the dispatcher that initiated destruction, if <code>Destroy</code> was called.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.destroy_user_initiated">
+<td><h3 id="DispatcherInfo.destroy_user_initiated" class="add-link hide-from-toc">11</h3></td>
+            <td><code>destroy_user_initiated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether <code>Destroy</code> was user-initiated (<code>true</code>) or environment-initiated (<code>false</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.debug_stats">
+<td><h3 id="DispatcherInfo.debug_stats" class="add-link hide-from-toc">12</h3></td>
+            <td><code>debug_stats</code></td>
+            <td>
+                <code><a class='link' href='#DispatcherDebugStats'>DispatcherDebugStats</a></code>
+            </td>
+            <td><p>Request and inlining statistics for the dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.queued_tasks">
+<td><h3 id="DispatcherInfo.queued_tasks" class="add-link hide-from-toc">13</h3></td>
+            <td><code>queued_tasks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#QueuedTaskInfo'>QueuedTaskInfo</a>&gt;</code>
+            </td>
+            <td><p>Currently queued tasks on the dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="DispatcherInfo.num_queued_tasks">
+<td><h3 id="DispatcherInfo.num_queued_tasks" class="add-link hide-from-toc">14</h3></td>
+            <td><code>num_queued_tasks</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Total number of queued tasks on the dispatcher prior to any truncation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### DriverHostInfo  {#DriverHostInfo data-text="DriverHostInfo"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=129)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=225)*
 <p>Contains information for a driver host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
@@ -1154,10 +1325,149 @@ start, and the node is no longer running its driver instance.</p>
         </tr>
 </table>
 
+### NonInlinedRequestStats  {#NonInlinedRequestStats data-text="NonInlinedRequestStats"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=122)*
+<p>Breakdown of reasons why requests were not inlined by the driver runtime.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NonInlinedRequestStats.allow_sync_calls">
+<td><h3 id="NonInlinedRequestStats.allow_sync_calls" class="add-link hide-from-toc">1</h3></td>
+            <td><code>allow_sync_calls</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Calling from a non-blocking to a blocking (<code>ALLOW_SYNC_CALLS</code>) dispatcher.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.parallel_dispatch">
+<td><h3 id="NonInlinedRequestStats.parallel_dispatch" class="add-link hide-from-toc">2</h3></td>
+            <td><code>parallel_dispatch</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Another thread was already dispatching a request.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.task">
+<td><h3 id="NonInlinedRequestStats.task" class="add-link hide-from-toc">3</h3></td>
+            <td><code>task</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The request was a task.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.unknown_thread">
+<td><h3 id="NonInlinedRequestStats.unknown_thread" class="add-link hide-from-toc">4</h3></td>
+            <td><code>unknown_thread</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The request was queued from an unknown thread.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.reentrant">
+<td><h3 id="NonInlinedRequestStats.reentrant" class="add-link hide-from-toc">5</h3></td>
+            <td><code>reentrant</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The request would have been reentrant.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.channel_wait_not_yet_registered">
+<td><h3 id="NonInlinedRequestStats.channel_wait_not_yet_registered" class="add-link hide-from-toc">6</h3></td>
+            <td><code>channel_wait_not_yet_registered</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Channel wait was not yet registered when the message was received.</p>
+</td>
+        </tr>
+        <tr id="NonInlinedRequestStats.no_thread_migration">
+<td><h3 id="NonInlinedRequestStats.no_thread_migration" class="add-link hide-from-toc">7</h3></td>
+            <td><code>no_thread_migration</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Called into a dispatcher that wasn't allowed to migrate threads.</p>
+</td>
+        </tr>
+</table>
+
+### QueuedTaskInfo  {#QueuedTaskInfo data-text="QueuedTaskInfo"}
+
+
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=152)*
+<p>Diagnostic information for a task queued on a dispatcher.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="QueuedTaskInfo.ptr">
+<td><h3 id="QueuedTaskInfo.ptr" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ptr</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the queued <code>async_task_t</code>.</p>
+</td>
+        </tr>
+        <tr id="QueuedTaskInfo.handler">
+<td><h3 id="QueuedTaskInfo.handler" class="add-link hide-from-toc">2</h3></td>
+            <td><code>handler</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the task handler function.</p>
+</td>
+        </tr>
+        <tr id="QueuedTaskInfo.initiating_dispatcher">
+<td><h3 id="QueuedTaskInfo.initiating_dispatcher" class="add-link hide-from-toc">3</h3></td>
+            <td><code>initiating_dispatcher</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the dispatcher that queued this task, if queued from a runtime thread.</p>
+</td>
+        </tr>
+        <tr id="QueuedTaskInfo.initiating_dispatcher_name">
+<td><h3 id="QueuedTaskInfo.initiating_dispatcher_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>initiating_dispatcher_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Name of the dispatcher that queued this task, if known.</p>
+</td>
+        </tr>
+        <tr id="QueuedTaskInfo.initiating_driver">
+<td><h3 id="QueuedTaskInfo.initiating_driver" class="add-link hide-from-toc">5</h3></td>
+            <td><code>initiating_driver</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Address of the driver that queued this task, if queued from a runtime thread.</p>
+</td>
+        </tr>
+        <tr id="QueuedTaskInfo.initiating_driver_url">
+<td><h3 id="QueuedTaskInfo.initiating_driver_url" class="add-link hide-from-toc">6</h3></td>
+            <td><code>initiating_driver_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>URL of the driver that queued this task, if known.</p>
+</td>
+        </tr>
+</table>
+
 ### TestNodeAddArgs  {#TestNodeAddArgs data-text="TestNodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=147)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=243)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1519,7 +1829,7 @@ start, and the node is no longer running its driver instance.</p>
 ### RestartRematchFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RestartRematchFlags data-text="RestartRematchFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=159)*
+*Defined in [fuchsia.driver.development/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/types.fidl;l=255)*
 <p>These flags indicate when a |fuchsia.driver.index.DriverIndex::MatchDriver| call should be
 made for a node that is restarting in order to find a new driver, instead of reusing the driver
 that was previously bound to the node.</p>
