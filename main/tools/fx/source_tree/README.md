@@ -23,5 +23,4 @@ Command | Description
 [shush](../cmd/shush.md) | silence rust lints with allows or compiler suggested fixes
 [sync-from-stem](../cmd/sync-from-stem.md) | sync integration and deps to a state matching fuchsia.git state
 [update-3p-owners](../cmd/update-3p-owners.md) | updates OWNERS files for third\_party dependencies
-[update-rust-3p-outdated](../cmd/update-rust-3p-outdated.md) | updates external Rust dependencies with latest from crates.io
 [update-rustc-third-party](../cmd/update-rustc-third-party.md) | updates rustc\_library and rustc\_binary third\_party dependencies

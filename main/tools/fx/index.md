@@ -237,7 +237,6 @@ Command | Category | Description
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | generate a report of error conditions, with Google-specific rules.
 [update-3p-owners](cmd/update-3p-owners.md) | [Source tree](source_tree/README.md) | updates OWNERS files for third\_party dependencies
 [update-bazel-vendor-dir](cmd/update-bazel-vendor-dir.md) | [Build](build/README.md) | Update the Bazel vendor directory to include all necessary Bazel deps.
-[update-rust-3p-outdated](cmd/update-rust-3p-outdated.md) | [Source tree](source_tree/README.md) | updates external Rust dependencies with latest from crates.io
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree/README.md) | updates rustc\_library and rustc\_binary third\_party dependencies
 [zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | [Other](other/README.md) | 
 [zedmon](cmd/zedmon.md) | [Other](other/README.md) | run zedmon client
