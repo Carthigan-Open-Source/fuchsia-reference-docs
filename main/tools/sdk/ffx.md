@@ -6097,6 +6097,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_gce_list) | List Fuchsia GCE virtual machine instances.
 | [serial](#ffx_gce_serial) | Read or stream serial port output from a Fuchsia GCE virtual machine.
 | [show](#ffx_gce_show) | Show detailed information about a Fuchsia GCE virtual machine instance.
+| [start](#ffx_gce_start) | Start a Fuchsia GCE virtual machine instance.
 | [stop](#ffx_gce_stop) | Stop or delete a running Fuchsia GCE virtual machine instance.
 
 
@@ -6180,6 +6181,45 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+
+
+
+### start {#ffx_gce_start}
+
+Start a Fuchsia GCE virtual machine instance.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx gce start [--name <name>] [--project <project>] [--zone <zone>] [--machine-type <machine-type>] [--bucket <bucket>] [--serial] [--reuse-image] [--vbmeta-key <vbmeta-key>] [--vbmeta-metadata <vbmeta-metadata>] [product_bundle]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the instance. If unset, a random instance name ("fuchsia-gce-<hex>") is generated.
+| <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
+| <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+| <nobr>--machine-type</nobr> | GCE machine type. Defaults to "n2-standard-4" for x64 and "t2a-standard-4" for arm64.
+| <nobr>--bucket</nobr> | GCS bucket used to store disk images. Defaults to "<project>-fuchsia-images".
+| <nobr>--serial</nobr> | attach to the VM serial port output after starting.
+| <nobr>--reuse-image</nobr> | reuse an existing GCE custom image if one with the matching bundle hash already exists.
+| <nobr>--vbmeta-key</nobr> | optional path to VBMeta signing key (.pem).
+| <nobr>--vbmeta-metadata</nobr> | optional path to VBMeta key metadata (.bin).
+
+
+
+
+__Examples__
+
+
+<pre>To start a Fuchsia instance on GCE:
+
+    $ ffx gce start</pre>
 
 
 
