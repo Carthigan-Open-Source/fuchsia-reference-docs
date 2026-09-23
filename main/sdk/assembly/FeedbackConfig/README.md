@@ -24,14 +24,6 @@ Note that this flag will only be used as the reboot reason for spontaneous reboo
             <td>Configuration options for excluding items from snapshots.</td>
             <td></td>
         </tr>
-        <tr id="large_disk">
-            <td><code>large_disk</code></td>
-            <td><code>bool</code></td>
-            <td>If true, Feedback will persist snapshots to disk if the network is unavailable.
-
-NOTE: Deprecated. Use `disk_size` instead.</td>
-            <td></td>
-        </tr>
         <tr id="include_kernel_logs_in_last_reboot_info">
             <td><code>include_kernel_logs_in_last_reboot_info</code></td>
             <td><code>bool</code></td>
