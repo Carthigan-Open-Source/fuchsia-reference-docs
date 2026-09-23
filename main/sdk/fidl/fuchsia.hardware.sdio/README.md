@@ -1564,6 +1564,55 @@ not log error-severity messages.</p>
 
 
 
+## **TABLES**
+
+### FunctionMetadata  {#FunctionMetadata data-text="FunctionMetadata"}
+
+
+*Defined in [fuchsia.hardware.sdio/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/metadata.fidl;l=7)*
+<p>Metadata describing an SDIO function.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="FunctionMetadata.function">
+<td><h3 id="FunctionMetadata.function" class="add-link hide-from-toc">1</h3></td>
+            <td><code>function</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The SDIO function number (1-7). Mandatory.</p>
+</td>
+        </tr>
+        <tr id="FunctionMetadata.id">
+<td><h3 id="FunctionMetadata.id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The global ID assigned to this function node for driver binding. Optional.</p>
+</td>
+        </tr>
+</table>
+
+### Metadata  {#Metadata data-text="Metadata"}
+
+
+*Defined in [fuchsia.hardware.sdio/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/metadata.fidl;l=16)*
+<p>SDIO metadata passed from the board driver to the SDMMC driver.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Metadata.functions">
+<td><h3 id="Metadata.functions" class="add-link hide-from-toc">1</h3></td>
+            <td><code>functions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FunctionMetadata'>FunctionMetadata</a>&gt;:7</code>
+            </td>
+            <td><p>List of functions exposed by the SDIO device. Mandatory.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
