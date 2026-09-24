@@ -149,25 +149,25 @@ is not required or is handled elsewhere.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The hardware or resource ID of the power domain.</p>
-</td>
-        </tr>
-        <tr id="PowerDomain.node_id">
-<td><h3 id="PowerDomain.node_id" class="add-link hide-from-toc">2</h3></td>
-            <td><code>node_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The unique node ID generated for the client referencing this domain.</p>
+            <td><p>The unique node ID / global ID generated for the client referencing this domain.</p>
 </td>
         </tr>
         <tr id="PowerDomain.name">
-<td><h3 id="PowerDomain.name" class="add-link hide-from-toc">3</h3></td>
+<td><h3 id="PowerDomain.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td><p>The name of the power domain reference (e.g., from "power-domain-names").</p>
+</td>
+        </tr>
+        <tr id="PowerDomain.domain_id">
+<td><h3 id="PowerDomain.domain_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>domain_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The hardware or resource ID of the power domain.</p>
 </td>
         </tr>
 </table>

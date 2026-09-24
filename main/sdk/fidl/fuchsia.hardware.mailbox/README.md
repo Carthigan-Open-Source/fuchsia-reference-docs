@@ -272,12 +272,21 @@ and no response is returned to the remote core.</p>
             <td><p>Client service ID, unique for this channel. Optional.</p>
 </td>
         </tr>
+        <tr id="ChannelInfo.id">
+<td><h3 id="ChannelInfo.id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Globally unique ID across all mailbox channels. Optional.</p>
+</td>
+        </tr>
 </table>
 
 ### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
 
 
-*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=16)*
+*Defined in [fuchsia.hardware.mailbox/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/metadata.fidl;l=18)*
 <p><code>ControllerInfo</code> is passed to mailbox controller drivers via metadata.</p>
 
 <table>

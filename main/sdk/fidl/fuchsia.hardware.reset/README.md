@@ -181,7 +181,7 @@ specify the timeout.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.reset/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/metadata.fidl;l=14)*
+*Defined in [fuchsia.hardware.reset/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.reset/metadata.fidl;l=16)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -223,6 +223,15 @@ This is used to pass the list of valid reset IDs to the driver.</p>
                 <code>uint32</code>
             </td>
             <td><p>The hardware-specific ID for this reset line.</p>
+</td>
+        </tr>
+        <tr id="ResetDescriptor.id">
+<td><h3 id="ResetDescriptor.id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The unique node ID / global ID for this reset line.</p>
 </td>
         </tr>
 </table>
