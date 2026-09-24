@@ -281,6 +281,14 @@ caller.</p>
             <td></td>
             <td>No default</td>
         </tr>
+        <tr id="DevicePinStates.id">
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### PinConfiguration  {#PinConfiguration data-text="PinConfiguration"}
@@ -398,7 +406,7 @@ caller.</p>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=66)*
+*Defined in [fuchsia.hardware.pinimpl/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pinimpl/metadata.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
