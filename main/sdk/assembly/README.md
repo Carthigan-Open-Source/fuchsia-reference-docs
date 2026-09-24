@@ -423,10 +423,6 @@ Amount of memory.</td>
     <td>no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/NetstackVersion">NetstackVersion</a></td>
-    <td>Network stack version to use.</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/NetworkManagerTreatment">NetworkManagerTreatment</a></td>
     <td>Failed to generate docs for complex NetworkManagerTreatment enum: b/332348955 or b/436293725
 

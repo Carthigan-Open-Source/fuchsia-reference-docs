@@ -18,20 +18,12 @@ The unified binary provides space savings for space-constrained products, tradin
             <td>Only used to control networking for the `utility` and `minimal` feature_set_levels.</td>
             <td></td>
         </tr>
-        <tr id="netstack_version">
-            <td><code>netstack_version</code></td>
-            <td><code><a class='link' href="../NetstackVersion">NetstackVersion</code></td>
-            <td></td>
-            <td></td>
-        </tr>
         <tr id="netstack_thread_count">
             <td><code>netstack_thread_count</code></td>
             <td><code><a class='link' href="../NetstackThreadCount">NetstackThreadCount</code></td>
             <td>Number of threads used by Netstack3.
 
-Platform default will be used if unspecified.
-
-NOTE: An error will be thrown if this is set and Netstack2 is selected as the system netstack.</td>
+Platform default will be used if unspecified.</td>
             <td></td>
         </tr>
         <tr id="netstack_multi_vmo">
