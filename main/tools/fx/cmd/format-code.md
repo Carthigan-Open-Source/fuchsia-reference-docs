@@ -7,7 +7,7 @@ Usage: fx format-code
           [--dry-run] [--verbose] [--emit] [--all]
           [--files=FILES,[FILES ...]]
           [--target=GN_TARGET]
-          [--git] [--changed-lines] [-- PATTERN]
+          [--git] [-- PATTERN]
 
   --dry-run Stops the program short of running the formatters
   --all     Formats all code in the git repo under the current working
@@ -28,11 +28,6 @@ Usage: fx format-code
             commit in the upstream branch (or against HEAD if no such commit
             is found).  Files that are locally modified, staged or touched by
             any commits introduced on the local branch are formatted.
-  --changed-lines
-            Format changed lines only. Only supported on a subset of languages
-            (currently, just C++). Unsupported languages will continue to have
-            the entire file formatted. "Changes" are relative to the git
-            commit that would be used by "--git".
   --parallel
             Formats all files in the background rather than waiting on each one
             before starting the next.
@@ -45,7 +40,7 @@ Usage: fx format-code
             to filter what files are affected. For example, to format all
             rust source files use `fx format-code --all -- "*.rs"`
 
-Supported Languages: C, C++, cml, dml, Dart, FIDL, GN, Go, Python, Rust, JSON
+Supported Languages: C, C++, cml, dml, Dart, FIDL, GN, Go, Proto, Python, Rust, JSON
 
 ~~~~
 
