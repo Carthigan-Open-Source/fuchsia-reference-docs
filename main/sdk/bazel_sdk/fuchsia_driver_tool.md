@@ -27,6 +27,7 @@ fuchsia_package(
 )
 
 $ bazel run //pkg.my_tool -- --arg1 foo --arg2 bar
+```
 
 ## **ATTRIBUTES**
 
