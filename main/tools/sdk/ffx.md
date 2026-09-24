@@ -79,6 +79,8 @@ __Subcommands__ | &nbsp;
 | [test](#ffx_test) | Run test suite
 | [trace](#ffx_trace) | Collect, aggregate, and visualize traces
 | [triage](#ffx_triage) | Analyze Logs and Inspect in snapshots to find problems.
+| [uart](#ffx_uart) | Interact with the UART subsystem.
+| [uart-driver](#ffx_uart-driver) | Driver daemon for UART transport
 | [usb](#ffx_usb) | Collect and view telemetry for USB controllers and devices
 | [usb-driver](#ffx_usb-driver) | Drive USB devices to/from ffx
 | [verify-ssh-keys](#ffx_verify-ssh-keys) | Check target access keys in $FUCHSIA_DIR, ~/.ssh, or agent.
@@ -20557,6 +20559,206 @@ __Options__ | &nbsp;
 | <nobr>--data</nobr> | path to snapshot.zip or uncompressed dir
 | <nobr>--tag</nobr> | adds an action tags to include
 | <nobr>--exclude-tag</nobr> | adds an action tags to exclude
+
+
+
+
+
+
+
+
+
+
+## uart {#ffx_uart}
+
+Interact with the UART subsystem.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [connect](#ffx_uart_connect) | Start a background driver daemon to connect to a UART target
+| [disconnect](#ffx_uart_disconnect) | Stop the driver daemon and disconnect from a UART target
+| [list](#ffx_uart_list) | List active UART connections
+| [probe](#ffx_uart_probe) | Probe a UART target connection health
+| [status](#ffx_uart_status) | Show real-time connection status and metrics for a UART target
+
+
+
+
+__Notes__
+
+* <pre>Most commands require a target (via the global 'ffx -t <target> uart ...' flag).
+If no target is specified, commands (except 'connect') will implicitly target
+the active connection if exactly one is running.</pre>
+
+
+
+
+### connect {#ffx_uart_connect}
+
+Start a background driver daemon to connect to a UART target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart connect [--baud <baud>] [--socket <socket>] [--reconnect] [--protocol <protocol>] [--no-retry]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--baud</nobr> | baud rate for the UART port (default: 1000000, only used for TTY targets)
+| <nobr>--socket</nobr> | custom UNIX socket path to use
+| <nobr>--reconnect</nobr> | reconnect if already connected (reclaims stale daemon)
+| <nobr>--protocol</nobr> | protocol to use: "resend" (ResendSP)
+| <nobr>--no-retry</nobr> | do not retry connection if it fails or is lost
+
+
+
+
+
+
+__Notes__
+
+* <pre>ffx-uart uses "-t <target>" just as with any other ffx command, although the "uart:" prefix is optional.
+
+Examples:
+  ffx -t uart:/dev/ttyUSB0 uart connect
+  ffx -t /dev/ttyUSB0 uart connect
+
+If you have configured a default target (e.g. via 'ffx target default set uart:...'), you can omit the '-t' flag:
+  ffx uart connect
+
+Supported target formats:
+  <path>           - Connect directly to a TTY device or UNIX socket path (e.g. "/dev/ttyUSB0", "/tmp/socket")
+
+Target strings may optionally be prefixed with "uart:" (e.g. "uart:/dev/ttyUSB0"), which will be stripped.</pre>
+
+
+
+
+### disconnect {#ffx_uart_disconnect}
+
+Stop the driver daemon and disconnect from a UART target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart disconnect
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### list {#ffx_uart_list}
+
+List active UART connections
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart list
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### probe {#ffx_uart_probe}
+
+Probe a UART target connection health
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart probe [--baud <baud>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--baud</nobr> | baud rate for the UART port (default: 1000000, only used for TTY targets)
+
+
+
+
+
+
+
+
+
+
+### status {#ffx_uart_status}
+
+Show real-time connection status and metrics for a UART target
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart status
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+## uart-driver {#ffx_uart-driver}
+
+Driver daemon for UART transport
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart-driver [--background] [--log-dir <log-dir>] --target <target> [--socket <socket>] [--baud <baud>] [--no-retry]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--background</nobr> | run the driver in the background
+| <nobr>--log-dir</nobr> | directory where log files should be stored
+| <nobr>--target</nobr> | target UART port path (TTY or UNIX socket)
+| <nobr>--socket</nobr> | path to the UNIX socket where the driver will listen for clients
+| <nobr>--baud</nobr> | baud rate for the UART port (only used for TTY targets)
+| <nobr>--no-retry</nobr> | do not retry connection if it fails or is lost
 
 
 
