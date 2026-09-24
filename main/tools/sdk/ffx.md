@@ -6818,7 +6818,6 @@ __Subcommands__ | &nbsp;
 | [filter-deprecated](#ffx_net_filter-deprecated) | commands for configuring packet filtering with the deprecated API
 | [if](#ffx_net_if) | commands for network interfaces
 | [log](#ffx_net_log) | commands for logging
-| [migration](#ffx_net_migration) | controls netstack selection for migration from netstack2 to netstack3
 | [neigh](#ffx_net_neigh) | commands for neighbor tables
 | [route](#ffx_net_route) | commands for routing tables
 | [rule](#ffx_net_rule) | commands for policy-based-routing rules
@@ -12515,103 +12514,6 @@ log packets to stdout
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage:  ffx net log set-packets enabled
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-### migration {#ffx_net_migration}
-
-controls netstack selection for migration from netstack2 to netstack3
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net migration [subcommand...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-__Subcommands__ | &nbsp;
------------ | ------
-| [clear](#ffx_net_migration_clear) | clears netstack version for migration configuration.
-| [get](#ffx_net_migration_get) | prints the currently configured netstack version for migration.
-| [set](#ffx_net_migration_set) | sets the netstack version at next boot to |ns2| or |ns3|.
-
-
-
-
-
-
-
-
-#### clear {#ffx_net_migration_clear}
-
-clears netstack version for migration configuration.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net migration clear
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-#### get {#ffx_net_migration_get}
-
-prints the currently configured netstack version for migration.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net migration get
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-
-
-
-
-
-
-
-
-
-
-#### set {#ffx_net_migration_set}
-
-sets the netstack version at next boot to |ns2| or |ns3|.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net migration set version
 
 ```
 
