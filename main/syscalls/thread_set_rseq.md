@@ -21,6 +21,7 @@ Register a restartable sequence for a thread.
 #include <zircon/syscalls.h>
 
 zx_status_t zx_thread_set_rseq(zx_handle_t vmo, uint64_t offset, uint64_t size);
+```
 
 ## Description
 
