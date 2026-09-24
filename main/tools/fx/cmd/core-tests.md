@@ -2,7 +2,7 @@
 
 run zircon core-tests
 
-```none
+~~~~none
 Usage: core-tests [options] [`fx run-boot-test` switches...]
 
 Options:
@@ -14,6 +14,7 @@ Options:
                              the value of `[eng] + extra_kernel_test_images`, per
                              //build/testing/boot_tests/kernel_zbi_test.gni. [default: eng]
 
-```
+
+~~~~
 
 [core-tests source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/core-tests)

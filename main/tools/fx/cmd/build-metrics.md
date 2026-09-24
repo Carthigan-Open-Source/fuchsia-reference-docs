@@ -2,7 +2,7 @@
 
 manage build metrics configuration
 
-```none
+~~~~none
 usage:
  fx build-metrics status
       Show if build metrics collection is enabled or disabled
@@ -23,6 +23,7 @@ If you opt-in to metrics collection, data will be collected and used by
 Google in accordance with the Google Privacy Policy
 (https://policies.google.com/privacy)
 and Employee Privacy Policy (go/epp).
-```
+
+~~~~
 
 [build-metrics source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/build-metrics)

@@ -2,7 +2,7 @@
 
 Submits chains of CLs to Gerrit
 
-```none
+~~~~none
 usage: submit.py [-h] [--host HOST] [--num-retries N] [-n] [-t] [--ignore-comments] CL
 
 Submit a chain of CLs, specified by giving the CL number of the end of the
@@ -55,6 +55,7 @@ optional arguments:
   -t, --batch        If specified, dont prompt before starting submit.
   --ignore-comments  If specified, allow submission of CLs that still have
                      unresolved comments on them.
-```
+
+~~~~
 
 [gerrit-submit source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/gerrit-submit.fx)

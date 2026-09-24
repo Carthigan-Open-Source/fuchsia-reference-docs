@@ -2,7 +2,7 @@
 
 Standalone Performance Analysis Tool
 
-```none
+~~~~none
 usage: fx perf-analyze [--format <json|markdown|text>] <query|analyze> [args...]
 
 Subcommands:
@@ -13,6 +13,7 @@ Options:
   --format <json|markdown|text>  Output format (default: text)
   --verbose                      Enable verbose debug logging
   --no-cache                     Disable local caching of permalink URL traces
-```
+
+~~~~
 
 [perf-analyze source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/perf-analyze.fx)

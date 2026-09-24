@@ -2,7 +2,7 @@
 
 Run experimental Bazel build for Fuchsia platform tree
 
-```none
+~~~~none
 usage: fx bazel ...
 
 This is a highly experimental command to run Bazel build commands
@@ -16,6 +16,7 @@ use `fx bazel info workspace` to print its path.
 This command will fail if you have not run `fx gen` or `fx set` previously.
 
 All arguments are passed to the Bazel binary.
-```
+
+~~~~
 
 [bazel source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/bazel)

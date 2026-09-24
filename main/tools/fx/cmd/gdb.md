@@ -2,7 +2,7 @@
 
 Run GDB, the GNU DeBugger.
 
-```none
+~~~~none
 USAGE:
     fx gdb [ARGUMENTS to GDB...]
 
@@ -16,6 +16,7 @@ On Linux, it may be necessary to run:
 sudo apt install libpython3.11 libdebuginfod1
 ```
 before running the prebuilt GDB binary.
-```
+
+~~~~
 
 [gdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/gdb.fx)

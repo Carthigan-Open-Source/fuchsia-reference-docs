@@ -2,7 +2,7 @@
 
 run the bind program compiler and debugger
 
-```none
+~~~~none
 USAGE:
     bindc [FLAGS] [OPTIONS] <input>
 
@@ -26,6 +26,7 @@ OPTIONS:
 
 ARGS:
     <input>    The bind program input file. This should be in the format described in //tools/bindc/README.md.
-```
+
+~~~~
 
 [bindc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/bindc.fx)

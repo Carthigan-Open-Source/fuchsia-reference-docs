@@ -2,7 +2,7 @@
 
 runs source formatters on modified files
 
-```none
+~~~~none
 Usage: fx format-code
           [--dry-run] [--verbose] [--emit] [--all]
           [--files=FILES,[FILES ...]]
@@ -46,6 +46,7 @@ Usage: fx format-code
             rust source files use `fx format-code --all -- "*.rs"`
 
 Supported Languages: C, C++, cml, dml, Dart, FIDL, GN, Go, Python, Rust, JSON
-```
+
+~~~~
 
 [format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/format-code)

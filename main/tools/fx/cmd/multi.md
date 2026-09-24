@@ -2,7 +2,7 @@
 
 Run an `fx` command across multiple build directories.
 
-```none
+~~~~none
 Usage: fx multi [add | list | remove | rm | save FILE | use FILE]
        fx multi [[-p | --parallel] | [-f | --fail]] COMMAND ...
        fx multi set {PRODUCT.BOARD | SPEC}... [SWITCHES...]
@@ -49,6 +49,7 @@ the set of available SPEC strings.  Each string corresponds to a list
 of PRODUCT.BOARD + FIXED_SWITCHES... combinations.  The FIXED_SWITCHES...
 are prepended to any SWITCHES... on the `fx multi set` command line.
 
-```
+
+~~~~
 
 [multi source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/multi)

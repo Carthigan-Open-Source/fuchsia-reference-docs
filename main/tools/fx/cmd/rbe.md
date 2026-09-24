@@ -2,7 +2,7 @@
 
 check remote build configuration
 
-```none
+~~~~none
 usage:
  fx rbe auth [options...]
      Verify authentication to RBE services through reclient and bazel.
@@ -44,6 +44,7 @@ usage:
 
  fx rbe version
      Reports re-client version.
-```
+
+~~~~
 
 [rbe source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/rbe)

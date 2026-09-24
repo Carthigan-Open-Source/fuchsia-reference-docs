@@ -2,7 +2,7 @@
 
 Runs test and exports coverage data.
 
-```none
+~~~~none
 usage: fx coverage [--lcov-output-path <path>] [--html-output-dir <directory>] [--json-output-path <path>] [--include-filename-regex <pattern>] [--ignore-filename-regex <pattern>] [--test-output-dir <directory>] [-v|--verbose] [-h|--help] [testName ...]
 
 Runs test and exports coverage data.
@@ -15,6 +15,7 @@ Runs test and exports coverage data.
 --test-output-dir: directory to use as test output, skipping running fx test
 -v|--verbose: print all executed commands for debugging
 -h|--help: prints help message
-```
+
+~~~~
 
 [coverage source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/coverage)

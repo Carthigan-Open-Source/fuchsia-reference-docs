@@ -2,7 +2,7 @@
 
 Sync the local Fuchsia source tree to a given state
 
-```none
+~~~~none
 usage: fx sync-to [-h|--help] <STATE>
 
 To reproduce builds at a given repo state, or bisect bugs among a series of
@@ -67,6 +67,7 @@ fx sync-to refs/heads/releases/f1
 # Restore your source to the top of the tree:
 fx sync-to reset
 
-```
+
+~~~~
 
 [sync-to source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/sync-to)

@@ -2,7 +2,7 @@
 
 setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 
-```none
+~~~~none
 Setup Linux uncomplicated firewall (ufw) to allow Fuchsia device and emulator traffic.
 
 This command detects whether an active Linux firewall service is setup,
@@ -13,6 +13,7 @@ and emulators.
 NOTE: This script uses sudo and will thus ask for your password!
 
   -n|--dry-run         Just print all steps, don't do any configuration
-```
+
+~~~~
 
 [setup-ufw source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/setup-ufw)

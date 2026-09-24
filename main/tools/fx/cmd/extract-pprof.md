@@ -2,7 +2,7 @@
 
 Extract pprof data from inspect.json
 
-```none
+~~~~none
 Fuchsia diagnostics provides a component inspection mechanism ("inspect")
 (see ## https://fuchsia.dev/fuchsia-src/development/diagnostics/inspect);
 Fuchsia snapshots (see https://fuchsia.dev/reference/tools/fx/cmd/snapshot)
@@ -24,6 +24,7 @@ usage: fx extract-pprof --inspect FILE --component MONIKER
 optional arguments:
   --output    Directory to extract pprof data to; If not specified, a temporary
               directory will be created
-```
+
+~~~~
 
 [extract-pprof source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/extract-pprof.fx)

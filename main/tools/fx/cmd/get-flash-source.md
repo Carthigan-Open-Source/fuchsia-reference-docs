@@ -2,7 +2,7 @@
 
 Builds and returns a list of a desired set of build artifacts
 
-```none
+~~~~none
 usage: fx get-flash-source [--build] [--allow-empty | --expect-one]
 
 Builds and returns the source file for `fx flash` with an appropriate
@@ -12,6 +12,7 @@ configuration.
 
  --build       build the artifacts as well as returning a list of them
 
-```
+
+~~~~
 
 [get-flash-source source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/get-flash-source)

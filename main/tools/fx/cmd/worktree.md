@@ -2,7 +2,7 @@
 
 Manage Fuchsia worktrees
 
-```none
+~~~~none
 usage: fx worktree <subcommand> [args]
 
 Subcommands:
@@ -12,6 +12,7 @@ Subcommands:
   remove      Remove a worktree
   lease       Lease a worktree
   release     Release a leased worktree
-```
+
+~~~~
 
 [worktree source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/worktree.fx)

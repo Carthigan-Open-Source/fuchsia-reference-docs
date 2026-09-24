@@ -2,7 +2,7 @@
 
 Finds the most recent successful sample build for a given builder and downloads its metrics.
 
-```none
+~~~~none
 Usage: fx download-baseline [-n <count>] <builder_name> <out_dir>
 
 Fetches a list of sample builds for a given builder and iterates through
@@ -15,6 +15,7 @@ Arguments:
 
 Options:
   -n <count>    The number of builds to check (default: 5).
-```
+
+~~~~
 
 [download-baseline source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/download-baseline.fx)

@@ -2,7 +2,7 @@
 
 Set up the checkout for Go development.
 
-```none
+~~~~none
 usage: fx setup-go [-d]
 
 Creates symlinks from //third_party/golibs into the root of the tree
@@ -19,6 +19,7 @@ operation is a no-op, in which case it prints nothing.
 optional arguments:
   -d     Tear down the symlinks created by `fx setup-go`. Also idempotent (i.e.
          safe to run multiple times in a row).
-```
+
+~~~~
 
 [setup-go source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/setup-go)

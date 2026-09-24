@@ -2,7 +2,7 @@
 
 Display logs from a target device.
 
-```none
+~~~~none
 usage: fx log FFX_LOG_FLAGS
 
    FFX_LOG_FLAGS           flags to pass to ffx log, see `fx ffx log --help`.
@@ -32,6 +32,7 @@ works on its own.
 
 For more information on flags supported by the on-device log_listener, see
 https://fuchsia.dev/fuchsia-src/reference/diagnostics/consumers/log_listener.
-```
+
+~~~~
 
 [log source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/log)

@@ -2,7 +2,7 @@
 
 Generate CIPD files to download the current QEMU package.
 
-```none
+~~~~none
 Usage: fx qemu-cipd-ensure
 
 This looks at the current jiri checkout to find the QEMU package version
@@ -15,6 +15,7 @@ The files `qemu-cipd.ensure` and `qemu-cipd.versions` will be generated
 in the current build directory.  Comments in `qemu-cipd.ensure` explain
 how to use these files.  It should work on any machine connected to the
 Internet with no prior setup.
-```
+
+~~~~
 
 [qemu-cipd-ensure source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/qemu-cipd-ensure)

@@ -2,7 +2,7 @@
 
 invoke sftp with the build ssh config
 
-```none
+~~~~none
 usage: fx sftp <arguments to sftp>
 
 This command invokes sftp (one of SSH's file copy tools) with
@@ -12,6 +12,7 @@ sftp accepts.
 Example usage:
 
   fx sftp "[$(fx get-device-addr)]:source_file" dest_file
-```
+
+~~~~
 
 [sftp source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/sftp)

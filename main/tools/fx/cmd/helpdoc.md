@@ -2,7 +2,7 @@
 
 create markdown docs for fx subcommands
 
-```none
+~~~~none
 usage: fx helpdoc [OPTIONS] OUTPUT_PATH
 
 Create markdown documentation for fx and its subcommands, based on
@@ -23,6 +23,7 @@ the same metadata that is used to create the output of `fx help`
                                 and OUTPUT_PATH must end with .tgz or .tar.gz.
                                 This must be the last option specified before the OUTPUT_PATH
     --depfile DEPFILENAME     creates a depfile for helpdoc generation. Must be run with archive
-```
+
+~~~~
 
 [helpdoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/helpdoc)

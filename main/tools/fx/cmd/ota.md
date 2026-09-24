@@ -2,7 +2,7 @@
 
 perform a system OTA on a connected device
 
-```none
+~~~~none
 usage: fx ota [--help] [--build|--no-build] [--serve] [--packageless|--no-packageless]
 
   --build | --no-build               Build (or not) the 'updates' target before initiating OTA.
@@ -20,6 +20,7 @@ The default for --build is defined by the "incremental" feature:
    'fx --disable=incremental ota'  defaults to '--no-build'
 
 A package server needs to be running and this command will fail if it is not.
-```
+
+~~~~
 
 [ota source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/ota)

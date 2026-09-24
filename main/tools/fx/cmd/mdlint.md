@@ -2,7 +2,7 @@
 
 Markdown linter
 
-```none
+~~~~none
 USAGE:
     fx mdlint [flags]
 Flags:
@@ -16,6 +16,7 @@ Flags:
        Enable JSON output
  -root-dir value
        (required) Path to root directory containing Markdown files
-```
+
+~~~~
 
 [mdlint source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/mdlint.fx)

@@ -2,7 +2,7 @@
 
 Remotely build a ZBI test, fetch and run it
 
-```none
+~~~~none
 usage: fx run-zbi-test-remote --name NAME [--cmdline CMDLINE_ARG] HOST [DIR]
 
 Fetch a remote ZBI test and run it locally on a device. QEMU ZBI tests are
@@ -16,6 +16,7 @@ not supported.
 
 HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
-```
+
+~~~~
 
 [run-zbi-test-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/run-zbi-test-remote)

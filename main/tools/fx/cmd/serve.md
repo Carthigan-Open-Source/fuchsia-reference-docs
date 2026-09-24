@@ -2,7 +2,7 @@
 
 start the update server and attach to a running fuchsia device
 
-```none
+~~~~none
 usage: fx serve [-v] [-l host[:port]] [-c version] [--no-device] [--name NAME]
 
   -l port            port that "fx serve" will listen on
@@ -22,6 +22,7 @@ This command supports:
    are created or modified.
 
 To enable incremental package serving, run "fx --enable=incremental serve ..."
-```
+
+~~~~
 
 [serve source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/serve)

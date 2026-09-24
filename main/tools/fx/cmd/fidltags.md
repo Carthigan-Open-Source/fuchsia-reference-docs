@@ -2,8 +2,9 @@
 
 generate tags for .fidl files
 
-```none
+~~~~none
 usage: fx fidltags
-```
+
+~~~~
 
 [fidltags source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/fidltags)

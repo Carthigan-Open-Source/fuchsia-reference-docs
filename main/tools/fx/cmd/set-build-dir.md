@@ -2,7 +2,7 @@
 
 set the default build directory used by other fx commands
 
-```none
+~~~~none
 usage: fx set-build-dir DIR
    or: fx --dir DIR set-build-dir
    or: fx set-build-dir
@@ -15,6 +15,7 @@ left in place, so you can switch back again with `fx set-build-dir` later.
 
 fx set-build-dir without arguments will list the available build directories, naming
 the current active build directory (if any).
-```
+
+~~~~
 
 [set-build-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set-build-dir)

@@ -2,7 +2,7 @@
 
 re-use a previous build directory set up by `fx set`
 
-```none
+~~~~none
 usage: fx use DIR
    or: fx --dir DIR use
    or: fx use
@@ -20,6 +20,7 @@ fx use with `ffx.ui.mode = tui` set will prompt you to choose a build director.
 ffx.ui.mode can be set using `ffx config set ffx.ui.mode tui`
 The UI mode for just fx use can be set with e.g.
 `ffx config set ffx.ui.overrides.fx-use text`
-```
+
+~~~~
 
 [use source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/use)

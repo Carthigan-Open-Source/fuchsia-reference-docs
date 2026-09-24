@@ -2,7 +2,7 @@
 
 set the default device to interact with
 
-```none
+~~~~none
 usage: fx set-device [DEVICE[:SSH_PORT]]
 
 fx set-device is used to specify the default device to target for
@@ -49,6 +49,7 @@ Examples:
   fx set-device
 
 To unset, use `fx unset-device`.
-```
+
+~~~~
 
 [set-device source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set-device)

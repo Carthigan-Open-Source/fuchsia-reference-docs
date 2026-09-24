@@ -2,7 +2,7 @@
 
 Component manifest compiler
 
-```none
+~~~~none
 USAGE:
     cmc [OPTIONS] <SUBCOMMAND>
 
@@ -23,6 +23,7 @@ SUBCOMMANDS:
    print-cml-reference    print generated .cml reference documentation
    validate               validate that one or more cml files are valid
    validate-references    validate a component manifest against package manifest.
-```
+
+~~~~
 
 [cmc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/cmc.fx)

@@ -2,7 +2,7 @@
 
 flash a connected device
 
-```none
+~~~~none
 usage: fx flash [-s <serial>] [--build|--no-build]
   --build | --no-build    Build (or not) the required dependencies
   -s                      Serial of device you wish to flash to (only necessary
@@ -16,6 +16,7 @@ usage: fx flash [-s <serial>] [--build|--no-build]
 Defaults are defined by the "incremental" feature:
    'fx --enable=incremental flash'  defaults to "--build"
    'fx --disable=incremental flash'  defaults to "--no-build"
-```
+
+~~~~
 
 [flash source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/flash)

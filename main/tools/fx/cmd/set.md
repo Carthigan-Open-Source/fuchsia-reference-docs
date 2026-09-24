@@ -2,7 +2,7 @@
 
 set up a build directory
 
-```none
+~~~~none
 usage: fx set PRODUCT.BOARD [--with GNLABEL1,GNLABEL2,...]
               [--release] [--args ARG] [--variant VARIANT]
               [--with-test GNLABEL1,GNLABEL2,...]
@@ -138,6 +138,7 @@ Example:
      board: //boards/x64.gni
      product: //products/core.gni
      developer_test_labels: //bundles/tests (all test packages)
-```
+
+~~~~
 
 [set source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set)

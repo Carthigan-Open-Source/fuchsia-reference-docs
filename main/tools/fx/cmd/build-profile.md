@@ -2,7 +2,7 @@
 
 manage build profile configuration
 
-```none
+~~~~none
 usage:
  fx build-profile status
       Show if system profiling during fx build is enabled or disabled.
@@ -18,6 +18,7 @@ resources such as CPU, memory, disk I/O, and network usage.
 The 'system_profiler' utility (located at //build/profile/system_profiler.py)
 collects this data natively on Linux.
 Build profile data contains no PII.
-```
+
+~~~~
 
 [build-profile source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/build-profile)

@@ -2,7 +2,7 @@
 
 Submits chains of CLs to Gerrit
 
-```none
+~~~~none
 #usage: fx split_cl [-h] [--dry_run] [--repo REPO] --cl CL --patch N
 
 Split a single CL into multiple CLs and upload each of those CLs to Gerrit.
@@ -38,6 +38,7 @@ optional arguments:
   -h, --help   show this help message and exit
   --dry_run    If true, print commands that would run but don't execute any of them.
   --repo REPO  Gerrit repo to connect to. Defaults to https://fuchsia-review.googlesource.com/fuchsia
-```
+
+~~~~
 
 [gerrit-split-cl source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/gerrit-split-cl.fx)

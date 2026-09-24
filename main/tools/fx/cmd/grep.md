@@ -2,7 +2,7 @@
 
 print lines in the Fuchsia sources matching the given pattern
 
-```none
+~~~~none
 usage: fx grep [options] <pattern> [-- type_filter...]
 
 Convenience wrapper around 'jiri grep' to search the Fuchsia source tree and
@@ -25,6 +25,7 @@ Narrow your search to specific file types:
 
 The following example searches both C++ and Python files for 'tcgetattr':
   fx grep tcgetattr -- cpp py
-```
+
+~~~~
 
 [grep source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/grep)

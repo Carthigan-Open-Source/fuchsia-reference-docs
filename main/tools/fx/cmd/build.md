@@ -2,7 +2,7 @@
 
 Run Ninja to build Fuchsia
 
-```none
+~~~~none
 usage: fx build [options] [LABELS_OR_TARGETS]... [-- EXTRA_OPTIONS...]
 
 Builds a set of targets after performing a few correctness checks for
@@ -130,6 +130,7 @@ optional arguments:
   --help-toolchains        Print list of valid TOOLCHAIN values.
 
 Run `fx build -- -h` to see Ninja argument details.
-```
+
+~~~~
 
 [build source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/build)

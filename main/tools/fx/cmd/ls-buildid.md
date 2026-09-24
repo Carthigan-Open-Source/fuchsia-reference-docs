@@ -2,7 +2,7 @@
 
 Find binaries among build directories, the checkout, and Google Cloud
 
-```none
+~~~~none
 usage: fx ls-buildid [--help|-h] [--verbose|-v] [--local|-l] BUILD_ID
 
 Searches for all binaries having the given GNU build ID across all build
@@ -23,6 +23,7 @@ $FUCHSIA_DIR/out/foo.
  --local|-l     Limit the search to local files (i.e., excluding cloud
                 storage).
 
-```
+
+~~~~
 
 [ls-buildid source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/ls-buildid)

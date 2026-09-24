@@ -2,7 +2,7 @@
 
 run tests of fx and subcommands
 
-```none
+~~~~none
 Usage:
     fx self-test --all
         Run all tests from all test scripts.
@@ -30,6 +30,7 @@ Examples:
    fx self-test subcommands/fx_set_test   # run all tests in //tools/devshell/tests/subcommands/fx_set_test
    fx self-test fx-internal/fx_test   # run all tests in //tools/devshell/tests/fx-internal/fx_test
    fx self-test fx-internal/fx_test --test TEST_fx-subcommand-run   # run a single test from fx-internal/fx_test
-```
+
+~~~~
 
 [self-test source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/self-test)

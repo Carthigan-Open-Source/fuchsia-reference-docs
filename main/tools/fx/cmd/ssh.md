@@ -2,8 +2,9 @@
 
 invoke ssh with the ssh keys and configuration for Fuchsia devices.
 
-```none
+~~~~none
 No help found. Try `fx ssh -h`
-```
+
+~~~~
 
 [ssh source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/ssh)

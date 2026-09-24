@@ -2,7 +2,7 @@
 
 Fuchsia packet capture and display tool
 
-```none
+~~~~none
 fx sniff captures the packets flowing in-and-out the Fuchsia target device
 and displays the packets in a useful view. This is to run on the development
 host.
@@ -22,6 +22,7 @@ $ fx sniff --file myfile wlan      # capture packets and store
                                    # at //out/myfile.pcapng
 $ fx sniff -t 10 wlan              # capture for 10 sec
 $ fx sniff --help                  # show all command line options
-```
+
+~~~~
 
 [sniff source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/sniff.fx)

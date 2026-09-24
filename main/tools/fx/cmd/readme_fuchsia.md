@@ -2,7 +2,7 @@
 
 parse, format, and validate README.fuchsia files
 
-```none
+~~~~none
 
 USAGE:
     fx readme_fuchsia <command> [args...]
@@ -15,6 +15,7 @@ Commands:
     help
 
 ** Check //tools/readme_fuchsia/README.md for more information
-```
+
+~~~~
 
 [readme_fuchsia source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/readme_fuchsia)

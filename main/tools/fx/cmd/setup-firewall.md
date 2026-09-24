@@ -2,7 +2,7 @@
 
 setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 
-```none
+~~~~none
 Setup Linux firewall via iptables to allow Fuchsia device and emulator traffic.
 
 This command detects whether iptables is installed,
@@ -15,6 +15,7 @@ NOTE: This script uses sudo and will thus ask for your password!
 
   -n|--dry-run         Just print all steps, don't do any configuration
   -u|--undo            Remove all firewall rules installed by this script
-```
+
+~~~~
 
 [setup-firewall source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/setup-firewall)

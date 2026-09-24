@@ -2,7 +2,7 @@
 
 updates OWNERS files for third\_party dependencies
 
-```none
+~~~~none
 usage: fx update-3p-owners  [--rust-metadata FILE]
                             [--integration-manifest FILE]
                             [--path PROJECT_PATH]
@@ -37,6 +37,7 @@ Arguments:
 
 See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
 for more details.
-```
+
+~~~~
 
 [update-3p-owners source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/update-3p-owners)

@@ -2,7 +2,7 @@
 
 Check the markdown documentation using a variety of checks.
 
-```none
+~~~~none
 USAGE:
     fx doc-checker [--root <root>] [--project <project>] [--docs-folder <docs-folder>] [--local-links-only]
 Options:
@@ -12,6 +12,7 @@ Options:
                    contains documents to check. Defaults to 'docs'.
  --local-links-only do not resolve http(s) links
  --help            display usage information
-```
+
+~~~~
 
 [doc-checker source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/doc-checker.fx)

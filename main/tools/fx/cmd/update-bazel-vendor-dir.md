@@ -2,7 +2,7 @@
 
 Update the Bazel vendor directory to include all necessary Bazel deps.
 
-```none
+~~~~none
 usage: fx update-bazel-vendor-dir
 
 Versions of vendored repositories are based on the content of
@@ -32,6 +32,7 @@ ways:
 
 [0] https://fuchsia.dev/fuchsia-src/contribute/governance/policy/osrb-process
 
-```
+
+~~~~
 
 [update-bazel-vendor-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/update-bazel-vendor-dir)

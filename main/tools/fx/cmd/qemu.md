@@ -2,7 +2,7 @@
 
 start fuchsia in qemu with a FVM disk
 
-```none
+~~~~none
 start fuchsia in qemu with a FVM disk
 
 usage: fx qemu [-z <zbi_image>] [--uefi <image>] [--archive <tgt>]
@@ -41,6 +41,7 @@ archive.  They are:
 This command delegates to //zircon/scripts/run-zircon. Other flags are
 documented in that script, and can be discovered by passing -h or --help.
 
-```
+
+~~~~
 
 [qemu source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/qemu)

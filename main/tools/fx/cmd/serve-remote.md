@@ -2,7 +2,7 @@
 
 serve from a remote workstation
 
-```none
+~~~~none
 usage: fx serve-remote [--no-serve] [--tunnel-ports=NNNN,..] HOSTNAME [REMOTE-PATH]
 
 HOSTNAME     the hostname of the workstation you want to serve from
@@ -20,6 +20,7 @@ REMOTE-PATH  defaults to ~/fuchsia. The path on the to FUCHSIA_DIR on the workst
 
 HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
-```
+
+~~~~
 
 [serve-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/serve-remote)

@@ -2,7 +2,7 @@
 
 Locally replicate the result of infra builds and tests
 
-```none
+~~~~none
 
 This command attempts to replicate the result of an infra builder by reading
 build information and translating to corresponding local 'fx' commands.
@@ -24,6 +24,7 @@ usage: fx repro [-h|--help] [--minimal] <BUILD_ID>|<BUILD_URL>|<FINT_PARAMS_FILE
       integration/infra/config/generated/fuchsia/fint_params/try/core.x64-release.textproto
 
 Please provide feedback on go/fx-repro-feedback
-```
+
+~~~~
 
 [repro source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/repro)

@@ -2,7 +2,7 @@
 
 run a host tool produced by the build
 
-```none
+~~~~none
 usage: fx host-tool [--no-build] TOOLNAME [TOOL_ARGS...]
 
 This looks for a tool named TOOLNAME in tool_paths.json and executes it
@@ -20,6 +20,7 @@ although it can also be used directly by final users.
 
 The tool will be built if host-tool is being run interactively,
 otherwise an error will be produced if the tool is missing.
-```
+
+~~~~
 
 [host-tool source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/host-tool)

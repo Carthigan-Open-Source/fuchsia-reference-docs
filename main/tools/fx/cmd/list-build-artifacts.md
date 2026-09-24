@@ -2,7 +2,7 @@
 
 Builds and returns a list of a desired set of build artifacts
 
-```none
+~~~~none
 usage: fx list-build-artifacts [--build] [--allow-empty | --expect-one] [FILTERS...] MODE
 
 Builds and returns a list of paths to special sets of build artifacts within
@@ -33,6 +33,7 @@ the GN graph relative to the build directory.
                 (e.g., FIDL and Banjo bindings).
                `product-bundle` -- returns the root of the product bundle
 
-```
+
+~~~~
 
 [list-build-artifacts source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/list-build-artifacts)

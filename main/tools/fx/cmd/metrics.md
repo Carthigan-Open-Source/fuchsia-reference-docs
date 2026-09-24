@@ -2,7 +2,7 @@
 
 manage collection of metrics in fx tools
 
-```none
+~~~~none
 usage:
  fx metrics
       Show what metrics are collected when enabled
@@ -23,6 +23,7 @@ usage:
 If you opt-in to metrics collection, data will be collected and used by
 Google in accordance with the Google privacy policy
 (https://policies.google.com/privacy)
-```
+
+~~~~
 
 [metrics source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/metrics)

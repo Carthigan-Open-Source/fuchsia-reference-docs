@@ -2,7 +2,7 @@
 
 attach to a serial console
 
-```none
+~~~~none
 usage: fx serial [--output-file file] [--baud rate] [device-path]
 
 Options:
@@ -21,6 +21,7 @@ Exit the session with CTRL+o
 
 In order to have arrow keys work, execute `export TERM=xterm; /boot/bin/sh`
 on in the console.
-```
+
+~~~~
 
 [serial source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/serial)

@@ -2,7 +2,7 @@
 
 copy a file to/from a target device
 
-```none
+~~~~none
 usage: fx cp [-r] [--to-target|--to-host] SRC... DST
 
 Copies a file from the host to the target device, or vice versa.
@@ -12,6 +12,7 @@ Copies a file from the host to the target device, or vice versa.
 --to-host: copy file SRC from target to DST on the host
 
 The default is to copy files to the target.
-```
+
+~~~~
 
 [cp source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/cp)

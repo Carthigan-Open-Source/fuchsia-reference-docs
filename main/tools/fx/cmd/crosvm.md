@@ -2,7 +2,7 @@
 
 Run crosvm
 
-```none
+~~~~none
 Usage: fx crosvm [crosvm args...]
 
 This just invokes the prebuilt crosvm directly.  This is not a wrapper
@@ -13,6 +13,7 @@ may be sufficient.
 
 For usage details, visit https://crosvm.dev/book/ or see a summary with
 `fx crosvm --help` and various `fx crosvm <subcommand> --help` commands.
-```
+
+~~~~
 
 [crosvm source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/crosvm.fx)

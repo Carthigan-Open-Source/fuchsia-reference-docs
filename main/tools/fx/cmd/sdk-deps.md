@@ -2,7 +2,7 @@
 
 DEPRECATED! List the dependencies of a target, and if dependencies are in SDK
 
-```none
+~~~~none
 usage: fx sdk-deps [Options]
 
  Options:
@@ -11,6 +11,7 @@ usage: fx sdk-deps [Options]
     -o < filename> : Write output to CSV file. Default: sdk_deps_out.csv
 
 Deprecated: This command is deprecated as it only supports GN atoms.
-```
+
+~~~~
 
 [sdk-deps source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/sdk-deps)

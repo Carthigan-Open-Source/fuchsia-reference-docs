@@ -2,7 +2,7 @@
 
 Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
 
-```none
+~~~~none
 usage: fx flash-remote HOST [DIR] [--no-flash] [--no-build]
 
 Connect to HOST, run a build using fx from DIR, fetch the artifacts and
@@ -20,6 +20,7 @@ start the flash.
 
  HOST          the hostname to connect to
  DIR           defaults to ~/fuchsia, the path to the FUCHSIA_DIR on HOST
-```
+
+~~~~
 
 [flash-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/flash-remote)
