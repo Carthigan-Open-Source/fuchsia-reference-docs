@@ -13,7 +13,8 @@ Configurations related to the kernel heap.
         <tr id="enable_virtually_managed">
             <td><code>enable_virtually_managed</code></td>
             <td><code>bool</code></td>
-            <td>Enable the use of a virtually managed kernel heap instead of one managed directly out of the physmap.</td>
+            <td>Enable the use of a virtually managed kernel heap instead of one managed directly out of the
+physmap.</td>
             <td></td>
         </tr>
 </table>

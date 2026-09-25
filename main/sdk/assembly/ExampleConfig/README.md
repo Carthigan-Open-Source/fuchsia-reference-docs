@@ -1,6 +1,8 @@
 # ExampleConfig
 
-This struct configures the example subsystem which is used for documentation and testing. The example subsystem is only configured when the example enabled option is set.
+This struct configures the example subsystem which is used for
+documentation and testing. The example subsystem is only configured
+when the example enabled option is set.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

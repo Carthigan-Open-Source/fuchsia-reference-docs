@@ -13,7 +13,8 @@ A single archivist pipeline config.
         <tr id="files">
             <td><code>files</code></td>
             <td><code>Vec<Utf8PathBuf></code></td>
-            <td>The files to add to the pipeline. Zero files is not valid.</td>
+            <td>The files to add to the pipeline.
+Zero files is not valid.</td>
             <td></td>
         </tr>
 </table>

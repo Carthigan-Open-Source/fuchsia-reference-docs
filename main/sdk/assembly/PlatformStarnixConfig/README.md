@@ -13,7 +13,9 @@ Platform configuration options for the starnix area.
         <tr id="prefetch_kernel">
             <td><code>prefetch_kernel</code></td>
             <td><code>bool</code></td>
-            <td>If true, starnix_kernel will do an operation to prefetch its binary into memory before starting up. This is a strategy to mitigate execution delays from demand paging. See https://fxbug.dev/515805843</td>
+            <td>If true, starnix_kernel will do an operation to prefetch its binary into memory before
+starting up. This is a strategy to mitigate execution delays from demand paging. See
+https://fxbug.dev/515805843</td>
             <td></td>
         </tr>
         <tr id="network_manager">

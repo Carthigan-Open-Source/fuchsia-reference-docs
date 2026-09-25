@@ -1,6 +1,7 @@
 # FeatureControl
 
-Options for features that may either be forced on, forced off, or allowed to be either on or off. Features default to disabled.
+Options for features that may either be forced on, forced off, or allowed
+to be either on or off. Features default to disabled.
 
 <table>
     <tr><th>Variant</th></tr>

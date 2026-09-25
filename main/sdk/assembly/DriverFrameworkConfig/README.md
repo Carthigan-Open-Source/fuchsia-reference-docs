@@ -15,7 +15,8 @@ Platform configuration options for driver framework support.
             <td><code>vector</code></td>
             <td>The list of devicetree nodes to enable even if their status is disabled.
 
-List of absolute devicetree node paths (always starting with `"/"` and separated by `"/"`).</td>
+List of absolute devicetree node paths (always starting with `"/"` and
+separated by `"/"`).</td>
             <td></td>
         </tr>
         <tr id="enable_base_drivers_storage">
@@ -27,13 +28,15 @@ List of absolute devicetree node paths (always starting with `"/"` and separated
         <tr id="eager_drivers">
             <td><code>eager_drivers</code></td>
             <td><code>vector</code></td>
-            <td>The list of driver components to load eagerly. Eager drivers are those that are forced to be non-fallback drivers, even if their manifest indicates they should be fallback.</td>
+            <td>The list of driver components to load eagerly. Eager drivers are those that are forced to
+be non-fallback drivers, even if their manifest indicates they should be fallback.</td>
             <td></td>
         </tr>
         <tr id="disabled_drivers">
             <td><code>disabled_drivers</code></td>
             <td><code>vector</code></td>
-            <td>The list of drivers to disable. These drivers are skipped when encountered during the driver loading process.</td>
+            <td>The list of drivers to disable. These drivers are skipped when encountered during the
+driver loading process.</td>
             <td></td>
         </tr>
 </table>

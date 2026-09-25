@@ -13,7 +13,8 @@ Options for cprng behaviors
         <tr id="seed_require_cmdline">
             <td><code>seed_require_cmdline</code></td>
             <td><code>bool</code></td>
-            <td>When enabled and if you do not provide entropy input from the kernel command line, CPRNG panics.</td>
+            <td>When enabled and if you do not provide entropy input from the kernel
+command line, CPRNG panics.</td>
             <td></td>
         </tr>
         <tr id="reseed_require_jitterentropy">

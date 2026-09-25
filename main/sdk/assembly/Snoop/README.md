@@ -1,9 +1,16 @@
 # Snoop
 
-Failed to generate docs for complex Snoop enum: b/332348955 or b/436293725
-
 Specifies the configuration for the Bluetooth Snoop component (`bt-snoop`).
 
 <table>
     <tr><th>Variant</th></tr>
+        <tr id="&quot;eager&quot;">
+            <td><code>&quot;eager&quot;</code></td>
+        </tr>
+        <tr id="&quot;lazy&quot;">
+            <td><code>&quot;lazy&quot;</code></td>
+        </tr>
+        <tr id="&quot;none&quot;">
+            <td><code>&quot;none&quot;</code></td>
+        </tr>
 </table>

@@ -25,9 +25,12 @@ no description
         <tr id="images_or_package">
             <td><code>images_or_package</code></td>
             <td><code><a class='link' href="../StarnixImagesOrPackage">StarnixImagesOrPackage</code></td>
-            <td>Initially, we have images, but at some point we have converted it to a package, and we should track that for hybrid assembly.
+            <td>Initially, we have images, but at some point we have converted it
+to a package, and we should track that for hybrid assembly.
 
-The fields above are whatever we need for either container generation or hybrid container generation. If there is something we only need for container generation, we could consider moving it into StarnixImages.</td>
+The fields above are whatever we need for either container generation
+or hybrid container generation. If there is something we only need
+for container generation, we could consider moving it into StarnixImages.</td>
             <td></td>
         </tr>
         <tr id="hals">

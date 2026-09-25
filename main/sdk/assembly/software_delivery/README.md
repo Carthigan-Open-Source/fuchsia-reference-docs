@@ -1,6 +1,7 @@
 # software_delivery
 
-A representative struct of all the configurable details of the software delivery system made available to a product owner
+A representative struct of all the configurable details of the software delivery system made
+available to a product owner
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -31,7 +32,8 @@ A representative struct of all the configurable details of the software delivery
         <tr id="ota_manifest_public_keys">
             <td><code>ota_manifest_public_keys</code></td>
             <td><code>vector</code></td>
-            <td>The public keys used to verify ota manifest in packageless updates. Each key must be 32 bytes and encoded as a 64 bytes hex string.</td>
+            <td>The public keys used to verify ota manifest in packageless updates.
+Each key must be 32 bytes and encoded as a 64 bytes hex string.</td>
             <td></td>
         </tr>
         <tr id="on_verification_failure">

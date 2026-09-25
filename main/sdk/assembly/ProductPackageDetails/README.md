@@ -13,7 +13,8 @@ Describes in more detail a package to add to the assembly.
         <tr id="config_data">
             <td><code>config_data</code></td>
             <td><code>vector</code></td>
-            <td>Map of config_data entries for this package, from the destination path within the package, to the path where the source file is to be found.</td>
+            <td>Map of config_data entries for this package, from the destination path
+within the package, to the path where the source file is to be found.</td>
             <td></td>
         </tr>
 </table>

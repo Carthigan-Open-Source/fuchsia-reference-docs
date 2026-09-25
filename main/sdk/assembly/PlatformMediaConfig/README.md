@@ -13,7 +13,8 @@ Platform configuration options for the starnix area.
         <tr id="enable_sessions">
             <td><code>enable_sessions</code></td>
             <td><code>bool</code></td>
-            <td>Enable a platform-provided service that allows active media players (sessions) to be published and discovered, primarily for user control of those sessions.</td>
+            <td>Enable a platform-provided service that allows active media players (sessions) to be
+published and discovered, primarily for user control of those sessions.</td>
             <td></td>
         </tr>
         <tr id="enable_codecs">

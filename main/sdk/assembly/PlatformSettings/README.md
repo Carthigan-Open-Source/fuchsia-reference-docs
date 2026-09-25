@@ -1,6 +1,7 @@
 # PlatformSettings
 
-Platform configuration options.  These are the options that pertain to the platform itself, not anything provided by the product.
+Platform configuration options.  These are the options that pertain to the
+platform itself, not anything provided by the product.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -39,7 +40,11 @@ sounds to play on various system events.</td>
         <tr id="sysmem">
             <td><code>sysmem</code></td>
             <td><code><a class='link' href="../PlatformSysmemConfig">PlatformSysmemConfig</code></td>
-            <td>Platform configuration options for sysmem (contiguous/protected memory support). These override (field-by-field) any values set in sysmem_defaults in the board config. See also BoardProvidedConfig.sysmem_format_costs which can be specified for the board.</td>
+            <td>Platform configuration options for sysmem (contiguous/protected memory
+support). These override (field-by-field) any values set in
+sysmem_defaults in the board config. See also
+BoardProvidedConfig.sysmem_format_costs which can be specified for the
+board.</td>
             <td></td>
         </tr>
         <tr id="storage">
@@ -125,7 +130,8 @@ SetUI is added to the platform config on all Standard systems.</td>
         <tr id="icu">
             <td><code>icu</code></td>
             <td><code><a class='link' href="../ICUConfig">ICUConfig</code></td>
-            <td>Platform configuration options for ICU library choice. Platform components are 'flavored' by the ICU version they're compiled to use.</td>
+            <td>Platform configuration options for ICU library choice. Platform components are 'flavored'
+by the ICU version they're compiled to use.</td>
             <td></td>
         </tr>
         <tr id="health_check">
@@ -155,9 +161,11 @@ SetUI is added to the platform config on all Standard systems.</td>
         <tr id="feature_set_level">
             <td><code>feature_set_level</code></td>
             <td><code><a class='link' href="../FeatureSetLevel">FeatureSetLevel</code></td>
-            <td>The minimum service-level that the platform will provide, or the main set of platform features that are necessary (or desired) by the product.
+            <td>The minimum service-level that the platform will provide, or the main
+set of platform features that are necessary (or desired) by the product.
 
-This is the most-significant determination of the availability of major subsystems.</td>
+This is the most-significant determination of the availability of major
+subsystems.</td>
             <td></td>
         </tr>
         <tr id="factory_store_providers">
@@ -205,7 +213,10 @@ NOTE: This is not for use by products! It's for testing assembly itself.</td>
 
 https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0115_build_types
 
-After the FeatureSetLevel, this is the next most-influential determinant of the makeup of the platform.  It selects platform components and configuration, and is used to disallow various platform configuration settings when producing Userdebug and User images.</td>
+After the FeatureSetLevel, this is the next most-influential
+determinant of the makeup of the platform.  It selects platform
+components and configuration, and is used to disallow various platform
+configuration settings when producing Userdebug and User images.</td>
             <td></td>
         </tr>
         <tr id="bluetooth">

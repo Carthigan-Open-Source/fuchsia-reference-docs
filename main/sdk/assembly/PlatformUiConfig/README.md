@@ -13,7 +13,8 @@ Platform configuration options for the UI area.
         <tr id="visual_debugging_level">
             <td><code>visual_debugging_level</code></td>
             <td><code><a class='link' href="../VisualDebuggingLevel">VisualDebuggingLevel</code></td>
-            <td>Set visual_debugging_level to enable visual debugging features. See "Config for Fuchsia Visual Debugging": go/config-fuchsia-visual-debugging</td>
+            <td>Set visual_debugging_level to enable visual debugging features.
+See "Config for Fuchsia Visual Debugging": go/config-fuchsia-visual-debugging</td>
             <td></td>
         </tr>
         <tr id="viewing_distance">
@@ -25,19 +26,22 @@ Platform configuration options for the UI area.
         <tr id="use_separate_input_thread">
             <td><code>use_separate_input_thread</code></td>
             <td><code>bool</code></td>
-            <td>Only use a dedicated input loop/dispatcher/thread if configured to do so. Otherwise, use the same dispatcher for rendering and input.</td>
+            <td>Only use a dedicated input loop/dispatcher/thread if configured to do so.
+Otherwise, use the same dispatcher for rendering and input.</td>
             <td>true</td>
         </tr>
         <tr id="use_flatland2_uberstruct_schema">
             <td><code>use_flatland2_uberstruct_schema</code></td>
             <td><code>bool</code></td>
-            <td>Scenic *always* uses the Flatland2 uberstruct schema. This field is ignored. Delete ASAP.</td>
+            <td>Scenic *always* uses the Flatland2 uberstruct schema.
+This field is ignored. Delete ASAP.</td>
             <td></td>
         </tr>
         <tr id="supported_input_devices">
             <td><code>supported_input_devices</code></td>
             <td><code>vector</code></td>
-            <td>The relevant input device bindings from which to install appropriate input handlers. Default to an empty set.</td>
+            <td>The relevant input device bindings from which to install appropriate
+input handlers. Default to an empty set.</td>
             <td></td>
         </tr>
         <tr id="sensor_config">
@@ -67,7 +71,8 @@ Platform configuration options for the UI area.
         <tr id="pointer_auto_focus">
             <td><code>pointer_auto_focus</code></td>
             <td><code>bool</code></td>
-            <td>Scenic shifts focus from view to view as the user interacts with the UI. Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
+            <td>Scenic shifts focus from view to view as the user interacts with the UI.
+Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
             <td>true</td>
         </tr>
         <tr id="frame_scheduler_min_predicted_frame_duration_in_us">
@@ -79,7 +84,8 @@ Platform configuration options for the UI area.
         <tr id="frame_prediction_margin_in_us">
             <td><code>frame_prediction_margin_in_us</code></td>
             <td><code>uint64</code></td>
-            <td>Safety margin added to prediction time to reduce impact of noise and misprediction. Unfortunately this means minimum possible latency is increased by the same amount.</td>
+            <td>Safety margin added to prediction time to reduce impact of noise and misprediction.
+Unfortunately this means minimum possible latency is increased by the same amount.</td>
             <td></td>
         </tr>
         <tr id="enabled">
@@ -97,7 +103,9 @@ Platform configuration options for the UI area.
         <tr id="enable_dso">
             <td><code>enable_dso</code></td>
             <td><code>bool</code></td>
-            <td>Enables cohosting a subset of ui components in dso_runner, currently scene_manager and scenic (https://fxbug.dev/403545512)</td>
+            <td>Enables cohosting a subset of ui components in dso_runner, currently scene_manager and
+scenic
+(https://fxbug.dev/403545512)</td>
             <td></td>
         </tr>
         <tr id="display_rotation">
@@ -127,7 +135,8 @@ Platform configuration options for the UI area.
         <tr id="display_composition">
             <td><code>display_composition</code></td>
             <td><code>bool</code></td>
-            <td>Scenic attempts to delegate composition of client images to the display controller, with GPU/Vulkan composition as the fallback. If false, GPU/Vulkan composition is always used.</td>
+            <td>Scenic attempts to delegate composition of client images to the display controller, with
+GPU/Vulkan composition as the fallback. If false, GPU/Vulkan composition is always used.</td>
             <td></td>
         </tr>
         <tr id="brightness_manager">

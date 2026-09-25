@@ -15,7 +15,8 @@ Diagnostics configuration options for the diagnostics area.
             <td><code><a class='link' href="../PersistenceConfig">PersistenceConfig</code></td>
             <td>Defines whether or not the Persistence component should skip its update check.
 
-This is a privacy and security sensitive setting that is rarely used and always set to false on user builds.</td>
+This is a privacy and security sensitive setting that is rarely used and always
+set to false on user builds.</td>
             <td></td>
         </tr>
         <tr id="no_console">
@@ -57,7 +58,8 @@ This is a privacy and security sensitive setting that is rarely used and always 
         <tr id="additional_denied_serial_log_components">
             <td><code>additional_denied_serial_log_components</code></td>
             <td><code>vector</code></td>
-            <td>Additional set of entries to be incorporated into a deny list for logs being forwarded to the serial port.
+            <td>Additional set of entries to be incorporated into a deny list for logs
+being forwarded to the serial port.
 
 Entries in this list take precedence over those in `additional_serial_log_components`.</td>
             <td></td>

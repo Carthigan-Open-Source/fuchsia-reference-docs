@@ -7,7 +7,8 @@ Platform configuration options for the input area.
         <tr id="with_camera">
             <td><code>with_camera</code></td>
             <td><code>bool</code></td>
-            <td>If set, uses the setui configured with camera settings.  Else uses setui without camera.</td>
+            <td>If set, uses the setui configured with camera settings.  Else uses
+setui without camera.</td>
             <td></td>
         </tr>
         <tr id="use_icu">
@@ -37,7 +38,8 @@ Platform configuration options for the input area.
         <tr id="external_brightness_controller">
             <td><code>external_brightness_controller</code></td>
             <td><code>bool</code></td>
-            <td>If an external brightness controller is being used (as opposed to brightness being controlled by setui)</td>
+            <td>If an external brightness controller is being used (as opposed to
+brightness being controlled by setui)</td>
             <td></td>
         </tr>
         <tr id="display">

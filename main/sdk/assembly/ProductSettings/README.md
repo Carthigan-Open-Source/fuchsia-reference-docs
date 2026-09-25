@@ -15,7 +15,8 @@ The Product-provided configuration details.
             <td><code>vector</code></td>
             <td>Components which depend on trusted applications running in the TEE.
 
-*NOTE*: This configuration parameter is deprecated. Use `tee = Tee::GlobalPlatform(tee_clients)` instead.</td>
+*NOTE*: This configuration parameter is deprecated. Use
+`tee = Tee::GlobalPlatform(tee_clients)` instead.</td>
             <td></td>
         </tr>
         <tr id="tee">
@@ -59,7 +60,8 @@ Default to None which creates a "paused" config that launches nothing to start.<
         <tr id="component_policy">
             <td><code>component_policy</code></td>
             <td><code><a class='link' href="../ComponentPolicyConfig">ComponentPolicyConfig</code></td>
-            <td>The policy given to component_manager that restricts where sensitive capabilities can be routed.</td>
+            <td>The policy given to component_manager that restricts where sensitive capabilities can be
+routed.</td>
             <td></td>
         </tr>
         <tr id="build_info">

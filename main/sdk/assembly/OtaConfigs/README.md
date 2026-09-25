@@ -7,7 +7,8 @@ Configuration for the Omaha Client
         <tr id="server_url">
             <td><code>server_url</code></td>
             <td><code>\[string]</code></td>
-            <td>If not specified, the hard-coded value in omaha-client-bin will be used</td>
+            <td>If not specified, the hard-coded value in omaha-client-bin will be
+used</td>
             <td></td>
         </tr>
         <tr id="policy_config">
@@ -25,7 +26,8 @@ Configuration for the Omaha Client
         <tr id="channels_path">
             <td><code>channels_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
-            <td>Deserializes to the ChannelConfig struct defined by SWD in //src/sys/pkg/lib/channel-config</td>
+            <td>Deserializes to the ChannelConfig struct defined by SWD in
+//src/sys/pkg/lib/channel-config</td>
             <td></td>
         </tr>
 </table>

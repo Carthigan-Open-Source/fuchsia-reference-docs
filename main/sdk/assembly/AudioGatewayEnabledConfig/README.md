@@ -1,6 +1,14 @@
 # AudioGatewayEnabledConfig
 
-HFP Audio Gateway Features See HFP v1.9 Page 100 for details. Features not included are disabled by default, with the exception of the following which are always enabled: - Enhanced Call Status - Extended Error Result Codes - Codec Negotiation - HF Indicators - eSCO S4
+HFP Audio Gateway Features
+See HFP v1.9 Page 100 for details.
+Features not included are disabled by default, with the exception of the following which are
+always enabled:
+ - Enhanced Call Status
+ - Extended Error Result Codes
+ - Codec Negotiation
+ - HF Indicators
+ - eSCO S4
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

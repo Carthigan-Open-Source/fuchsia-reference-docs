@@ -9,13 +9,17 @@ Platform configuration options for the network area.
             <td><code>bool</code></td>
             <td>Controls whether the unified binary for networking should be used.
 
-The unified binary provides space savings for space-constrained products, trading off multiple small binaries for one large binary that is smaller than the sum of its separate parts thanks to linking optimizations.</td>
+The unified binary provides space savings for space-constrained
+products, trading off multiple small binaries for one large binary that
+is smaller than the sum of its separate parts thanks to linking
+optimizations.</td>
             <td></td>
         </tr>
         <tr id="networking">
             <td><code>networking</code></td>
             <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
-            <td>Only used to control networking for the `utility` and `minimal` feature_set_levels.</td>
+            <td>Only used to control networking for the `utility` and `minimal`
+feature_set_levels.</td>
             <td></td>
         </tr>
         <tr id="netstack_thread_count">
@@ -29,7 +33,8 @@ Platform default will be used if unspecified.</td>
         <tr id="netstack_multi_vmo">
             <td><code>netstack_multi_vmo</code></td>
             <td><code>bool</code></td>
-            <td>Whether to enable multi-VMO data path for network device sessions in Netstack3.</td>
+            <td>Whether to enable multi-VMO data path for network device sessions in
+Netstack3.</td>
             <td></td>
         </tr>
         <tr id="netstack_config_path">
@@ -67,7 +72,10 @@ Platform default (16MB) will be used if unspecified.</td>
         <tr id="http_client_stop_on_idle_timeout_millis">
             <td><code>http_client_stop_on_idle_timeout_millis</code></td>
             <td><code>int64</code></td>
-            <td>Controls how long the http client will wait when it is idle before it escrows its FIDL connections back to the component framework and exits. If the value is negative or left out, then the http client will not stop after it idles.</td>
+            <td>Controls how long the http client will wait when it is idle before it
+escrows its FIDL connections back to the component framework and exits.
+If the value is negative or left out, then the http client will not
+stop after it idles.</td>
             <td></td>
         </tr>
         <tr id="google_maps_api_key_path">

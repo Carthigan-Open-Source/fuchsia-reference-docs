@@ -7,13 +7,16 @@ Platform configuration for Bluetooth Low Energy scanning.
         <tr id="offload_filters_enabled">
             <td><code>offload_filters_enabled</code></td>
             <td><code>bool</code></td>
-            <td>Whether offloaded packet filtering is enabled for scanning; bt-host checks for firmware support before actually using the feature. This flag only enables the feature if the firmware also supports it.</td>
+            <td>Whether offloaded packet filtering is enabled for scanning; bt-host checks for firmware
+support before actually using the feature. This flag only enables the feature if the
+firmware also supports it.</td>
             <td></td>
         </tr>
         <tr id="batched">
             <td><code>batched</code></td>
             <td><code>bool</code></td>
-            <td>Whether batched scanning is enabled; bt-host checks for firmware support before actually using the feature. This flag only enables the feature if the firmware also supports it.</td>
+            <td>Whether batched scanning is enabled; bt-host checks for firmware support before actually
+using the feature. This flag only enables the feature if the firmware also supports it.</td>
             <td></td>
         </tr>
         <tr id="batch_max_read_delay_seconds">

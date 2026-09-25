@@ -2,7 +2,8 @@
 
 The platform BuildTypes.
 
-These control security and behavioral settings within the platform, and can change the platform packages placed into the assembled product image.
+These control security and behavioral settings within the platform, and can
+change the platform packages placed into the assembled product image.
 
 <table>
     <tr><th>Variant</th></tr>

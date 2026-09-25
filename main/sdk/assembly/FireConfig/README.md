@@ -13,7 +13,8 @@ Diagnostics configuration options for Sampler FIRE projects.
         <tr id="component_configs">
             <td><code>component_configs</code></td>
             <td><code>Vec<Utf8PathBuf></code></td>
-            <td>Component configuration files containing mapping from component attribution to Cobalt metric ID.</td>
+            <td>Component configuration files containing mapping from component attribution
+to Cobalt metric ID.</td>
             <td></td>
         </tr>
 </table>

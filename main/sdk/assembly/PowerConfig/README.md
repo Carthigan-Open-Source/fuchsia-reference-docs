@@ -13,7 +13,9 @@ Platform configuration options for the starnix area.
         <tr id="storage_power_management_enabled">
             <td><code>storage_power_management_enabled</code></td>
             <td><code>bool</code></td>
-            <td>Whether storage power management is supported. This will only work on |suspend_enabled| is also true. TODO(https://fxbug.dev/383772372): Remove when no longer needed.</td>
+            <td>Whether storage power management is supported.
+This will only work on |suspend_enabled| is also true.
+TODO(https://fxbug.dev/383772372): Remove when no longer needed.</td>
             <td>true</td>
         </tr>
         <tr id="metrics_logging_config">
@@ -25,7 +27,8 @@ Platform configuration options for the starnix area.
         <tr id="enable_non_hermetic_testing">
             <td><code>enable_non_hermetic_testing</code></td>
             <td><code>bool</code></td>
-            <td>Whether to include the power framework components that are needed for power system non-hermetic testing in the platform.</td>
+            <td>Whether to include the power framework components that are needed
+for power system non-hermetic testing in the platform.</td>
             <td></td>
         </tr>
 </table>

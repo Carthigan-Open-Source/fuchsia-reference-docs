@@ -1,9 +1,16 @@
 # WlanPolicyLayer
 
-Failed to generate docs for complex WlanPolicyLayer enum: b/332348955 or b/436293725
-
 no description
 
 <table>
     <tr><th>Variant</th></tr>
+        <tr id="&quot;none&quot;">
+            <td><code>&quot;none&quot;</code></td>
+        </tr>
+        <tr id="&quot;platform&quot;">
+            <td><code>&quot;platform&quot;</code></td>
+        </tr>
+        <tr id="&quot;via_wlanix&quot;">
+            <td><code>&quot;via_wlanix&quot;</code></td>
+        </tr>
 </table>

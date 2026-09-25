@@ -13,13 +13,19 @@ Configuration options for Bluetooth hands free calling.
         <tr id="controller_encodes">
             <td><code>controller_encodes</code></td>
             <td><code><a class='link' href="../ControllerCodecs">ControllerCodecs</code></td>
-            <td>Set of codec ids that the Bluetooth controller can encode. Codecs not supported will be ignored. Codecs not in this list but in codecs_supported will be encoded locally and sent inband.</td>
+            <td>Set of codec ids that the Bluetooth controller can encode.
+Codecs not supported will be ignored.
+Codecs not in this list but in codecs_supported will be encoded locally and sent inband.</td>
             <td></td>
         </tr>
         <tr id="codecs_supported">
             <td><code>codecs_supported</code></td>
             <td><code>vector</code></td>
-            <td>The set of codecs that are enabled to use. If MSBC is enabled, Wide Band Speech will be enabled If LC3 is enabled, Super Wide Band will be enabled By default, all codecs supported (either by the controller as specified below) will be enabled.</td>
+            <td>The set of codecs that are enabled to use.
+If MSBC is enabled, Wide Band Speech will be enabled
+If LC3 is enabled, Super Wide Band will be enabled
+By default, all codecs supported (either by the controller as specified below) will be
+enabled.</td>
             <td></td>
         </tr>
         <tr id="audio_gateway">

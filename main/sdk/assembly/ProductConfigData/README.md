@@ -12,7 +12,7 @@ no description
         </tr>
         <tr id="destination">
             <td><code>destination</code></td>
-            <td><code>Utf8PathBuf</code></td>
+            <td><code><a class='link' href="../TypedPathBuf">TypedPathBuf</code></td>
             <td>Path to find the file in the package on the target.</td>
             <td></td>
         </tr>

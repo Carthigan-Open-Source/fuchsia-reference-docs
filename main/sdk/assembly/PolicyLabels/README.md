@@ -1,6 +1,7 @@
 # PolicyLabels
 
-The SWD Policies are laid out in \[RFC-0118](https://https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0118_swd_policy_at_image_assembly_rfc)
+The SWD Policies are laid out in
+\[RFC-0118](https://https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0118_swd_policy_at_image_assembly_rfc)
 
 <table>
     <tr><th>Variant</th></tr>

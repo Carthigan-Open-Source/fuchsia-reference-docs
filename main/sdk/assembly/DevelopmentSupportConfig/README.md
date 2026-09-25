@@ -13,7 +13,8 @@ Platform configuration options for enabling development support.
         <tr id="tracing">
             <td><code>tracing</code></td>
             <td><code><a class='link' href="../TracingConfig">TracingConfig</code></td>
-            <td>Configure tracing. Note: \[`DevelopmentSupportConfig::include_tracing`] must be `true` for tracing to be available.</td>
+            <td>Configure tracing. Note: \[`DevelopmentSupportConfig::include_tracing`] must be `true` for
+tracing to be available.</td>
             <td></td>
         </tr>
         <tr id="tools">
@@ -45,13 +46,16 @@ Follows the same resolution as `enabled` if absent.</td>
         <tr id="include_bootstrap_testing_framework">
             <td><code>include_bootstrap_testing_framework</code></td>
             <td><code>bool</code></td>
-            <td>Whether to include the bootstrap testing framework which will allow running tests in a bringup-like environment using the run-test-suite command line tool.</td>
+            <td>Whether to include the bootstrap testing framework which will allow running tests in a
+bringup-like environment using the run-test-suite command line tool.</td>
             <td></td>
         </tr>
         <tr id="include_bin_clock">
             <td><code>include_bin_clock</code></td>
             <td><code>bool</code></td>
-            <td>Include the bin/clock program on the target to get the monotonic time from the device. TODO(b/309452964): Remove once e2e tests use: `ffx target get-time`</td>
+            <td>Include the bin/clock program on the target to get the monotonic time
+from the device. TODO(b/309452964): Remove once e2e tests use:
+  `ffx target get-time`</td>
             <td></td>
         </tr>
         <tr id="heapdump">
@@ -63,7 +67,10 @@ Follows the same resolution as `enabled` if absent.</td>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>\[bool]</code></td>
-            <td>Override the build-type enablement of development support, to include development support in userdebug which doesn't have full development access. If nothing is provided, a reasonable default is used based on the build type.</td>
+            <td>Override the build-type enablement of development support, to include
+development support in userdebug which doesn't have full development
+access.
+If nothing is provided, a reasonable default is used based on the build type.</td>
             <td></td>
         </tr>
         <tr id="enable_userboot_next_component_manager">
@@ -83,13 +90,15 @@ Only valid on eng builds.</td>
         <tr id="authorized_ssh_keys_path">
             <td><code>authorized_ssh_keys_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
-            <td>Path to a file containing ssh keys that are authorized to connect to the device.</td>
+            <td>Path to a file containing ssh keys that are authorized to connect to the
+device.</td>
             <td></td>
         </tr>
         <tr id="authorized_ssh_ca_certs_path">
             <td><code>authorized_ssh_ca_certs_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
-            <td>Path to a file containing CA certs that are trusted roots for signed ssh keys that are authorized to connect to the device.</td>
+            <td>Path to a file containing CA certs that are trusted roots for signed ssh
+keys that are authorized to connect to the device.</td>
             <td></td>
         </tr>
 </table>

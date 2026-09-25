@@ -19,7 +19,10 @@ Platform-provided tools for development and debugging connectivity.
         <tr id="enable_networking">
             <td><code>enable_networking</code></td>
             <td><code>bool</code></td>
-            <td>Include tools for basic networking, such as: - 'nc' - 'iperf3' - 'tcpdump'</td>
+            <td>Include tools for basic networking, such as:
+  - 'nc'
+  - 'iperf3'
+  - 'tcpdump'</td>
             <td></td>
         </tr>
 </table>

@@ -1,6 +1,8 @@
 # ProductFilesystemConfig
 
-The product options for configuring the filesystem. The options include which filesystems to build and how, but do not contain constraints derived from the board or partition size.
+The product options for configuring the filesystem.
+The options include which filesystems to build and how, but do not contain constraints derived
+from the board or partition size.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -31,13 +33,16 @@ The product options for configuring the filesystem. The options include which fi
         <tr id="image_mode">
             <td><code>image_mode</code></td>
             <td><code><a class='link' href="../FilesystemImageMode">FilesystemImageMode</code></td>
-            <td>Whether the filesystem image should be placed in a separate partition, in a ramdisk, or nonexistent.</td>
+            <td>Whether the filesystem image should be placed in a separate partition,
+in a ramdisk, or nonexistent.</td>
             <td>partition</td>
         </tr>
         <tr id="format_data_on_corruption">
             <td><code>format_data_on_corruption</code></td>
             <td><code><a class='link' href="../FormatDataOnCorruption">FormatDataOnCorruption</code></td>
-            <td>If format_data_on_corruption is true (the default), fshost formats minfs partition on finding it corrupted.  Set to false to keep the devices in a corrupted state which might be of help to debug issues.</td>
+            <td>If format_data_on_corruption is true (the default), fshost formats
+minfs partition on finding it corrupted.  Set to false to keep the
+devices in a corrupted state which might be of help to debug issues.</td>
             <td>true</td>
         </tr>
 </table>

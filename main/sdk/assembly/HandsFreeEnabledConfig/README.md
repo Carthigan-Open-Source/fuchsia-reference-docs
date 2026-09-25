@@ -1,6 +1,7 @@
 # HandsFreeEnabledConfig
 
-HFP Hands Free Features See HFP v1.9 Table 6.4 for the list of features and Table 3.2 for a description of the features.
+HFP Hands Free Features
+See HFP v1.9 Table 6.4 for the list of features and Table 3.2 for a description of the features.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

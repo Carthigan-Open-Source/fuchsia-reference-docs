@@ -7,7 +7,9 @@ Configure how the USB peripheral subsystem should work.
         <tr id="functions">
             <td><code>functions</code></td>
             <td><code>\[vector]</code></td>
-            <td>Optional list of functions that will be published by the USB peripheral driver. See |UsbPeripheralFunction| for the list of supported functions. If this is `None`, |UsbPeripheralFunction::Cdc| shall be set as the default.</td>
+            <td>Optional list of functions that will be published by the USB peripheral driver.
+See |UsbPeripheralFunction| for the list of supported functions.
+If this is `None`, |UsbPeripheralFunction::Cdc| shall be set as the default.</td>
             <td></td>
         </tr>
 </table>

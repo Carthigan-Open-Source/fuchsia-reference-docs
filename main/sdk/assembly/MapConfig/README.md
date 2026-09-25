@@ -1,6 +1,7 @@
 # MapConfig
 
-Configuration options for Bluetooth message access profile (bt-map) client equipment role.
+Configuration options for Bluetooth message access profile (bt-map)
+client equipment role.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

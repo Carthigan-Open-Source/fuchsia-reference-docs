@@ -1,6 +1,7 @@
 # VerificationFailureAction
 
-Defines the behavior of the system-update-committer package when update verification fails
+Defines the behavior of the system-update-committer package when update
+verification fails
 
 <table>
     <tr><th>Variant</th></tr>

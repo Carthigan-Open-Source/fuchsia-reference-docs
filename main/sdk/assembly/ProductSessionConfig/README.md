@@ -2,7 +2,16 @@
 
 Product configuration options for the session:
 
-<code>json5 session: &#123; url: "fuchsia-pkg://fuchsia.com/my_session#meta/my_session.cm", initial_element: &#123; collection: "elements", url: "fuchsia-pkg://fuchsia.com/my_component#meta/my_component.cm" view_id_annotation: "my_component" &#125; &#125; <code>
+<code>json5
+  session: &#123;
+    url: "fuchsia-pkg://fuchsia.com/my_session#meta/my_session.cm",
+    initial_element: &#123;
+        collection: "elements",
+        url: "fuchsia-pkg://fuchsia.com/my_component#meta/my_component.cm"
+        view_id_annotation: "my_component"
+    &#125;
+  &#125;
+</code>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>

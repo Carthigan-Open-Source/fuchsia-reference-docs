@@ -1,6 +1,7 @@
 # HfpCodecId
 
-Codec IDs defined by the Bluetooth HFP Specification See HFP v1.9 Appendix B
+Codec IDs defined by the Bluetooth HFP Specification
+See HFP v1.9 Appendix B
 
 <table>
     <tr><th>Variant</th></tr>

@@ -31,7 +31,9 @@ This file must be raw text for displaying.</td>
             <td><code>\[object]</code></td>
             <td>Include the factory-reset-trigger package, and configure it using the given file.
 
-This is a a map of channel names to indices, when the current OTA channel matches one of the names in the file, if a stored index is less than the index value in the file, a factory reset is triggered.</td>
+This is a a map of channel names to indices, when the current OTA
+channel matches one of the names in the file, if a stored index is less
+than the index value in the file, a factory reset is triggered.</td>
             <td></td>
         </tr>
         <tr id="check_for_managed_mode">
