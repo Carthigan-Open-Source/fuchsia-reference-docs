@@ -330,7 +330,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IdentifyHostError data-text="IdentifyHostError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=66)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=69)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -448,6 +448,15 @@ Type: <code>uint32</code>
                 <code>uint64</code>
             </td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 24</span></div>
+</td>
+        </tr>
+        <tr id="IdentifyHostResponse.f_release">
+<td><h3 id="IdentifyHostResponse.f_release" class="add-link hide-from-toc">10</h3></td>
+            <td><code>f_release</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
