@@ -10,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## AudioDirectionExt {#AudioDirectionExt}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=84)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=85)*
 <p>Audio Priority Direction extension. Used to put the channel in a mode where A2DP packets are
 prioritized over other packets in the source or sink direction.</p>
 
@@ -46,7 +46,7 @@ prioritized over other packets in the source or sink direction.</p>
 </table>
 
 ## AudioOffloadController {#AudioOffloadController}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=164)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=165)*
 <p>Protocol representing the controller actively encoding offloaded audio to or from this channel.
 Closing the protocol will stop the encoding, which can also be done using the Stop() if
 synchronization is required. If the controller fails to start audio offloading, an epitaph will
@@ -98,7 +98,7 @@ This call will be responded to before the protocol is closed on the server side.
 </table>
 
 ## AudioOffloadExt {#AudioOffloadExt}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=175)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=176)*
 <p>Audio Offload Extension. Used to retrieve offloading capability and supported features.</p>
 
 
@@ -151,7 +151,7 @@ This call will be responded to before the protocol is closed on the server side.
 
 
 ## ConnectionReceiver {#ConnectionReceiver}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=192)*
 <p>Represents a service which is registered by this profile. Closing this protocol will remove the
 service registration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 27</span></div>
@@ -205,7 +205,7 @@ It is expected that this protocol will be subsequently closed after issuing this
 &lt;EMPTY&gt;
 
 ## ConnectionReceiver2 {#ConnectionReceiver2}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=211)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=212)*
 <p>Represents a service which is registered by this profile. Closing this protocol will remove the
 service registration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
@@ -259,7 +259,7 @@ has been removed.</p>
 &lt;EMPTY&gt;
 
 ## L2capParametersExt {#L2capParametersExt}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=91)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=92)*
 <p>L2CAP Parameters Extension. Used to configure L2CAP channel parameters on an open channel.</p>
 
 
@@ -302,7 +302,7 @@ Currently only the following parameters can be changed:</p>
 </table>
 
 ## Profile {#Profile}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=257)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=258)*
 <p>Service provides Bluetooth BR/EDR profiles a way to register a service definition, making a
 profile discoverable by peers. Registered services can receive L2CAP connections made to the
 advertised records, and can open new connections on peers.</p>
@@ -555,7 +555,7 @@ closure.</p>
 </table>
 
 ## SearchResults {#SearchResults}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=233)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=234)*
 <p>Represents an active search which can produce results when peers are connected.  Closing this
 protocol will result in the associated search not being performed on new connected peers.</p>
 
@@ -615,22 +615,22 @@ dropped if results are received while too many results are unacknowledged.</p>
 ## **STRUCTS**
 
 ### AudioDirectionExt_SetPriority_Response  {#AudioDirectionExt_SetPriority_Response data-text="AudioDirectionExt_SetPriority_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=87)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=88)*
 
 &lt;EMPTY&gt;
 
 ### AudioOffloadController_Stop_Response  {#AudioOffloadController_Stop_Response data-text="AudioOffloadController_Stop_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=171)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=172)*
 
 &lt;EMPTY&gt;
 
 ### ConnectionReceiver2_Connected_Response  {#ConnectionReceiver2_Connected_Response data-text="ConnectionReceiver2_Connected_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=220)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=221)*
 
 &lt;EMPTY&gt;
 
 ### L2capParametersExt_RequestParameters_Response  {#L2capParametersExt_RequestParameters_Response data-text="L2capParametersExt_RequestParameters_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=100)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=101)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -645,7 +645,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 </table>
 
 ### Profile_Connect_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Response data-text="Profile_Connect_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=328)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=329)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -665,7 +665,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 &lt;EMPTY&gt;
 
 ### SearchResults_ServiceFound_Response  {#SearchResults_ServiceFound_Response data-text="SearchResults_ServiceFound_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=247)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=248)*
 
 &lt;EMPTY&gt;
 
@@ -675,7 +675,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 ### A2dpDirectionPriority [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#A2dpDirectionPriority data-text="A2dpDirectionPriority"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=76)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=77)*
 <p>A2DP packet priority used in <code>AudioDirectionExt</code>. <code>NORMAL</code> should be used whenever audio is not
 streaming, and <code>SOURCE</code>/<code>SINK</code> should match the direction audio is being streamed.</p>
 
@@ -701,7 +701,7 @@ streaming, and <code>SOURCE</code>/<code>SINK</code> should match the direction 
 ### AudioBitsPerSample [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioBitsPerSample data-text="AudioBitsPerSample"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=121)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=122)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -725,7 +725,7 @@ Type: <code>uint8</code>
 ### AudioChannelMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelMode data-text="AudioChannelMode"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=127)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=128)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -744,7 +744,7 @@ Type: <code>uint8</code>
 ### AudioSamplingFrequency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSamplingFrequency data-text="AudioSamplingFrequency"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=114)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=115)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1260,7 +1260,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 ### AudioAacSupport  {#AudioAacSupport data-text="AudioAacSupport"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=106)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=107)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1269,7 +1269,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 ### AudioOffloadConfiguration  {#AudioOffloadConfiguration data-text="AudioOffloadConfiguration"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=137)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=138)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1342,7 +1342,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 ### AudioOffloadExt_GetSupportedFeatures_Response  {#AudioOffloadExt_GetSupportedFeatures_Response data-text="AudioOffloadExt_GetSupportedFeatures_Response"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=177)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=178)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1359,7 +1359,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 ### AudioSbcSupport  {#AudioSbcSupport data-text="AudioSbcSupport"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=105)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=106)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1383,7 +1383,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 Socket interface for sending/receiving SDUs on the channel.
 The channel will be closed if both this socket and the Connection are closed.
 Always present.</p>
-</td>
+<p><b>DEPRECATED </b>- Use connection instead</p></td>
         </tr>
         <tr id="Channel.channel_mode">
 <td><h3 id="Channel.channel_mode" class="add-link hide-from-toc">2</h3></td>
@@ -1458,7 +1458,7 @@ If present, closing this and <code>socket</code> will close the channel.</p>
 ### ConnectionReceiver2ConnectedRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionReceiver2ConnectedRequest data-text="ConnectionReceiver2ConnectedRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=216)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=217)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1568,7 +1568,7 @@ Must be present.</p>
 ### ProfileAdvertiseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileAdvertiseRequest data-text="ProfileAdvertiseRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=278)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=279)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1619,7 +1619,7 @@ Either <code>receiver</code> or <code>connection_receiver</code> is required.</p
 ### ProfileConnectScoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileConnectScoRequest data-text="ProfileConnectScoRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=347)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=348)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1702,7 +1702,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 ### ProfileSearchRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileSearchRequest data-text="ProfileSearchRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=308)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=309)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1748,7 +1748,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 ### Profile_Advertise_Response  {#Profile_Advertise_Response data-text="Profile_Advertise_Response"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=293)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=294)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2047,7 +2047,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 ## **UNIONS**
 
 ### AudioDirectionExt_SetPriority_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioDirectionExt_SetPriority_Result data-text="AudioDirectionExt_SetPriority_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=87)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=88)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioDirectionExt_SetPriority_Result.response">
@@ -2077,7 +2077,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 </table>
 
 ### AudioEncoderSettings [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioEncoderSettings data-text="AudioEncoderSettings"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioEncoderSettings.sbc">
@@ -2099,7 +2099,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 </table>
 
 ### AudioOffloadController_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioOffloadController_Stop_Result data-text="AudioOffloadController_Stop_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=171)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=172)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioOffloadController_Stop_Result.response">
@@ -2121,7 +2121,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 </table>
 
 ### AudioOffloadExt_GetSupportedFeatures_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioOffloadExt_GetSupportedFeatures_Result data-text="AudioOffloadExt_GetSupportedFeatures_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=177)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioOffloadExt_GetSupportedFeatures_Result.response">
@@ -2143,7 +2143,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 </table>
 
 ### AudioOffloadFeatures [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioOffloadFeatures data-text="AudioOffloadFeatures"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=109)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=110)*
 <p>Audio offload features used in <code>AudioOffloadExt</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2191,7 +2191,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 </table>
 
 ### ConnectionReceiver2_Connected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConnectionReceiver2_Connected_Result data-text="ConnectionReceiver2_Connected_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=220)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=221)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ConnectionReceiver2_Connected_Result.response">
@@ -2333,7 +2333,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### L2capParametersExt_RequestParameters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#L2capParametersExt_RequestParameters_Result data-text="L2capParametersExt_RequestParameters_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=100)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=101)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="L2capParametersExt_RequestParameters_Result.response">
@@ -2355,7 +2355,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### Profile_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Profile_Advertise_Result data-text="Profile_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=293)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=294)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Profile_Advertise_Result.response">
@@ -2385,7 +2385,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### Profile_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Result data-text="Profile_Connect_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=328)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=329)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Profile_Connect_Result.response">
@@ -2483,7 +2483,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### SearchResults_ServiceFound_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SearchResults_ServiceFound_Result data-text="SearchResults_ServiceFound_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=247)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=248)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SearchResults_ServiceFound_Result.response">
@@ -2612,7 +2612,7 @@ Section 5</p>
 </td>
         </tr>
         <tr id="MAX_ATTRIBUTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=229">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=230">MAX_ATTRIBUTES</a></td>
                 <td>
                     <code>512</code>
                 </td>
@@ -2641,7 +2641,7 @@ peer, it is truncated.</p>
 </td>
         </tr>
         <tr id="MAX_SERVICES_PER_ADVERTISEMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=251">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=252">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
                 <td>
                     <code>32</code>
                 </td>
