@@ -61,8 +61,6 @@ toc:
   path: /reference/tools/fx/cmd/find-owner.md
 - title: "flash-kola"
   path: /reference/tools/fx/cmd/flash-kola.md
-- title: "gce"
-  path: /reference/tools/fx/cmd/gce.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "gum"

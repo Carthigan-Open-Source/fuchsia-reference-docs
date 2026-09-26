@@ -177,7 +177,6 @@ Command | Category | Description
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery/README.md) | force an Over The Air system update from devhost (reboots!)
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! run a fuzz test on target a device
 [gc](cmd/gc.md) | [Software delivery](software_delivery/README.md) | garbage collect packages on the target (reboots!)
-[gce](cmd/gce.md) | [Other](other/README.md) | Google Compute Engine commands
 [gdb](cmd/gdb.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run GDB, the GNU DeBugger.
 [gen-cargo](cmd/gen-cargo.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree/README.md) | generate symlinks to Rust Cargo.toml output files
