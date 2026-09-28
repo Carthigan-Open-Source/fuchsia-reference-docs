@@ -3,13 +3,13 @@
 [TOC]
 # fuchsia.driver.framework
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ## **PROTOCOLS**
 
 ## CompositeNodeManager {#CompositeNodeManager}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=113)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=107)*
 <p>Protocol through which board drivers can create composite node specs.</p>
 <p>Composite node specs are created at runtime to dynamically bridge the
 static bind rules of a composite driver with the dynamic bind properties
@@ -48,13 +48,12 @@ of nodes in the system so that the driver bind rules are more generic and reusab
 </table>
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=18)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=17)*
 <p>This protocol is used by the Driver Framework's Driver Host to communicate various messages and
 lifecycle hooks to the driver. The connection for this protocol is established through the
 |DriverRegistration| defined in the <code>driver_symbols</code> library.</p>
 <p>Once the driver has closed its server end, the Driver Framework will initiate the shutdown
 of all dispatchers belonging to this driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 15</span></div>
 
 
 ### Resume {#Driver.Resume}
@@ -187,7 +186,7 @@ It will first go through |Resume| before it is told to |Stop|.</p>
 </table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=392)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=358)*
 <p>Protocol through which a driver manages a node that it is bound to.
 Drivers should maintain their client connection to the node. Dropping
 the client connection while the driver is running will cause the
@@ -284,7 +283,7 @@ the client connection will cause the resource to be removed.</p>
 </table>
 
 ## NodeController {#NodeController}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=300)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=274)*
 <p>Protocol through which a parent node controls one of its children.</p>
 
 
@@ -292,7 +291,6 @@ the client connection will cause the resource to be removed.</p>
 
 <p>Event that is triggered when the associated <code>Node</code> is bound to a driver.
 Replaced with WaitForDriver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
 
 
 
@@ -366,7 +364,6 @@ For a successfully started driver this returns immediately with the token of the
 node that the driver started on.
 If an error happens we wait until bootup is complete, which is when all drivers that
 can bind and start have done so, before returning the error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -388,7 +385,7 @@ can bind and start have done so, before returning the error.</p>
 </table>
 
 ## NodeManager {#NodeManager}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=466)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=432)*
 <p>Protocol through which a client can add a Node2 to the driver topology.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -437,7 +434,7 @@ can bind and start have done so, before returning the error.</p>
 </table>
 
 ## ResourceController {#ResourceController}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=416)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=382)*
 <p>Protocol through which the resource's provider can use to control it.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -495,9 +492,8 @@ values must be the same type.</p>
 </table>
 
 ### BindRule2  {#BindRule2 data-text="BindRule2"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=31)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=30)*
 <p>Represents a bind rule in a parent specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -534,37 +530,37 @@ values must be the same type.</p>
 </table>
 
 ### CompositeNodeManager_AddSpec_Response  {#CompositeNodeManager_AddSpec_Response data-text="CompositeNodeManager_AddSpec_Response"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=115)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=109)*
 
 &lt;EMPTY&gt;
 
 ### Driver_Resume_Response  {#Driver_Resume_Response data-text="Driver_Resume_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=69)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=68)*
 
 &lt;EMPTY&gt;
 
 ### Driver_Start_Response  {#Driver_Start_Response data-text="Driver_Start_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=34)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
 
 &lt;EMPTY&gt;
 
 ### Driver_Suspend_Response  {#Driver_Suspend_Response data-text="Driver_Suspend_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=54)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=53)*
 
 &lt;EMPTY&gt;
 
 ### NodeController_RequestBind_Response  {#NodeController_RequestBind_Response data-text="NodeController_RequestBind_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=318)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=292)*
 
 &lt;EMPTY&gt;
 
 ### NodeManager_AddNode_Response  {#NodeManager_AddNode_Response data-text="NodeManager_AddNode_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=472)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=438)*
 
 &lt;EMPTY&gt;
 
 ### NodeProperty  {#NodeProperty data-text="NodeProperty"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=83)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=75)*
 <p>Definition of a property for a node. A property is commonly used to match a
 node to a driver for driver binding.</p>
 
@@ -592,8 +588,7 @@ must be a string value.</p>
 </table>
 
 ### NodeProperty2  {#NodeProperty2 data-text="NodeProperty2"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=103)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=92)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -618,9 +613,8 @@ must be a string value.</p>
 </table>
 
 ### NodePropertyEntry  {#NodePropertyEntry data-text="NodePropertyEntry"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=18)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=17)*
 <p>Contains the node properties that belong to a node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -647,9 +641,8 @@ its parents' properties.</p>
 </table>
 
 ### NodePropertyEntry2  {#NodePropertyEntry2 data-text="NodePropertyEntry2"}
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=30)*
 <p>Contains the node properties that belong to a node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -676,17 +669,17 @@ its parents' properties.</p>
 </table>
 
 ### Node_AddChild_Response  {#Node_AddChild_Response data-text="Node_AddChild_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=402)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=368)*
 
 &lt;EMPTY&gt;
 
 ### Node_ProvideResource_Response  {#Node_ProvideResource_Response data-text="Node_ProvideResource_Response"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=411)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=377)*
 
 &lt;EMPTY&gt;
 
 ### ParentSpec  {#ParentSpec data-text="ParentSpec"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=47)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=46)*
 <p>Specification for a node that parents the composite node created from the
 composite node specification.</p>
 
@@ -714,10 +707,9 @@ Keys must be unique and string-based.</p>
 </table>
 
 ### ParentSpec2  {#ParentSpec2 data-text="ParentSpec2"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=59)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=57)*
 <p>Specification for a node that parents the composite node created from the
 composite node specification.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -743,7 +735,7 @@ Keys must be unique and string-based.</p>
 </table>
 
 ### ResourceProperty  {#ResourceProperty data-text="ResourceProperty"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=422)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=388)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -774,8 +766,7 @@ Keys must be unique and string-based.</p>
 ### BusType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BusType data-text="BusType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=145)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=132)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -837,21 +828,19 @@ Type: <code>uint32</code>
         <tr id="BusType.USB_PERIPHERAL">
 <td><h3 id="BusType.USB_PERIPHERAL" class="add-link hide-from-toc">USB_PERIPHERAL</h3></td>
             <td><code>12</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="BusType.VIRTIO">
 <td><h3 id="BusType.VIRTIO" class="add-link hide-from-toc">VIRTIO</h3></td>
             <td><code>13</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 31</span></div>
-</td>
+            <td></td>
         </tr>
 </table>
 
 ### CompositeNodeSpecError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CompositeNodeSpecError data-text="CompositeNodeSpecError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=91)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=87)*
 <p>Error codes for the CompositeNodeManager protocol.</p>
 
 <table>
@@ -879,14 +868,12 @@ created composite node spec.</p>
 <td><h3 id="CompositeNodeSpecError.DRIVER_INDEX_FAILURE" class="add-link hide-from-toc">DRIVER_INDEX_FAILURE</h3></td>
             <td><code>4</code></td>
             <td><p>The spec failed to be added to the driver index.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
         <tr id="CompositeNodeSpecError.DUPLICATE_PARENTS">
 <td><h3 id="CompositeNodeSpecError.DUPLICATE_PARENTS" class="add-link hide-from-toc">DUPLICATE_PARENTS</h3></td>
             <td><code>5</code></td>
             <td><p>The <code>parents</code> and <code>parents2</code> fields were both specified.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
@@ -919,8 +906,7 @@ Type: <code>uint32</code>
 ### DeviceAddressStability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceAddressStability data-text="DeviceAddressStability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=182)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=165)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -953,11 +939,10 @@ Type: <code>uint32</code>
 ### DriverPackageType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverPackageType data-text="DriverPackageType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=12)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=11)*
 <p>The type of Fuchsia package that a driver component is inside of.
 More details about the various package categories are available at:
 https://fuchsia.dev/fuchsia-src/concepts/packages/package#types_of_packages</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -991,7 +976,7 @@ resolver is available.</p>
 ### NodeError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeError data-text="NodeError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=342)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=313)*
 <p>Error codes for the Node protocol.</p>
 
 <table>
@@ -1058,35 +1043,30 @@ in its name.</p>
 <td><h3 id="NodeError.UNBIND_CHILDREN_IN_PROGRESS" class="add-link hide-from-toc">UNBIND_CHILDREN_IN_PROGRESS</h3></td>
             <td><code>11</code></td>
             <td><p>The node is in the process of unbinding all of its children.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 </td>
         </tr>
         <tr id="NodeError.UNSUPPORTED_ARGS">
 <td><h3 id="NodeError.UNSUPPORTED_ARGS" class="add-link hide-from-toc">UNSUPPORTED_ARGS</h3></td>
             <td><code>12</code></td>
             <td><p>The Node contains unsupported arguments, such as deprecated property keys or offers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodeError.DUPLICATE_PROPERTY_KEYS">
 <td><h3 id="NodeError.DUPLICATE_PROPERTY_KEYS" class="add-link hide-from-toc">DUPLICATE_PROPERTY_KEYS</h3></td>
             <td><code>13</code></td>
             <td><p>The Node contains multiple properties with the same key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
         <tr id="NodeError.OFFER_SOURCE_INSTANCE_FILTER_MISSING">
 <td><h3 id="NodeError.OFFER_SOURCE_INSTANCE_FILTER_MISSING" class="add-link hide-from-toc">OFFER_SOURCE_INSTANCE_FILTER_MISSING</h3></td>
             <td><code>14</code></td>
             <td><p>The Node is missing source instance filters,</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="NodeError.OFFER_RENAMED_INSTANCES_MISSING">
 <td><h3 id="NodeError.OFFER_RENAMED_INSTANCES_MISSING" class="add-link hide-from-toc">OFFER_RENAMED_INSTANCES_MISSING</h3></td>
             <td><code>15</code></td>
             <td><p>The Node is missing renamed instances,</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
 </table>
@@ -1097,8 +1077,7 @@ in its name.</p>
 ### BusInfo  {#BusInfo data-text="BusInfo"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=197)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=179)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1134,9 +1113,8 @@ in its name.</p>
 ### CompositeDriverInfo  {#CompositeDriverInfo data-text="CompositeDriverInfo"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=74)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=69)*
 <p>Information for a composite driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1163,9 +1141,8 @@ in its name.</p>
 ### CompositeDriverMatch  {#CompositeDriverMatch data-text="CompositeDriverMatch"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=84)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=78)*
 <p>Information for a composite driver that has matched with a composite.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1203,9 +1180,8 @@ composite bind rules.</p>
 ### CompositeInfo  {#CompositeInfo data-text="CompositeInfo"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=99)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=92)*
 <p>Information for a composite that is defined by a composite node spec.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1233,7 +1209,7 @@ has matched to the properties in this spec's parents.</p>
 ### CompositeNodeSpec  {#CompositeNodeSpec data-text="CompositeNodeSpec"}
 
 
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=69)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=67)*
 <p>Struct that represents a composite node specification.</p>
 
 <table>
@@ -1265,7 +1241,6 @@ the primary node.</p>
             </td>
             <td><p>The nodes in the composite node spec. Must not be empty. The first node is
 the primary node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
         <tr id="CompositeNodeSpec.driver_host">
@@ -1278,7 +1253,6 @@ the primary node.</p>
 in. All drivers which specify the same identifier will be colocated into the same driver
 host. If the driver host hasn't been started, it will be started upon the time the node is
 bound to.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -1286,9 +1260,8 @@ bound to.</p>
 ### CompositeParent  {#CompositeParent data-text="CompositeParent"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=110)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=102)*
 <p>A parent to a composite that is defined by a composite node spec.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1315,7 +1288,7 @@ bound to.</p>
 ### Dependency  {#Dependency data-text="Dependency"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=447)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=413)*
 <p>Represents a dependency that a node has on a resource.
 The dependency is resolved by matching a resource against the <code>selector</code>'s constraints.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1345,7 +1318,7 @@ The dependency is resolved by matching a resource against the <code>selector</co
 ### DevfsAddArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DevfsAddArgs data-text="DevfsAddArgs"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=112)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=101)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1392,7 +1365,6 @@ Optional: If this is not provided then the devfs's inspect data will be empty.</
 The driver framework should handle connection types that are not supported by the
 connector.
 If not provided, only the device type is assumed as supported by the connector.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 </td>
         </tr>
         <tr id="DevfsAddArgs.controller_connector">
@@ -1414,9 +1386,8 @@ This option should only be used by the compat shim or in tests</p>
 ### DeviceCategory  {#DeviceCategory data-text="DeviceCategory"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=26)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=24)*
 <p>Device categories as provided in the driver's component manifest.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1441,9 +1412,8 @@ This option should only be used by the compat shim or in tests</p>
 ### DriverInfo  {#DriverInfo data-text="DriverInfo"}
 
 
-*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_info.fidl;l=30)*
 <p>General information for a driver, used with both composite and normal drivers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1533,7 +1503,6 @@ If not provided, 1 is the assumed version.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the driver is disabled. If true, this driver is not chosen to bind to nodes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 17</span></div>
 </td>
         </tr>
 </table>
@@ -1541,7 +1510,7 @@ If not provided, 1 is the assumed version.</p>
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=55)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=51)*
 <p>Arguments for starting a driver.</p>
 
 <table>
@@ -1654,7 +1623,6 @@ and the "default" entry will reference the primary composite parent
 node's properties. The composite parent node's properties are those that
 were provided in the composite node specification and not the original
 properties of the parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.node_offers">
@@ -1664,7 +1632,6 @@ properties of the parent.</p>
                 <code><a class='link' href='#NodeOffersVector'>NodeOffersVector</a></code>
             </td>
             <td><p>Node offers of the node the driver is bound to.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.node_token">
@@ -1675,7 +1642,6 @@ properties of the parent.</p>
             </td>
             <td><p>Provides a token representing this node which can be exchanged with the
 driver framework to discern additional information about this node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.node_properties_2">
@@ -1684,8 +1650,7 @@ driver framework to discern additional information about this node.</p>
             <td>
                 <code><a class='link' href='#NodePropertyDictionary2'>NodePropertyDictionary2</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="DriverStartArgs.vmar">
 <td><h3 id="DriverStartArgs.vmar" class="add-link hide-from-toc">13</h3></td>
@@ -1695,7 +1660,6 @@ driver framework to discern additional information about this node.</p>
             </td>
             <td><p>Root VMAR the driver is mapped into. All child mappings should be placed into this VMAR
 if they want to have the same scheduler profile applied to them.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
         <tr id="DriverStartArgs.power_element_args">
@@ -1720,7 +1684,6 @@ by the driver host and never passed to the driver.</p>
                 <code>client_end:<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></code>
             </td>
             <td><p>Log sink channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
 </td>
         </tr>
 </table>
@@ -1728,7 +1691,7 @@ by the driver host and never passed to the driver.</p>
 ### Node2  {#Node2 data-text="Node2"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=458)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=424)*
 <p>Represents a node added to the driver topology. The node is created after all of its dependencies
 are matched to a resource.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1756,7 +1719,7 @@ are matched to a resource.</p>
 ### NodeAddArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAddArgs data-text="NodeAddArgs"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=222)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=204)*
 <p>Arguments for adding a node.</p>
 
 <table>
@@ -1787,7 +1750,6 @@ are matched to a resource.</p>
             </td>
             <td><p>Properties of the node. Deprecated: all new usages should set properties2 and leave
 this field blank.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.devfs_args">
@@ -1809,7 +1771,6 @@ this field blank.</p>
 The driver must ensure these capabilities are added to its outgoing directory or in the
 |offers_dictionary| (if any of these are |dictionary_offer| type)
 before adding the child node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.bus_info">
@@ -1820,7 +1781,6 @@ before adding the child node.</p>
             </td>
             <td><p>Information that feeds into a structured bus topology for the device. It should
 only be specified by bus drivers, ideally those which are included by default.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.properties2">
@@ -1831,7 +1791,6 @@ only be specified by bus drivers, ideally those which are included by default.</
             </td>
             <td><p>Properties of the node. If set, the <code>properties</code> field must be blank. Otherwise,
 adding the node will return an error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
         <tr id="NodeAddArgs.offers_dictionary">
@@ -1858,7 +1817,6 @@ If the driver host hasn't been started, it will be started upon the time the nod
 to. Only respected if the driver binds directly to this node. If a composite binds to this
 node, then this field will be ignored as it should be expressed in the composite node spec
 instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -1866,7 +1824,7 @@ instead.</p>
 ### NodeControllerOnBindRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeControllerOnBindRequest data-text="NodeControllerOnBindRequest"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=324)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=297)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1878,7 +1836,6 @@ instead.</p>
             </td>
             <td><p>Provides a token representing this node which can be exchanged with the
 driver framework to discern additional information about this node.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 </td>
         </tr>
 </table>
@@ -1886,7 +1843,7 @@ driver framework to discern additional information about this node.</p>
 ### NodeControllerRequestBindRequest  {#NodeControllerRequestBindRequest data-text="NodeControllerRequestBindRequest"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=310)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=284)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1916,7 +1873,7 @@ E.g: "gpt.cm", "meta/gpt.cm", "fuchsia-boot:///#meta/gpt.cm".</p>
 ### NodeSymbol  {#NodeSymbol data-text="NodeSymbol"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=53)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=46)*
 <p>Definition of a symbol provided by a driver for a node. A symbol is local to
 a driver host.</p>
 
@@ -1948,7 +1905,6 @@ a driver host.</p>
             </td>
             <td><p>Module name that provided the symbol.
 Will not be provided when the symbol originates from the primary parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>
 </table>
@@ -1956,7 +1912,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 ### PowerElementArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElementArgs data-text="PowerElementArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=44)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=41)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -1998,7 +1954,7 @@ Will not be provided when the symbol originates from the primary parent.</p>
 ### ResourceArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceArgs data-text="ResourceArgs"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=274)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=249)*
 <p>Arguments for providing a resource.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2046,7 +2002,7 @@ only be specified by bus drivers, ideally those which are included by default. O
 ### Selector  {#Selector data-text="Selector"}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=432)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=398)*
 <p>Selector used to match resources as a dependency for nodes.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2086,7 +2042,7 @@ the Selector to be considered valid.</p>
 ## **UNIONS**
 
 ### CompositeNodeManager_AddSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CompositeNodeManager_AddSpec_Result data-text="CompositeNodeManager_AddSpec_Result"}
-*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=115)*
+*Defined in [fuchsia.driver.framework/composite_node_spec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/composite_node_spec.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="CompositeNodeManager_AddSpec_Result.response">
@@ -2116,8 +2072,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### DeviceAddress [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceAddress data-text="DeviceAddress"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=164)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=148)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceAddress.int_value">
@@ -2168,8 +2123,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### DriverResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverResult data-text="DriverResult"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=290)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=264)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DriverResult.driver_started_node_token">
@@ -2202,7 +2156,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Resume_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Resume_Result data-text="Driver_Resume_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=69)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Resume_Result.response">
@@ -2232,7 +2186,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Start_Result data-text="Driver_Start_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=34)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Start_Result.response">
@@ -2262,7 +2216,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Suspend_Result data-text="Driver_Suspend_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=54)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=53)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Suspend_Result.response">
@@ -2292,7 +2246,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### NodeController_RequestBind_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodeController_RequestBind_Result data-text="NodeController_RequestBind_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=318)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=292)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeController_RequestBind_Result.response">
@@ -2322,7 +2276,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### NodeController_WaitForDriver_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeController_WaitForDriver_Result data-text="NodeController_WaitForDriver_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=338)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=309)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeController_WaitForDriver_Result.response">
@@ -2352,7 +2306,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### NodeManager_AddNode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodeManager_AddNode_Result data-text="NodeManager_AddNode_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=472)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=438)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeManager_AddNode_Result.response">
@@ -2382,7 +2336,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### NodePropertyKey [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyKey data-text="NodePropertyKey"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=67)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=59)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodePropertyKey.int_value">
@@ -2405,7 +2359,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### NodePropertyValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyValue data-text="NodePropertyValue"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=74)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=66)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodePropertyValue.int_value">
@@ -2443,7 +2397,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Node_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_AddChild_Result data-text="Node_AddChild_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=402)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=368)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_AddChild_Result.response">
@@ -2473,7 +2427,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Node_ProvideResource_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_ProvideResource_Result data-text="Node_ProvideResource_Result"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=411)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=377)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_ProvideResource_Result.response">
@@ -2503,8 +2457,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Offer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Offer data-text="Offer"}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=93)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=84)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Offer.zircon_transport">
@@ -2531,7 +2484,6 @@ the Selector to be considered valid.</p>
             </td>
             <td><p>An offer that lives in the |offers_dictionary|. This is equivalent to a |zircon_transport|
 offer for all other purposes (eg. bind property generation).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
 </td>
         </tr>
 </table>
@@ -2543,40 +2495,36 @@ offer for all other purposes (eg. bind property generation).</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_DEVICE_ADDRESS_ARRAY_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=32">MAX_DEVICE_ADDRESS_ARRAY_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=30">MAX_DEVICE_ADDRESS_ARRAY_LEN</a></td>
                 <td>
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_DEVICE_ADDRESS_STR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=34">MAX_DEVICE_ADDRESS_STR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=31">MAX_DEVICE_ADDRESS_STR_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_DRIVER_HOST_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=49">MAX_DRIVER_HOST_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=42">MAX_DRIVER_HOST_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 30</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_MODULE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=29">MAX_MODULE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=28">MAX_MODULE_NAME_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=14">MAX_NAMESPACE_COUNT</a></td>
@@ -2611,13 +2559,12 @@ offer for all other purposes (eg. bind property generation).</p>
             <td></td>
         </tr>
         <tr id="MAX_RESOURCE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=37">MAX_RESOURCE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=33">MAX_RESOURCE_NAME_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="MAX_SYMBOL_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=22">MAX_SYMBOL_COUNT</a></td>
@@ -2642,38 +2589,34 @@ offer for all other purposes (eg. bind property generation).</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="NodeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=43">NodeName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=38">NodeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NODE_NAME_LENGTH'>MAX_NODE_NAME_LENGTH</a></code>]</td>
             <td></td>
         </tr>
         <tr id="NodeOffersVector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=40">NodeOffersVector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=35">NodeOffersVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_OFFER_COUNT'>MAX_OFFER_COUNT</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="NodeProperties">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=46">NodeProperties</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=40">NodeProperties</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_PROPERTY_COUNT'>MAX_PROPERTY_COUNT</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="NodePropertyDictionary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=29">NodePropertyDictionary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=27">NodePropertyDictionary</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 26</span> <span class="fidl-attribute fidl-version">Added: 19</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="NodePropertyDictionary2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=52">NodePropertyDictionary2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=48">NodePropertyDictionary2</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
-</td>
+            <td></td>
         </tr>
         <tr id="NodePropertyKeyString">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=14">NodePropertyKeyString</a></td>
@@ -2712,48 +2655,48 @@ offer for all other purposes (eg. bind property generation).</p>
             <td></td>
         </tr>
         <tr id="NodePropertyVector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=42">NodePropertyVector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=37">NodePropertyVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_PROPERTY_COUNT'>MAX_PROPERTY_COUNT</a></code>]</td>
             <td></td>
         </tr>
         <tr id="ResourceName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=209">ResourceName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=191">ResourceName</a></td>
             <td>
                 <code>string</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ResourceProperties">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=211">ResourceProperties</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=193">ResourceProperties</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_PROPERTY_COUNT'>MAX_PROPERTY_COUNT</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ResourcePropertyValue">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=219">ResourcePropertyValue</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=201">ResourcePropertyValue</a></td>
             <td>
                 <code>fuchsia.driver.framework/NodePropertyValue</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ResourcePropertyValueBool">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=217">ResourcePropertyValueBool</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=199">ResourcePropertyValueBool</a></td>
             <td>
                 <code>bool</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ResourcePropertyValueString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=215">ResourcePropertyValueString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=197">ResourcePropertyValueString</a></td>
             <td>
                 <code>string</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ResourcePropertyValueUint">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=213">ResourcePropertyValueUint</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=195">ResourcePropertyValueUint</a></td>
             <td>
                 <code>uint32</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>

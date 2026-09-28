@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.hardware.platform.device
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
 ## **PROTOCOLS**
