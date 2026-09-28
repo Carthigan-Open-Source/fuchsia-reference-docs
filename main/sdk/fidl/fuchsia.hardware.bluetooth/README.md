@@ -3596,3 +3596,16 @@ Update when adding new commands that might require a larger buffer.</p>
             <td>Channel</td>
         </tr>
 </table>
+### VirtualControllerService {#VirtualControllerService data-text="VirtualControllerService"}
+
+*Defined in [fuchsia.hardware.bluetooth/virtual.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/virtual.fidl;l=26)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="device">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/virtual.fidl;l=27">device</a></td>
+            <td>
+                <code>fuchsia.hardware.bluetooth/VirtualController</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
