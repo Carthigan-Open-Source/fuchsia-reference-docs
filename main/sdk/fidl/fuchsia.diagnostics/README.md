@@ -435,6 +435,35 @@ exits after the next <code>OnSampleReadied</code> event is drained.</p>
 </table>
 
 
+## SystemActivityMonitor {#SystemActivityMonitor}
+*Defined in [fuchsia.diagnostics/system_activity_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/system_activity_monitor.fidl;l=22)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetNextEvent {#SystemActivityMonitor.GetNextEvent}
+
+<p>Blocks until a system activity event (e.g. CPU boost starting or ending)
+occurs, returning the event.</p>
+
+
+
+#### Request {#SystemActivityMonitor.GetNextEvent_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SystemActivityMonitor.GetNextEvent_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SystemActivityMonitor_GetNextEvent_Result'>SystemActivityMonitor_GetNextEvent_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -577,6 +606,21 @@ will match all nodes below b which start with the character "c".</p>
         </tr>
 </table>
 
+### SystemActivityMonitor_GetNextEvent_Response  {#SystemActivityMonitor_GetNextEvent_Response data-text="SystemActivityMonitor_GetNextEvent_Response"}
+*Defined in [fuchsia.diagnostics/system_activity_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/system_activity_monitor.fidl;l=25)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SystemActivityMonitor_GetNextEvent_Response.event">
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#SystemActivityEvent'>SystemActivityEvent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -680,6 +724,28 @@ for logs.</p>
 Schema specifications. This is only supported
 for logs.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+</table>
+
+### PowerEvent [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerEvent data-text="PowerEvent"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.diagnostics/system_activity_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/system_activity_monitor.fidl;l=8)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PowerEvent.BOOST_START">
+<td><h3 id="PowerEvent.BOOST_START" class="add-link hide-from-toc">BOOST_START</h3></td>
+            <td><code>1</code></td>
+            <td><p>Boost started</p>
+</td>
+        </tr>
+        <tr id="PowerEvent.BOOST_END">
+<td><h3 id="PowerEvent.BOOST_END" class="add-link hide-from-toc">BOOST_END</h3></td>
+            <td><code>2</code></td>
+            <td><p>Boost ended</p>
 </td>
         </tr>
 </table>
@@ -1516,6 +1582,43 @@ details.</p>
             <td><code>exact_match</code></td>
             <td>
                 <code>string:1024</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SystemActivityEvent [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SystemActivityEvent data-text="SystemActivityEvent"}
+*Defined in [fuchsia.diagnostics/system_activity_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/system_activity_monitor.fidl;l=16)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SystemActivityEvent.power_event">
+<td><h3 id="SystemActivityEvent.power_event" class="add-link hide-from-toc">1</h3></td>
+            <td><code>power_event</code></td>
+            <td>
+                <code><a class='link' href='#PowerEvent'>PowerEvent</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SystemActivityMonitor_GetNextEvent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SystemActivityMonitor_GetNextEvent_Result data-text="SystemActivityMonitor_GetNextEvent_Result"}
+*Defined in [fuchsia.diagnostics/system_activity_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/system_activity_monitor.fidl;l=25)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SystemActivityMonitor_GetNextEvent_Result.response">
+<td><h3 id="SystemActivityMonitor_GetNextEvent_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SystemActivityMonitor_GetNextEvent_Response'>SystemActivityMonitor_GetNextEvent_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SystemActivityMonitor_GetNextEvent_Result.framework_err">
+<td><h3 id="SystemActivityMonitor_GetNextEvent_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
