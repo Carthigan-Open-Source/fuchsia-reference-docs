@@ -1146,6 +1146,16 @@ drivers_documentation:
   short_description: AMLogic cpu frequency scaling driver for Sherlock
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_proxy
+  path: //src/devices/driver-lab
+  short_description: Engineering-only proxy for audited host-driven hardware access
+  supported_system_configurations: []
+- areas:
   - GPIO
   families:
   - generic
