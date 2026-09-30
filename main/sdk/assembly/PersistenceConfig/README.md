@@ -35,4 +35,10 @@ fuchsia.diagnostics.ArchiveAccessor.previous_boot that get recorded to disk.</td
             <td>Battery percentage threshold to trigger an inspect snapshot.</td>
             <td></td>
         </tr>
+        <tr id="enable_shutdown_snapshot">
+            <td><code>enable_shutdown_snapshot</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to enable collecting an inspect snapshot upon shutdown.</td>
+            <td></td>
+        </tr>
 </table>
