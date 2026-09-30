@@ -18,8 +18,8 @@ the GN build graph, a proper message will be printed and the script fails.
 This script is specially useful for other scripts, via fx-command-run,
 although it can also be used directly by final users.
 
-The tool will be built if host-tool is being run interactively,
-otherwise an error will be produced if the tool is missing.
+The tool will be built if host-tool is being run interactively or invoked by
+an agent, otherwise an error will be produced if the tool is missing.
 
 ~~~~
 
