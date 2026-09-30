@@ -804,6 +804,7 @@ including within an automated test.</p>
 <td><h3 id="ShutdownReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
             <td><code>11</code></td>
             <td><p>The Netstack component is changing versions.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
 </td>
         </tr>
         <tr id="ShutdownReason.ANDROID_UNEXPECTED_REASON">
