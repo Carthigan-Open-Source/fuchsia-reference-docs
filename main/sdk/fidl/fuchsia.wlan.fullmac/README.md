@@ -1606,39 +1606,6 @@ Fullmac must send this start indication for all roam attempts.</p>
         </tr>
 </table>
 
-### WlanFullmacSignalReportIndication  {#WlanFullmacSignalReportIndication data-text="WlanFullmacSignalReportIndication"}
-*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=104)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WlanFullmacSignalReportIndication.rssi_dbm">
-            <td><code>rssi_dbm</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WlanFullmacSignalReportIndication.snr_db">
-            <td><code>snr_db</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WlanFullmacSignalReportIndication.tx_rate_500kbps">
-            <td><code>tx_rate_500kbps</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Tx rate in units of 500 kbit/s, which are the units used for
-Supported Rates in IEEE Std 802.11-2024 9.4.2.3</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 ## **ENUMS**
 
@@ -3517,6 +3484,41 @@ Required.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### WlanFullmacSignalReportIndication  {#WlanFullmacSignalReportIndication data-text="WlanFullmacSignalReportIndication"}
+
+
+*Defined in [fuchsia.wlan.fullmac/fullmac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.fullmac/fullmac.fidl;l=104)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WlanFullmacSignalReportIndication.rssi_dbm">
+<td><h3 id="WlanFullmacSignalReportIndication.rssi_dbm" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacSignalReportIndication.snr_db">
+<td><h3 id="WlanFullmacSignalReportIndication.snr_db" class="add-link hide-from-toc">2</h3></td>
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="WlanFullmacSignalReportIndication.tx_rate_500kbps">
+<td><h3 id="WlanFullmacSignalReportIndication.tx_rate_500kbps" class="add-link hide-from-toc">3</h3></td>
+            <td><code>tx_rate_500kbps</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Tx rate in units of 500 kbit/s, which are the units used for
+Supported Rates in IEEE Std 802.11-2024 9.4.2.3</p>
+</td>
         </tr>
 </table>
 

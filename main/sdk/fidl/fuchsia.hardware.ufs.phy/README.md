@@ -334,7 +334,7 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
         <tr id="inline_crypto">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=46">inline_crypto</a></td>
             <td>
-                <code>fuchsia.hardware.inlineencryption/Device</code>
+                <code>fuchsia.hardware.inlineencryption/Controller</code>
             </td>
             <td>Channel</td>
         </tr>

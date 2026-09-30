@@ -13,7 +13,7 @@ goals.</p>
 <p>It should not be extended to serve other uses and, if there appears a
 central platform-wide mechanism to achieve this before migration is fully
 completed it might be deleted before then.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 
 ## **PROTOCOLS**
