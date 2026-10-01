@@ -1156,6 +1156,16 @@ drivers_documentation:
   short_description: Engineering-only proxy for audited host-driven hardware access
   supported_system_configurations: []
 - areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_root
+  path: //src/devices/driver-lab/testing
+  short_description: Test root driver providing a fake platform device for driver-lab
+    realm tests
+  supported_system_configurations: []
+- areas:
   - GPIO
   families:
   - generic
