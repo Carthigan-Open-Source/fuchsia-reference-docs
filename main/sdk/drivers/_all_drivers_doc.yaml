@@ -1166,6 +1166,15 @@ drivers_documentation:
     realm tests
   supported_system_configurations: []
 - areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_sample_driver
+  path: //src/devices/driver-lab/testing
+  short_description: Reference synthetic platform driver with embedded driver_lab_rust
+  supported_system_configurations: []
+- areas:
   - GPIO
   families:
   - generic
