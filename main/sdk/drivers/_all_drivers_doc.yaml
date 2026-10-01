@@ -1470,20 +1470,9 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: pci_fake
+  name: fake-bus-pci
   path: //src/devices/pci/drivers/pci/test
   short_description: PCI fake test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - PCI
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: pci_protocol_test_driver
-  path: //src/devices/pci/drivers/pci/test
-  short_description: PCI protocol test driver
   supported_system_configurations: []
 - areas:
   - Power
