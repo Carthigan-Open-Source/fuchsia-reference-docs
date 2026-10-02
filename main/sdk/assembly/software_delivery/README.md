@@ -48,6 +48,13 @@ Each key must be 32 bytes and encoded as a 64 bytes hex string.</td>
             <td></td>
             <td></td>
         </tr>
+        <tr id="excessive_update_duration_seconds">
+            <td><code>excessive_update_duration_seconds</code></td>
+            <td><code>uint32</code></td>
+            <td>If set, system-updater will file a crash report if a successful update takes longer than
+this number of seconds (excluding waiting for reboot).</td>
+            <td></td>
+        </tr>
         <tr id="enable_upgradable_packages">
             <td><code>enable_upgradable_packages</code></td>
             <td><code>bool</code></td>
