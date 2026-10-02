@@ -32,6 +32,11 @@ ways:
 
 [0] https://fuchsia.dev/fuchsia-src/contribute/governance/policy/osrb-process
 
+NOTE: Files or directories from vendored repositories that are not needed by
+the build (e.g. large prebuilt binaries) can be dropped by adding an
+`--exclude='<glob>'` below. The glob is relative to the Bazel vendor
+directory, and must match at least one path.
+
 
 ~~~~
 
