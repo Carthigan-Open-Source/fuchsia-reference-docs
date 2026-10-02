@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Channel {#Channel}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=44)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=54)*
 <p><code>Channel</code> represents a single mailbox channel that can be used to send messages to a
 destination core.</p>
 
@@ -130,6 +130,10 @@ requests to responses.</p>
 for the previous call to complete before sending another message.</p>
 <p>If the client fails to respond to <code>OnMessage</code> in a timely manner, the
 mailbox driver may run out of memory and drop subsequent messages.</p>
+<p><code>lease</code> is an optional wake lease baton passed by the mailbox driver when
+the message caused or arrived during a wake event, keeping the system
+awake until the listener has handled the message (or acquired its own
+wake lease).</p>
 
 
 
@@ -141,6 +145,12 @@ mailbox driver may run out of memory and drop subsequent messages.</p>
             <td><code>message</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>lease</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;?</code>
             </td>
         </tr>
 </table>
@@ -167,6 +177,8 @@ the mailbox driver.</p>
 <p>If the listener returns an error, the error is logged by the mailbox driver
 and no response is returned to the remote core.</p>
 <p>The same concurrency rules as <code>OnMessage</code> apply.</p>
+<p><code>lease</code> is an optional wake lease baton with the same semantics as in
+<code>OnMessage</code>.</p>
 
 
 
@@ -178,6 +190,12 @@ and no response is returned to the remote core.</p>
             <td><code>message</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>lease</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;?</code>
             </td>
         </tr>
 </table>
@@ -199,17 +217,17 @@ and no response is returned to the remote core.</p>
 ## **STRUCTS**
 
 ### Channel_RegisterListener_Response  {#Channel_RegisterListener_Response data-text="Channel_RegisterListener_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=73)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=83)*
 
 &lt;EMPTY&gt;
 
 ### Channel_SendMessage_Response  {#Channel_SendMessage_Response data-text="Channel_SendMessage_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=51)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=61)*
 
 &lt;EMPTY&gt;
 
 ### Channel_SendRequest_Response  {#Channel_SendRequest_Response data-text="Channel_SendRequest_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=61)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=71)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -224,12 +242,12 @@ and no response is returned to the remote core.</p>
 </table>
 
 ### Listener_OnMessage_Response  {#Listener_OnMessage_Response data-text="Listener_OnMessage_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=28)*
 
 &lt;EMPTY&gt;
 
 ### Listener_OnRequest_Response  {#Listener_OnRequest_Response data-text="Listener_OnRequest_Response"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=36)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=46)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -315,7 +333,7 @@ and no response is returned to the remote core.</p>
 ## **UNIONS**
 
 ### Channel_RegisterListener_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_RegisterListener_Result data-text="Channel_RegisterListener_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=73)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=83)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_RegisterListener_Result.response">
@@ -345,7 +363,7 @@ and no response is returned to the remote core.</p>
 </table>
 
 ### Channel_SendMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_SendMessage_Result data-text="Channel_SendMessage_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=51)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=61)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_SendMessage_Result.response">
@@ -367,7 +385,7 @@ and no response is returned to the remote core.</p>
 </table>
 
 ### Channel_SendRequest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Channel_SendRequest_Result data-text="Channel_SendRequest_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=61)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Channel_SendRequest_Result.response">
@@ -397,7 +415,7 @@ and no response is returned to the remote core.</p>
 </table>
 
 ### Listener_OnMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Listener_OnMessage_Result data-text="Listener_OnMessage_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=22)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=28)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Listener_OnMessage_Result.response">
@@ -427,7 +445,7 @@ and no response is returned to the remote core.</p>
 </table>
 
 ### Listener_OnRequest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Listener_OnRequest_Result data-text="Listener_OnRequest_Result"}
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=36)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Listener_OnRequest_Result.response">
@@ -463,11 +481,11 @@ and no response is returned to the remote core.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=76)*
+*Defined in [fuchsia.hardware.mailbox/mailbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=86)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="channel">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=77">channel</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mailbox/mailbox.fidl;l=87">channel</a></td>
             <td>
                 <code>fuchsia.hardware.mailbox/Channel</code>
             </td>
