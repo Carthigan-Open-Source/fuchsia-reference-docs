@@ -237,7 +237,7 @@ multicast address.</li>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -307,7 +307,7 @@ multicast address.</li>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -356,7 +356,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -808,7 +808,7 @@ how to recover from an error.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -856,7 +856,7 @@ up to the client how to recover from an error.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>

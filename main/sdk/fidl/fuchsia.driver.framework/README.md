@@ -1980,7 +1980,7 @@ the Selector to be considered valid.</p>
 <td><h3 id="DriverResult.match_error" class="add-link hide-from-toc">2</h3></td>
             <td><code>match_error</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>The node failed to find a matching driver or composite spec.</p>
 </td>
@@ -1989,7 +1989,7 @@ the Selector to be considered valid.</p>
 <td><h3 id="DriverResult.start_error" class="add-link hide-from-toc">3</h3></td>
             <td><code>start_error</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>The driver that bound to the node failed to start successfully.</p>
 </td>

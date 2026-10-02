@@ -523,7 +523,7 @@ This should be the last message sent on a drain stream.</p>
 <td><h3 id="StreamControl.shutdown" class="add-link hide-from-toc">4</h3></td>
             <td><code>shutdown</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>Shutdown the stream with some status.</p>
 </td>

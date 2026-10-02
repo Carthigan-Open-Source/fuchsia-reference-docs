@@ -70,7 +70,7 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -111,7 +111,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -158,7 +158,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -212,7 +212,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -242,7 +242,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -272,7 +272,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -375,7 +375,7 @@ starting from each vslice.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -426,7 +426,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -803,7 +803,7 @@ since it will allow activating updated partitions.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -862,7 +862,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -889,7 +889,7 @@ added to devfs, to guarantee clients can safely enumerate them.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -932,7 +932,7 @@ future.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -983,7 +983,7 @@ future.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>

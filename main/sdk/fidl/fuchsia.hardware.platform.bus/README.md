@@ -356,7 +356,7 @@ bus to receive callbacks on why the platform bus is suspending.</p>
         <tr>
             <td><code>out_status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>

@@ -288,7 +288,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -318,7 +318,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -400,7 +400,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -432,7 +432,7 @@ on the successfully created node.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -569,7 +569,7 @@ remains open.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -629,7 +629,7 @@ atomically in an unspecified order.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -677,7 +677,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -796,7 +796,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -856,7 +856,7 @@ offset reaches the end, <code>dirents</code> will be empty.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -987,7 +987,7 @@ directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -1245,7 +1245,7 @@ watcher request channel.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -1495,7 +1495,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -1525,7 +1525,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -1569,7 +1569,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -1601,7 +1601,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -1928,7 +1928,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -2004,7 +2004,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -2652,7 +2652,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -2682,7 +2682,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -2726,7 +2726,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -2758,7 +2758,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -2916,7 +2916,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -2992,7 +2992,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -3390,7 +3390,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -3420,7 +3420,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -3464,7 +3464,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -3496,7 +3496,7 @@ status.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
 </table>
@@ -3729,7 +3729,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -3848,7 +3848,7 @@ filesystem that may be reported instead of filesystem-wide details.</p>
         <tr>
             <td><code>s</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>

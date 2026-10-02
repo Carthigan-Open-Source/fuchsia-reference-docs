@@ -2658,7 +2658,7 @@ Type: <code>uint32</code>
 <td><h3 id="Error.target_error" class="add-link hide-from-toc">1</h3></td>
             <td><code>target_error</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>An error produced by interacting with the handle itself.</p>
 </td>

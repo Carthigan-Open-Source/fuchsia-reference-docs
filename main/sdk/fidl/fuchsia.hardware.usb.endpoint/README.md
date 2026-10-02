@@ -213,7 +213,7 @@ VMO IDs that are already are registered to will fail.</li>
         <tr>
             <td><code>errors</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a>&gt;:64</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a>&gt;:64</code>
             </td>
         </tr>
 </table>
@@ -288,7 +288,7 @@ multiple buffer regions).</p>
 <td><h3 id="Completion.status" class="add-link hide-from-toc">2</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>Completion status. Common return status codes include:</p>
 <ul>

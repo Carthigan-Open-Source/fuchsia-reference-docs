@@ -4077,7 +4077,7 @@ provide a service we want to use.</p>
 <td><h3 id="IsochronousStreamOnEstablishedRequest.result" class="add-link hide-from-toc">1</h3></td>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>A result of ZX_ERR_INTERNAL indicates that the controller received a request
 but was unable to establish the stream.</p>

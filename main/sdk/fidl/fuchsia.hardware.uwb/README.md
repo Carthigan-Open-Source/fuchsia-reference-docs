@@ -321,7 +321,7 @@ only non-zero when WatchPacket() is slow to poll.</p>
 <td><h3 id="UciOnInitializedRequest.status" class="add-link hide-from-toc">1</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td></td>
         </tr>

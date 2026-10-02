@@ -1278,7 +1278,7 @@ and results are available.</p>
         <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
         </tr>
         <tr>
@@ -1599,7 +1599,7 @@ Fullmac must send this start indication for all roam attempts.</p>
         <tr id="WlanFullmacSetKeysResp.statuslist">
             <td><code>statuslist</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a>&gt;:4</code>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a>&gt;:4</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2390,7 +2390,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 <td><h3 id="WlanFullmacImplIfcDisassocConfRequest.status" class="add-link hide-from-toc">1</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>ZX_OK indicates that the disassociate request was serviced and the peer was
 disassociated. Other errors indicate that the request could not be serviced, for these

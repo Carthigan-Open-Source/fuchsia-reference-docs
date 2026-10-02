@@ -566,7 +566,7 @@ during its previous execution via <a class='link' href='#ComponentController.OnE
 <td><h3 id="ComponentStopInfo.termination_status" class="add-link hide-from-toc">1</h3></td>
             <td><code>termination_status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>The component's termination status, as documented on [ComponentRunner] above.</p>
 <p>The caller should set this field. If it is absent, the framework will assume

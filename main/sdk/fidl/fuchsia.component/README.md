@@ -1964,7 +1964,7 @@ capabilities that should be added to the inputs of the started program.</p>
 <td><h3 id="StoppedPayload.status" class="add-link hide-from-toc">1</h3></td>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Result'>Result</a></code>
             </td>
             <td><p>The epitaph set on the fuchsia.component.runner/ComponentController
 protocol channel. This is the exit status of the component. The
