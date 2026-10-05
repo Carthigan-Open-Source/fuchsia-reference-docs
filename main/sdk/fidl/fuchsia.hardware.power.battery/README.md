@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Battery {#Battery}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=201)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=180)*
 <p>Diagnostic and telemetry interface for battery hardware.</p>
 <p>This is a read-only protocol that supports multiple concurrent clients.</p>
 
@@ -203,7 +203,7 @@ inactive.</li>
 ## **STRUCTS**
 
 ### Battery_ConfigureWatch_Response  {#Battery_ConfigureWatch_Response data-text="Battery_ConfigureWatch_Response"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=262)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=241)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -218,7 +218,7 @@ inactive.</li>
 </table>
 
 ### Battery_GetSpec_Response  {#Battery_GetSpec_Response data-text="Battery_GetSpec_Response"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=211)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=190)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -233,7 +233,7 @@ inactive.</li>
 </table>
 
 ### Battery_GetStatus_Response  {#Battery_GetStatus_Response data-text="Battery_GetStatus_Response"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=223)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=202)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -248,7 +248,7 @@ inactive.</li>
 </table>
 
 ### Battery_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Battery_Watch_Response data-text="Battery_Watch_Response"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=294)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=273)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -272,42 +272,6 @@ inactive.</li>
 
 
 ## **ENUMS**
-
-### ChargeStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChargeStatus data-text="ChargeStatus"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=30)*
-<p>Describes the physical charging state of the battery pack.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ChargeStatus.NOT_CHARGING">
-<td><h3 id="ChargeStatus.NOT_CHARGING" class="add-link hide-from-toc">NOT_CHARGING</h3></td>
-            <td><code>1</code></td>
-            <td><p>The battery is neither actively charging nor discharging (net current is near zero) and is
-not yet full (e.g. system is running off an external source with charging suspended/idle,
-thermal throttling, or battery protect mode).</p>
-</td>
-        </tr>
-        <tr id="ChargeStatus.CHARGING">
-<td><h3 id="ChargeStatus.CHARGING" class="add-link hide-from-toc">CHARGING</h3></td>
-            <td><code>2</code></td>
-            <td><p>The battery is actively receiving power from an external source (net current &gt; 0).</p>
-</td>
-        </tr>
-        <tr id="ChargeStatus.DISCHARGING">
-<td><h3 id="ChargeStatus.DISCHARGING" class="add-link hide-from-toc">DISCHARGING</h3></td>
-            <td><code>3</code></td>
-            <td><p>The battery is actively supplying power to the system (net current &lt; 0).</p>
-</td>
-        </tr>
-        <tr id="ChargeStatus.FULL">
-<td><h3 id="ChargeStatus.FULL" class="add-link hide-from-toc">FULL</h3></td>
-            <td><code>4</code></td>
-            <td><p>The battery has reached full charge termination and is no longer charging.</p>
-</td>
-        </tr>
-</table>
 
 ### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
@@ -353,7 +317,7 @@ outside the range the hardware can program.</p>
 ### HealthStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthStatus data-text="HealthStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=50)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=33)*
 <p>Battery health and safety status, including JEITA temperature regions and fault conditions.</p>
 <p>Each value describes whether the pack may be charged and whether it can still supply power to
 the system. Unless a value states otherwise, the battery can still supply power.</p>
@@ -426,7 +390,7 @@ Whether the pack may be charged, or can supply power at all, is indeterminate.</
 ### Spec  {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=110)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=93)*
 <p>Static hardware characteristics and driver capabilities.</p>
 
 <table>
@@ -496,7 +460,7 @@ suspend via hardware interrupt lines etc.</li>
 ### Status  {#Status data-text="Status"}
 
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=151)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=134)*
 <p>Primary telemetry snapshot from the battery fuel gauge.</p>
 <p>All fields are optional. Each returned <code>Status</code> represents a complete snapshot, not a sparse
 delta; fields omitted by the driver indicate that the metric is unsupported by the hardware fuel
@@ -557,18 +521,8 @@ Omitted if indeterminate or unsupported by hardware.</p>
 Omitted if temperature sensing is unsupported or unavailable.</p>
 </td>
         </tr>
-        <tr id="Status.charge_status">
-<td><h3 id="Status.charge_status" class="add-link hide-from-toc">6</h3></td>
-            <td><code>charge_status</code></td>
-            <td>
-                <code><a class='link' href='#ChargeStatus'>ChargeStatus</a></code>
-            </td>
-            <td><p>High-level charging status.
-Omitted if indeterminate or unsupported by hardware.</p>
-</td>
-        </tr>
         <tr id="Status.remaining_capacity_uah">
-<td><h3 id="Status.remaining_capacity_uah" class="add-link hide-from-toc">7</h3></td>
+<td><h3 id="Status.remaining_capacity_uah" class="add-link hide-from-toc">6</h3></td>
             <td><code>remaining_capacity_uah</code></td>
             <td>
                 <code>uint32</code>
@@ -578,7 +532,7 @@ Omitted if indeterminate or unsupported by hardware.</p>
 </td>
         </tr>
         <tr id="Status.full_charge_capacity_uah">
-<td><h3 id="Status.full_charge_capacity_uah" class="add-link hide-from-toc">8</h3></td>
+<td><h3 id="Status.full_charge_capacity_uah" class="add-link hide-from-toc">7</h3></td>
             <td><code>full_charge_capacity_uah</code></td>
             <td>
                 <code>uint32</code>
@@ -588,7 +542,7 @@ Omitted if indeterminate or unsupported by hardware.</p>
 </td>
         </tr>
         <tr id="Status.health">
-<td><h3 id="Status.health" class="add-link hide-from-toc">9</h3></td>
+<td><h3 id="Status.health" class="add-link hide-from-toc">8</h3></td>
             <td><code>health</code></td>
             <td>
                 <code><a class='link' href='#HealthStatus'>HealthStatus</a></code>
@@ -598,7 +552,7 @@ Omitted if health diagnostics are unsupported by hardware.</p>
 </td>
         </tr>
         <tr id="Status.cycle_count">
-<td><h3 id="Status.cycle_count" class="add-link hide-from-toc">10</h3></td>
+<td><h3 id="Status.cycle_count" class="add-link hide-from-toc">9</h3></td>
             <td><code>cycle_count</code></td>
             <td>
                 <code>uint32</code>
@@ -608,7 +562,7 @@ Omitted if cycle tracking is unsupported by hardware.</p>
 </td>
         </tr>
         <tr id="Status.time_remaining">
-<td><h3 id="Status.time_remaining" class="add-link hide-from-toc">11</h3></td>
+<td><h3 id="Status.time_remaining" class="add-link hide-from-toc">10</h3></td>
             <td><code>time_remaining</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
@@ -622,7 +576,7 @@ Omitted if indeterminate, unsupported, or if the battery is idle.</p>
 ### WatchOptions  {#WatchOptions data-text="WatchOptions"}
 
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=95)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=78)*
 <p>Configuration options for battery state watching.</p>
 <p>Both fields are optional masks. In both <code>interest</code> and <code>wake_on</code>, the actual field values within
 the <code>Status</code> table are ignored; only field presence (set vs. unset) determines the mask.</p>
@@ -663,7 +617,7 @@ wakeup and do not wake the device.</p>
 ## **UNIONS**
 
 ### Battery_ConfigureWatch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Battery_ConfigureWatch_Result data-text="Battery_ConfigureWatch_Result"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=262)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=241)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Battery_ConfigureWatch_Result.response">
@@ -693,7 +647,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Battery_GetSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Battery_GetSpec_Result data-text="Battery_GetSpec_Result"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=211)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Battery_GetSpec_Result.response">
@@ -723,7 +677,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Battery_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Battery_GetStatus_Result data-text="Battery_GetStatus_Result"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=223)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=202)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Battery_GetStatus_Result.response">
@@ -753,7 +707,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Battery_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Battery_Watch_Result data-text="Battery_Watch_Result"}
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=294)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=273)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Battery_Watch_Result.response">
@@ -789,11 +743,11 @@ wakeup and do not wake the device.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=300)*
+*Defined in [fuchsia.hardware.power.battery/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=279)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="battery">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=301">battery</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.battery/battery.fidl;l=280">battery</a></td>
             <td>
                 <code>fuchsia.hardware.power.battery/Battery</code>
             </td>
