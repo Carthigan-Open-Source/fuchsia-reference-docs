@@ -12,18 +12,6 @@ always enabled:
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="voice_recognition_text">
-            <td><code>voice_recognition_text</code></td>
-            <td><code>bool</code></td>
-            <td>Enable the voice-to-text feature.</td>
-            <td></td>
-        </tr>
-        <tr id="voice_recognition">
-            <td><code>voice_recognition</code></td>
-            <td><code>bool</code></td>
-            <td>Enable hands-free control of a device's functions through voice commands.</td>
-            <td></td>
-        </tr>
         <tr id="three_way_calling">
             <td><code>three_way_calling</code></td>
             <td><code>bool</code></td>
@@ -34,18 +22,6 @@ always enabled:
             <td><code>reject_incoming_call</code></td>
             <td><code>bool</code></td>
             <td>Enable the reject incoming call feature.</td>
-            <td></td>
-        </tr>
-        <tr id="inband_ringtone">
-            <td><code>inband_ringtone</code></td>
-            <td><code>bool</code></td>
-            <td>Enable sending the ringtone for a phone call.</td>
-            <td></td>
-        </tr>
-        <tr id="enhanced_voice_recognition_status">
-            <td><code>enhanced_voice_recognition_status</code></td>
-            <td><code>bool</code></td>
-            <td>Enable enhanced hands-free call controls including integration with voice assistants.</td>
             <td></td>
         </tr>
         <tr id="enhanced_call_control">
