@@ -708,15 +708,6 @@ Schema specifications.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
-        <tr id="Format.LEGACY_FXT">
-<td><h3 id="Format.LEGACY_FXT" class="add-link hide-from-toc">LEGACY_FXT</h3></td>
-            <td><code>4</code></td>
-            <td><p>Dump read results per the legacy Diagnostics FXT
-Schema specifications. This is only supported
-for logs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
         <tr id="Format.FXT">
 <td><h3 id="Format.FXT" class="add-link hide-from-toc">FXT</h3></td>
             <td><code>5</code></td>
