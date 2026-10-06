@@ -5,6 +5,12 @@ available to a product owner
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="use_driver_blob_paging">
+            <td><code>use_driver_blob_paging</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to use driver blob paging in pkg-cache.</td>
+            <td></td>
+        </tr>
         <tr id="update_checker">
             <td><code>update_checker</code></td>
             <td><code><a class='link' href="../UpdateChecker">UpdateChecker</code></td>
