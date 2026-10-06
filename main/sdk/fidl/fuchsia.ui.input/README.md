@@ -1834,7 +1834,7 @@ position represents the start of the second line.</p>
 ### TouchButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchButton data-text="TouchButton"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=214)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=228)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
@@ -2253,7 +2253,11 @@ to the device.</p>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td><p>Net volume change direction: +1 when volume up is pressed, -1 when
+volume down is pressed, and 0 when neither or both are pressed.
+Prefer <code>volume_up</code> and <code>volume_down</code> when discrete button states are
+needed (for example, to detect simultaneous presses).</p>
+</td>
         </tr>
         <tr id="MediaButtonsEvent.mic_mute">
 <td><h3 id="MediaButtonsEvent.mic_mute" class="add-link hide-from-toc">2</h3></td>
@@ -2319,6 +2323,28 @@ to the device.</p>
                 <code>uint64</code>
             </td>
             <td><p>Optional trace flow ID to connect the event flow.</p>
+</td>
+        </tr>
+        <tr id="MediaButtonsEvent.volume_up">
+<td><h3 id="MediaButtonsEvent.volume_up" class="add-link hide-from-toc">10</h3></td>
+            <td><code>volume_up</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the volume up button is pressed. Unlike <code>volume</code> (field 1),
+which sums volume up (+1) and volume down (-1) and cancels out to 0
+when both are pressed simultaneously, <code>volume_up</code> and <code>volume_down</code>
+report each button's state independently.</p>
+</td>
+        </tr>
+        <tr id="MediaButtonsEvent.volume_down">
+<td><h3 id="MediaButtonsEvent.volume_down" class="add-link hide-from-toc">11</h3></td>
+            <td><code>volume_down</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the volume down button is pressed. See <code>volume_up</code> and <code>volume</code>
+(field 1) for how this relates to the net volume field.</p>
 </td>
         </tr>
 </table>
@@ -2460,7 +2486,7 @@ to the device.</p>
 ### TouchButtonsEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TouchButtonsEvent data-text="TouchButtonsEvent"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=242)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=256)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -2539,7 +2565,7 @@ to the device.</p>
 ### TouchDeviceInfo  {#TouchDeviceInfo data-text="TouchDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=207)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=221)*
 <p>Information about a device that issues touch event streams.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 28</span></div>
 
@@ -2671,7 +2697,7 @@ to the host.</p>
 </table>
 
 ### InputEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputEvent data-text="InputEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=196)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=210)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InputEvent.pointer">
