@@ -30,6 +30,13 @@ contain this field.</td>
             <td>Configuration of devices and drivers for power-metrics collection</td>
             <td></td>
         </tr>
+        <tr id="gpu_power_management_enabled">
+            <td><code>gpu_power_management_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether power management for the GPU subsystem is enabled.
+Defaults to 'true'.</td>
+            <td></td>
+        </tr>
         <tr id="enable_non_hermetic_testing">
             <td><code>enable_non_hermetic_testing</code></td>
             <td><code>bool</code></td>
