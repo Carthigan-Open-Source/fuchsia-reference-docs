@@ -185,7 +185,6 @@ Command | Category | Description
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt GNU (binutils / GCC) tools
-[grep](cmd/grep.md) | [Source tree](source_tree/README.md) | print lines in the Fuchsia sources matching the given pattern
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [lint](cmd/lint.md) | [Source tree](source_tree/README.md) | DEPRECATED: use `fx lint` instead
