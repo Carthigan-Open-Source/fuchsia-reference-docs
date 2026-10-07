@@ -330,7 +330,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IdentifyHostError data-text="IdentifyHostError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=69)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=65)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -439,7 +439,11 @@ Type: <code>uint32</code>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
             </td>
-            <td></td>
+            <td><p>Network addresses currently assigned to the target's interfaces, from
+the target's perspective. These are informational and intended for
+target identification rather than establishing host-to-target
+connections.</p>
+</td>
         </tr>
         <tr id="IdentifyHostResponse.boot_id">
 <td><h3 id="IdentifyHostResponse.boot_id" class="add-link hide-from-toc">9</h3></td>
