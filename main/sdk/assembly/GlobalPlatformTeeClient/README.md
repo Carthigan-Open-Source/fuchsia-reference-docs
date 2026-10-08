@@ -5,6 +5,14 @@ Examples include components which implement DRM, or authentication services.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="sibling_capabilities">
+            <td><code>sibling_capabilities</code></td>
+            <td><code>vector</code></td>
+            <td>Capabilities provided by this component that are ONLY routed to sibling TEE
+clients in the tee-clients realm, and NEVER exposed to parent or the
+tee-client-capabilities dictionary.</td>
+            <td></td>
+        </tr>
         <tr id="guids">
             <td><code>guids</code></td>
             <td><code>vector</code></td>
@@ -36,7 +44,7 @@ rest of the system.</td>
             <td><code>additional_required_protocols</code></td>
             <td><code>vector</code></td>
             <td>Additional protocols which are required for this component to work, and
-which will be routed from 'parent'</td>
+which will be routed from 'parent' or a sibling TEE client providing it.</td>
             <td></td>
         </tr>
         <tr id="additional_required_features">
