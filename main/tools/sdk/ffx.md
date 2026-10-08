@@ -18064,7 +18064,7 @@ __Subcommands__ | &nbsp;
 | [compact](#ffx_storage_fxfs_compact) | Forces a (blocking) compaction of all layer files.
 | [delete_profile](#ffx_storage_fxfs_delete_profile) | Deletes a profile from a named unlocked volume. Fails during active profile record and/or replay.
 | [record_and_replay_profile](#ffx_storage_fxfs_record_and_replay_profile) | Starts recording a for a named unlocked volume to run for a limited number of time. If a profile exists on the volume with the given name, then it will also begin replaying it. If no volume is given, then all unlocked volumes are activated for recording and replay. Fails during active profile recording and/or replay.
-| [replay_xor_record_profile](#ffx_storage_fxfs_replay_xor_record_profile) | Replays a profile for a named unlocked volume if one exists, otherwise it starts recording one. Fails during active profile recording and/or replay.
+| [replay_xor_record_profile](#ffx_storage_fxfs_replay_xor_record_profile) | Replays a profile for a named unlocked volume if one exists, otherwise it starts recording one. The identifier is either a uint node id, or 64 character hex encoding of blob root hash, for the latter specify -b. Fails during active profile recording and/or replay.
 | [stop_profile](#ffx_storage_fxfs_stop_profile) | Blocks while stopping all profile recording and/or replay activity.
 
 
@@ -18161,11 +18161,11 @@ __Examples__
 
 #### replay_xor_record_profile {#ffx_storage_fxfs_replay_xor_record_profile}
 
-Replays a profile for a named unlocked volume if one exists, otherwise it starts recording one. Fails during active profile recording and/or replay.
+Replays a profile for a named unlocked volume if one exists, otherwise it starts recording one. The identifier is either a uint node id, or 64 character hex encoding of blob root hash, for the latter specify -b. Fails during active profile recording and/or replay.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx storage fxfs replay_xor_record_profile -v <volume> profile duration_secs
+Usage:  ffx storage fxfs replay_xor_record_profile -v <volume> [-b] identifier duration_secs
 
 ```
 
@@ -18173,6 +18173,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-v, --volume</nobr> | the volume to affect.
+| <nobr>-b, --blob</nobr> | whether the identifier is a 64-character hex blob hash instead of an object ID.
 
 
 
