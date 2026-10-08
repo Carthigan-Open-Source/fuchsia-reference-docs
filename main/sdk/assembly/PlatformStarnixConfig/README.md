@@ -10,6 +10,12 @@ Platform configuration options for the starnix area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="remotevol_in_process">
+            <td><code>remotevol_in_process</code></td>
+            <td><code>bool</code></td>
+            <td>Whether `remotevol` mounts the Fxfs volume in-process rather than over FIDL.</td>
+            <td></td>
+        </tr>
         <tr id="prefetch_kernel">
             <td><code>prefetch_kernel</code></td>
             <td><code>bool</code></td>
