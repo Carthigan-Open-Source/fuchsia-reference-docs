@@ -43,6 +43,14 @@ tracing to be available.</td>
 Follows the same resolution as `enabled` if absent.</td>
             <td></td>
         </tr>
+        <tr id="include_devscreen">
+            <td><code>include_devscreen</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include `devscreen`, a readable boot dashboard for
+display-only builds that would otherwise show the virtual console's
+logo tab. Off by default; not allowed on user builds.</td>
+            <td></td>
+        </tr>
         <tr id="include_bootstrap_testing_framework">
             <td><code>include_bootstrap_testing_framework</code></td>
             <td><code>bool</code></td>
