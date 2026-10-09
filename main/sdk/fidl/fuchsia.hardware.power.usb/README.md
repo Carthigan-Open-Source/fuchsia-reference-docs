@@ -8,6 +8,53 @@
 
 ## **PROTOCOLS**
 
+## Debug {#Debug}
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=64)*
+<p>Protocol for test and debug control of the USB Type-C port (e.g. cable-breaker).</p>
+
+
+### SetConnected {#Debug.SetConnected}
+
+<p>Connects or disconnects the physical Type-C CC lines and USB data switch.</p>
+<p>When <code>connected</code> is <code>false</code>, disables autonomous DRP toggling and opens CC1/CC2
+terminations to simulate a physical cable unplug. When <code>connected</code> is <code>true</code>,
+restores autonomous DRP Rp/Rd toggling and restarts connection detection; if
+<code>wake_lease</code> is provided, the driver holds it across CC attach debounce and
+BC1.2 detection so the system does not re-suspend before USB re-enumerates.</p>
+
+
+
+#### Request {#Debug.SetConnected_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>connected</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>wake_lease</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#LeaseToken'>LeaseToken</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Debug.SetConnected_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Debug_SetConnected_Result'>Debug_SetConnected_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## UsbSource {#UsbSource}
 *Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=25)*
 
@@ -140,6 +187,11 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 
 ## **STRUCTS**
 
+### Debug_SetConnected_Response  {#Debug_SetConnected_Response data-text="Debug_SetConnected_Response"}
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=75)*
+
+&lt;EMPTY&gt;
+
 ### UsbSource_GetSpec_Response  {#UsbSource_GetSpec_Response data-text="UsbSource_GetSpec_Response"}
 *Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=27)*
 
@@ -251,6 +303,36 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 
 
 ## **UNIONS**
+
+### Debug_SetConnected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_SetConnected_Result data-text="Debug_SetConnected_Result"}
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=75)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Debug_SetConnected_Result.response">
+<td><h3 id="Debug_SetConnected_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Debug_SetConnected_Response'>Debug_SetConnected_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Debug_SetConnected_Result.err">
+<td><h3 id="Debug_SetConnected_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.power.source</a>/<a class='link' href='../fuchsia.hardware.power.source/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Debug_SetConnected_Result.framework_err">
+<td><h3 id="Debug_SetConnected_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### UsbSource_GetSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbSource_GetSpec_Result data-text="UsbSource_GetSpec_Result"}
 *Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=27)*
@@ -377,6 +459,19 @@ See <a class='link' href='../fuchsia.hardware.power.source/'>fuchsia.hardware.po
 
 ## **SERVICES**
 
+### DebugService {#DebugService data-text="DebugService"}
+
+*Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=78)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="debug">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=79">debug</a></td>
+            <td>
+                <code>fuchsia.hardware.power.usb/Debug</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.power.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.usb/usb.fidl;l=57)*

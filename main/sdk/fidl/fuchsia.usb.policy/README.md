@@ -18,6 +18,42 @@ hardware driver implementations.</p>
 configurations and reconfigure the peripheral device function stack at runtime.</p>
 
 
+### DisconnectCable {#Configuration.DisconnectCable}
+
+<p>Disconnects the Type-C port CC lines via the USB power debug service
+to simulate a physical cable unplug. If <code>duration</code> is positive,
+schedules an automatic Type-C cable reconnect after <code>duration</code> using a
+hardware wake alarm in the persistent usb-policy service so reconnect
+still completes even if the calling CLI session is terminated when the
+USB link drops.</p>
+
+
+
+#### Request {#Configuration.DisconnectCable_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Configuration.DisconnectCable_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Configuration_DisconnectCable_Result'>Configuration_DisconnectCable_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetConfiguration {#Configuration.GetConfiguration}
 
 <p>Retrieves the current USB device descriptor and active configuration descriptors.</p>
@@ -156,6 +192,11 @@ Returns a table containing the updated device state.</p>
 
 
 ## **STRUCTS**
+
+### Configuration_DisconnectCable_Response  {#Configuration_DisconnectCable_Response data-text="Configuration_DisconnectCable_Response"}
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=147)*
+
+&lt;EMPTY&gt;
 
 ### Configuration_GetConfiguration_Response  {#Configuration_GetConfiguration_Response data-text="Configuration_GetConfiguration_Response"}
 *Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=114)*
@@ -455,6 +496,36 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 
 
 ## **UNIONS**
+
+### Configuration_DisconnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_DisconnectCable_Result data-text="Configuration_DisconnectCable_Result"}
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=147)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Configuration_DisconnectCable_Result.response">
+<td><h3 id="Configuration_DisconnectCable_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Configuration_DisconnectCable_Response'>Configuration_DisconnectCable_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Configuration_DisconnectCable_Result.err">
+<td><h3 id="Configuration_DisconnectCable_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Configuration_DisconnectCable_Result.framework_err">
+<td><h3 id="Configuration_DisconnectCable_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Configuration_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_GetConfiguration_Result data-text="Configuration_GetConfiguration_Result"}
 *Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=114)*
