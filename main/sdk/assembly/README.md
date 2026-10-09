@@ -194,6 +194,10 @@ need to be migrated to a new location.</td>
     <td>Diagnostics configuration options for the diagnostics area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/DiskEndurance">DiskEndurance</a></td>
+    <td>no description</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DiskSize">DiskSize</a></td>
     <td>no description</td>
 </tr>

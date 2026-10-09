@@ -41,6 +41,12 @@ reboot reason.</td>
 as well as on-disk log buffer size.</td>
             <td></td>
         </tr>
+        <tr id="disk_endurance">
+            <td><code>disk_endurance</code></td>
+            <td><code><a class='link' href="../DiskEndurance">DiskEndurance</code></td>
+            <td>The disk endurance tier of the device. This affects how frequently Feedback writes to disk.</td>
+            <td></td>
+        </tr>
         <tr id="component_url_for_remote_feedback_id">
             <td><code>component_url_for_remote_feedback_id</code></td>
             <td><code><a class='link' href="../FeedbackIdComponentUrl">FeedbackIdComponentUrl</code></td>
