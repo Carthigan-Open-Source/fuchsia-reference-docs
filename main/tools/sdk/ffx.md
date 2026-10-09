@@ -12,7 +12,7 @@ Fuchsia's developer tool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [--no-environment] [--strict] [-d] [subcommand...]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--schema] [--stamp <stamp>] [-t <target>] [--timeout <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [-o <log-output>] [--no-environment] [--strict] [--strict-equivalent] [-d] [subcommand...]
 
 ```
 
@@ -32,6 +32,7 @@ __Options__ | &nbsp;
 | <nobr>-o, --log-output</nobr> | log destination: stdout/stderr. Overrides log.dir.
 | <nobr>--no-environment</nobr> | disable file config; use CLI/defaults only (hermetic).
 | <nobr>--strict</nobr> | strict mode: no daemon/discovery, direct connect, RO config.
+| <nobr>--strict-equivalent</nobr> | prints the strict equivalent of the command
 | <nobr>-d, --direct</nobr> | connect directly to the target. Unnecessary, as this is now the default.
 
 
