@@ -200,40 +200,94 @@ inactive.</li>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=451)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=452)*
 <p>Control interface for mutating charger hardware state.</p>
-<h1>Single-Client Exclusivity</h1>
-<p>This protocol mutates shared hardware state and admits a single active client. While one client
-is connected, a second connection attempt is closed immediately with a <code>ZX_ERR_ALREADY_BOUND</code>
-epitaph before any request is served, so no request from the second client ever reaches the
-hardware.</p>
+<h1>Single-Client Exclusivity (Hardware Driver) vs. Policy Arbitrator</h1>
+<p>On a hardware charger driver, this protocol mutates shared hardware state and admits a single
+active client: while one client is connected, a second connection attempt is closed immediately
+with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph before any request is served. When served by a userspace
+policy arbitrator (such as <code>battery-manager</code>), multiple policy clients may connect concurrently;
+each connection owns an independent vote that is aggregated using minimum selection on limit
+fields and <code>Discharging &gt; Passthrough &gt; Charging</code> precedence on <code>operating_mode</code>.</p>
 <h1>Connection-Scoped Lifetime (Revert on Close)</h1>
 <p>The <code>Controller</code> channel encodes the lifetime of the constraints applied through it. When the
-client closes the channel (or disconnects unexpectedly), the driver withdraws all constraints
-set during that session and reverts the charger to autonomous hardware / board-configured
-defaults (e.g. restoring autonomous USB-C/BC1.2 input current limit selection and default
-charging mode).</p>
+client closes the channel (or disconnects unexpectedly), all constraints set during that
+session are withdrawn (equivalent to calling <code>ClearControl</code> with an empty <code>ControlOptions</code>).</p>
 <h1>Debug Overrides</h1>
 <p>Fields overridden through <a class='link' href='#Debug'>Debug</a> take precedence over this protocol. A request that sets an
-overridden field is validated and accepted as usual, but the new constraint (like the revert on
-close) reaches the hardware only once the override is cleared. See <a class='link' href='#Debug'>Debug</a>.</p>
+overridden field is validated and accepted as usual, but the new constraint (like <code>ClearControl</code>
+or revert on close) reaches the hardware only once the override is cleared. See <a class='link' href='#Debug'>Debug</a>.</p>
 
+
+### ClearControl {#Controller.ClearControl}
+
+<p>Withdraws constraints applied through this connection for the fields present in <code>options</code>.</p>
+<p><code>options</code> acts as a field mask: only field presence (set vs. unset) is inspected, and the
+field values themselves are ignored.</p>
+<ul>
+<li>If <code>options</code> is empty (no fields set), <strong>all</strong> constraints applied through this
+connection are withdrawn.</li>
+<li>If one or more fields are set in <code>options</code>, only the constraints corresponding to those
+fields are withdrawn, leaving any other fields untouched.</li>
+</ul>
+<p>Each cleared field reverts to the next active constraint, if any, or otherwise to the
+autonomous hardware / board-configured default that <a class='link' href='#Controller'>Controller</a> restores on close.
+Succeeds without effect for any targeted field that is not currently constrained.</p>
+<p>Parameters:</p>
+<ul>
+<li><code>options</code>: Mask of <code>ControlOptions</code> fields whose constraints should be withdrawn, or an
+empty table to withdraw all constraints on this connection.</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li><code>IO</code>: Communication failure with the charger hardware. Fields that could not be reverted
+retain their constraint, so the call can be retried.</li>
+<li><code>INTERNAL</code>: Internal driver error.</li>
+</ul>
+
+
+
+#### Request {#Controller.ClearControl_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ControlOptions'>ControlOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.ClearControl_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearControl_Result'>Controller_ClearControl_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SetControl {#Controller.SetControl}
 
-<p>Atomically applies operational and electrical constraints to the charger converter.</p>
-<p>Either every requested constraint is applied, or none are; a rejected request leaves the
-hardware in its previous state. The response is returned only after all corresponding
+<p>Applies operational and electrical constraints to the charger converter.</p>
+<p>Validation is atomic: a request rejected with <code>NOT_SUPPORTED</code> or <code>INVALID_ARGS</code> leaves
+hardware and session state untouched. The response is returned only after all corresponding
 hardware register writes have completed and been acknowledged by the charger IC.</p>
 <p>Parameters:</p>
 <ul>
-<li><code>options</code>: The constraints to apply. Omitted fields leave the corresponding hardware
-setting unchanged.</li>
+<li><code>options</code>: The constraints to apply. Present fields overwrite the constraints previously
+set on this connection for those fields; omitted fields leave this connection's prior
+constraints for those fields unchanged.</li>
 </ul>
 <p>Errors:</p>
 <ul>
 <li><code>NOT_SUPPORTED</code>: One or more requested constraints are not adjustable on this
-hardware, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
+hardware/arbiter, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
 <li><code>INVALID_ARGS</code>: A requested value is outside the range the hardware can program, or the
 requested <code>operating_mode</code> conflicts with the active power path state (for example,
 requesting <code>OperatingMode::OTG</code> while external input power is online on the same port).</li>
@@ -269,7 +323,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=499)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=527)*
 <p>Debug control interface for hardware battery chargers.</p>
 <p>Composes <a class='link' href='#Controller'>Controller</a> without its single-client exclusivity or revert-on-close lifetime, so
 command-line diagnostic utilities (such as <code>batteryutil</code>) and integration tests can apply sticky
@@ -284,61 +338,83 @@ overridden stay under <a class='link' href='#Controller'>Controller</a> control.
 <h1>Sticky Lifetime (No Revert on Close)</h1>
 <p>Overrides are not tied to the connection that applied them: closing the channel leaves them in
 effect, so a utility can apply an override and exit. They remain in effect until
-<a class='link' href='#Debug.ClearOverrides'>Debug.ClearOverrides</a> is called.</p>
-<h1>Multiple Clients</h1>
-<p>Any number of clients may connect concurrently; connections are never rejected with
-<code>ZX_ERR_ALREADY_BOUND</code>. All connections share one set of overrides: for each field, the most
-recent <code>SetControl</code> from any client wins, and <a class='link' href='#Debug.ClearOverrides'>Debug.ClearOverrides</a> from any client
-withdraws all of them.</p>
+<code>ClearControl</code> is called on a <code>Debug</code> connection.</p>
+<h1>Multiple Connections</h1>
+<p>Any number of <code>Debug</code> connections may be open concurrently; connections are never rejected with
+<code>ZX_ERR_ALREADY_BOUND</code>. All <code>Debug</code> connections share one set of <code>Debug</code> overrides: for each
+field, the most recent <code>SetControl</code> wins, and <code>ClearControl</code> withdraws the targeted <code>Debug</code>
+overrides.</p>
 
 
-### ClearOverrides {#Debug.ClearOverrides}
+### ClearControl {#Debug.ClearControl}
 
-<p>Withdraws all overrides applied through <code>Debug</code>, including those applied by other clients.</p>
-<p>Each overridden field reverts to the constraint applied through the active <a class='link' href='#Controller'>Controller</a>
-connection, if any, or otherwise to the autonomous hardware / board-configured default that
-<a class='link' href='#Controller'>Controller</a> restores on close. Succeeds without effect if no field is overridden.</p>
+<p>Withdraws constraints applied through this connection for the fields present in <code>options</code>.</p>
+<p><code>options</code> acts as a field mask: only field presence (set vs. unset) is inspected, and the
+field values themselves are ignored.</p>
+<ul>
+<li>If <code>options</code> is empty (no fields set), <strong>all</strong> constraints applied through this
+connection are withdrawn.</li>
+<li>If one or more fields are set in <code>options</code>, only the constraints corresponding to those
+fields are withdrawn, leaving any other fields untouched.</li>
+</ul>
+<p>Each cleared field reverts to the next active constraint, if any, or otherwise to the
+autonomous hardware / board-configured default that <a class='link' href='#Controller'>Controller</a> restores on close.
+Succeeds without effect for any targeted field that is not currently constrained.</p>
+<p>Parameters:</p>
+<ul>
+<li><code>options</code>: Mask of <code>ControlOptions</code> fields whose constraints should be withdrawn, or an
+empty table to withdraw all constraints on this connection.</li>
+</ul>
 <p>Errors:</p>
 <ul>
 <li><code>IO</code>: Communication failure with the charger hardware. Fields that could not be reverted
-remain overridden, so the call can be retried.</li>
+retain their constraint, so the call can be retried.</li>
 <li><code>INTERNAL</code>: Internal driver error.</li>
 </ul>
 
 
 
-#### Request {#Debug.ClearOverrides_Request}
+#### Request {#Debug.ClearControl_Request}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ControlOptions'>ControlOptions</a></code>
+            </td>
+        </tr>
+</table>
 
 
-#### Response {#Debug.ClearOverrides_Response}
+#### Response {#Debug.ClearControl_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#Debug_ClearOverrides_Result'>Debug_ClearOverrides_Result</a></code>
+                <code><a class='link' href='#Controller_ClearControl_Result'>Controller_ClearControl_Result</a></code>
             </td>
         </tr>
 </table>
 
 ### SetControl {#Debug.SetControl}
 
-<p>Atomically applies operational and electrical constraints to the charger converter.</p>
-<p>Either every requested constraint is applied, or none are; a rejected request leaves the
-hardware in its previous state. The response is returned only after all corresponding
+<p>Applies operational and electrical constraints to the charger converter.</p>
+<p>Validation is atomic: a request rejected with <code>NOT_SUPPORTED</code> or <code>INVALID_ARGS</code> leaves
+hardware and session state untouched. The response is returned only after all corresponding
 hardware register writes have completed and been acknowledged by the charger IC.</p>
 <p>Parameters:</p>
 <ul>
-<li><code>options</code>: The constraints to apply. Omitted fields leave the corresponding hardware
-setting unchanged.</li>
+<li><code>options</code>: The constraints to apply. Present fields overwrite the constraints previously
+set on this connection for those fields; omitted fields leave this connection's prior
+constraints for those fields unchanged.</li>
 </ul>
 <p>Errors:</p>
 <ul>
 <li><code>NOT_SUPPORTED</code>: One or more requested constraints are not adjustable on this
-hardware, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
+hardware/arbiter, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
 <li><code>INVALID_ARGS</code>: A requested value is outside the range the hardware can program, or the
 requested <code>operating_mode</code> conflicts with the active power path state (for example,
 requesting <code>OperatingMode::OTG</code> while external input power is online on the same port).</li>
@@ -444,13 +520,13 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
         </tr>
 </table>
 
-### Controller_SetControl_Response  {#Controller_SetControl_Response data-text="Controller_SetControl_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=472)*
+### Controller_ClearControl_Response  {#Controller_ClearControl_Response data-text="Controller_ClearControl_Response"}
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=500)*
 
 &lt;EMPTY&gt;
 
-### Debug_ClearOverrides_Response  {#Debug_ClearOverrides_Response data-text="Debug_ClearOverrides_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=512)*
+### Controller_SetControl_Response  {#Controller_SetControl_Response data-text="Controller_SetControl_Response"}
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=474)*
 
 &lt;EMPTY&gt;
 
@@ -706,12 +782,13 @@ Type: <code>uint32</code>
 ### ControlOptions  {#ControlOptions data-text="ControlOptions"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=398)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=399)*
 <p>Operational and electrical constraints applicable to the charger converter.</p>
 <p>This is a partial update: only the fields present are applied, and any omitted field leaves the
 corresponding hardware setting unchanged. While the <code>Controller</code> connection remains open, to
-relax a previously applied limit, set the field again to the desired value, or close the
-<code>Controller</code> channel to withdraw all overrides and restore driver defaults.</p>
+relax or withdraw a previously applied limit, set the field again to the desired value, call
+<a class='link' href='#Controller.ClearControl'>Controller.ClearControl</a> with a mask of fields to withdraw, or close the <code>Controller</code>
+channel to withdraw all constraints and restore driver defaults.</p>
 <p>Values between discrete hardware register steps are rounded in the direction that honors the
 constraint. Ceilings (current and voltage limits) round down, so a value below the lowest
 programmable step is rejected with <code>Error::INVALID_ARGS</code>; the <code>input_voltage_limit_uv</code> floor
@@ -1225,8 +1302,38 @@ wakeup and do not wake the device.</p>
         </tr>
 </table>
 
+### Controller_ClearControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ClearControl_Result data-text="Controller_ClearControl_Result"}
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=500)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_ClearControl_Result.response">
+<td><h3 id="Controller_ClearControl_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearControl_Response'>Controller_ClearControl_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_ClearControl_Result.err">
+<td><h3 id="Controller_ClearControl_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_ClearControl_Result.framework_err">
+<td><h3 id="Controller_ClearControl_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Controller_SetControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetControl_Result data-text="Controller_SetControl_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=472)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=474)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_SetControl_Result.response">
@@ -1255,36 +1362,6 @@ wakeup and do not wake the device.</p>
         </tr>
 </table>
 
-### Debug_ClearOverrides_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ClearOverrides_Result data-text="Debug_ClearOverrides_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=512)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Debug_ClearOverrides_Result.response">
-<td><h3 id="Debug_ClearOverrides_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Debug_ClearOverrides_Response'>Debug_ClearOverrides_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Debug_ClearOverrides_Result.err">
-<td><h3 id="Debug_ClearOverrides_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Debug_ClearOverrides_Result.framework_err">
-<td><h3 id="Debug_ClearOverrides_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 
 
@@ -1292,11 +1369,11 @@ wakeup and do not wake the device.</p>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=524)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=540)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="debug">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=525">debug</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=541">debug</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Debug</code>
             </td>
@@ -1305,18 +1382,18 @@ wakeup and do not wake the device.</p>
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=515)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=531)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="charger">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=516">charger</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=532">charger</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Charger</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="controller">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=517">controller</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=533">controller</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Controller</code>
             </td>
