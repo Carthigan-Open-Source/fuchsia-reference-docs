@@ -29,6 +29,8 @@ toc:
   path: /reference/tools/fx/cmd/lint.md
 - title: "list-owners"
   path: /reference/tools/fx/cmd/list-owners.md
+- title: "min-owners"
+  path: /reference/tools/fx/cmd/min-owners.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
 - title: "set-petal"
