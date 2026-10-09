@@ -36,6 +36,11 @@ Otherwise, the function returns `ZX_ERR_NOT_SUPPORTED`.
 truncated, but the data from two different `zx_debug_write` calls will not be
 interleaved or reordered.
 
+If access to the debug serial port has been suspended (see
+[`zx_debug_suspend()`]), `zx_debug_write()` blocks until it has been
+resumed.  A thread blocked in `zx_debug_write()` may be suspended or
+killed.
+
 ## Rights
 
 None.
@@ -55,10 +60,14 @@ or `output-only` on the kernel command line.
 
  - [kernel command line]
  - [`zx_debug_read()`]
+ - [`zx_debug_resume()`]
+ - [`zx_debug_suspend()`]
  - [`zx_debuglog_read()`]
  - [`zx_debuglog_write()`]
 
 [kernel command line]: /docs/reference/kernel/kernel_cmdline.md
 [`zx_debug_read()`]: debug_read.md
+[`zx_debug_resume()`]: debug_resume.md
+[`zx_debug_suspend()`]: debug_suspend.md
 [`zx_debuglog_read()`]: debuglog_read.md
 [`zx_debuglog_write()`]: debuglog_write.md

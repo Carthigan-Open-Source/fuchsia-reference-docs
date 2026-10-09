@@ -64,11 +64,15 @@ on the kernel command line.
 ## See also
 
  - [kernel command line]
+ - [`zx_debug_resume()`]
+ - [`zx_debug_suspend()`]
  - [`zx_debug_write()`]
  - [`zx_debuglog_read()`]
  - [`zx_debuglog_write()`]
 
 [kernel command line]: /docs/reference/kernel/kernel_cmdline.md
+[`zx_debug_resume()`]: debug_resume.md
+[`zx_debug_suspend()`]: debug_suspend.md
 [`zx_debug_write()`]: debug_write.md
 [`zx_debuglog_read()`]: debuglog_read.md
 [`zx_debuglog_write()`]: debuglog_write.md

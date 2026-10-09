@@ -236,7 +236,9 @@
 ## Debug Logging
 
 * [debug_read](debug_read.md) - Read a message from the debug serial port.
+* [debug_resume](debug_resume.md) - Allow access to the debug serial port hardware after a successful
 * [debug_send_command](debug_send_command.md) - TODO(https://fxbug.dev/42108078)
+* [debug_suspend](debug_suspend.md) - Suspend access to the debug serial port hardware.
 * [debug_write](debug_write.md) - Write a message to the debug serial port.
 * [debuglog_create](debuglog_create.md) - Create an object allowing access to the kernel debuglog.
 * [debuglog_read](debuglog_read.md) - Read a single log record from the kernel debuglog.

@@ -365,8 +365,12 @@ toc:
   section:
   - title: "zx_debug_read"
     path: /reference/syscalls/debug_read.md
+  - title: "zx_debug_resume"
+    path: /reference/syscalls/debug_resume.md
   - title: "zx_debug_send_command"
     path: /reference/syscalls/debug_send_command.md
+  - title: "zx_debug_suspend"
+    path: /reference/syscalls/debug_suspend.md
   - title: "zx_debug_write"
     path: /reference/syscalls/debug_write.md
   - title: "zx_debuglog_create"
