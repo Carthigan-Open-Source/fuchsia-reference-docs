@@ -449,6 +449,17 @@ data for just a single antenna.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="ConnectionSignalReport.rx_rate_500kbps">
+<td><h3 id="ConnectionSignalReport.rx_rate_500kbps" class="add-link hide-from-toc">7</h3></td>
+            <td><code>rx_rate_500kbps</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Rx rate in units of 500 kbit/s, which are the units used for
+Supported Rates in IEEE Std 802.11-2024 9.4.2.3.</p>
+<p>Optional. If not set, the Rx rate is unknown (e.g. idle or unsupported).</p>
+</td>
+        </tr>
 </table>
 
 ### ConnectionStats  {#ConnectionStats data-text="ConnectionStats"}
