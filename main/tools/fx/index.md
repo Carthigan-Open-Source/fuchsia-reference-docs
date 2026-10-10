@@ -64,7 +64,7 @@ Command | Category | Description
 [jq](cmd/jq.md) | [Other](other/README.md) | jq is a utility for manipulating JSON on the command-line.
 [jq5](cmd/jq5.md) | [Build](build/README.md) | Extends the functionality of jq to json5 objects.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | listen for kernel logs
-[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs static analysis checks on modified files
+[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | runs static analysis checks on modified files via SHAC
 [list-boards](cmd/list-boards.md) | [Build](build/README.md) | list boards available for building
 [list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery/README.md) | list all nearby devices (excluding those on zedboot)

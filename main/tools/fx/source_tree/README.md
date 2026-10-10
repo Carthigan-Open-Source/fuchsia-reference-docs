@@ -6,7 +6,7 @@ Command | Description
 [create](../cmd/create.md) | Scaffold new projects
 [format-code](../cmd/format-code.md) | runs source formatters on modified files
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.
-[lint](../cmd/lint.md) | runs static analysis checks on modified files
+[lint](../cmd/lint.md) | runs static analysis checks on modified files via SHAC
 [rfc](../cmd/rfc.md) | Scaffold new RFCs
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [worktree](../cmd/worktree.md) | Manage Fuchsia worktrees
