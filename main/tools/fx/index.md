@@ -46,7 +46,7 @@ Command | Category | Description
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build/README.md) | TODO(https://fxbug.dev/42139110): under construction.
 [flash](cmd/flash.md) | [Device management](device_management/README.md) | flash a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other/README.md) | Remotely build, fetch and flash a Fuchsia image onto a device, see https://fuchsia.dev/fuchsia-src/development/sdk/ffx/flash-a-device
-[format-code](cmd/format-code.md) | [Source tree](source_tree/README.md) | runs source formatters on modified files
+[format-code](cmd/format-code.md) | [Source tree](source_tree/README.md) | runs source formatters on modified files via SHAC
 [gen](cmd/gen.md) | [Build](build/README.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api/README.md) | DEPRECATED! Renamed to `list-build-artifacts`
 [get-build-dir](cmd/get-build-dir.md) | [Build](build/README.md) | print the current fuchsia build directory

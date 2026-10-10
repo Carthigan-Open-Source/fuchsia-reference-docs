@@ -4,7 +4,7 @@ Command | Description
 ------- | -----------
 [cipd](../cmd/cipd.md) | run the cipd command line tool
 [create](../cmd/create.md) | Scaffold new projects
-[format-code](../cmd/format-code.md) | runs source formatters on modified files
+[format-code](../cmd/format-code.md) | runs source formatters on modified files via SHAC
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.
 [lint](../cmd/lint.md) | runs static analysis checks on modified files via SHAC
 [rfc](../cmd/rfc.md) | Scaffold new RFCs
