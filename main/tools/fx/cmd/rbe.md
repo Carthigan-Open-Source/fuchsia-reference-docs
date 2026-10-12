@@ -8,6 +8,8 @@ usage:
      Verify authentication to RBE services through reclient and bazel.
      Options:
        -f,--force: Always request a fresh authentication token.
+       -p,--profile <name>: Force-load specific profile for authentication testing.
+       --no-rs,--no-resultstore: Test Bazel RBE without uploading build events to ResultStore.
        All other unknown options are forwarded to 'gcloud auth application-default login'.
      Testing tips:
        To revoke gcloud credentials: gcloud auth revoke
@@ -44,6 +46,14 @@ usage:
 
  fx rbe version
      Reports re-client version.
+
+ fx rbe profile [subcommand]
+     Manage the active RBE configuration profile.
+     If no subcommand is given, prints the currently active profile name.
+     Subcommands:
+       list [-v|--verbose]: Lists all available RBE profiles.
+       select <name>: Activates the profile named `<name>`.
+       active [-v|--verbose]: Prints the active RBE profile name/details.
 
 ~~~~
 
