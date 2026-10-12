@@ -295,7 +295,7 @@ toc:
     version_added: "HEAD"
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
-    version_added: "15"
+    version_added: "HEAD"
   - title: fuchsia.hardware.pin
     path: /reference/fidl/fuchsia.hardware.pin
     version_added: "25"
