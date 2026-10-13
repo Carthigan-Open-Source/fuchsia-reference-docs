@@ -382,6 +382,10 @@ See HFP v1.9 Appendix B</td>
     <td>Platform configuration options for the input area.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/KernelSerialConfig">KernelSerialConfig</a></td>
+    <td>Whether the kernel has a debug serial console.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/KtraceConfig">KtraceConfig</a></td>
     <td>Options for ktrace behaviors.</td>
 </tr>

@@ -4,6 +4,13 @@ Platform configuration options for the kernel area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="serial">
+            <td><code>serial</code></td>
+            <td><code><a class='link' href="../KernelSerialConfig">KernelSerialConfig</code></td>
+            <td>Whether the kernel has a debug serial console. Overrides the board's serial
+configuration when set to `disabled`.</td>
+            <td></td>
+        </tr>
         <tr id="scheduler_enable_new_wakeup_accounting">
             <td><code>scheduler_enable_new_wakeup_accounting</code></td>
             <td><code>bool</code></td>
