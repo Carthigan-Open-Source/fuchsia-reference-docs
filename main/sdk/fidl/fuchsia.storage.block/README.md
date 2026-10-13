@@ -619,6 +619,66 @@ When a parent session is closed, all child sessions opened from it are closed as
         </tr>
 </table>
 
+### RecordProfile {#MapperSession.RecordProfile}
+
+<p>Starts recording an access profile for this mapper session.</p>
+
+
+
+#### Request {#MapperSession.RecordProfile_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>recording</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Recording'>Recording</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#MapperSession.RecordProfile_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_RecordProfile_Result'>MapperSession_RecordProfile_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Recording {#Recording}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=613)*
+<p>Represents an active profile recording on a <code>MapperSession</code>.</p>
+
+
+### Stop {#Recording.Stop}
+
+<p>Stops the profile recording and returns the recorded profile data in <code>vmo</code> (encoding the
+session <code>key</code> and readahead-aligned logical byte offset of each read).</p>
+
+
+
+#### Request {#Recording.Stop_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Recording.Stop_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Recording_Stop_Result'>Recording_Stop_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Session {#Session}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=146)*
 <p>Represents a session with a block device.</p>
@@ -1157,10 +1217,30 @@ a partition.</p>
 
 &lt;EMPTY&gt;
 
+### MapperSession_RecordProfile_Response  {#MapperSession_RecordProfile_Response data-text="MapperSession_RecordProfile_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=609)*
+
+&lt;EMPTY&gt;
+
 ### Mapper_OpenSession_Response  {#Mapper_OpenSession_Response data-text="Mapper_OpenSession_Response"}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=568)*
 
 &lt;EMPTY&gt;
+
+### Recording_Stop_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Response data-text="Recording_Stop_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=616)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Recording_Stop_Response.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Session_AttachVmo_Response  {#Session_AttachVmo_Response data-text="Session_AttachVmo_Response"}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=160)*
@@ -1589,6 +1669,36 @@ field will be absent for composite partitions.</p>
         </tr>
 </table>
 
+### MapperSession_RecordProfile_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_RecordProfile_Result data-text="MapperSession_RecordProfile_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=609)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="MapperSession_RecordProfile_Result.response">
+<td><h3 id="MapperSession_RecordProfile_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_RecordProfile_Response'>MapperSession_RecordProfile_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_RecordProfile_Result.err">
+<td><h3 id="MapperSession_RecordProfile_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_RecordProfile_Result.framework_err">
+<td><h3 id="MapperSession_RecordProfile_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Mapper_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Mapper_OpenSession_Result data-text="Mapper_OpenSession_Result"}
 *Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=568)*
 <table>
@@ -1611,6 +1721,36 @@ field will be absent for composite partitions.</p>
         </tr>
         <tr id="Mapper_OpenSession_Result.framework_err">
 <td><h3 id="Mapper_OpenSession_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Recording_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Result data-text="Recording_Stop_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=616)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Recording_Stop_Result.response">
+<td><h3 id="Recording_Stop_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Recording_Stop_Response'>Recording_Stop_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Recording_Stop_Result.err">
+<td><h3 id="Recording_Stop_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Recording_Stop_Result.framework_err">
+<td><h3 id="Recording_Stop_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
