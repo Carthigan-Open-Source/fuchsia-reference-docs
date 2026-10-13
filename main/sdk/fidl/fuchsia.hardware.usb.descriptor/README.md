@@ -502,7 +502,7 @@
 ### AdbFastbootProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdbFastbootProtocol data-text="AdbFastbootProtocol"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=305)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=316)*
 <p>USB ADB/Fastboot protocol codes (for VendorSubclass.ADB_FASTBOOT 0x42).</p>
 
 <table>
@@ -2044,7 +2044,7 @@ Type: <code>uint8</code>
 ### MiscProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MiscProtocol data-text="MiscProtocol"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=275)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=286)*
 <p>USB Misc protocol codes.</p>
 
 <table>
@@ -2064,7 +2064,7 @@ Type: <code>uint8</code>
 ### MiscSubclass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MiscSubclass data-text="MiscSubclass"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=268)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=279)*
 <p>USB Misc subclass codes.</p>
 
 <table>
@@ -2311,10 +2311,50 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### TestModeSelector [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TestModeSelector data-text="TestModeSelector"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=268)*
+<p>Standard USB 2.0 test mode selectors as defined in USB 2.0 specification Table 9-7.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TestModeSelector.TEST_J">
+<td><h3 id="TestModeSelector.TEST_J" class="add-link hide-from-toc">TEST_J</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="TestModeSelector.TEST_K">
+<td><h3 id="TestModeSelector.TEST_K" class="add-link hide-from-toc">TEST_K</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="TestModeSelector.TEST_SE0_NAK">
+<td><h3 id="TestModeSelector.TEST_SE0_NAK" class="add-link hide-from-toc">TEST_SE0_NAK</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="TestModeSelector.TEST_PACKET">
+<td><h3 id="TestModeSelector.TEST_PACKET" class="add-link hide-from-toc">TEST_PACKET</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="TestModeSelector.TEST_FORCE_ENABLE">
+<td><h3 id="TestModeSelector.TEST_FORCE_ENABLE" class="add-link hide-from-toc">TEST_FORCE_ENABLE</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="TestModeSelector.UNDEFINED">
+<td><h3 id="TestModeSelector.UNDEFINED" class="add-link hide-from-toc">UNDEFINED</h3></td>
+            <td><code>238</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### TestVendorProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TestVendorProtocol data-text="TestVendorProtocol"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=320)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=331)*
 <p>USB Test/Vendor protocol codes (for VendorSubclass.VENDOR 0xff).</p>
 
 <table>
@@ -2575,7 +2615,7 @@ Type: <code>uint32</code>
 ### VendorSubclass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VendorSubclass data-text="VendorSubclass"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=296)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=307)*
 <p>USB Vendor subclass codes.</p>
 
 <table>
@@ -2970,7 +3010,7 @@ Type: <code>uint8</code>
 ### VsockProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VsockProtocol data-text="VsockProtocol"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=313)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=324)*
 <p>USB Vsock protocol codes (for VendorSubclass.VSOCK_BRIDGE 0x43).</p>
 
 <table>
@@ -2990,7 +3030,7 @@ Type: <code>uint8</code>
 ### WirelessProtocol [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WirelessProtocol data-text="WirelessProtocol"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=289)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=300)*
 <p>USB Wireless protocol codes.</p>
 
 <table>
@@ -3010,7 +3050,7 @@ Type: <code>uint8</code>
 ### WirelessSubclass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WirelessSubclass data-text="WirelessSubclass"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=282)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=293)*
 <p>USB Wireless subclass codes.</p>
 
 <table>
@@ -3351,7 +3391,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
         <tr id="CONFIGURATION_REMOTE_WAKEUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=329">CONFIGURATION_REMOTE_WAKEUP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=340">CONFIGURATION_REMOTE_WAKEUP</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -3360,7 +3400,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
         <tr id="CONFIGURATION_RESERVED_7">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=331">CONFIGURATION_RESERVED_7</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=342">CONFIGURATION_RESERVED_7</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -3368,7 +3408,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
         <tr id="CONFIGURATION_SELF_POWERED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=330">CONFIGURATION_SELF_POWERED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=341">CONFIGURATION_SELF_POWERED</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3376,7 +3416,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
         <tr id="DEVICE_STATUS_REMOTE_WAKEUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=335">DEVICE_STATUS_REMOTE_WAKEUP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=346">DEVICE_STATUS_REMOTE_WAKEUP</a></td>
                 <td>
                     <code>2</code>
                 </td>
@@ -3384,7 +3424,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
         <tr id="DEVICE_STATUS_SELF_POWERED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=334">DEVICE_STATUS_SELF_POWERED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=345">DEVICE_STATUS_SELF_POWERED</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -3420,7 +3460,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
         <tr id="ENDPOINT_STATUS_HALTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=338">ENDPOINT_STATUS_HALTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.descriptor/usb.fidl;l=349">ENDPOINT_STATUS_HALTED</a></td>
                 <td>
                     <code>1</code>
                 </td>
