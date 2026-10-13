@@ -15,7 +15,7 @@ toc:
   path: /reference/tools/fx/cmd/update.md
 - title: "update-if-in-base"
   path: /reference/tools/fx/cmd/update-if-in-base.md
-- title: "force-ota-from-devhost"
+- title: "DEPRECATED! force-ota-from-devhost"
   path: /reference/tools/fx/cmd/force-ota-from-devhost.md
 - title: "gc"
   path: /reference/tools/fx/cmd/gc.md

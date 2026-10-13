@@ -1,11 +1,9 @@
-# fx force-ota-from-devhost
+# DEPRECATED! fx force-ota-from-devhost
 
-force an Over The Air system update from devhost (reboots!)
+DEPRECATED! deprecated alias for fx ota
 
 ~~~~none
-This command is essentially an alias for:
-  fx shell update force-install fuchsia-pkg://devhost/update
-This command requires an update server (`fx serve`) to be running in order to succeed.
+Deprecated: runs 'fx ota'
 
 ~~~~
 

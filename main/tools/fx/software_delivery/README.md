@@ -10,7 +10,7 @@ Command | Description
 [serve](../cmd/serve.md) | start the update server and attach to a running fuchsia device
 [update](../cmd/update.md) | DEPRECATED! deprecated alias for fx ota
 [update-if-in-base](../cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
-[force-ota-from-devhost](../cmd/force-ota-from-devhost.md) | force an Over The Air system update from devhost (reboots!)
+[force-ota-from-devhost](../cmd/force-ota-from-devhost.md) | DEPRECATED! deprecated alias for fx ota
 [gc](../cmd/gc.md) | garbage collect packages on the target (reboots!)
 [mkinstaller](../cmd/mkinstaller.md) | make a Fuchsia installer image
 [mkinstaller-remote](../cmd/mkinstaller-remote.md) | make a Fuchsia installer image from a remote build host
