@@ -51,10 +51,6 @@ toc:
   path: /reference/tools/fx/software_delivery/README.md
   section:
   - include: /reference/tools/fx/software_delivery/_toc.yaml
-- title: "Source commands"
-  path: /reference/tools/fx/source/README.md
-  section:
-  - include: /reference/tools/fx/source/_toc.yaml
 - title: "Source tree commands"
   path: /reference/tools/fx/source_tree/README.md
   section:
