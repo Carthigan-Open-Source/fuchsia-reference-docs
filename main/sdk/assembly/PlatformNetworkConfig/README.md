@@ -30,6 +30,12 @@ feature_set_levels.</td>
 Platform default will be used if unspecified.</td>
             <td></td>
         </tr>
+        <tr id="netstack_tcp_gro_enabled">
+            <td><code>netstack_tcp_gro_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to enable TCP Generic Receive Offload (GRO) in Netstack3.</td>
+            <td></td>
+        </tr>
         <tr id="netstack_multi_vmo">
             <td><code>netstack_multi_vmo</code></td>
             <td><code>bool</code></td>
