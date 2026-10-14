@@ -4128,7 +4128,7 @@ List all targets (alias for ffx target list)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx devices [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
+Usage:  ffx devices [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [--register] [nodename]
 
 ```
 
@@ -4143,6 +4143,7 @@ __Options__ | &nbsp;
 | <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
+| <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
 
 
 
@@ -18959,7 +18960,7 @@ List all targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
+Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [--register] [nodename]
 
 ```
 
@@ -18974,6 +18975,7 @@ __Options__ | &nbsp;
 | <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
+| <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
 
 
 
