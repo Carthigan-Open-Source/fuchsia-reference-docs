@@ -848,15 +848,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: machina
-  path: //src/devices/board/drivers/machina
-  short_description: Machina virtualization board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
