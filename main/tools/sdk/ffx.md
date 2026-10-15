@@ -4660,7 +4660,7 @@ List drivers
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx driver list [-v] [--loaded] [-s]
+Usage:  ffx driver list [-v] [--loaded] [--running] [-s]
 
 ```
 
@@ -4669,6 +4669,7 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-v, --verbose</nobr> | \[Deprecated] Use `ffx driver show` instead. List all driver properties.
 | <nobr>--loaded</nobr> | only list loaded drivers
+| <nobr>--running</nobr> | only list drivers that are loaded and currently running
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
@@ -4683,7 +4684,11 @@ __Examples__
 
 To list only loaded drivers:
 
-    $ driver list --loaded</pre>
+    $ driver list --loaded
+
+To list only loaded and running drivers:
+
+    $ driver list --running</pre>
 
 
 
