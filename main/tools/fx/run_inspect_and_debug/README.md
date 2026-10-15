@@ -21,8 +21,6 @@ Command | Description
 [extract-pprof](../cmd/extract-pprof.md) | Extract pprof data from inspect.json
 [fidlcat](../cmd/fidlcat.md) | Deprecated, please use "ffx debug fidl"
 [fuzz](../cmd/fuzz.md) | DEPRECATED! run a fuzz test on target a device
-[gdb](../cmd/gdb.md) | Run GDB, the GNU DeBugger.
-[gnu](../cmd/gnu.md) | Provides a shortcut to the prebuilt GNU (binutils / GCC) tools
 [llvm](../cmd/llvm.md) | Provides a shortcut to the prebuilt Clang / LLVM tools
 [perf-analyze](../cmd/perf-analyze.md) | Standalone Performance Analysis Tool
 [pprof](../cmd/pprof.md) | pprof wrapper that gives access to local files in symbol-index

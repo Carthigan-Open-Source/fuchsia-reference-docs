@@ -37,10 +37,6 @@ toc:
   path: /reference/tools/fx/cmd/fidlcat.md
 - title: "DEPRECATED! fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
-- title: "gdb"
-  path: /reference/tools/fx/cmd/gdb.md
-- title: "gnu"
-  path: /reference/tools/fx/cmd/gnu.md
 - title: "llvm"
   path: /reference/tools/fx/cmd/llvm.md
 - title: "perf-analyze"
