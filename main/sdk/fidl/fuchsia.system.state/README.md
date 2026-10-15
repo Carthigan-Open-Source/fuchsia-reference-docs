@@ -72,11 +72,6 @@ Type: <code>uint8</code>
             <td><code>5</code></td>
             <td></td>
         </tr>
-        <tr id="SystemPowerState.SUSPEND_RAM">
-<td><h3 id="SystemPowerState.SUSPEND_RAM" class="add-link hide-from-toc">SUSPEND_RAM</h3></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr>
         <tr id="SystemPowerState.REBOOT_KERNEL_INITIATED">
 <td><h3 id="SystemPowerState.REBOOT_KERNEL_INITIATED" class="add-link hide-from-toc">REBOOT_KERNEL_INITIATED</h3></td>
             <td><code>8</code></td>
@@ -95,7 +90,7 @@ Type: <code>uint8</code>
         <tr id="MAX_SYSTEM_POWER_STATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.system.state/system-state-transition.fidl;l=8">MAX_SYSTEM_POWER_STATES</a></td>
                 <td>
-                    <code>8</code>
+                    <code>6</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The number of variants of <code>SystemPowerState</code>.</p>
