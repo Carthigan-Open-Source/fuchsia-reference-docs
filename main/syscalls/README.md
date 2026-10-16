@@ -251,8 +251,6 @@
 ## System
 
 * [system_get_performance_info](system_get_performance_info.md) - Get CPU performance parameters.
-* [system_mexec](system_mexec.md) - Soft reboot the system with a new kernel and bootimage.
-* [system_mexec_payload_get](system_mexec_payload_get.md) - Return a ZBI containing ZBI entries necessary to boot this system.
 * [system_powerctl](system_powerctl.md) - TODO(https://fxbug.dev/42108078)
 * [system_set_performance_info](system_set_performance_info.md) - Set CPU performance parameters.
 * [system_suspend_enter](system_suspend_enter.md) - 

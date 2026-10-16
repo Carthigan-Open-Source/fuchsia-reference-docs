@@ -387,10 +387,6 @@ toc:
   section:
   - title: "zx_system_get_performance_info"
     path: /reference/syscalls/system_get_performance_info.md
-  - title: "zx_system_mexec"
-    path: /reference/syscalls/system_mexec.md
-  - title: "zx_system_mexec_payload_get"
-    path: /reference/syscalls/system_mexec_payload_get.md
   - title: "zx_system_powerctl"
     path: /reference/syscalls/system_powerctl.md
   - title: "zx_system_set_performance_info"
