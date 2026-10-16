@@ -185,6 +185,67 @@ It will first go through |Resume| before it is told to |Stop|.</p>
         </tr>
 </table>
 
+## Health {#Health}
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=141)*
+<p>Protocol composed into <code>Driver</code> for performing active health checks and
+receiving proactive health alerts.</p>
+
+
+### HealthCheck {#Health.HealthCheck}
+
+<p>Requests the driver to perform a self-diagnostic check.</p>
+<p>The Driver Host never issues <code>HealthCheck</code> between <code>Driver.Suspend</code> and
+the completion of <code>Driver.Resume</code>, answering
+<code>HealthCheckError.INVALID_STATE</code> itself while the driver is suspended or
+transitioning power states.</p>
+
+
+
+#### Request {#Health.HealthCheck_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckRequest'>HealthCheckRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Health.HealthCheck_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Health_HealthCheck_Result'>Health_HealthCheck_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnHealthAlert {#Health.OnHealthAlert}
+
+<p>Proactively emitted by the driver when it detects an asynchronous
+self-fault or suspects an upstream/downstream neighbor.</p>
+
+
+
+
+#### Response {#Health.OnHealthAlert_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>alert</code></td>
+            <td>
+                <code><a class='link' href='#HealthAlert'>HealthAlert</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Node {#Node}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=333)*
 <p>Protocol through which a driver manages a node that it is bound to.
@@ -510,6 +571,30 @@ values must be the same type.</p>
 *Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=53)*
 
 &lt;EMPTY&gt;
+
+### HealthDiagnosticItem  {#HealthDiagnosticItem data-text="HealthDiagnosticItem"}
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=76)*
+<p>Key-value diagnostic property captured during a driver health check.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HealthDiagnosticItem.key">
+            <td><code>key</code></td>
+            <td>
+                <code>string:64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HealthDiagnosticItem.value">
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#HealthDiagnosticValue'>HealthDiagnosticValue</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### NodeController_RequestBind_Response  {#NodeController_RequestBind_Response data-text="NodeController_RequestBind_Response"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=267)*
@@ -847,6 +932,130 @@ resolver is available.</p>
 <td><h3 id="DriverPackageType.UNIVERSE" class="add-link hide-from-toc">UNIVERSE</h3></td>
             <td><code>3</code></td>
             <td><p>UNIVERSE packages get onto the device only when resolved by the full package resolver.</p>
+</td>
+        </tr>
+</table>
+
+### HealthCheckError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthCheckError data-text="HealthCheckError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=43)*
+<p>Error codes returned when a health check cannot be completed.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="HealthCheckError.TIMEOUT">
+<td><h3 id="HealthCheckError.TIMEOUT" class="add-link hide-from-toc">TIMEOUT</h3></td>
+            <td><code>1</code></td>
+            <td><p>The driver did not respond within the level's deadline (dispatcher wedged).</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.INTERNAL_ERROR">
+<td><h3 id="HealthCheckError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>2</code></td>
+            <td><p>Internal framework or transport error while routing the check.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.NOT_SUPPORTED">
+<td><h3 id="HealthCheckError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>3</code></td>
+            <td><p>The driver or requested <code>HealthCheckRequest</code> level is not supported.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.INVALID_STATE">
+<td><h3 id="HealthCheckError.INVALID_STATE" class="add-link hide-from-toc">INVALID_STATE</h3></td>
+            <td><code>4</code></td>
+            <td><p>The driver is not in the RUNNING state (e.g., Starting, Stopping, Suspended).</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.UNAVAILABLE">
+<td><h3 id="HealthCheckError.UNAVAILABLE" class="add-link hide-from-toc">UNAVAILABLE</h3></td>
+            <td><code>5</code></td>
+            <td><p>The requested level cannot be evaluated right now: hardware powered
+off, suspended, not yet initialized, or transiently busy. Consumers
+must treat this as no information, not as unhealthy. <code>PING</code> must never
+return this.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.COMMUNICATION_ERROR">
+<td><h3 id="HealthCheckError.COMMUNICATION_ERROR" class="add-link hide-from-toc">COMMUNICATION_ERROR</h3></td>
+            <td><code>6</code></td>
+            <td><p>A bus, MMIO, or transport error occurred while performing the check
+itself.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckError.NOT_FOUND">
+<td><h3 id="HealthCheckError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>7</code></td>
+            <td><p>No bound node matched the requested moniker (returned by
+<code>fuchsia.driver.development/Manager.RunHealthCheck</code>).</p>
+</td>
+        </tr>
+</table>
+
+### HealthCheckRequest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthCheckRequest data-text="HealthCheckRequest"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=10)*
+<p>Specifies the depth and latency budget of a driver health check.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="HealthCheckRequest.PING">
+<td><h3 id="HealthCheckRequest.PING" class="add-link hide-from-toc">PING</h3></td>
+            <td><code>1</code></td>
+            <td><p>Software-only liveness: dispatcher responsive, locks acquirable,
+in-memory state consistent. No bus I/O (I2C/SPI/DSI); MMIO reads only
+if the block is known to be powered and clocked. Must never return
+<code>UNAVAILABLE</code>. Recommended: &lt; 1ms. Deadline (enforced by driver-host):
+250ms.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckRequest.FAST">
+<td><h3 id="HealthCheckRequest.FAST" class="add-link hide-from-toc">FAST</h3></td>
+            <td><code>2</code></td>
+            <td><p>Bounded, non-destructive hardware reads or progress windows (wait one
+frame period for a TE/VSync edge, read a status register over
+I2C/DSI). Must not clear read-on-clear registers or disturb active DMA
+or scanout. Recommended: &lt; 25ms. Deadline: 2s.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckRequest.DEEP">
+<td><h3 id="HealthCheckRequest.DEEP" class="add-link hide-from-toc">DEEP</h3></td>
+            <td><code>3</code></td>
+            <td><p>Extended self-test / BIST. May interrupt active I/O for the duration of
+the check but must restore prior state. Only issued on explicit
+operator request (ffx / lab tests), never during framework-initiated
+sweeps. Recommended: &lt; 10s. Deadline: 2min.</p>
+</td>
+        </tr>
+</table>
+
+### HealthStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthStatus data-text="HealthStatus"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=32)*
+<p>Operational health status reported for a driver or condition.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="HealthStatus.OK">
+<td><h3 id="HealthStatus.OK" class="add-link hide-from-toc">OK</h3></td>
+            <td><code>1</code></td>
+            <td><p>Driver and hardware are operating within normal parameters.</p>
+</td>
+        </tr>
+        <tr id="HealthStatus.DEGRADED">
+<td><h3 id="HealthStatus.DEGRADED" class="add-link hide-from-toc">DEGRADED</h3></td>
+            <td><code>2</code></td>
+            <td><p>Driver is functioning but experiencing elevated errors, resource leaks,
+or quality degradation.</p>
+</td>
+        </tr>
+        <tr id="HealthStatus.UNHEALTHY">
+<td><h3 id="HealthStatus.UNHEALTHY" class="add-link hide-from-toc">UNHEALTHY</h3></td>
+            <td><code>3</code></td>
+            <td><p>Driver or underlying hardware is wedged, unresponsive, or failed initialization.</p>
 </td>
         </tr>
 </table>
@@ -1540,6 +1749,116 @@ by the driver host and never passed to the driver.</p>
         </tr>
 </table>
 
+### HealthCheckResponse  {#HealthCheckResponse data-text="HealthCheckResponse"}
+
+
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=104)*
+<p>Response returned by a driver health check.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="HealthCheckResponse.diagnostics">
+<td><h3 id="HealthCheckResponse.diagnostics" class="add-link hide-from-toc">1</h3></td>
+            <td><code>diagnostics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HealthDiagnosticItem'>HealthDiagnosticItem</a>&gt;:32</code>
+            </td>
+            <td><p>Diagnostic key-value telemetry for the driver as a whole (power mode,
+activity counters, last-event timestamps), as opposed to a single
+condition.</p>
+</td>
+        </tr>
+        <tr id="HealthCheckResponse.conditions">
+<td><h3 id="HealthCheckResponse.conditions" class="add-link hide-from-toc">2</h3></td>
+            <td><code>conditions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HealthCondition'>HealthCondition</a>&gt;:16</code>
+            </td>
+            <td><p>Active fault or warning conditions. Absent or empty when the driver is
+healthy (<code>HealthStatus.OK</code>). Overall driver status is the maximum
+severity across <code>conditions</code> (<code>UNHEALTHY &gt; DEGRADED &gt; OK</code>), or <code>OK</code> if
+absent or empty.</p>
+</td>
+        </tr>
+</table>
+
+### HealthCondition  {#HealthCondition data-text="HealthCondition"}
+
+
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=82)*
+<p>One condition detected by a driver health check.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="HealthCondition.status">
+<td><h3 id="HealthCondition.status" class="add-link hide-from-toc">1</h3></td>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#HealthStatus'>HealthStatus</a></code>
+            </td>
+            <td><p>Severity of this condition. Consumers treat an omitted or unrecognized
+value as <code>UNHEALTHY</code>, so always set it.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.reason_code">
+<td><h3 id="HealthCondition.reason_code" class="add-link hide-from-toc">2</h3></td>
+            <td><code>reason_code</code></td>
+            <td>
+                <code>string:128</code>
+            </td>
+            <td><p>Short machine-readable token (e.g. "DSI_CRI_FIFO_WEDGED",
+"TE_INTERRUPT_STALLED"). Must be unique within a response.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.message">
+<td><h3 id="HealthCondition.message" class="add-link hide-from-toc">3</h3></td>
+            <td><code>message</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+            <td><p>Human-readable detail for this condition.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.diagnostics">
+<td><h3 id="HealthCondition.diagnostics" class="add-link hide-from-toc">4</h3></td>
+            <td><code>diagnostics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HealthDiagnosticItem'>HealthDiagnosticItem</a>&gt;:32</code>
+            </td>
+            <td><p>Diagnostic values specific to this condition.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.first_observed">
+<td><h3 id="HealthCondition.first_observed" class="add-link hide-from-toc">5</h3></td>
+            <td><code>first_observed</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
+            </td>
+            <td><p>Boot-timeline instant at which this condition was first observed.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.last_observed">
+<td><h3 id="HealthCondition.last_observed" class="add-link hide-from-toc">6</h3></td>
+            <td><code>last_observed</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
+            </td>
+            <td><p>Boot-timeline instant at which this condition was most recently
+observed.</p>
+</td>
+        </tr>
+        <tr id="HealthCondition.occurrence_count">
+<td><h3 id="HealthCondition.occurrence_count" class="add-link hide-from-toc">7</h3></td>
+            <td><code>occurrence_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of times this condition has been observed since
+<code>first_observed</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### Node2  {#Node2 data-text="Node2"}
 
 
@@ -2078,6 +2397,127 @@ the Selector to be considered valid.</p>
         </tr>
         <tr id="Driver_Suspend_Result.framework_err">
 <td><h3 id="Driver_Suspend_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### HealthAlert [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HealthAlert data-text="HealthAlert"}
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=121)*
+<p>Payload of a proactive health alert emitted by a driver via <code>OnHealthAlert</code>.
+"Upstream" is what the driver depends on (parents: buses, clocks, power
+domains, composite parents). "Downstream" is what depends on the driver
+(children / consumers).</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="HealthAlert.self_fault">
+<td><h3 id="HealthAlert.self_fault" class="add-link hide-from-toc">1</h3></td>
+            <td><code>self_fault</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckResponse'>HealthCheckResponse</a></code>
+            </td>
+            <td><p>The driver detected an internal hardware or software fault, or
+recovered from a previously reported fault (when <code>conditions</code> is empty).
+Edge-triggered: send when the driver's overall status worsens
+(OK-&gt;DEGRADED, DEGRADED-&gt;UNHEALTHY) and again with empty <code>conditions</code>
+when it recovers; never per occurrence of an already-reported condition.</p>
+</td>
+        </tr>
+        <tr id="HealthAlert.upstream_neighbor_fault">
+<td><h3 id="HealthAlert.upstream_neighbor_fault" class="add-link hide-from-toc">2</h3></td>
+            <td><code>upstream_neighbor_fault</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckResponse'>HealthCheckResponse</a></code>
+            </td>
+            <td><p>The driver cannot make progress because an upstream dependency
+(parent/bus/clock/power/register provider) is unresponsive or invalid.</p>
+</td>
+        </tr>
+        <tr id="HealthAlert.downstream_neighbor_fault">
+<td><h3 id="HealthAlert.downstream_neighbor_fault" class="add-link hide-from-toc">3</h3></td>
+            <td><code>downstream_neighbor_fault</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckResponse'>HealthCheckResponse</a></code>
+            </td>
+            <td><p>The driver cannot make progress because a downstream consumer
+(child/client) is wedged or failing to drain queues/buffers.</p>
+</td>
+        </tr>
+</table>
+
+### HealthDiagnosticValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HealthDiagnosticValue data-text="HealthDiagnosticValue"}
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=66)*
+<p>Diagnostic value returned in a HealthCheckResponse.</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="HealthDiagnosticValue.string_value">
+<td><h3 id="HealthDiagnosticValue.string_value" class="add-link hide-from-toc">1</h3></td>
+            <td><code>string_value</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="HealthDiagnosticValue.int_value">
+<td><h3 id="HealthDiagnosticValue.int_value" class="add-link hide-from-toc">2</h3></td>
+            <td><code>int_value</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="HealthDiagnosticValue.uint_value">
+<td><h3 id="HealthDiagnosticValue.uint_value" class="add-link hide-from-toc">3</h3></td>
+            <td><code>uint_value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="HealthDiagnosticValue.bool_value">
+<td><h3 id="HealthDiagnosticValue.bool_value" class="add-link hide-from-toc">4</h3></td>
+            <td><code>bool_value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="HealthDiagnosticValue.timestamp">
+<td><h3 id="HealthDiagnosticValue.timestamp" class="add-link hide-from-toc">5</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantBoot'>InstantBoot</a></code>
+            </td>
+            <td><p>Boot-timeline instant, e.g. time of the last interrupt or input report.</p>
+</td>
+        </tr>
+</table>
+
+### Health_HealthCheck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Health_HealthCheck_Result data-text="Health_HealthCheck_Result"}
+*Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=150)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Health_HealthCheck_Result.response">
+<td><h3 id="Health_HealthCheck_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckResponse'>HealthCheckResponse</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Health_HealthCheck_Result.err">
+<td><h3 id="Health_HealthCheck_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckError'>HealthCheckError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Health_HealthCheck_Result.framework_err">
+<td><h3 id="Health_HealthCheck_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
