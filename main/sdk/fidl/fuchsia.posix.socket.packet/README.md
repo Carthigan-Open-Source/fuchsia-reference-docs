@@ -50,6 +50,51 @@
         </tr>
 </table>
 
+### SocketWithOptions {#Provider.SocketWithOptions}
+
+<p>Requests a packet socket with creation options.</p>
+<ul>
+<li>request <code>kind</code> the kind of packet socket to create.</li>
+<li>request <code>opts</code> creation options for the socket.</li>
+</ul>
+<ul>
+<li>response <code>socket</code> the packet socket.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Provider.SocketWithOptions_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>kind</code></td>
+            <td>
+                <code><a class='link' href='#Kind'>Kind</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>opts</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#SocketCreationOptions'>SocketCreationOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Provider.SocketWithOptions_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Provider_SocketWithOptions_Result'>Provider_SocketWithOptions_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Socket {#Socket}
 *Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=142)*
 <p>A packet socket.</p>
@@ -1290,6 +1335,21 @@ mark can be set independently in each domain.</p>
         </tr>
 </table>
 
+### Provider_SocketWithOptions_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_SocketWithOptions_Response data-text="Provider_SocketWithOptions_Response"}
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=266)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Provider_SocketWithOptions_Response.socket">
+            <td><code>socket</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#Socket'>Socket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Provider_Socket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Response data-text="Provider_Socket_Response"}
 *Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=253)*
 
@@ -1670,6 +1730,28 @@ readiness or shutdown-ness.</p>
             </td>
             <td><p>An association with a protocol.</p>
 </td>
+        </tr>
+</table>
+
+### Provider_SocketWithOptions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_SocketWithOptions_Result data-text="Provider_SocketWithOptions_Result"}
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=266)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Provider_SocketWithOptions_Result.response">
+<td><h3 id="Provider_SocketWithOptions_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_SocketWithOptions_Response'>Provider_SocketWithOptions_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Provider_SocketWithOptions_Result.err">
+<td><h3 id="Provider_SocketWithOptions_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
