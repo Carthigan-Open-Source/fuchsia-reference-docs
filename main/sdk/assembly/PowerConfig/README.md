@@ -1,6 +1,6 @@
 # PowerConfig
 
-Platform configuration options for the starnix area.
+Platform configuration options for the power area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -42,6 +42,17 @@ Defaults to 'true'.</td>
             <td><code>bool</code></td>
             <td>Whether to include the power framework components that are needed
 for power system non-hermetic testing in the platform.</td>
+            <td></td>
+        </tr>
+        <tr id="deep_suspend_enabled">
+            <td><code>deep_suspend_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether the platform may use the deep system suspend state. Gates the
+`fuchsia.power.DeepSuspendEnabled` config capability, which suspend drivers (e.g.
+generic-suspend, and board drivers that enforce deep-suspend dependencies) consume. Only
+takes effect if the board provides the `fuchsia::deep_suspend` feature and
+`suspend_enabled` is true. Products can set this to false to disable deep suspend.
+Defaults to 'true'.</td>
             <td></td>
         </tr>
 </table>

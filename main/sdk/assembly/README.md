@@ -575,7 +575,7 @@ FuchsiaPolicy implementation is configured with.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/PowerConfig">PowerConfig</a></td>
-    <td>Platform configuration options for the starnix area.</td>
+    <td>Platform configuration options for the power area.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/ProductConfig">ProductConfig</a></td>
