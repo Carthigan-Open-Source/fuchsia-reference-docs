@@ -1604,6 +1604,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - RTC
+  families:
+  - Goldfish
+  manufacturer: Google
+  models:
+  - goldfish-rtc
+  name: goldfish-rtc
+  path: //src/devices/rtc/drivers/goldfish-rtc
+  short_description: Google Goldfish Real Time Clock driver
+  supported_system_configurations: []
+- areas:
+  - RTC
   families: []
   manufacturer: ''
   models:
