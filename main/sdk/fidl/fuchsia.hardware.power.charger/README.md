@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Charger {#Charger}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=288)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=312)*
 <p>Diagnostic and telemetry interface for charging hardware.</p>
 <p>This is a read-only protocol that supports multiple concurrent clients.</p>
 
@@ -47,7 +47,7 @@ unchanged.</p>
 <p>Errors:</p>
 <ul>
 <li><code>NOT_SUPPORTED</code>: Non-empty options were requested, but none of the requested
-interest/wake fields are supported by the driver.</li>
+interest/wake fields or periodic sampling are supported by the driver.</li>
 </ul>
 
 
@@ -146,24 +146,25 @@ interest/wake fields are supported by the driver.</li>
 
 <p>Watches for changes in charger state using a hanging-get pattern.</p>
 <p>The first call returns the full current hardware state immediately. Subsequent calls block
-until a state change matches the masks in <a class='link' href='#ConfigureWatch'>ConfigureWatch</a>. Each return contains a
-complete telemetry snapshot of all current charger fields, not a sparse delta.</p>
+until a state change matches the masks in <a class='link' href='#ConfigureWatch'>ConfigureWatch</a> or the interval in
+<code>max_interval</code> has elapsed. Each return contains a complete telemetry snapshot of all
+current charger fields, not a sparse delta.</p>
 <p>At most one <code>Watch</code> call may be outstanding per connection; concurrent calls fail with
 <code>ALREADY_WATCHING</code>.</p>
 <p>Parameters:</p>
 <ul>
-<li><code>lease</code>: An optional power lease token used to coordinate handoff between client and
-server, preventing the system from suspending before critical charger events are handled.
-If omitted, or if the driver does not support any <code>wake_on</code> fields, no lease coordination
-is performed and any provided token is dropped without returning a <code>wake_lease</code>.</li>
+<li><code>lease</code>: An optional power lease token that keeps the system awake while the server
+processes the call. If the call is answered immediately, as the first call always is, the
+server hands it back as <code>wake_lease</code> unless it returns a wake lease of its own. If the
+call is parked, the server drops it.</li>
 </ul>
 <p>Returns:</p>
 <ul>
 <li><code>status</code>: Complete current telemetry snapshot of the charger.</li>
-<li><code>wake_lease</code>: An optional lease token provided if the change triggered a <code>wake_on</code>
-condition.
-Omitted if the change did not trigger a wake condition or if suspend coordination is
-inactive.</li>
+<li><code>wake_lease</code>: An optional lease token that the client should hold while it handles
+<code>status</code>: the client's <code>lease</code> handed back on an immediate reply, or a wake lease provided
+if the change triggered a <code>wake_on</code> condition or a <code>max_interval</code> sample woke the system
+for a client that set <code>wake_on_max_interval</code>. Omitted otherwise.</li>
 </ul>
 <p>Errors:</p>
 <ul>
@@ -200,7 +201,7 @@ inactive.</li>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=452)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=477)*
 <p>Control interface for mutating charger hardware state.</p>
 <h1>Single-Client Exclusivity (Hardware Driver) vs. Policy Arbitrator</h1>
 <p>On a hardware charger driver, this protocol mutates shared hardware state and admits a single
@@ -323,7 +324,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=527)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=552)*
 <p>Debug control interface for hardware battery chargers.</p>
 <p>Composes <a class='link' href='#Controller'>Controller</a> without its single-client exclusivity or revert-on-close lifetime, so
 command-line diagnostic utilities (such as <code>batteryutil</code>) and integration tests can apply sticky
@@ -453,7 +454,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 ## **STRUCTS**
 
 ### Charger_ConfigureWatch_Response  {#Charger_ConfigureWatch_Response data-text="Charger_ConfigureWatch_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=349)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=373)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -468,7 +469,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ### Charger_GetSpec_Response  {#Charger_GetSpec_Response data-text="Charger_GetSpec_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=298)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=322)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -483,7 +484,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ### Charger_GetStatus_Response  {#Charger_GetStatus_Response data-text="Charger_GetStatus_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=310)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=334)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -498,7 +499,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ### Charger_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Charger_Watch_Response data-text="Charger_Watch_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=381)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=406)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -521,12 +522,12 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ### Controller_ClearControl_Response  {#Controller_ClearControl_Response data-text="Controller_ClearControl_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=500)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=525)*
 
 &lt;EMPTY&gt;
 
 ### Controller_SetControl_Response  {#Controller_SetControl_Response data-text="Controller_SetControl_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=474)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=499)*
 
 &lt;EMPTY&gt;
 
@@ -536,7 +537,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 ### ChargePhase [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChargePhase data-text="ChargePhase"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=33)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=34)*
 <p>Describes the active charging phase of the charger hardware.</p>
 <p>Lithium-ion battery charging typically transitions across distinct stages:
 Pre-conditioning/Trickle -&gt; Constant Current (Fast) -&gt; Constant Voltage (Taper) -&gt; Top-off -&gt;
@@ -598,7 +599,7 @@ the recharge threshold.</p>
 ### Error [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=10)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=11)*
 <p>Errors returned by the charger protocols.</p>
 
 <table>
@@ -639,7 +640,7 @@ the range the hardware can program.</p>
 ### Health [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Health data-text="Health"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=107)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=108)*
 <p>Hardware health and fault conditions of the charging converter.</p>
 
 <table>
@@ -706,7 +707,7 @@ protection limits and the converter has suspended operation.</p>
 ### OperatingMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OperatingMode data-text="OperatingMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=73)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=74)*
 <p>Describes the primary power converter operating state across the power path and battery
 interface.</p>
 <p>Reported as state in <code>Status</code> and requested as a target in <code>ControlOptions</code>. A requested mode
@@ -751,7 +752,7 @@ apart. A configured <code>PASSTHROUGH</code> is not separately observable while 
 ### SourceType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SourceType data-text="SourceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=95)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=96)*
 <p>Describes the external power source type feeding the charger.</p>
 
 <table>
@@ -782,7 +783,7 @@ Type: <code>uint32</code>
 ### ControlOptions  {#ControlOptions data-text="ControlOptions"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=399)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=424)*
 <p>Operational and electrical constraints applicable to the charger converter.</p>
 <p>This is a partial update: only the fields present are applied, and any omitted field leaves the
 corresponding hardware setting unchanged. While the <code>Controller</code> connection remains open, to
@@ -868,7 +869,7 @@ step so the input voltage never drops below the requested floor.</p>
 ### Spec  {#Spec data-text="Spec"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=163)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=183)*
 <p>Static hardware characteristics and driver capabilities.</p>
 
 <table>
@@ -941,6 +942,10 @@ hardware interrupts; their freshest values are returned during active state chan
 <a class='link' href='#Charger.GetStatus'>Charger.GetStatus</a>.</li>
 <li><code>supported_options.wake_on</code>: Telemetry fields capable of actively waking the system from
 suspend via hardware interrupt lines etc.</li>
+<li><code>supported_options.max_interval</code>: Present if the server supports periodic sampling; its
+value is the shortest interval the server will honor.</li>
+<li><code>supported_options.wake_on_max_interval</code>: True if the server can wake the system from
+suspend to take a <code>max_interval</code> sample.</li>
 </ul>
 </td>
         </tr>
@@ -1002,7 +1007,7 @@ Omitted if unsupported by hardware.</p>
 ### Status  {#Status data-text="Status"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=224)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=248)*
 <p>Primary telemetry snapshot of the charging regulator and its power inputs.</p>
 
 <table>
@@ -1142,10 +1147,10 @@ Omitted if indeterminate or unsupported by hardware.</p>
 ### WatchOptions  {#WatchOptions data-text="WatchOptions"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=148)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=149)*
 <p>Configuration options for charger state watching.</p>
-<p>Both fields are optional masks. In both <code>interest</code> and <code>wake_on</code>, the actual field values within
-the <code>Status</code> table are ignored; only field presence (set vs. unset) determines the mask.</p>
+<p><code>interest</code> and <code>wake_on</code> are optional masks: the actual field values within the <code>Status</code> table
+are ignored; only field presence (set vs. unset) determines the mask.</p>
 <p>An absent mask means "use this field's default"; a present but empty mask means "no fields".
 The two defaults differ because the safe choice differs: <code>interest</code> defaults to everything the
 driver supports watching, so a client that never configures anything still makes progress,
@@ -1177,13 +1182,44 @@ Defaults to no fields: changes occurring during suspend are deferred until the n
 wakeup and do not wake the device.</p>
 </td>
         </tr>
+        <tr id="WatchOptions.max_interval">
+<td><h3 id="WatchOptions.max_interval" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>Maximum time between <code>Watch</code> responses. When set, the server completes a pending <code>Watch</code>
+with a freshly sampled <code>Status</code> once this much time has passed since the previous response,
+even if no field in <code>interest</code> changed.
+The time is measured on the boot timeline, so time spent suspended counts towards it.
+Defaults to absent: <code>Watch</code> only completes on changes.
+Servers that do not support periodic sampling omit this field from the effective options
+returned by <code>ConfigureWatch</code> and from <code>Spec.supported_options</code>. Servers may clamp the value,
+and report the interval they will honor in the effective options.
+Samples do not wake the system from suspend unless <code>wake_on_max_interval</code> is set: a sample
+that falls due while the system is suspended is taken once the system resumes.</p>
+</td>
+        </tr>
+        <tr id="WatchOptions.wake_on_max_interval">
+<td><h3 id="WatchOptions.wake_on_max_interval" class="add-link hide-from-toc">4</h3></td>
+            <td><code>wake_on_max_interval</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether a <code>max_interval</code> sample that falls due while the system is suspended wakes the
+system. Defaults to false; like <code>wake_on</code>, waking the system is a cost the client opts into.
+Ignored if <code>max_interval</code> is absent.
+Servers that cannot wake the system omit this field from the effective options returned by
+<code>ConfigureWatch</code> and from <code>Spec.supported_options</code>.</p>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### Charger_ConfigureWatch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Charger_ConfigureWatch_Result data-text="Charger_ConfigureWatch_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=349)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=373)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Charger_ConfigureWatch_Result.response">
@@ -1213,7 +1249,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Charger_GetSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Charger_GetSpec_Result data-text="Charger_GetSpec_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=298)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=322)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Charger_GetSpec_Result.response">
@@ -1243,7 +1279,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Charger_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Charger_GetStatus_Result data-text="Charger_GetStatus_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=310)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=334)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Charger_GetStatus_Result.response">
@@ -1273,7 +1309,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Charger_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Charger_Watch_Result data-text="Charger_Watch_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=381)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=406)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Charger_Watch_Result.response">
@@ -1303,7 +1339,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Controller_ClearControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ClearControl_Result data-text="Controller_ClearControl_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=500)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=525)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_ClearControl_Result.response">
@@ -1333,7 +1369,7 @@ wakeup and do not wake the device.</p>
 </table>
 
 ### Controller_SetControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetControl_Result data-text="Controller_SetControl_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=474)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=499)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_SetControl_Result.response">
@@ -1369,11 +1405,11 @@ wakeup and do not wake the device.</p>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=540)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=565)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="debug">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=541">debug</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=566">debug</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Debug</code>
             </td>
@@ -1382,18 +1418,18 @@ wakeup and do not wake the device.</p>
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=531)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=556)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="charger">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=532">charger</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=557">charger</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Charger</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="controller">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=533">controller</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=558">controller</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Controller</code>
             </td>
