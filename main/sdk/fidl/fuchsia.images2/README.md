@@ -468,6 +468,20 @@ part of the name is more accurate than "override" would be.</p>
             <td><code>7421932185906577409</code></td>
             <td></td>
         </tr>
+        <tr id="PixelFormatModifier.PVR_FBCDC_8X8_V14">
+<td><h3 id="PixelFormatModifier.PVR_FBCDC_8X8_V14" class="add-link hide-from-toc">PVR_FBCDC_8X8_V14</h3></td>
+            <td><code>10520408729537478690</code></td>
+            <td><p>PowerVR Framebuffer Compression (FBCDC / PVRIC) 8x8 tile, V14 (FBCDC v4/v5).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
+        <tr id="PixelFormatModifier.PVR_FBCDC_16X4_V14">
+<td><h3 id="PixelFormatModifier.PVR_FBCDC_16X4_V14" class="add-link hide-from-toc">PVR_FBCDC_16X4_V14</h3></td>
+            <td><code>10520408729537478695</code></td>
+            <td><p>PowerVR Framebuffer Compression (FBCDC / PVRIC) 16x4 tile, V14 (FBCDC v4/v5).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 
@@ -657,7 +671,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=177">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=190">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
                 <td>
                     <code>2048</code>
                 </td>
@@ -665,7 +679,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=175">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=188">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -673,7 +687,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=173">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=186">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -681,7 +695,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=179">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=192">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -689,7 +703,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=181">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=194">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -697,7 +711,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=171">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=184">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -705,7 +719,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td></td>
         </tr>
         <tr id="FORMAT_MODIFIER_INTEL_CCS_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=155">FORMAT_MODIFIER_INTEL_CCS_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=168">FORMAT_MODIFIER_INTEL_CCS_BIT</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -714,7 +728,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_ALLWINNER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=121">FORMAT_MODIFIER_VENDOR_ALLWINNER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=131">FORMAT_MODIFIER_VENDOR_ALLWINNER</a></td>
                 <td>
                     <code>648518346341351424</code>
                 </td>
@@ -723,7 +737,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=107">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=117">FORMAT_MODIFIER_VENDOR_AMD</a></td>
                 <td>
                     <code>144115188075855872</code>
                 </td>
@@ -732,7 +746,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_AMLOGIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=123">FORMAT_MODIFIER_VENDOR_AMLOGIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=133">FORMAT_MODIFIER_VENDOR_AMLOGIC</a></td>
                 <td>
                     <code>720575940379279360</code>
                 </td>
@@ -741,7 +755,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=119">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=129">FORMAT_MODIFIER_VENDOR_ARM</a></td>
                 <td>
                     <code>576460752303423488</code>
                 </td>
@@ -750,7 +764,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=117">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=127">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
                 <td>
                     <code>504403158265495552</code>
                 </td>
@@ -759,7 +773,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=132">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=142">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
                 <td>
                     <code>7421932185906577408</code>
                 </td>
@@ -768,7 +782,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=105">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=115">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
                 <td>
                     <code>72057594037927936</code>
                 </td>
@@ -777,7 +791,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=109">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=119">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
                 <td>
                     <code>216172782113783808</code>
                 </td>
@@ -785,8 +799,17 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
 </td>
         </tr>
+        <tr id="FORMAT_MODIFIER_VENDOR_PVR">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=145">FORMAT_MODIFIER_VENDOR_PVR</a></td>
+                <td>
+                    <code>10520408729537478656</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=113">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=123">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
                 <td>
                     <code>360287970189639680</code>
                 </td>
@@ -795,7 +818,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=111">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=121">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
                 <td>
                     <code>288230376151711744</code>
                 </td>
@@ -804,7 +827,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=115">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/format_modifier.fidl;l=125">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
                 <td>
                     <code>432345564227567616</code>
                 </td>
