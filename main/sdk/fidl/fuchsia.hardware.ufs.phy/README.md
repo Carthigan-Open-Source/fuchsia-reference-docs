@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## UfsPhy {#UfsPhy}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=34)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=73)*
 
 
 ### GetProperties {#UfsPhy.GetProperties}
@@ -91,65 +91,65 @@ does not implement this method is treated as supporting none of the optional fea
         </tr>
 </table>
 
-### Resume {#UfsPhy.Resume}
+### SetPowerState {#UfsPhy.SetPowerState}
 
-<p>Powers up the UFS power domains and clocks prior to host controller enable and link startup.</p>
-<p>Calling <code>Resume</code> while not suspended is a no-op that returns success. On failure the PHY
-must release anything it acquired during the attempt and remain suspended, so that the
-caller may either call <code>Suspend</code> or retry <code>Resume</code>.</p>
+<p>Transitions the PHY to <code>state</code>. See <a class='link' href='#PowerState'>PowerState</a> for the hardware preconditions of each
+target state.</p>
+<h2>Power States and Held Resources</h2>
+<p>Each lower power state holds a strict subset of the resources held by the state above it:</p>
+<p>| State             | Power Domains | Core Clocks &amp; Rails | M-PHY Low-V Rail | Aux Clock |
+|-------------------|---------------|---------------------|------------------|-----------|
+| <code>ACTIVE</code>          | ON            | ON                  | ON               | ON        |
+| <code>LINK_IDLE</code>       | ON            | ON                  | ON               | OFF       |
+| <code>HIBERNATE_SLEEP</code> | ON            | ON                  | OFF              | OFF       |
+| <code>POWER_DOWN</code>      | OFF           | OFF                 | OFF              | OFF       |</p>
+<h2>Allowed Transitions</h2>
+<ul>
+<li><strong>Same state (<code>S -&gt; S</code>)</strong>: Always idempotent; returns <code>ZX_OK</code> without modifying hardware.</li>
+<li><strong>Higher power to lower power (<code>ACTIVE -&gt; LINK_IDLE</code>, <code>ACTIVE/LINK_IDLE -&gt; HIBERNATE_SLEEP</code>, or <code>ACTIVE/LINK_IDLE/HIBERNATE_SLEEP -&gt; POWER_DOWN</code>)</strong>: Allowed.
+Releases the additional resources not required in the target state.</li>
+<li><strong>Any lower power state to <code>ACTIVE</code> (<code>LINK_IDLE/HIBERNATE_SLEEP/POWER_DOWN -&gt; ACTIVE</code>)</strong>:
+Allowed. Restores all resources required for <code>ACTIVE</code>.</li>
+<li><strong>Lower power to a higher non-<code>ACTIVE</code> state (<code>POWER_DOWN -&gt; LINK_IDLE</code>, <code>POWER_DOWN -&gt; HIBERNATE_SLEEP</code>, or <code>HIBERNATE_SLEEP -&gt; LINK_IDLE</code>)</strong>: Rejected with <code>ZX_ERR_BAD_STATE</code>.
+The caller must transition to <code>ACTIVE</code> first.</li>
+</ul>
+<h2>Error Semantics</h2>
+<ul>
+<li><strong>Transitions to <code>ACTIVE</code>, <code>LINK_IDLE</code>, or <code>HIBERNATE_SLEEP</code></strong>: On failure, the PHY rolls
+back any partial changes (best-effort) and remains in its previous state.</li>
+<li><strong>Transitions to <code>POWER_DOWN</code></strong>: Every power-down step is attempted even if an earlier
+step fails, the first error is returned, and the PHY transitions to <code>POWER_DOWN</code>.</li>
+</ul>
 
 
 
-#### Request {#UfsPhy.Resume_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#UfsPhy.Resume_Response}
+#### Request {#UfsPhy.SetPowerState_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>payload</code></td>
+            <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#UfsPhy_Resume_Result'>UfsPhy_Resume_Result</a></code>
+                <code><a class='link' href='#PowerState'>PowerState</a></code>
             </td>
         </tr>
 </table>
 
-### Suspend {#UfsPhy.Suspend}
 
-<p>Powers down the UFS device rails, PHY reset, regulators, clocks, and power domains.</p>
-<p>The caller must have stopped the host controller (HCE = 0) before calling this; after it
-returns the UFSHCI register space must not be accessed until <code>Resume</code> has succeeded.
-Calling <code>Suspend</code> while already suspended is a no-op. On failure the PHY is still
-considered suspended (every step is attempted and the first error reported), so the caller
-must go through <code>Resume</code> to bring it back. Only resources that are actually held are
-released, so <code>Suspend</code> is also safe to call after a failed <code>Resume</code> (which has already
-released what it acquired). The host controller is stopped for the whole duration of
-<code>Suspend</code> and <code>Resume</code>, so <code>Ufshci</code> calls made from within them fail with ZX_ERR_BAD_STATE.</p>
-
-
-
-#### Request {#UfsPhy.Suspend_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#UfsPhy.Suspend_Response}
+#### Response {#UfsPhy.SetPowerState_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#UfsPhy_Suspend_Result'>UfsPhy_Suspend_Result</a></code>
+                <code><a class='link' href='#UfsPhy_SetPowerState_Result'>UfsPhy_SetPowerState_Result</a></code>
             </td>
         </tr>
 </table>
 
 ## Ufshci {#Ufshci}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=13)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=52)*
 <p>Interface provided by the UFS MAC (controller driver) to the PHY driver,
 allowing the PHY driver to send UIC commands (like DME_SET) or access
 MAC-level registers required for PHY initialization.</p>
@@ -242,27 +242,22 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
 ## **STRUCTS**
 
 ### UfsPhy_Init_Response  {#UfsPhy_Init_Response data-text="UfsPhy_Init_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=38)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=77)*
 
 &lt;EMPTY&gt;
 
 ### UfsPhy_PrePowerModeChange_Response  {#UfsPhy_PrePowerModeChange_Response data-text="UfsPhy_PrePowerModeChange_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=41)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=80)*
 
 &lt;EMPTY&gt;
 
-### UfsPhy_Resume_Response  {#UfsPhy_Resume_Response data-text="UfsPhy_Resume_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=70)*
-
-&lt;EMPTY&gt;
-
-### UfsPhy_Suspend_Response  {#UfsPhy_Suspend_Response data-text="UfsPhy_Suspend_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=63)*
+### UfsPhy_SetPowerState_Response  {#UfsPhy_SetPowerState_Response data-text="UfsPhy_SetPowerState_Response"}
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=126)*
 
 &lt;EMPTY&gt;
 
 ### Ufshci_DmeGet_Response  {#Ufshci_DmeGet_Response data-text="Ufshci_DmeGet_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=28)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=67)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -277,10 +272,66 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
 </table>
 
 ### Ufshci_DmeSet_Response  {#Ufshci_DmeSet_Response data-text="Ufshci_DmeSet_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=19)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=58)*
 
 &lt;EMPTY&gt;
 
+
+## **ENUMS**
+
+### PowerState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerState data-text="PowerState"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=11)*
+<p>Operating power states of the UFS PHY, ordered from highest to lowest power consumption.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PowerState.ACTIVE">
+<td><h3 id="PowerState.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
+            <td><code>1</code></td>
+            <td><p>All PHY power domains, regulators, and auxiliary clocks are enabled; UFSHCI registers and
+the UniPro link are accessible.</p>
+<p>Can be entered from any state with no hardware preconditions. When waking from
+<code>POWER_DOWN</code>, the caller must subsequently re-enable the host controller (<code>HCE = 1</code>) and
+call <code>Init</code> to re-initialize the M-PHY before starting the link.</p>
+</td>
+        </tr>
+        <tr id="PowerState.LINK_IDLE">
+<td><h3 id="PowerState.LINK_IDLE" class="add-link hide-from-toc">LINK_IDLE</h3></td>
+            <td><code>2</code></td>
+            <td><p>The UniPro link is idle in Autonomous Hibernate (AH8) with no in-flight UFSHCI commands or
+register accesses. Auxiliary clocks may be gated while all power rails and domains remain
+enabled.</p>
+<p>Preconditions: Can only be entered from <code>ACTIVE</code> after <code>Init</code> has succeeded. The UniPro
+link must be in Autonomous Hibernate (AH8) with no in-flight UFSHCI commands or concurrent
+register accesses. While in <code>LINK_IDLE</code>, UFSHCI registers must not be accessed.</p>
+</td>
+        </tr>
+        <tr id="PowerState.HIBERNATE_SLEEP">
+<td><h3 id="PowerState.HIBERNATE_SLEEP" class="add-link hide-from-toc">HIBERNATE_SLEEP</h3></td>
+            <td><code>3</code></td>
+            <td><p>The UFS device is in Sleep (<code>START STOP UNIT</code>) and the UniPro link is in software Hibern8
+(<code>DME_HIBERNATE_ENTER</code>). Low-voltage M-PHY analog supplies and auxiliary clocks may be
+disabled while device <code>VCC</code> and core power domains remain powered so wake to <code>ACTIVE</code> does
+not require link re-startup.</p>
+<p>Preconditions: Can only be entered from <code>ACTIVE</code> or <code>LINK_IDLE</code> after <code>Init</code> has succeeded.
+The UFS device must be in Sleep (<code>START STOP UNIT</code>) and the UniPro link must be in software
+Hibern8 (<code>DME_HIBERNATE_ENTER</code>). While in <code>HIBERNATE_SLEEP</code>, UFSHCI registers must not be
+accessed and <code>DME_HIBERNATE_EXIT</code> must not be issued.</p>
+</td>
+        </tr>
+        <tr id="PowerState.POWER_DOWN">
+<td><h3 id="PowerState.POWER_DOWN" class="add-link hide-from-toc">POWER_DOWN</h3></td>
+            <td><code>4</code></td>
+            <td><p>The host controller is stopped (<code>HCE = 0</code>) and all UFS device rails, PHY resets,
+regulators, clocks, and power domains are powered down.</p>
+<p>Preconditions: Can be entered from any state after the caller has stopped the host
+controller (<code>HCE = 0</code>). While in <code>POWER_DOWN</code>, UFSHCI registers must not be accessed and
+<code>Ufshci</code> calls fail with <code>ZX_ERR_BAD_STATE</code>.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **TABLES**
@@ -288,7 +339,7 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
 ### UfsPhy_GetProperties_Response  {#UfsPhy_GetProperties_Response data-text="UfsPhy_GetProperties_Response"}
 
 
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=46)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=85)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -298,9 +349,9 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether <code>Suspend</code> and <code>Resume</code> are implemented, i.e. the PHY can power down the UFS
-device, PHY and host controller power domains and bring them back up. When unset or
-false the controller driver only uses link hibernation for system suspend.</p>
+            <td><p>Whether <code>POWER_DOWN</code> suspend and resume are implemented, i.e. the PHY can power down
+the UFS device, PHY, and host controller power domains and bring them back up. When
+unset or false the controller driver only uses link hibernation for system suspend.</p>
 </td>
         </tr>
 </table>
@@ -309,7 +360,7 @@ false the controller driver only uses link hibernation for system suspend.</p>
 ## **UNIONS**
 
 ### UfsPhy_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_GetProperties_Result data-text="UfsPhy_GetProperties_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=46)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_GetProperties_Result.response">
@@ -331,7 +382,7 @@ false the controller driver only uses link hibernation for system suspend.</p>
 </table>
 
 ### UfsPhy_Init_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_Init_Result data-text="UfsPhy_Init_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=38)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=77)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_Init_Result.response">
@@ -361,7 +412,7 @@ false the controller driver only uses link hibernation for system suspend.</p>
 </table>
 
 ### UfsPhy_PrePowerModeChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_PrePowerModeChange_Result data-text="UfsPhy_PrePowerModeChange_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=41)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=80)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_PrePowerModeChange_Result.response">
@@ -390,58 +441,28 @@ false the controller driver only uses link hibernation for system suspend.</p>
         </tr>
 </table>
 
-### UfsPhy_Resume_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_Resume_Result data-text="UfsPhy_Resume_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=70)*
+### UfsPhy_SetPowerState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_SetPowerState_Result data-text="UfsPhy_SetPowerState_Result"}
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=126)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="UfsPhy_Resume_Result.response">
-<td><h3 id="UfsPhy_Resume_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="UfsPhy_SetPowerState_Result.response">
+<td><h3 id="UfsPhy_SetPowerState_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#UfsPhy_Resume_Response'>UfsPhy_Resume_Response</a></code>
+                <code><a class='link' href='#UfsPhy_SetPowerState_Response'>UfsPhy_SetPowerState_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="UfsPhy_Resume_Result.err">
-<td><h3 id="UfsPhy_Resume_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="UfsPhy_SetPowerState_Result.err">
+<td><h3 id="UfsPhy_SetPowerState_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="UfsPhy_Resume_Result.framework_err">
-<td><h3 id="UfsPhy_Resume_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### UfsPhy_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_Suspend_Result data-text="UfsPhy_Suspend_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=63)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="UfsPhy_Suspend_Result.response">
-<td><h3 id="UfsPhy_Suspend_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#UfsPhy_Suspend_Response'>UfsPhy_Suspend_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="UfsPhy_Suspend_Result.err">
-<td><h3 id="UfsPhy_Suspend_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="UfsPhy_Suspend_Result.framework_err">
-<td><h3 id="UfsPhy_Suspend_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+        <tr id="UfsPhy_SetPowerState_Result.framework_err">
+<td><h3 id="UfsPhy_SetPowerState_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -451,7 +472,7 @@ false the controller driver only uses link hibernation for system suspend.</p>
 </table>
 
 ### Ufshci_DmeGet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Ufshci_DmeGet_Result data-text="Ufshci_DmeGet_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=28)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=67)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Ufshci_DmeGet_Result.response">
@@ -481,7 +502,7 @@ false the controller driver only uses link hibernation for system suspend.</p>
 </table>
 
 ### Ufshci_DmeSet_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Ufshci_DmeSet_Result data-text="Ufshci_DmeSet_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=19)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Ufshci_DmeSet_Result.response">
@@ -517,18 +538,18 @@ false the controller driver only uses link hibernation for system suspend.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=73)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=129)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="phy">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=74">phy</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=130">phy</a></td>
             <td>
                 <code>fuchsia.hardware.ufs.phy/UfsPhy</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="inline_crypto">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=75">inline_crypto</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=131">inline_crypto</a></td>
             <td>
                 <code>fuchsia.hardware.inlineencryption/Controller</code>
             </td>
