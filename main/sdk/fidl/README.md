@@ -536,6 +536,11 @@ by calling <code>OpenClient</code>.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.connector/index">fuchsia.hardware.usb.connector</a></td>
+    <td>State of a physical USB connector (receptacle), as reported by the port controller that
+manages it, such as a USB Type-C port controller (TCPC).</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.dci/index">fuchsia.hardware.usb.dci</a></td>
     <td></td>
 </tr>
