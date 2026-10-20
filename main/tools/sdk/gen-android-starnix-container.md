@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: gen-android-starnix-container --name <name> --outdir <outdir> --base <base> --system <system> [--vendor <vendor>] [--ramdisk <ramdisk...>] [--hal <hal...>] [--depfile <depfile>] [--fstab <fstab>] [--init <init...>] [--skip-subpackages]
+Usage: gen-android-starnix-container --name <name> --outdir <outdir> --base <base> [--image <image...>] [--ramdisk <ramdisk...>] [--hal <hal...>] [--depfile <depfile>] [--fstab <fstab>] [--init <init...>] [--skip-subpackages]
 
 Construct a starnix container that can include an Android system and HALs.
 
@@ -26,8 +26,8 @@ __OPTIONS:__
   --outdir          directory to place outputs into.
   --base            path to package archive containing additional resources to
                     include.
-  --system          path to an Android system image.
-  --vendor          path to an Android vendor partition image.
+  --image           ext4 image to include in the container, formatted as
+                    <name>=<path>.
   --ramdisk         path to the ramdisk images (which will be concatenated).
   --hal             path to hal package archive.
   --depfile         path to a depfile to write.

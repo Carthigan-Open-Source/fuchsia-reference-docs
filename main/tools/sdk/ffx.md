@@ -15395,7 +15395,7 @@ Profile a running task or component
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>] [--on-boot]
+Usage:  ffx profiler attach [--url <url>] [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--pids <pids...>] [--tids <tids...>] [--job-ids <job-ids...>] [--system-wide] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--output-format <output-format>] [--sample-period-us <sample-period-us>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>] [--on-boot]
 
 ```
 
@@ -15410,10 +15410,11 @@ __Options__ | &nbsp;
 | <nobr>--job-ids</nobr> | jobs to profile
 | <nobr>--system-wide</nobr> | profile everything running on the system. Equivalent to profiling the root job and everything running under it.
 | <nobr>--duration</nobr> | how long to profiler for. If unspecified, will interactively wait until <ENTER> is pressed.
-| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb".
+| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb" ("profile.pftrace" for --output-format perfetto, "profile.fxt" for --output-format fxt).
 | <nobr>--print-stats</nobr> | print stats about how the profiling session went
 | <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
+| <nobr>--output-format</nobr> | output format for the symbolized profile. "pprof" (default) writes a pprof protobuf; "perfetto" writes a standalone Perfetto trace (.pftrace) with PerfSample packets; "fxt" writes the same packets in FXT BlobType::Perfetto records so it can be concatenated with an `ffx trace` .fxt. For "perfetto" and "fxt" the raw unsymbolized capture is also kept at <output stem>.raw.fxt so the other container can be produced offline with `ffx profiler symbolize`. Ignored if --symbolize is false.
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 | <nobr>--background</nobr> | run the profiler session in the background
@@ -15460,7 +15461,7 @@ Record a profile.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>]
+Usage:  ffx profiler launch --url <url> [--buffer-size-mb <buffer-size-mb>] [--moniker <moniker>] [--duration <duration>] [--output <output>] [--print-stats] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--output-format <output-format>] [--sample-period-us <sample-period-us>] [--test] [--test-filters <test-filters...>] [--color-output <color-output>] [--background] [--unwind-strategy <unwind-strategy>]
 
 ```
 
@@ -15471,10 +15472,11 @@ __Options__ | &nbsp;
 | <nobr>--buffer-size-mb</nobr> | buffer size in MiB to profile. Specifies the amount of memory allocated for storing profiling information.
 | <nobr>--moniker</nobr> | moniker of a component to attach to and profile. If specified in combination with `--url`, will attempt to launch the component at the given moniker.
 | <nobr>--duration</nobr> | how long in seconds to profile for. If unspecified, will interactively wait until <ENTER> is pressed.
-| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb".
+| <nobr>--output</nobr> | name of output trace file. Defaults to "profile.pb" ("profile.pftrace" for --output-format perfetto, "profile.fxt" for --output-format fxt).
 | <nobr>--print-stats</nobr> | print stats about how the profiling session went
 | <nobr>--symbolize</nobr> | if false, output the raw sample file instead of attempting to symbolize it
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
+| <nobr>--output-format</nobr> | output format for the symbolized profile. "pprof" (default) writes a pprof protobuf; "perfetto" writes a standalone Perfetto trace (.pftrace) with PerfSample packets; "fxt" writes the same packets in FXT BlobType::Perfetto records so it can be concatenated with an `ffx trace` .fxt. For "perfetto" and "fxt" the raw unsymbolized capture is also kept at <output stem>.raw.fxt so the other container can be produced offline with `ffx profiler symbolize`. Ignored if --symbolize is false.
 | <nobr>--sample-period-us</nobr> | how frequently to take a sample. This is the time interval between samples, in microseconds. The default is 10,000 microseconds (10 ms).
 | <nobr>--test</nobr> | the package being launched is a test to be launched via test_manager
 | <nobr>--test-filters</nobr> | test case filters to apply to profiled tests
@@ -15520,7 +15522,7 @@ Stop a background profiling session and download results.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler stop [--output <output>] [--abort] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--color-output <color-output>] [--print-stats]
+Usage:  ffx profiler stop [--output <output>] [--abort] [--symbolize <symbolize>] [--pprof-conversion <pprof-conversion>] [--output-format <output-format>] [--color-output <color-output>] [--print-stats]
 
 ```
 
@@ -15530,7 +15532,8 @@ __Options__ | &nbsp;
 | <nobr>--output</nobr> | path to save the profile
 | <nobr>--abort</nobr> | abort the session without saving the profile data
 | <nobr>--symbolize</nobr> | whether to try to symbolize the profile using the debug symbol index
-| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format.
+| <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format. Ignored if --symbolize is false.
+| <nobr>--output-format</nobr> | output format for the symbolized profile. "pprof" (default) writes a pprof protobuf; "perfetto" writes a standalone Perfetto trace (.pftrace) with PerfSample packets; "fxt" writes the same packets in FXT BlobType::Perfetto records so it can be concatenated with an `ffx trace` .fxt. For "perfetto" and "fxt" the raw unsymbolized capture is also kept at <output stem>.raw.fxt so the other container can be produced offline with `ffx profiler symbolize`. Ignored if --symbolize is false.
 | <nobr>--color-output</nobr> | if true, include color codes in output. Defaults to true if terminal output is detected, else false
 | <nobr>--print-stats</nobr> | print stats to stdout
 
@@ -15549,7 +15552,7 @@ Symbolize a previously-recorded profile that was not symbolized.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx profiler symbolize [--pprof-conversion <pprof-conversion>] input output
+Usage:  ffx profiler symbolize [--pprof-conversion <pprof-conversion>] [--output-format <output-format>] input output
 
 ```
 
@@ -15557,6 +15560,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--pprof-conversion</nobr> | if false, output the raw symbolized sample file instead of attempting to convert to the pprof format.
+| <nobr>--output-format</nobr> | output format for the symbolized profile. "pprof" (default) writes a pprof protobuf; "perfetto" writes a standalone Perfetto trace (.pftrace) with PerfSample packets; "fxt" writes the same packets in FXT BlobType::Perfetto records so it can be concatenated with an `ffx trace` .fxt.
 
 
 
