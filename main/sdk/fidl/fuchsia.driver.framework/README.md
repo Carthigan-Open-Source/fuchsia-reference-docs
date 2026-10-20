@@ -56,6 +56,61 @@ lifecycle hooks to the driver. The connection for this protocol is established t
 of all dispatchers belonging to this driver.</p>
 
 
+### HealthCheck {#Driver.HealthCheck}
+
+<p>Requests the driver to perform a self-diagnostic check.</p>
+<p>The Driver Host never issues <code>HealthCheck</code> between <code>Driver.Suspend</code> and
+the completion of <code>Driver.Resume</code>, answering
+<code>HealthCheckError.INVALID_STATE</code> itself while the driver is suspended or
+transitioning power states.</p>
+
+
+
+#### Request {#Driver.HealthCheck_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#HealthCheckRequest'>HealthCheckRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Driver.HealthCheck_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Health_HealthCheck_Result'>Health_HealthCheck_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### OnHealthAlert {#Driver.OnHealthAlert}
+
+<p>Proactively emitted by the driver when it detects an asynchronous
+self-fault or suspects an upstream/downstream neighbor.</p>
+
+
+
+
+#### Response {#Driver.OnHealthAlert_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>alert</code></td>
+            <td>
+                <code><a class='link' href='#HealthAlert'>HealthAlert</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Resume {#Driver.Resume}
 
 <p>Returns when the driver has resumed the hardware.
@@ -558,17 +613,17 @@ values must be the same type.</p>
 &lt;EMPTY&gt;
 
 ### Driver_Resume_Response  {#Driver_Resume_Response data-text="Driver_Resume_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=68)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=70)*
 
 &lt;EMPTY&gt;
 
 ### Driver_Start_Response  {#Driver_Start_Response data-text="Driver_Start_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=35)*
 
 &lt;EMPTY&gt;
 
 ### Driver_Suspend_Response  {#Driver_Suspend_Response data-text="Driver_Suspend_Response"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=53)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=55)*
 
 &lt;EMPTY&gt;
 
@@ -2316,7 +2371,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Resume_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Resume_Result data-text="Driver_Resume_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=68)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=70)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Resume_Result.response">
@@ -2346,7 +2401,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Start_Result data-text="Driver_Start_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=33)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=35)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Start_Result.response">
@@ -2376,7 +2431,7 @@ the Selector to be considered valid.</p>
 </table>
 
 ### Driver_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Driver_Suspend_Result data-text="Driver_Suspend_Result"}
-*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=53)*
+*Defined in [fuchsia.driver.framework/driver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Driver_Suspend_Result.response">
