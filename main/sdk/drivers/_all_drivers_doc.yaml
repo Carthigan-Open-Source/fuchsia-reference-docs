@@ -875,15 +875,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: qemu-riscv64
-  path: //src/devices/board/drivers/qemu-riscv64
-  short_description: QEMU RISCV64 board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: sherlock-component
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
@@ -915,6 +906,15 @@ drivers_documentation:
   name: vim3-dml
   path: //src/devices/board/drivers/vim3-dml
   short_description: Vim3 DML board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: virt
+  path: //src/devices/board/drivers/virt
+  short_description: QEMU virt board driver
   supported_system_configurations: []
 - areas:
   - Board
@@ -1651,15 +1651,6 @@ drivers_documentation:
   name: aml-uart
   path: //src/devices/serial/drivers/aml-uart
   short_description: AMLogic serial driver
-  supported_system_configurations: []
-- areas:
-  - UART
-  families: []
-  manufacturer: Synopsys
-  models: []
-  name: dw-apb-uart
-  path: //src/devices/serial/drivers/dw-apb-uart
-  short_description: DesignWare APB serial driver
   supported_system_configurations: []
 - areas:
   - Misc
