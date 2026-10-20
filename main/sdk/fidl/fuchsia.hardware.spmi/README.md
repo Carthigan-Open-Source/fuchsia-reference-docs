@@ -426,7 +426,7 @@ The client may retry the operation after a NACK was sent for instance due to a p
 ### ControllerInfo  {#ControllerInfo data-text="ControllerInfo"}
 
 
-*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=36)*
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=38)*
 <p><code>ControllerInfo</code> is passed to SPMI controller drivers via metadata.</p>
 
 <table>
@@ -558,12 +558,21 @@ defaults to 1 byte.</p>
             <td><p>A human-readable name for this sub-target. Optional.</p>
 </td>
         </tr>
+        <tr id="SubTargetInfo.global_id">
+<td><h3 id="SubTargetInfo.global_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>global_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Globally unique ID across all SPMI sub-targets. Required.</p>
+</td>
+        </tr>
 </table>
 
 ### TargetInfo  {#TargetInfo data-text="TargetInfo"}
 
 
-*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=23)*
+*Defined in [fuchsia.hardware.spmi/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spmi/metadata.fidl;l=25)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
