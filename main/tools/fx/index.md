@@ -110,6 +110,7 @@ Command | Category | Description
 [shell](cmd/shell.md) | [Device management](device_management/README.md) | start a remote interactive shell in the target device
 [ssh](cmd/ssh.md) | [Device management](device_management/README.md) | invoke ssh with the ssh keys and configuration for Fuchsia devices.
 [status](cmd/status.md) | [Other](other/README.md) | print relevant information about the developer setup
+[sync](cmd/sync.md) | [Source tree](source_tree/README.md) | Bootstrap and synchronize local dependencies for a Fuchsia git checkout
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree/README.md) | Sync the local Fuchsia source tree to a given state
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! deprecated alias for fx log
 [test](cmd/test.md) | [Test](test/README.md) | Entry point for all Fuchsia tests (host, target, and end-to-end)

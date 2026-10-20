@@ -11,6 +11,8 @@ toc:
   path: /reference/tools/fx/cmd/lint.md
 - title: "rfc"
   path: /reference/tools/fx/cmd/rfc.md
+- title: "sync"
+  path: /reference/tools/fx/cmd/sync.md
 - title: "sync-to"
   path: /reference/tools/fx/cmd/sync-to.md
 - title: "worktree"

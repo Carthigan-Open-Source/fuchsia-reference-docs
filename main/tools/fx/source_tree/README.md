@@ -8,6 +8,7 @@ Command | Description
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.
 [lint](../cmd/lint.md) | runs static analysis checks on modified files via SHAC
 [rfc](../cmd/rfc.md) | Scaffold new RFCs
+[sync](../cmd/sync.md) | Bootstrap and synchronize local dependencies for a Fuchsia git checkout
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [worktree](../cmd/worktree.md) | Manage Fuchsia worktrees
 [bazel2gn](../cmd/bazel2gn.md) | Syncs BUILD.gn and BUILD.bazel for targets that are dual-building in both.
