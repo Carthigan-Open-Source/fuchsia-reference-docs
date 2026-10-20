@@ -18727,7 +18727,7 @@ Flash subcommand
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target fastboot flash [-S <max-download-size>] partition file
+Usage:  ffx target fastboot flash [-S <max-download-size>] [--streaming-flash <streaming-flash>] partition file
 
 ```
 
@@ -18735,6 +18735,7 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-S, --max-download-size</nobr> | overriding the maximum download size
+| <nobr>--streaming-flash</nobr> | use streaming fastboot flash if supported by the device
 
 
 
@@ -18873,7 +18874,7 @@ Flash an image to a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [manifest_path]
+Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [--streaming-flash <streaming-flash>] [manifest_path]
 
 ```
 
@@ -18889,6 +18890,7 @@ __Options__ | &nbsp;
 | <nobr>--skip-verify</nobr> | skip hardware verification. This is dangerous, please be sure the images you are flashing match the device
 | <nobr>--timeout-rate</nobr> | flash timeout rate in mb/second.
 | <nobr>--min-timeout-secs</nobr> | minimum timeout in seconds to wait while flashing per-partition
+| <nobr>--streaming-flash</nobr> | use streaming fastboot flash if supported by the device
 
 
 
