@@ -854,6 +854,13 @@ including within an automated test.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
+        <tr id="ShutdownReason.POWER_LEVEL_TRANSITION_STUCK">
+<td><h3 id="ShutdownReason.POWER_LEVEL_TRANSITION_STUCK" class="add-link hide-from-toc">POWER_LEVEL_TRANSITION_STUCK</h3></td>
+            <td><code>20</code></td>
+            <td><p>The system failed to transition between power levels within the expected time.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 
