@@ -83,7 +83,7 @@ to the screen's color adjustment matrix.</p>
 ### GetMaxAbsoluteBrightness {#Control.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -211,7 +211,7 @@ target brightness will be set.</p>
 
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -236,7 +236,7 @@ This call implements the Hanging Get protocol.</p>
 
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -263,7 +263,7 @@ This call implements the Hanging Get protocol.</p>
 This result is valid for both manual and auto-brightness modes
 and is typically used to show the current brightness on a slider.
 This call implements the Hanging Get protocol.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -287,7 +287,7 @@ This call implements the Hanging Get protocol.</p>
 ## Reader {#Reader}
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=15)*
 <p>Reader provides read-only access to current brightness settings and state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 ### GetMaxAbsoluteBrightness {#Reader.GetMaxAbsoluteBrightness}

@@ -318,7 +318,7 @@ the state is reported as <code>DISABLED</code>.</p>
 <p>Having more than one concurrent call to this method on the same channel
 is an error and will cause the channel to be closed with a
 <code>ZX_ERR_BAD_STATE</code> epitaph.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -739,7 +739,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.lowpan.thread/epskc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/epskc.fidl;l=43)*
 <p>Operational state of the Ephemeral Key Manager.
 See https://openthread.io/reference/group/api-border-agent for more details.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

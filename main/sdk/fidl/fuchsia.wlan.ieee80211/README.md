@@ -136,7 +136,7 @@ or Probe Response frame.</p>
 ### ChannelNumber  {#ChannelNumber data-text="ChannelNumber"}
 *Defined in [fuchsia.wlan.ieee80211/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/channel.fidl;l=36)*
 <p>Channel information consisting of the frequency band and the channel number.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -226,7 +226,7 @@ is received.</p>
 <p>IEEE Std 802.11-2016, 9.4.2.4 - DSSS Parameter Set element
 IEEE Std 802.11-2016, 9.4.2.57 - HT Operation element
 IEEE Std 802.11-2016, 9.4.2.159 - VHT Operation element</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 28</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span>  <span class="fidl-attribute fidl-version">Added: 28</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1458,28 +1458,28 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 <td><h3 id="StatusCode.NO_ACK_FROM_PEER" class="add-link hide-from-toc">NO_ACK_FROM_PEER</h3></td>
             <td><code>261</code></td>
             <td><p>No 802.11 MAC-level acknowledgment received from peer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="StatusCode.RESPONSE_TIMEOUT">
 <td><h3 id="StatusCode.RESPONSE_TIMEOUT" class="add-link hide-from-toc">RESPONSE_TIMEOUT</h3></td>
             <td><code>262</code></td>
             <td><p>Timed out waiting for management response frame from peer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="StatusCode.UNEXPECTED_RESPONSE">
 <td><h3 id="StatusCode.UNEXPECTED_RESPONSE" class="add-link hide-from-toc">UNEXPECTED_RESPONSE</h3></td>
             <td><code>263</code></td>
             <td><p>Received an unexpected or out-of-sequence response from peer.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="StatusCode.INTERNAL_FAILURE">
 <td><h3 id="StatusCode.INTERNAL_FAILURE" class="add-link hide-from-toc">INTERNAL_FAILURE</h3></td>
             <td><code>264</code></td>
             <td><p>Connect attempt failed due to an unspecified client, driver, or firmware error.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

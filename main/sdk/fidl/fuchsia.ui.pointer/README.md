@@ -87,7 +87,7 @@ events to the newly hovered client on its own channel.</li>
 </ul>
 <p>The position of a pointer event is defined in the context of a viewport,
 situated in the view, identical to <a class='link' href='#MouseSource'>MouseSource</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 ### AcknowledgeEvents {#MouseSourceV2.AcknowledgeEvents}
@@ -304,7 +304,7 @@ are routed to this client's <code>TouchSourceV2</code> channel, preserving the s
 containment boundaries of the Fuchsia UI system.</p>
 <p>The position of a touch event is defined in the context of a viewport,
 situated in the view, identical to <a class='link' href='#TouchSource'>TouchSource</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 ### AcknowledgeEvents {#TouchSourceV2.AcknowledgeEvents}
@@ -1260,7 +1260,7 @@ component boundaries or abstraction layers.</p>
 in flight reach this limit. Clients should send acknowledgments periodically
 (e.g. before reaching the limit, such as within 20 remaining credits) to
 avoid being throttled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="TOUCH_MAX_EVENT">
@@ -1285,7 +1285,7 @@ avoid being throttled.</p>
 in flight reach this limit. Clients should send acknowledgments periodically
 (e.g. before reaching the limit, such as within 20 remaining credits) to
 avoid being throttled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

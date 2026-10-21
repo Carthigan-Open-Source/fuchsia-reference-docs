@@ -714,7 +714,7 @@ Schema specifications.</p>
             <td><p>Dump read results per the Diagnostics FXT
 Schema specifications. This is only supported
 for logs.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

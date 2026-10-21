@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.developer.ffxdaemonlifecycle
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 16</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span>  <span class="fidl-attribute fidl-version">Added: 16</span></div>
 
 
 ## **PROTOCOLS**

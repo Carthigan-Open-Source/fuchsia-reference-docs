@@ -472,14 +472,14 @@ part of the name is more accurate than "override" would be.</p>
 <td><h3 id="PixelFormatModifier.PVR_FBCDC_8X8_V14" class="add-link hide-from-toc">PVR_FBCDC_8X8_V14</h3></td>
             <td><code>10520408729537478690</code></td>
             <td><p>PowerVR Framebuffer Compression (FBCDC / PVRIC) 8x8 tile, V14 (FBCDC v4/v5).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="PixelFormatModifier.PVR_FBCDC_16X4_V14">
 <td><h3 id="PixelFormatModifier.PVR_FBCDC_16X4_V14" class="add-link hide-from-toc">PVR_FBCDC_16X4_V14</h3></td>
             <td><code>10520408729537478695</code></td>
             <td><p>PowerVR Framebuffer Compression (FBCDC / PVRIC) 16x4 tile, V14 (FBCDC v4/v5).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>
@@ -805,7 +805,7 @@ consumer may determine the actual pixel aspect ratio by OOB means.</p>
                     <code>10520408729537478656</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="FORMAT_MODIFIER_VENDOR_QCOM">

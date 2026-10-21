@@ -251,7 +251,7 @@ with scanning and connecting via network selection.</p>
 <p>Forgets a saved network configuration, if one exists. This method will
 automatically trigger a disconnection if the NetworkIdentifier was used to
 establish the current connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -306,7 +306,7 @@ automatically trigger a disconnection if the NetworkConfig was used to
 establish the connection.</p>
 <p>Deprecated in favor of ForgetNetwork, which doesn't require passing in
 a credential when removing the network.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 

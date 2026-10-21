@@ -2658,7 +2658,7 @@ to the other errors defined below.</p>
             <td><code>3</code></td>
             <td><p>The CIG could not be created because the parameters supplied to CreateCig for the CIG or
 for one or more CISes are invalid.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

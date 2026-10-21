@@ -209,7 +209,7 @@ a response as soon as there is a change to the scan state.</p>
 
 ## Hci {#Hci}
 *Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=131)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span></div>
 
 
 ### ConfigureSco {#Hci.ConfigureSco}
@@ -981,7 +981,7 @@ Returns NOT_SUPPORTED if crash dumps are not supported by this vendor.</p>
 Open the HCI protocol to the controller.  This call may block until the
 controller has been initialized.
 Returns ALREADY_BOUND if another client has already connected.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span></div>
 
 
 

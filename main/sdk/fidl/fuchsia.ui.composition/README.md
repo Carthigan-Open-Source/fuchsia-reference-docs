@@ -187,7 +187,7 @@ color or size. It is necessary to call |SetSolidFill| to specify a color and siz
 before a filled rect can be used for rendering. Not doing so will result the
 rectangle having a default size of (0,0) and so it will not show up when rendering.</p>
 <p><code>rect_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -214,7 +214,7 @@ constraints.</p>
 the constraints specified by the backing BufferCollection (i.e. width and height within a
 valid range, etc.)</p>
 <p><code>image_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -484,7 +484,7 @@ subsequent changes to the logical_size will have no effect on the Content size.<
 ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
 destroyed.</p>
 <p><code>viewport_id</code> must satisfy standard <a class='link' href='#ContentId'>ContentId</a> creation constraints.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -680,7 +680,7 @@ rendering. |rect_id| must have been instantiated with a call to
 |CreateFilledRect|. Once released, the ID immediately goes out of scope and is free
 to be used again.</p>
 <p><code>rect_id</code> must refer to a valid, unreleased filled rectangle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -707,7 +707,7 @@ any pending rendering that references the Image is complete.</p>
 reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Image).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -893,7 +893,7 @@ Unlike other resources, Viewports are garbage collected by the system during the
 <p>Despite having a return type, this function is still feed-forward like <a class='link' href='#CreateView'>CreateView</a> and
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewportCreationToken will be returned
 after the presented operations have been executed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1076,7 +1076,7 @@ function on a Transform that already has Content will replace that Content.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
 <p><code>content_id</code> must refer to a valid, unreleased Content object, or 0 to clear.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1181,7 +1181,7 @@ the parent View, the user expects to interact with the child's Content.</p>
 a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
 that are available, please refer to the BlendMode2 enum. If this function is not called,
 the default blendmode is BlendMode2::REPLACE.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span> <span class="fidl-attribute fidl-version">Added: 29</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span> <span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 
 
@@ -1211,7 +1211,7 @@ the default blendmode is BlendMode2::REPLACE.</p>
 a call to |CreateImage| or |CreateFilledRect|. For details on the different blend functions
 that are available, please refer to the BlendMode enum. If this function is not called, then
 the default blendmode is BlendMode::SRC.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1243,7 +1243,7 @@ rendered on the display.</p>
 <p>If this method is not called, the default image destination size is the width and height set
 at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>. The destination size will be affected by scaling if
 <a class='link' href='#SetScale'>SetScale</a> is used on the attached Transform or its parents.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1273,7 +1273,7 @@ successful |CreateImage| call. If an invalid |image_id| is supplied, the channel
 closed due to FlatlandError::BAD_OPERATION. This flip will be applied to the Image before
 parent Transform Orientations. If this function is not called, then the default flip value
 is ImageFlip::NONE.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1300,7 +1300,7 @@ is ImageFlip::NONE.</p>
 
 <p>Sets an opacity in linear space to be applied to a flatland image. Opacity values must
 be in the range [0.0, 1.0].</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1336,7 +1336,7 @@ image_height) or if any of the values are negative, this will result in an error
 <p>If this method is not called, the default sample region is the rectangle with origin at
 (0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
 <p><code>image_id</code> must refer to a valid, unreleased Image.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1634,7 +1634,7 @@ that do not conform to these specifications will cause the channel to close.
 The rectangle's top left corner will be at (0, 0) in its transform's coordinate space.
 Hence, its bottom right corner will be at (size.width, size.height).</p>
 <p><code>rect_id</code> must refer to a valid, unreleased filled rectangle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -1771,7 +1771,7 @@ addressed above.</p>
 <p>Transforms are usually sufficient to change how Content is presented. Viewports, however,
 have special properties that are not part of the Transform hierarchy. Those properties can
 be set using this function.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 
 
@@ -3055,7 +3055,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=40)*
 <p>The set of possible blending functions to choose from when determining how an image should
 be composited on top of other images.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3246,7 +3246,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=83)*
 <p>The set of possible image flip functions to choose from when determining how the image texture
 should be displayed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4309,7 +4309,7 @@ a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
             <td><p>Receive touch events that are associated with a View.
 Mutually exclusive with <code>touch_source</code>. Providing both will result in
 a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="ViewBoundProtocols.mouse_source_v2">
@@ -4321,7 +4321,7 @@ a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
             <td><p>Receive mouse events that are associated with a View.
 Mutually exclusive with <code>mouse_source</code>. Providing both will result in
 a <code>FlatlandError.BAD_OPERATION</code> error and channel closure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

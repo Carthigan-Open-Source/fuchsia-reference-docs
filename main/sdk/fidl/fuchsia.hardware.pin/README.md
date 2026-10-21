@@ -366,7 +366,7 @@ Either <code>function</code> or <code>function_name</code> can be specified, but
             </td>
             <td><p>The pin drive strength. Interpretation is controller dependent. Either <code>drive_strength_ua</code>
 or <code>drive_strength</code> can be specified, but not both.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

@@ -31,7 +31,7 @@ avoid blocking their calling thread.</p>
 <p>It is expected that the ZBI items specified by
 <code>zx_system_mexec_payload_get()</code> have not yet been appended to the
 provided data ZBI.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span></div>
 
 
 
@@ -255,7 +255,7 @@ instead is strongly encouraged.</li>
 <p>Asks the device to enter the suspend to RAM (S3) power state.</p>
 <h1>Removal</h1>
 <p>Suspend to RAM is not supported. The server always returns ZX_ERR_NOT_SUPPORTED.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span></div>
 
 
 
@@ -805,7 +805,7 @@ including within an automated test.</p>
 <td><h3 id="ShutdownReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
             <td><code>11</code></td>
             <td><p>The Netstack component is changing versions.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span></div>
 </td>
         </tr>
         <tr id="ShutdownReason.ANDROID_UNEXPECTED_REASON">

@@ -671,7 +671,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 <td><h3 id="RebootReason.NETSTACK_MIGRATION" class="add-link hide-from-toc">NETSTACK_MIGRATION</h3></td>
             <td><code>20</code></td>
             <td><p>The Netstack component is changing versions.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 33</span>  <span class="fidl-attribute fidl-version">Added: 26</span></div>
 </td>
         </tr>
 </table>

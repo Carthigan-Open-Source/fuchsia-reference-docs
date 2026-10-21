@@ -952,7 +952,7 @@ This is a MAC sublayer extension, expected to be used for softmac only.</p>
 
 *Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=161)*
 <p>Firmware RSSI threshold monitoring offload support.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1014,7 +1014,7 @@ with the SAE_HASH_TO_ELEMENT status code.</p>
             </td>
             <td><p>Indicates whether the driver enables PMKSA caching during SAE, in which
 case it will append a new PMKID to the RSNE in the association request.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>

@@ -337,7 +337,7 @@ remains open.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>This method is deprecated: use <code>fuchsia.io/Node.GetToken</code> instead (once it is added).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -589,7 +589,7 @@ time. The token will remain valid for as long as the connection requesting the t
 remains open.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -1869,7 +1869,7 @@ time. The token will remain valid for as long as the connection requesting the t
 remains open.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -2938,7 +2938,7 @@ time. The token will remain valid for as long as the connection requesting the t
 remains open.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 
@@ -3726,7 +3726,7 @@ time. The token will remain valid for as long as the connection requesting the t
 remains open.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 
 
 

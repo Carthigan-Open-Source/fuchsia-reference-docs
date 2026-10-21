@@ -1803,21 +1803,21 @@ Type: <code>uint32</code>
 <td><h3 id="GetDeclarationError.RESOLVE_FAILED" class="add-link hide-from-toc">RESOLVE_FAILED</h3></td>
             <td><code>7</code></td>
             <td><p>The call to resolve the component failed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="GetDeclarationError.PACKAGE_OPEN_FAILED">
 <td><h3 id="GetDeclarationError.PACKAGE_OPEN_FAILED" class="add-link hide-from-toc">PACKAGE_OPEN_FAILED</h3></td>
             <td><code>8</code></td>
             <td><p>Failed to open the component's package.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
         <tr id="GetDeclarationError.PACKAGE_READ_FAILED">
 <td><h3 id="GetDeclarationError.PACKAGE_READ_FAILED" class="add-link hide-from-toc">PACKAGE_READ_FAILED</h3></td>
             <td><code>9</code></td>
             <td><p>Failed to read the component's package.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>
@@ -2113,7 +2113,7 @@ Type: <code>uint32</code>
 <td><h3 id="RouteValidatorError.INSTANCE_NOT_RERESOLVED" class="add-link hide-from-toc">INSTANCE_NOT_RERESOLVED</h3></td>
             <td><code>5</code></td>
             <td><p>The component instance could not be re-resolved.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 33</span></div>
 </td>
         </tr>
 </table>
