@@ -32,12 +32,6 @@ Platform default will be used if unspecified.</td>
 Netstack3.</td>
             <td></td>
         </tr>
-        <tr id="netstack_config_path">
-            <td><code>netstack_config_path</code></td>
-            <td><code>Option<Utf8PathBuf></code></td>
-            <td></td>
-            <td></td>
-        </tr>
         <tr id="netcfg_config_path">
             <td><code>netcfg_config_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>
