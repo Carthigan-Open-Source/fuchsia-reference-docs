@@ -296,7 +296,7 @@ and no response is returned to the remote core.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Globally unique ID across all mailbox channels. Optional.</p>
+            <td><p>Globally unique ID across all mailbox channels. Required.</p>
 </td>
         </tr>
 </table>
