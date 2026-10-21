@@ -27,8 +27,6 @@ toc:
   path: /reference/tools/fx/cmd/dtsfmt.md
 - title: "gen-cargo"
   path: /reference/tools/fx/cmd/gen-cargo.md
-- title: "lint"
-  path: /reference/tools/fx/cmd/lint.md
 - title: "list-owners"
   path: /reference/tools/fx/cmd/list-owners.md
 - title: "min-owners"

@@ -16,7 +16,6 @@ Command | Description
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
 [dtsfmt](../cmd/dtsfmt.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
-[lint](../cmd/lint.md) | DEPRECATED: use `fx lint` instead
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [min-owners](../cmd/min-owners.md) | Suggests a minimal set of code owners to review a commit.
 [pending-commits](../cmd/pending-commits.md) | view commits not yet published to global integration

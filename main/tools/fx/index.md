@@ -185,7 +185,6 @@ Command | Category | Description
 [get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
-[lint](cmd/lint.md) | [Source tree](source_tree/README.md) | DEPRECATED: use `fx lint` instead
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [list-packages](cmd/list-packages.md) | [Build](build/README.md) | List which packages are built.
 [llvm](cmd/llvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Provides a shortcut to the prebuilt Clang / LLVM tools
