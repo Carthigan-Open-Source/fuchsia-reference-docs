@@ -1475,6 +1475,17 @@ drivers_documentation:
   short_description: PCI fake test driver
   supported_system_configurations: []
 - areas:
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pciroot-banjo-adapter
+  path: //src/devices/pci/drivers/pciroot-banjo-adapter
+  short_description: PCI root Banjo adapter driver
+  supported_system_configurations: []
+- areas:
   - Power
   families: []
   manufacturer: AMLogic
