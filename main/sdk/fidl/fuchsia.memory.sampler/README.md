@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Sampler {#Sampler}
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=64)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=66)*
 <p>Interface used to exfiltrate process allocation information.</p>
 
 
@@ -197,12 +197,21 @@ the profiler. The main use case for this map is the symbolization of stack trace
             <td><p>Size (in bytes) of this allocation.</p>
 </td>
         </tr>
+        <tr id="RecordAllocationEvent.sampling_interval_bytes">
+<td><h3 id="RecordAllocationEvent.sampling_interval_bytes" class="add-link hide-from-toc">4</h3></td>
+            <td><code>sampling_interval_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The sampling interval in effect when this allocation was sampled.</p>
+</td>
+        </tr>
 </table>
 
 ### RecordDeallocationEvent  {#RecordDeallocationEvent data-text="RecordDeallocationEvent"}
 
 
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=49)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=51)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -230,7 +239,7 @@ the profiler. The main use case for this map is the symbolization of stack trace
 ### SamplerSetProcessInfoRequest  {#SamplerSetProcessInfoRequest data-text="SamplerSetProcessInfoRequest"}
 
 
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=87)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=89)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -275,7 +284,7 @@ the profiler. The main use case for this map is the symbolization of stack trace
 ## **UNIONS**
 
 ### SamplerDatagram [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SamplerDatagram data-text="SamplerDatagram"}
-*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=57)*
+*Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=59)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
