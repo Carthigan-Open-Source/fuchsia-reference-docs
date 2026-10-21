@@ -113,7 +113,8 @@ or when using the `ZX_THREAD_STATE_DEBUG_REGS` kind without specifying
 `ZX_ERR_INVALID_ARGS`   If the address provided to a DBGBVR register is not
 valid (ie. not addressable from userspace). Also if any value is set for a HW
 breakpoint beyond the number provided by the platform (see above for
-information about retrieving that number).
+information about retrieving that number), or if SVE is supported and
+`ZX_THREAD_STATE_VECTOR_REGS` has a non-monotonic `ffr` mask.
 
 ## See also
 
