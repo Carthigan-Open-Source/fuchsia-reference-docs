@@ -287,47 +287,6 @@ interest is updated with the new minimum interest in the set.</p>
 
 &lt;EMPTY&gt;
 
-## LogStream {#LogStream}
-*Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=44)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### Connect {#LogStream.Connect}
-
-<p>Enables clients to stream all logs stored in the Archivist.
-Expects a datagram or stream socket handle that can be written to.
-If subscribe_to_manifest is used, a stream socket is required,
-otherwise either a stream or datagram socket can be used.</p>
-<p>Logs will be written in the original FXT format with two additional
-arguments appended at the end of the record depending on the options
-passed:</p>
-<pre><code> - `$__moniker`: the moniker of the component that emitted the log.
- - `$__url`: the URL of the component that emitted the log.
- - `$__rolled_out`: the number of logs that were rolled out from the
-   buffer before this one.
-</code></pre>
-
-
-
-#### Request {#LogStream.Connect_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>opts</code></td>
-            <td>
-                <code><a class='link' href='#LogStreamOptions'>LogStreamOptions</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ## Sample {#Sample}
 *Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=162)*
 <p>Configure Archivist to alert you periodically about the state of data
@@ -905,64 +864,6 @@ the current selector.</p>
             <td><p>Whether or not to persist the setting change after disconnection.
 Optional. Defaults to false.</p>
 </td>
-        </tr>
-</table>
-
-### LogStreamOptions  {#LogStreamOptions data-text="LogStreamOptions"}
-
-
-*Defined in [fuchsia.diagnostics/log_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=18)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="LogStreamOptions.mode">
-<td><h3 id="LogStreamOptions.mode" class="add-link hide-from-toc">1</h3></td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
-            </td>
-            <td><p>What logs to stream through this socket.</p>
-</td>
-        </tr>
-        <tr id="LogStreamOptions.include_moniker">
-<td><h3 id="LogStreamOptions.include_moniker" class="add-link hide-from-toc">2</h3></td>
-            <td><code>include_moniker</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether or not to include the moniker in the record arguments.
-Default: false</p>
-</td>
-        </tr>
-        <tr id="LogStreamOptions.include_component_url">
-<td><h3 id="LogStreamOptions.include_component_url" class="add-link hide-from-toc">3</h3></td>
-            <td><code>include_component_url</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether or not to include the component url in the record arguments.
-Default: false</p>
-</td>
-        </tr>
-        <tr id="LogStreamOptions.include_rolled_out">
-<td><h3 id="LogStreamOptions.include_rolled_out" class="add-link hide-from-toc">4</h3></td>
-            <td><code>include_rolled_out</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether or not to include the number of rolled out logs in the record
-arguments.
-Default: false</p>
-</td>
-        </tr>
-        <tr id="LogStreamOptions.subscribe_to_manifest">
-<td><h3 id="LogStreamOptions.subscribe_to_manifest" class="add-link hide-from-toc">5</h3></td>
-            <td><code>subscribe_to_manifest</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
@@ -1679,7 +1580,7 @@ propperties to match.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="COMPONENT_URL_ARG_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=12">COMPONENT_URL_ARG_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/overview.fidl;l=11">COMPONENT_URL_ARG_NAME</a></td>
                     <td><code>$__url</code></td>
                     <td><code>String</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1750,14 +1651,14 @@ canonical selectors we've ecountered.</p>
 </td>
         </tr>
         <tr id="MONIKER_ARG_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=9">MONIKER_ARG_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/overview.fidl;l=8">MONIKER_ARG_NAME</a></td>
                     <td><code>$__moniker</code></td>
                     <td><code>String</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="ROLLED_OUT_ARG_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_stream.fidl;l=15">ROLLED_OUT_ARG_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/overview.fidl;l=14">ROLLED_OUT_ARG_NAME</a></td>
                     <td><code>$__rolled_out</code></td>
                     <td><code>String</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
