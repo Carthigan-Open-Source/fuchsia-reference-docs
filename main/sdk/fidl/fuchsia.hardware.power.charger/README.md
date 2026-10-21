@@ -201,15 +201,15 @@ for a client that set <code>wake_on_max_interval</code>. Omitted otherwise.</li>
 </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=488)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=476)*
 <p>Control interface for mutating charger hardware state.</p>
 <h1>Single-Client Exclusivity (Hardware Driver) vs. Policy Arbitrator</h1>
 <p>On a hardware charger driver, this protocol mutates shared hardware state and admits a single
 active client: while one client is connected, a second connection attempt is closed immediately
 with a <code>ZX_ERR_ALREADY_BOUND</code> epitaph before any request is served. When served by a userspace
 policy arbitrator (such as <code>battery-manager</code>), multiple policy clients may connect concurrently;
-each connection owns an independent vote that is aggregated using minimum selection on limit
-fields and <code>Discharging &gt; Passthrough &gt; Charging</code> precedence on <code>operating_mode</code>.</p>
+each connection owns an independent vote, and for every field the most conservative vote (the
+one that charges least) wins.</p>
 <h1>Connection-Scoped Lifetime (Revert on Close)</h1>
 <p>The <code>Controller</code> channel encodes the lifetime of the constraints applied through it. When the
 client closes the channel (or disconnects unexpectedly), all constraints set during that
@@ -289,9 +289,10 @@ constraints for those fields unchanged.</li>
 <ul>
 <li><code>NOT_SUPPORTED</code>: One or more requested constraints are not adjustable on this
 hardware/arbiter, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
-<li><code>INVALID_ARGS</code>: A requested value is outside the range the hardware can program, or the
-requested <code>operating_mode</code> conflicts with the active power path state (for example,
-requesting <code>OperatingMode::OTG</code> while external input power is online on the same port).</li>
+<li><code>INVALID_ARGS</code>: A requested value cannot be applied (for example, a limit below the
+hardware's lowest programmable step), or the requested <code>operating_mode</code> conflicts with the
+active power path state (for example, requesting <code>OperatingMode::OTG</code> while external input
+power is online on the same port).</li>
 <li><code>IO</code>: Communication failure with the charger hardware (e.g. SPMI transfer failure).</li>
 <li><code>INTERNAL</code>: Internal driver error.</li>
 </ul>
@@ -324,7 +325,7 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=563)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=552)*
 <p>Debug control interface for hardware battery chargers.</p>
 <p>Composes <a class='link' href='#Controller'>Controller</a> without its single-client exclusivity or revert-on-close lifetime, so
 command-line diagnostic utilities (such as <code>batteryutil</code>) and integration tests can apply sticky
@@ -416,9 +417,10 @@ constraints for those fields unchanged.</li>
 <ul>
 <li><code>NOT_SUPPORTED</code>: One or more requested constraints are not adjustable on this
 hardware/arbiter, or the requested <code>operating_mode</code> is absent from <code>Spec.supported_modes</code>.</li>
-<li><code>INVALID_ARGS</code>: A requested value is outside the range the hardware can program, or the
-requested <code>operating_mode</code> conflicts with the active power path state (for example,
-requesting <code>OperatingMode::OTG</code> while external input power is online on the same port).</li>
+<li><code>INVALID_ARGS</code>: A requested value cannot be applied (for example, a limit below the
+hardware's lowest programmable step), or the requested <code>operating_mode</code> conflicts with the
+active power path state (for example, requesting <code>OperatingMode::OTG</code> while external input
+power is online on the same port).</li>
 <li><code>IO</code>: Communication failure with the charger hardware (e.g. SPMI transfer failure).</li>
 <li><code>INTERNAL</code>: Internal driver error.</li>
 </ul>
@@ -522,12 +524,12 @@ requesting <code>OperatingMode::OTG</code> while external input power is online 
 </table>
 
 ### Controller_ClearControl_Response  {#Controller_ClearControl_Response data-text="Controller_ClearControl_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=536)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=525)*
 
 &lt;EMPTY&gt;
 
 ### Controller_SetControl_Response  {#Controller_SetControl_Response data-text="Controller_SetControl_Response"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=510)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=499)*
 
 &lt;EMPTY&gt;
 
@@ -783,17 +785,16 @@ Type: <code>uint32</code>
 ### ControlOptions  {#ControlOptions data-text="ControlOptions"}
 
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=429)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=428)*
 <p>Operational and electrical constraints applicable to the charger converter.</p>
 <p>This is a partial update: only the fields present are applied, and any omitted field leaves the
 corresponding hardware setting unchanged. While the <code>Controller</code> connection remains open, to
 relax or withdraw a previously applied limit, set the field again to the desired value, call
 <a class='link' href='#Controller.ClearControl'>Controller.ClearControl</a> with a mask of fields to withdraw, or close the <code>Controller</code>
 channel to withdraw all constraints and restore driver defaults.</p>
-<p>Values between discrete hardware register steps are rounded in the direction that honors the
-constraint. Ceilings (current and voltage limits) round down, so a value below the lowest
-programmable step is rejected with <code>Error::INVALID_ARGS</code>; the <code>input_voltage_limit_uv</code> floor
-rounds up, so a value below the lowest programmable step is clamped to it.</p>
+<p>When a value falls between discrete hardware steps, or when votes from several clients conflict,
+less charging is preferred. Lower values charge less, except for <code>charge_term_current_ua</code> and
+<code>input_voltage_limit_uv</code>, where higher values do.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -812,9 +813,7 @@ rounds up, so a value below the lowest programmable step is clamped to it.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Active Input Current Limit (ICL) programmed into the input power path, in microamps.
-Values between discrete hardware register steps are rounded down to the nearest
-programmable step so the requested ceiling is never exceeded.</p>
+            <td><p>Input current limit (ICL), in microamps.</p>
 </td>
         </tr>
         <tr id="ControlOptions.charge_current_limit_ua">
@@ -823,9 +822,7 @@ programmable step so the requested ceiling is never exceeded.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Active Fast Charge Current (FCC) regulation limit for the battery, in microamps.
-Values between discrete hardware register steps are rounded down to the nearest
-programmable step so the requested ceiling is never exceeded.</p>
+            <td><p>Fast charge current (FCC) limit for the battery, in microamps.</p>
 </td>
         </tr>
         <tr id="ControlOptions.float_voltage_uv">
@@ -834,11 +831,9 @@ programmable step so the requested ceiling is never exceeded.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Active float (constant voltage / CV) regulation target across the battery, in microvolts
-(bounded by <code>Spec.max_charge_voltage_uv</code>).
-Values between discrete hardware register steps are rounded down to the nearest
-programmable step. Note that writing a float voltage target may cause the hardware charge
-state machine to exit <code>ChargePhase::TOP_OFF</code> and re-evaluate CV regulation.</p>
+            <td><p>Float (CV) regulation voltage for the battery, in microvolts (bounded by
+<code>Spec.max_charge_voltage_uv</code>). Note that writing a float voltage target may cause the
+hardware charge state machine to exit <code>ChargePhase::TOP_OFF</code> and re-evaluate CV regulation.</p>
 </td>
         </tr>
         <tr id="ControlOptions.charge_term_current_ua">
@@ -847,9 +842,8 @@ state machine to exit <code>ChargePhase::TOP_OFF</code> and re-evaluate CV regul
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Active charge termination (top-off / taper cutoff) current threshold, in microamps.
-Values between discrete hardware register steps are rounded down to the nearest
-programmable step.</p>
+            <td><p>Charge termination (top-off / taper cutoff) current threshold, in microamps: when the charge
+current falls to it, the charger ends constant-voltage charging.</p>
 </td>
         </tr>
         <tr id="ControlOptions.input_voltage_limit_uv">
@@ -858,10 +852,8 @@ programmable step.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Minimum input voltage regulation floor (VINDPM), in microvolts, below which the converter
-throttles input current draw to prevent source collapse.
-Values between discrete hardware register steps are rounded up to the nearest programmable
-step so the input voltage never drops below the requested floor.</p>
+            <td><p>Input voltage regulation floor (VINDPM), in microvolts, below which the converter throttles
+input current draw to prevent source collapse.</p>
 </td>
         </tr>
         <tr id="ControlOptions.top_off_duration">
@@ -871,9 +863,7 @@ step so the input voltage never drops below the requested floor.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
             </td>
             <td><p>How long the charger stays in <code>ChargePhase::TOP_OFF</code>, after the charge current falls below
-the termination threshold, before it enters <code>ChargePhase::DONE</code>. A shorter duration charges
-less. Values between discrete hardware register steps are rounded down to the nearest
-programmable step.</p>
+the termination threshold, before it enters <code>ChargePhase::DONE</code>.</p>
 </td>
         </tr>
 </table>
@@ -1362,7 +1352,7 @@ Servers that cannot wake the system omit this field from the effective options r
 </table>
 
 ### Controller_ClearControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ClearControl_Result data-text="Controller_ClearControl_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=536)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=525)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_ClearControl_Result.response">
@@ -1392,7 +1382,7 @@ Servers that cannot wake the system omit this field from the effective options r
 </table>
 
 ### Controller_SetControl_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetControl_Result data-text="Controller_SetControl_Result"}
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=510)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=499)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_SetControl_Result.response">
@@ -1428,11 +1418,11 @@ Servers that cannot wake the system omit this field from the effective options r
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=576)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=565)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="debug">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=577">debug</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=566">debug</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Debug</code>
             </td>
@@ -1441,18 +1431,18 @@ Servers that cannot wake the system omit this field from the effective options r
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=567)*
+*Defined in [fuchsia.hardware.power.charger/charger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=556)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="charger">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=568">charger</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=557">charger</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Charger</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="controller">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=569">controller</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.charger/charger.fidl;l=558">controller</a></td>
             <td>
                 <code>fuchsia.hardware.power.charger/Controller</code>
             </td>
