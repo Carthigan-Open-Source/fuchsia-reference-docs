@@ -4,17 +4,6 @@ Platform configuration options for the network area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="use_unified_binary">
-            <td><code>use_unified_binary</code></td>
-            <td><code>bool</code></td>
-            <td>Controls whether the unified binary for networking should be used.
-
-The unified binary provides space savings for space-constrained
-products, trading off multiple small binaries for one large binary that
-is smaller than the sum of its separate parts thanks to linking
-optimizations.</td>
-            <td></td>
-        </tr>
         <tr id="networking">
             <td><code>networking</code></td>
             <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
