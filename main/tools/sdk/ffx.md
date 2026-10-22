@@ -11877,7 +11877,6 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [add](#ffx_net_if_add) | add interfaces
 | [addr](#ffx_net_if_addr) | commands for updating network interface addresses
-| [bridge](#ffx_net_if_bridge) | creates a bridge between network interfaces
 | [config](#ffx_net_if_config) | get or set interface configuration
 | [disable](#ffx_net_if_disable) | disables a network interface
 | [enable](#ffx_net_if_enable) | enables a network interface
@@ -12033,29 +12032,6 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--ipv6</nobr> | wait for an IPv6 address
-
-
-
-
-
-
-
-
-
-
-#### bridge {#ffx_net_if_bridge}
-
-creates a bridge between network interfaces
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net if bridge [nicid or name:ifname...]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
 
 
 
