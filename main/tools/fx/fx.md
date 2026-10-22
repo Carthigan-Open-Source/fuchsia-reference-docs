@@ -27,6 +27,7 @@ Global fx options: fx [OPTION]  ...
                                    out/.
   -x                               Print commands and their arguments as they are executed.
   -xx                              Print extra logging of the fx tool itself (implies -x)
+  --invoker=INVOKER                Override the command invoker for metrics and logging.
   --enable|disable=FEATURE  Enable or disable a feature (non-persistent). Valid features:
       fxtest_auto_publishes_packages
             (default=enabled, current=enabled)
