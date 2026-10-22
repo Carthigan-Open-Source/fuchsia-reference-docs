@@ -105,7 +105,7 @@ state.</li>
 </table>
 
 ## SensorManager {#SensorManager}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=45)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=54)*
 <p>Interface that manages interactions and the working state of thermal sensors.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -252,17 +252,17 @@ receive the real sensor value.</p>
 ## **STRUCTS**
 
 ### SensorManager_ClearTemperatureOverride_Response  {#SensorManager_ClearTemperatureOverride_Response data-text="SensorManager_ClearTemperatureOverride_Response"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=76)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=85)*
 
 &lt;EMPTY&gt;
 
 ### SensorManager_Connect_Response  {#SensorManager_Connect_Response data-text="SensorManager_Connect_Response"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=91)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
 ### SensorManager_ListSensors_Response  {#SensorManager_ListSensors_Response data-text="SensorManager_ListSensors_Response"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=47)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=56)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -277,7 +277,7 @@ receive the real sensor value.</p>
 </table>
 
 ### SensorManager_SetTemperatureOverride_Response  {#SensorManager_SetTemperatureOverride_Response data-text="SensorManager_SetTemperatureOverride_Response"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=67)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=76)*
 
 &lt;EMPTY&gt;
 
@@ -287,7 +287,7 @@ receive the real sensor value.</p>
 ### ClearTemperatureOverrideError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ClearTemperatureOverrideError data-text="ClearTemperatureOverrideError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=29)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=38)*
 <p>Errors returned from calls to <code>SensorManager.ClearTemperatureOverrideError</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -308,7 +308,7 @@ Type: <code>uint32</code>
 ### ConnectError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectError data-text="ConnectError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=36)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=45)*
 <p>Errors returned from calls to <code>SensorManager.ConnectError</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -334,7 +334,7 @@ Type: <code>uint32</code>
 ### SetTemperatureOverrideError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetTemperatureOverrideError data-text="SetTemperatureOverrideError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=22)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=31)*
 <p>Errors returned from calls to <code>SensorManager.SetTemperatureOverride</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -358,7 +358,7 @@ Type: <code>uint32</code>
 ### SensorInfo  {#SensorInfo data-text="SensorInfo"}
 
 
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=16)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=23)*
 <p>Information about a sensor.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -370,14 +370,16 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.temperature/'>fuchsia.hardware.temperature</a>/<a class='link' href='../fuchsia.hardware.temperature/#SensorName'>SensorName</a></code>
             </td>
-            <td></td>
+            <td><p>Unique board-level sensor name/type identifier (for example, matched by client thermal
+configurations and exposed as <code>thermal_zone&lt;N&gt;/type</code> in Starnix).</p>
+</td>
         </tr>
 </table>
 
 ### SensorManagerConnectRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SensorManagerConnectRequest data-text="SensorManagerConnectRequest"}
 
 
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=85)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=94)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -397,7 +399,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#SensorServer'>SensorServer</a></code>
             </td>
             <td><p>Required.
-The value that is set MUST match the type of sensor.</p>
+Selects which protocol interface (<code>temperature</code> or <code>trippoint</code>) to connect on the sensor.</p>
 </td>
         </tr>
 </table>
@@ -406,7 +408,7 @@ The value that is set MUST match the type of sensor.</p>
 ## **UNIONS**
 
 ### SensorManager_ClearTemperatureOverride_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SensorManager_ClearTemperatureOverride_Result data-text="SensorManager_ClearTemperatureOverride_Result"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=76)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SensorManager_ClearTemperatureOverride_Result.response">
@@ -436,7 +438,7 @@ The value that is set MUST match the type of sensor.</p>
 </table>
 
 ### SensorManager_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SensorManager_Connect_Result data-text="SensorManager_Connect_Result"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=91)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SensorManager_Connect_Result.response">
@@ -466,7 +468,7 @@ The value that is set MUST match the type of sensor.</p>
 </table>
 
 ### SensorManager_ListSensors_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SensorManager_ListSensors_Result data-text="SensorManager_ListSensors_Result"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=47)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=56)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SensorManager_ListSensors_Result.response">
@@ -488,7 +490,7 @@ The value that is set MUST match the type of sensor.</p>
 </table>
 
 ### SensorManager_SetTemperatureOverride_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SensorManager_SetTemperatureOverride_Result data-text="SensorManager_SetTemperatureOverride_Result"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=67)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=76)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SensorManager_SetTemperatureOverride_Result.response">
@@ -518,7 +520,7 @@ The value that is set MUST match the type of sensor.</p>
 </table>
 
 ### SensorServer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SensorServer data-text="SensorServer"}
-*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=10)*
+*Defined in [fuchsia.thermal/sensor_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/sensor_manager.fidl;l=11)*
 <p>The server end for a thermal sensor connection.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
@@ -529,7 +531,19 @@ The value that is set MUST match the type of sensor.</p>
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.hardware.temperature/'>fuchsia.hardware.temperature</a>/<a class='link' href='../fuchsia.hardware.temperature/#Device'>Device</a></code>
             </td>
-            <td></td>
+            <td><p>Connects to the sensor's <code>fuchsia.hardware.temperature.Device</code> protocol.</p>
+</td>
+        </tr>
+        <tr id="SensorServer.trippoint">
+<td><h3 id="SensorServer.trippoint" class="add-link hide-from-toc">2</h3></td>
+            <td><code>trippoint</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.trippoint/'>fuchsia.hardware.trippoint</a>/<a class='link' href='../fuchsia.hardware.trippoint/#TripPoint'>TripPoint</a></code>
+            </td>
+            <td><p>Connects to the sensor's <code>fuchsia.hardware.trippoint.TripPoint</code> protocol.</p>
+<p>Trip point configuration (<code>SetTripPoints</code>, <code>GetTripPointDescriptors</code>, and
+<code>WaitForAnyTripPoint</code>) is shared across all clients connected to the same sensor.</p>
+</td>
         </tr>
 </table>
 
