@@ -640,6 +640,48 @@ TODO(https://fxbug.dev/494673577) Consolidate this API with
         </tr>
 </table>
 
+### RunHealthCheck {#Manager.RunHealthCheck}
+
+<p>Requests the driver bound to the node identified by |moniker| to perform a self-diagnostic
+check.</p>
+<p>|moniker| must exactly match either the node's component moniker (as reported in
+<code>NodeInfo.moniker</code>) or its topological path. If no node matches, the call fails with
+<code>NOT_FOUND</code>; if the matching node does not have a running driver, it fails with
+<code>INVALID_STATE</code>.</p>
+
+
+
+#### Request {#Manager.RunHealthCheck_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#HealthCheckRequest'>HealthCheckRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Manager.RunHealthCheck_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Manager_RunHealthCheck_Result'>Manager_RunHealthCheck_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WaitForBootup {#Manager.WaitForBootup}
 
 <p>Waits for bootup to complete.</p>
@@ -1811,6 +1853,36 @@ start, and the node is no longer running its driver instance.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Manager_RunHealthCheck_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_RunHealthCheck_Result data-text="Manager_RunHealthCheck_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=221)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_RunHealthCheck_Result.response">
+<td><h3 id="Manager_RunHealthCheck_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#HealthCheckResponse'>HealthCheckResponse</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_RunHealthCheck_Result.err">
+<td><h3 id="Manager_RunHealthCheck_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#HealthCheckError'>HealthCheckError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_RunHealthCheck_Result.framework_err">
+<td><h3 id="Manager_RunHealthCheck_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
