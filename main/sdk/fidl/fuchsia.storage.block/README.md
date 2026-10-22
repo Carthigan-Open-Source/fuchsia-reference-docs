@@ -540,7 +540,7 @@ status.</p>
 
 ### CreateVmo {#MapperSession.CreateVmo}
 
-<p>Creates a pager-backed VMO of <code>size</code> bytes associated with <code>key</code>.
+<p>Creates a pager-backed VMO of <code>size</code> bytes and returns its assigned session <code>key</code>.
 Page faults on this VMO are handled directly by the driver mapper.</p>
 
 
@@ -549,12 +549,6 @@ Page faults on this VMO are handled directly by the driver mapper.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>key</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
         <tr>
             <td><code>size</code></td>
             <td>
@@ -1217,10 +1211,18 @@ a partition.</p>
 </table>
 
 ### MapperSession_CreateVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Response data-text="MapperSession_CreateVmo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=588)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=587)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="MapperSession_CreateVmo_Response.key">
+            <td><code>key</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
         <tr id="MapperSession_CreateVmo_Response.vmo">
             <td><code>vmo</code></td>
             <td>
@@ -1629,7 +1631,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_CreateVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Result data-text="MapperSession_CreateVmo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=588)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=587)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_CreateVmo_Result.response">
