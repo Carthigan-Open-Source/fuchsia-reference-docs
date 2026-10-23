@@ -1198,7 +1198,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </table>
 
 ### LeConnectionParameters  {#LeConnectionParameters data-text="LeConnectionParameters"}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=40)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=41)*
 <p>The preferred LE connection parameters of the peer.</p>
 
 <table>
@@ -1230,7 +1230,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </table>
 
 ### Ltk  {#Ltk data-text="Ltk"}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=33)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=34)*
 <p>Represents a LE Long-Term peer key used for link encyrption. The <code>ediv</code> and <code>rand</code>
 fields are zero if distributed using LE Secure Connections pairing.</p>
 
@@ -1268,7 +1268,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 &lt;EMPTY&gt;
 
 ### PeerKey  {#PeerKey data-text="PeerKey"}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=20)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=21)*
 <p>Represents a key that was received from a peer.</p>
 
 <table>
@@ -1733,7 +1733,7 @@ clients drop their tokens.</p>
 ### BondingData  {#BondingData data-text="BondingData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=89)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=90)*
 <p>Represents the bonding data for a single peer.</p>
 
 <table>
@@ -1807,7 +1807,7 @@ clients drop their tokens.</p>
 ### BredrBondData  {#BredrBondData data-text="BredrBondData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=74)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=75)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1846,7 +1846,7 @@ stronger.</p>
 ### HostData  {#HostData data-text="HostData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=114)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=115)*
 <p>Represents persistent local host data.</p>
 
 <table>
@@ -1951,7 +1951,7 @@ LE physical channels.</p>
 ### Identity  {#Identity data-text="Identity"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=136)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=137)*
 <p>Represents the persistent configuration of a single host-subsystem instance. This is used for
 identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
 recall (encrypting link data to peers associated with this identity).</p>
@@ -1984,7 +1984,7 @@ is consistent with that distributed to its bonded peers.</p>
 ### LeBondData  {#LeBondData data-text="LeBondData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=46)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=47)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2669,7 +2669,7 @@ communicated via the peer device.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="LocalKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=29">LocalKey</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=30">LocalKey</a></td>
             <td>
                 <code>fuchsia.bluetooth.sys/Key</code></td>
             <td><p>Represents a locally generated key that is distributed across one or more bonds.</p>
