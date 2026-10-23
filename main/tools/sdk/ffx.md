@@ -5417,7 +5417,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_emu_list) | List running Fuchsia emulators.
 | [screenshot](#ffx_emu_screenshot) | Take a screenshot of the emulator's primary display.
 | [show](#ffx_emu_show) | Show Fuchsia emulator details.
-| [snapshot](#ffx_emu_snapshot) | Save, load and list snapshots of a running Fuchsia emulator.
+| [snapshot](#ffx_emu_snapshot) | Save, load and list snapshots of a Fuchsia emulator.
 | [start](#ffx_emu_start) | Start the Fuchsia emulator.
 | [stop](#ffx_emu_stop) | Shut down a running Fuchsia emulator.
 
@@ -5581,7 +5581,7 @@ __Options__ | &nbsp;
 
 ### snapshot {#ffx_emu_snapshot}
 
-Save, load and list snapshots of a running Fuchsia emulator.
+Save, load and list snapshots of a Fuchsia emulator.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -5596,7 +5596,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
-| [list](#ffx_emu_snapshot_list) | List the snapshots saved for a running Fuchsia emulator.
+| [list](#ffx_emu_snapshot_list) | List the snapshots saved for a Fuchsia emulator.
 | [load](#ffx_emu_snapshot_load) | Restore a running Fuchsia emulator to a previously saved snapshot.
 | [save](#ffx_emu_snapshot_save) | Save a snapshot of a running Fuchsia emulator.
 
@@ -5609,7 +5609,11 @@ __Examples__
   $ ffx emu snapshot save booted
 
 Roll the running emulator back to that snapshot:
-  $ ffx emu snapshot load booted</pre>
+  $ ffx emu snapshot load booted
+
+Stop the emulator, then later resume from the snapshot instead of booting:
+  $ ffx emu stop --persist
+  $ ffx emu start --from-snapshot booted</pre>
 
 
 
@@ -5631,7 +5635,7 @@ instance.</pre>
 
 #### list {#ffx_emu_snapshot_list}
 
-List the snapshots saved for a running Fuchsia emulator.
+List the snapshots saved for a Fuchsia emulator.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -5655,6 +5659,11 @@ ffx emu snapshot list --name fuchsia-emulator</pre>
 
 
 
+__Notes__
+
+* <pre>The emulator does not have to be running. The snapshots of an emulator which
+was stopped with `ffx emu stop --persist` are the ones it can be resumed from
+with `ffx emu start --from-snapshot <snapshot>`.</pre>
 
 
 
@@ -5693,7 +5702,10 @@ since the snapshot was saved, is discarded.
 Connections which the guest had open do not survive a load: an open
 `ffx target ssh` session hangs and has to be started again, while new ffx
 commands reconnect to the emulator on their own. The guest's wall clock goes
-back to the time at which the snapshot was saved.</pre>
+back to the time at which the snapshot was saved.
+
+To resume a stopped emulator from a snapshot, use
+`ffx emu start --from-snapshot <snapshot>` instead.</pre>
 
 
 
@@ -5740,7 +5752,7 @@ Start the Fuchsia emulator.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx emu start [--accel <accel>] [--config <config>] [--dev-config <dev-config>] [--console] [--debugger] [--smp <smp>] [--device <device>] [--device-list] [--dry-run] [--edit] [--enable-snapshots] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [--name <name>] [--no-serial-number] [--net <net>] [--port-map <port-map...>] [--additional-port-forwards <additional-port-forwards...>] [--reuse] [--reuse-with-check] [--stage] [-s <startup-timeout>] [--uefi] [--vbmeta-key <vbmeta-key>] [--vbmeta-key-metadata <vbmeta-key-metadata>] [-V] [product_bundle]
+Usage:  ffx emu start [--accel <accel>] [--config <config>] [--dev-config <dev-config>] [--console] [--debugger] [--smp <smp>] [--device <device>] [--device-list] [--dry-run] [--edit] [--enable-snapshots] [--engine <engine>] [--from-snapshot <from-snapshot>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [--name <name>] [--no-serial-number] [--net <net>] [--port-map <port-map...>] [--additional-port-forwards <additional-port-forwards...>] [--reuse] [--reuse-with-check] [--stage] [-s <startup-timeout>] [--uefi] [--vbmeta-key <vbmeta-key>] [--vbmeta-key-metadata <vbmeta-key-metadata>] [-V] [product_bundle]
 
 ```
 
@@ -5759,6 +5771,7 @@ __Options__ | &nbsp;
 | <nobr>--edit</nobr> | open the user's default editor to modify the command line flags for the emulator.
 | <nobr>--enable-snapshots</nobr> | set up the emulator so that snapshots of its state can be saved and loaded with `ffx emu snapshot`. The disk image is staged in the qcow2 format, which can hold snapshots, and the guest is given a CPU model whose state can be saved. Snapshots are only supported by the "qemu" engine, and cannot be used together with `--uefi`.
 | <nobr>--engine</nobr> | emulation engine to use for this instance. Allowed values are "femu" which is based on Android Emulator, and "qemu" which uses the version of Qemu packaged with Fuchsia. Default is "femu", which can be overridden by running `ffx config set emu.engine <type>`. Engine defaults are overridden to "qemu" in cases of incompatibility (cross cpu or uefi emulation, or snapshots).
+| <nobr>--from-snapshot</nobr> | resume the emulator from the named snapshot, instead of booting it. The snapshot must have been saved with `ffx emu snapshot save` by an emulator with the same name as this instance, which was then stopped with `ffx emu stop --persist`. As with `--reuse`, the stopped instance's image files and configuration are used as they are.
 | <nobr>--gpu</nobr> | GPU acceleration mode. Allowed values are "swiftshader_indirect", "lavapipe", "software", "host", or "auto". Default is "swiftshader_indirect". "host" and "auto" are for experimental use only and are not officially supported by the Fuchsia emulator team; graphics artifacts, test failures and emulator crashes may occur. Note: this is unused when using the "qemu" engine type. See https://developer.android.com/studio/run/emulator-acceleration#command-gpu for details on the available options. This can be overridden by running `ffx config set emu.gpu <type>`.
 | <nobr>-H, --headless</nobr> | run the emulator without a GUI. The guest system may still initialize graphics drivers, but no graphics interface will be presented to the user.
 | <nobr>--hidpi-scaling</nobr> | enable pixel scaling on HiDPI devices. Defaults to true for MacOS, false otherwise.
