@@ -5417,6 +5417,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_emu_list) | List running Fuchsia emulators.
 | [screenshot](#ffx_emu_screenshot) | Take a screenshot of the emulator's primary display.
 | [show](#ffx_emu_show) | Show Fuchsia emulator details.
+| [snapshot](#ffx_emu_snapshot) | Save, load and list snapshots of a running Fuchsia emulator.
 | [start](#ffx_emu_start) | Start the Fuchsia emulator.
 | [stop](#ffx_emu_stop) | Shut down a running Fuchsia emulator.
 
@@ -5578,6 +5579,161 @@ __Options__ | &nbsp;
 
 
 
+### snapshot {#ffx_emu_snapshot}
+
+Save, load and list snapshots of a running Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu snapshot [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [list](#ffx_emu_snapshot_list) | List the snapshots saved for a running Fuchsia emulator.
+| [load](#ffx_emu_snapshot_load) | Restore a running Fuchsia emulator to a previously saved snapshot.
+| [save](#ffx_emu_snapshot_save) | Save a snapshot of a running Fuchsia emulator.
+
+
+__Examples__
+
+
+<pre>Start an emulator which supports snapshots, and save one once it has booted:
+  $ ffx emu start --engine qemu --enable-snapshots
+  $ ffx emu snapshot save booted
+
+Roll the running emulator back to that snapshot:
+  $ ffx emu snapshot load booted</pre>
+
+
+
+__Notes__
+
+* <pre>A snapshot captures the complete state of a running emulator: the guest's
+memory, CPUs, devices and disk.
+
+Snapshots are only supported by the "qemu" engine, and only for emulators
+which were started with `ffx emu start --enable-snapshots`.
+
+Snapshots are stored in the emulator's disk image, which is part of the
+instance's working directory. Use `ffx emu stop --persist` to keep them when
+stopping the emulator; otherwise they are deleted along with the rest of the
+instance.</pre>
+
+
+
+
+#### list {#ffx_emu_snapshot_list}
+
+List the snapshots saved for a running Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu snapshot list [--name <name>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the emulator to list the snapshots of, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu snapshot list
+ffx emu snapshot list --name fuchsia-emulator</pre>
+
+
+
+
+
+
+
+#### load {#ffx_emu_snapshot_load}
+
+Restore a running Fuchsia emulator to a previously saved snapshot.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu snapshot load [--name <name>] snapshot
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the emulator to restore, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu snapshot load booted
+ffx emu snapshot load booted --name fuchsia-emulator</pre>
+
+
+
+__Notes__
+
+* <pre>The current state of the emulator, including any changes made to its disk
+since the snapshot was saved, is discarded.
+
+Connections which the guest had open do not survive a load: an open
+`ffx target ssh` session hangs and has to be started again, while new ffx
+commands reconnect to the emulator on their own. The guest's wall clock goes
+back to the time at which the snapshot was saved.</pre>
+
+
+
+
+#### save {#ffx_emu_snapshot_save}
+
+Save a snapshot of a running Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu snapshot save [--name <name>] snapshot
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the emulator to snapshot, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
+
+
+__Examples__
+
+
+<pre>ffx emu snapshot save booted
+ffx emu snapshot save booted --name fuchsia-emulator</pre>
+
+
+
+__Notes__
+
+* <pre>If a snapshot with the same name already exists, it is replaced.
+
+The emulator is paused while its state is written to disk, which can take
+several seconds.</pre>
+
+
+
+
 ### start {#ffx_emu_start}
 
 Start the Fuchsia emulator.
@@ -5601,7 +5757,7 @@ __Options__ | &nbsp;
 | <nobr>--device-list</nobr> | print the list of available virtual devices.
 | <nobr>--dry-run</nobr> | sets up the emulation configuration, but doesn't stage files or start the emulator. The command line arguments that the current configuration generates will be printed to stdout for review.
 | <nobr>--edit</nobr> | open the user's default editor to modify the command line flags for the emulator.
-| <nobr>--enable-snapshots</nobr> | set up the emulator so that snapshots of its state can be saved and loaded. The disk image is staged in the qcow2 format, which can hold snapshots, and the guest is given a CPU model whose state can be saved. Snapshots are only supported by the "qemu" engine, and cannot be used together with `--uefi`.
+| <nobr>--enable-snapshots</nobr> | set up the emulator so that snapshots of its state can be saved and loaded with `ffx emu snapshot`. The disk image is staged in the qcow2 format, which can hold snapshots, and the guest is given a CPU model whose state can be saved. Snapshots are only supported by the "qemu" engine, and cannot be used together with `--uefi`.
 | <nobr>--engine</nobr> | emulation engine to use for this instance. Allowed values are "femu" which is based on Android Emulator, and "qemu" which uses the version of Qemu packaged with Fuchsia. Default is "femu", which can be overridden by running `ffx config set emu.engine <type>`. Engine defaults are overridden to "qemu" in cases of incompatibility (cross cpu or uefi emulation, or snapshots).
 | <nobr>--gpu</nobr> | GPU acceleration mode. Allowed values are "swiftshader_indirect", "lavapipe", "software", "host", or "auto". Default is "swiftshader_indirect". "host" and "auto" are for experimental use only and are not officially supported by the Fuchsia emulator team; graphics artifacts, test failures and emulator crashes may occur. Note: this is unused when using the "qemu" engine type. See https://developer.android.com/studio/run/emulator-acceleration#command-gpu for details on the available options. This can be overridden by running `ffx config set emu.gpu <type>`.
 | <nobr>-H, --headless</nobr> | run the emulator without a GUI. The guest system may still initialize graphics drivers, but no graphics interface will be presented to the user.
