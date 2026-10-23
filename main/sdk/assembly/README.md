@@ -450,7 +450,9 @@ Amount of memory.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/NetworkingConfig">NetworkingConfig</a></td>
-    <td>Which networking type to use (standard or basic).</td>
+    <td>Networking configuration selection, retained for soft transition of
+out-of-tree product configurations. Both variants now configure the same
+networking bundles.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/OOMBehavior">OOMBehavior</a></td>

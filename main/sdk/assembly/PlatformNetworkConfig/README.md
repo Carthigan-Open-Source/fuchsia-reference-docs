@@ -7,8 +7,8 @@ Platform configuration options for the network area.
         <tr id="networking">
             <td><code>networking</code></td>
             <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
-            <td>Only used to control networking for the `utility` and `minimal`
-feature_set_levels.</td>
+            <td>Only used to enable networking on `utility` `user` builds; all other
+build types and feature set levels determine networking automatically.</td>
             <td></td>
         </tr>
         <tr id="netstack_thread_count">
