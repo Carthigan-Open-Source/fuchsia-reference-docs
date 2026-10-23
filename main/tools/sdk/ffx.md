@@ -4281,6 +4281,7 @@ __Subcommands__ | &nbsp;
 | [doctor](#ffx_driver_doctor) | Diagnose driver binding issues
 | [dump](#ffx_driver_dump) | Dump device tree
 | [enable](#ffx_driver_enable) | Enables the given driver, reverting a disable action.
+| [health-check](#ffx_driver_health-check) | Run an active health check on a bound driver or all bound drivers.
 | [host](#ffx_driver_host) | Commands to interact with driver framework driver hosts.
 | [list](#ffx_driver_list) | List drivers
 | [list-composite-node-specs](#ffx_driver_list-composite-node-specs) | List composite node specs.
@@ -4556,6 +4557,41 @@ __Notes__
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Failed to connect to the driver development service
+
+
+### health-check {#ffx_driver_health-check}
+
+Run an active health check on a bound driver or all bound drivers.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver health-check [-l <level>] [-a] [moniker]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-l, --level</nobr> | health check depth level: ping, fast (default), or deep.
+| <nobr>-a, --all</nobr> | run health checks across all bound driver nodes.
+
+
+
+
+__Examples__
+
+
+<pre>To run a fast health check on the display driver:
+
+    $ driver health-check dev/sys/platform/display --level fast</pre>
+
+
+
+__Notes__
+
+* <pre>Condition ages (for example, last observed 1.5s ago) are only computed when the tool runs on the target; from a host ffx the raw boot-timeline nanoseconds are printed instead.</pre>
+
+
 
 
 ### host {#ffx_driver_host}
