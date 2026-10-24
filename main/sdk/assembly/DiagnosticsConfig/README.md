@@ -4,6 +4,16 @@ Diagnostics configuration options for the diagnostics area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="storage_stall_watchdog_enabled">
+            <td><code>storage_stall_watchdog_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether the debug storage stall watchdog may be armed on non-user builds. Gates the
+`fuchsia.diagnostics.StorageStallWatchdogEnabled` config capability. Only takes effect if
+the board provides the `fuchsia::storage_stall_watchdog` feature and the build type is not
+`user`. Products can set this to false to disable the watchdog.
+Defaults to 'true'.</td>
+            <td></td>
+        </tr>
         <tr id="sampler">
             <td><code>sampler</code></td>
             <td><code><a class='link' href="../SamplerConfig">SamplerConfig</code></td>
