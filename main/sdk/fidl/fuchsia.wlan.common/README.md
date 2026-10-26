@@ -62,38 +62,6 @@ scan (e.g. t=0, t=interval, etc.) is determined by the firmware.</p>
         </tr>
 </table>
 
-### WlanChannel  {#WlanChannel data-text="WlanChannel"}
-*Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=70)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WlanChannel.primary">
-            <td><code>primary</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WlanChannel.cbw">
-            <td><code>cbw</code></td>
-            <td>
-                <code><a class='link' href='#ChannelBandwidth'>ChannelBandwidth</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WlanChannel.secondary80">
-            <td><code>secondary80</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### WlanTxResult  {#WlanTxResult data-text="WlanTxResult"}
 *Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=115)*
 <p>TX status reports are used by the Minstrel rate selection algorithm
@@ -290,46 +258,6 @@ Type: <code>uint32</code>
         <tr id="BssType.PERSONAL">
 <td><h3 id="BssType.PERSONAL" class="add-link hide-from-toc">PERSONAL</h3></td>
             <td><code>4</code></td>
-            <td></td>
-        </tr>
-</table>
-
-### ChannelBandwidth [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth data-text="ChannelBandwidth"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.common/history.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/history.fidl;l=60)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span>  <span class="fidl-attribute fidl-version">Added: 13</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ChannelBandwidth.CBW20">
-<td><h3 id="ChannelBandwidth.CBW20" class="add-link hide-from-toc">CBW20</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="ChannelBandwidth.CBW40">
-<td><h3 id="ChannelBandwidth.CBW40" class="add-link hide-from-toc">CBW40</h3></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr>
-        <tr id="ChannelBandwidth.CBW40BELOW">
-<td><h3 id="ChannelBandwidth.CBW40BELOW" class="add-link hide-from-toc">CBW40BELOW</h3></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr>
-        <tr id="ChannelBandwidth.CBW80">
-<td><h3 id="ChannelBandwidth.CBW80" class="add-link hide-from-toc">CBW80</h3></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr>
-        <tr id="ChannelBandwidth.CBW160">
-<td><h3 id="ChannelBandwidth.CBW160" class="add-link hide-from-toc">CBW160</h3></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr>
-        <tr id="ChannelBandwidth.CBW80P80">
-<td><h3 id="ChannelBandwidth.CBW80P80" class="add-link hide-from-toc">CBW80P80</h3></td>
-            <td><code>6</code></td>
             <td></td>
         </tr>
 </table>

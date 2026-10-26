@@ -443,20 +443,6 @@ asynchronous waits. Otherwise, it returns a boot timestamp from waits.</p>
 </table>
 
 
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="SIGNAL_ACK_INTERRUPT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=10">SIGNAL_ACK_INTERRUPT</a></td>
-                <td>
-                    <code>16777216</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 28</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
-</td>
-        </tr>
-</table>
 
 ## **SERVICES**
 
