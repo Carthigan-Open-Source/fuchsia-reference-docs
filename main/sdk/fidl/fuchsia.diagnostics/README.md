@@ -287,6 +287,37 @@ interest is updated with the new minimum interest in the set.</p>
 
 &lt;EMPTY&gt;
 
+## SaltProvider {#SaltProvider}
+*Defined in [fuchsia.diagnostics/salt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/salt.fidl;l=16)*
+<p>Provides a per-boot random 32-byte salt for deterministic, correlation-preserving
+hashing of sensitive identifiers (such as MAC addresses, BSSIDs, and SSIDs) across
+components in diagnostics logs and Inspect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetSalt {#SaltProvider.GetSalt}
+
+<p>Returns the 32-byte per-boot random salt.</p>
+
+
+
+#### Request {#SaltProvider.GetSalt_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SaltProvider.GetSalt_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SaltProvider_GetSalt_Result'>SaltProvider_GetSalt_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Sample {#Sample}
 *Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=162)*
 <p>Configure Archivist to alert you periodically about the state of data
@@ -528,6 +559,21 @@ string-named properties on a node in a data hierarchy.</p>
 <p>target_properties supports wildcarding, which will match against all properties
 on any node matched by node_path.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SaltProvider_GetSalt_Response  {#SaltProvider_GetSalt_Response data-text="SaltProvider_GetSalt_Response"}
+*Defined in [fuchsia.diagnostics/salt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/salt.fidl;l=18)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SaltProvider_GetSalt_Response.salt">
+            <td><code>salt</code></td>
+            <td>
+                <code>array&lt;uint8,&nbsp;32&gt;</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -1348,6 +1394,28 @@ The size will be in ZX_PROP_VMO_CONTENT_SIZE.</p>
         </tr>
 </table>
 
+### SaltProvider_GetSalt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SaltProvider_GetSalt_Result data-text="SaltProvider_GetSalt_Result"}
+*Defined in [fuchsia.diagnostics/salt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/salt.fidl;l=18)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SaltProvider_GetSalt_Result.response">
+<td><h3 id="SaltProvider_GetSalt_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SaltProvider_GetSalt_Response'>SaltProvider_GetSalt_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SaltProvider_GetSalt_Result.framework_err">
+<td><h3 id="SaltProvider_GetSalt_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### SampleSinkResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleSinkResult data-text="SampleSinkResult"}
 *Defined in [fuchsia.diagnostics/sample.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/sample.fidl;l=48)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1662,6 +1730,16 @@ canonical selectors we've ecountered.</p>
                     <td><code>$__rolled_out</code></td>
                     <td><code>String</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="SALT_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/salt.fidl;l=9">SALT_SIZE</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Length in bytes of the per-boot random salt returned by <a class='link' href='#SaltProvider'>SaltProvider</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
