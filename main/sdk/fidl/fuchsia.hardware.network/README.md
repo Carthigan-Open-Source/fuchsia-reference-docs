@@ -543,6 +543,7 @@ layers.</p>
 <ul>
 <li>response <code>token</code> absent if this port does not participate in power
 management.</li>
+<li>response <code>token</code> must have <code>zx.Rights.DUPLICATE</code>.</li>
 </ul>
 
 
