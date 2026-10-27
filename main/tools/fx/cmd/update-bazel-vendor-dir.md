@@ -3,7 +3,10 @@
 Update the Bazel vendor directory to include all necessary Bazel deps.
 
 ~~~~none
-usage: fx update-bazel-vendor-dir
+usage: fx update-bazel-vendor-dir [--no-build]
+
+Options:
+  --no-build    Do not build prerequisite targets before running `bazel vendor`.
 
 Versions of vendored repositories are based on the content of
 //build/bazel/toplevel.MODULE.bazel. If any of the direct or transitive
