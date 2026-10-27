@@ -435,7 +435,7 @@ frames produced by the stream.</p>
 
 ### SetBufferCollection {#Stream.SetBufferCollection}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 
 
 
@@ -458,7 +458,7 @@ frames produced by the stream.</p>
 identifies this client as a participant in buffer negotiation. If null, identifies this
 client as a non-participant in buffer negotiation. Upon initial connection, the client is a
 non-participant. After registering as a participant, clients must always have an outstanding
-call to WatchBufferCollection to receive tokens from the server so that they are able to
+call to WatchBufferCollection2 to receive tokens from the server so that they are able to
 respond to current and future renegotiation requests.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 
@@ -526,7 +526,7 @@ exceeds the provided resolution.</p>
 
 ### WatchBufferCollection {#Stream.WatchBufferCollection}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span></div>
 
 
 
