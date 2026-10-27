@@ -1643,17 +1643,6 @@ This field is optional and defaults to <code>STRONG</code>.</p>
 component.</p>
 </td>
         </tr>
-        <tr id="Dictionary.from_dictionary">
-<td><h3 id="Dictionary.from_dictionary" class="add-link hide-from-toc">5</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
-</td>
-        </tr>
         <tr id="Dictionary.path">
 <td><h3 id="Dictionary.path" class="add-link hide-from-toc">6</h3></td>
             <td><code>path</code></td>
@@ -1748,17 +1737,6 @@ is required.</p>
             <td><p>Optional. Cannot be set to <code>SameAsTarget</code> if <code>to</code> contains a local
 component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="Directory.from_dictionary">
-<td><h3 id="Directory.from_dictionary" class="add-link hide-from-toc">8</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -1933,17 +1911,6 @@ component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
-        <tr id="Protocol.from_dictionary">
-<td><h3 id="Protocol.from_dictionary" class="add-link hide-from-toc">6</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
-</td>
-        </tr>
 </table>
 
 ### Resolver  {#Resolver data-text="Resolver"}
@@ -1986,17 +1953,6 @@ leading slash and omit a trailing slash, e.g.
 <code>/foo/fuchsia.logger.LogSink</code>. This field is optional.</p>
 </td>
         </tr>
-        <tr id="Resolver.from_dictionary">
-<td><h3 id="Resolver.from_dictionary" class="add-link hide-from-toc">4</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
-</td>
-        </tr>
 </table>
 
 ### Runner  {#Runner data-text="Runner"}
@@ -2037,17 +1993,6 @@ component. This field is optional.</p>
 <code>/svc/{name}</code>, this value will be used. Path should begin with a
 leading slash and omit a trailing slash, e.g.
 <code>/foo/fuchsia.logger.LogSink</code>. This field is optional.</p>
-</td>
-        </tr>
-        <tr id="Runner.from_dictionary">
-<td><h3 id="Runner.from_dictionary" class="add-link hide-from-toc">4</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>
@@ -2103,17 +2048,6 @@ leading slash and omit a trailing slash, e.g.
             <td><p>Optional. Cannot be set to <code>SameAsTarget</code> if <code>to</code> contains a local
 component.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="Service.from_dictionary">
-<td><h3 id="Service.from_dictionary" class="add-link hide-from-toc">5</h3></td>
-            <td><code>from_dictionary</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional. If set, the path to the dictionary routed by <code>from</code> which contains
-the capability. Superseded by <a class='link' href='#Realm.AddRouteFromDictionary'>Realm.AddRouteFromDictionary</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
 </table>

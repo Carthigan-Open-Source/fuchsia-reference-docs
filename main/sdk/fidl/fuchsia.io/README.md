@@ -242,32 +242,6 @@ on the successfully created node.</p>
         </tr>
 </table>
 
-### DeprecatedClone {#Directory.DeprecatedClone}
-
-<p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#Directory.DeprecatedClone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### DeprecatedGetAttr {#Directory.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
@@ -1479,32 +1453,6 @@ status.</p>
         </tr>
 </table>
 
-### DeprecatedClone {#File.DeprecatedClone}
-
-<p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#File.DeprecatedClone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### DeprecatedGetAttr {#File.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
@@ -2664,32 +2612,6 @@ status.</p>
         </tr>
 </table>
 
-### DeprecatedClone {#Node.DeprecatedClone}
-
-<p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#Node.DeprecatedClone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### DeprecatedGetAttr {#Node.DeprecatedGetAttr}
 
 <p>DEPRECATED - Use <code>Node.GetAttributes</code> instead.</p>
@@ -3429,32 +3351,6 @@ status.</p>
             </td>
         </tr>
 </table>
-
-### DeprecatedClone {#Symlink.DeprecatedClone}
-
-<p>DEPRECATED - Use <code>fuchsia.unknown/Cloneable.Clone</code> instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span> <span class="fidl-attribute fidl-version">Deprecated: 27</span> <span class="fidl-attribute fidl-version">Added: 26</span></div>
-
-
-
-#### Request {#Symlink.DeprecatedClone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
 
 ### DeprecatedGetAttr {#Symlink.DeprecatedGetAttr}
 
@@ -7080,20 +6976,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="DIRECTORY_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=17">DIRECTORY_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.io/Directory</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
-        <tr id="FILE_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=69">FILE_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.io/File</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
         <tr id="FLAG_TEMPORARY_AS_NOT_LINKABLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=179">FLAG_TEMPORARY_AS_NOT_LINKABLE</a></td>
             <td><p>Specifies that this object is not linkable. This is only intended to be used in the context of
@@ -7249,13 +7131,6 @@ Values larger than this size are passed in a vmo.</p>
 byte vectors.</p>
 </td>
         </tr>
-        <tr id="NODE_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=293">NODE_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.io/Node</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=283">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td><p>Flags used when opening a node reference must fall within this mask.</p>
@@ -7302,13 +7177,6 @@ byte vectors.</p>
                     <td><code>String</code></td>
             <td><p>The name of the extended attribute accessible via the SELinux context attribute.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
-        <tr id="SYMLINK_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/symlink.fidl;l=11">SYMLINK_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.io/Symlink</code></td>
-                    <td><code>String</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span>  <span class="fidl-attribute fidl-version">Added: 18</span></div>
 </td>
         </tr>
         <tr id="W_STAR_DIR">

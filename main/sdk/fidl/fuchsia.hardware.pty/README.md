@@ -480,14 +480,6 @@ in append mode.</li>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="DEVICE_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=43">DEVICE_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.hardware.pty/Device</code></td>
-                    <td><code>String</code></td>
-            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
         <tr id="EVENT_HANGUP">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=30">EVENT_HANGUP</a></td>
                 <td>

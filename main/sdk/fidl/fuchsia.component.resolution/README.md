@@ -256,18 +256,6 @@ content, and relevant metadata as resolved <code>fuchsia.component.resolution.Re
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Component.url">
-<td><h3 id="Component.url" class="add-link hide-from-toc">1</h3></td>
-            <td><code>url</code></td>
-            <td>
-                <code>string:2083</code>
-            </td>
-            <td><p>The resolved URL of the component.
-This is the canonical URL obtained by the component resolver after
-following redirects and resolving relative paths.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
         <tr id="Component.decl">
 <td><h3 id="Component.decl" class="add-link hide-from-toc">2</h3></td>
             <td><code>decl</code></td>

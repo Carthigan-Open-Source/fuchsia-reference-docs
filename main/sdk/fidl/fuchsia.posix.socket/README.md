@@ -18919,14 +18919,6 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="DATAGRAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=746">DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.posix.socket/DatagramSocket</code></td>
-                    <td><code>String</code></td>
-            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
         <tr id="FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=742">FAST_UDP_WAIT_MANY_MAXIMUM_ITEMS</a></td>
                 <td>
@@ -18996,22 +18988,6 @@ for errors on the zircon socket in the same call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
-        </tr>
-        <tr id="STREAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=915">STREAM_SOCKET_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.posix.socket/StreamSocket</code></td>
-                    <td><code>String</code></td>
-            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
-        </tr>
-        <tr id="SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=846">SYNCHRONOUS_DATAGRAM_SOCKET_PROTOCOL_NAME</a></td>
-                    <td><code>fuchsia.posix.socket/SynchronousDatagramSocket</code></td>
-                    <td><code>String</code></td>
-            <td><p>Legacy protocol name. Use the generated discoverable protocol name instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 29</span></div>
-</td>
         </tr>
         <tr id="USER_SIGNAL_0">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=17">USER_SIGNAL_0</a></td>
