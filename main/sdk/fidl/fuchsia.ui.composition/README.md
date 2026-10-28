@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=107)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=109)*
 
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
@@ -2805,7 +2805,7 @@ general use. Misuse of this API can negatively impact system performance and sta
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=115)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
@@ -3967,7 +3967,7 @@ Screenshot.</p>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 25</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 25</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 </td>
         </tr>
         <tr id="RegisterBufferCollectionArgs.usage">
@@ -4006,13 +4006,15 @@ it has only the DEFAULT option.</p>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
             <td><p>Flatland participates in the allocation of buffers by setting constraints on the
-BufferCollection referenced by <code>buffer_collection_token</code>. It will not block on buffers
-being allocated until the client creates content using the BufferCollection.</p>
+BufferCollection referenced by <code>buffer_collection_token2</code> (or <code>buffer_collection_token</code>
+prior to its removal). It will not block on buffers being allocated until the client creates
+content using the BufferCollection.</p>
 <p>The buffer collection registered with <code>export_token</code> is available and kept alive as long
 as the client holds a valid <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>. They will be garbage collected
 when all <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>s are closed and all the associated Image resources
 are released.</p>
-<p>Exactly one of <code>buffer_collection_token2</code> / <code>buffer_collection_token</code> must be set.</p>
+<p><code>buffer_collection_token2</code> must be set (or prior to <code>buffer_collection_token</code> removal,
+exactly one of <code>buffer_collection_token2</code> or <code>buffer_collection_token</code> must be set).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
 </td>
         </tr>
@@ -4364,7 +4366,7 @@ equal to 0.</p>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=115)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Allocator_RegisterBufferCollection_Result.response">

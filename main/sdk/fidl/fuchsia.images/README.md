@@ -75,7 +75,7 @@ other party, and re-establish the connection to recover.</p>
 
 ### AddBufferCollection {#ImagePipe2.AddBufferCollection}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 13</span></div>
 
 
 
