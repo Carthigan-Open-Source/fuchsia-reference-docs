@@ -43,6 +43,10 @@ no description</td>
     <td>The source for audio when A2DP source is enabled.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/AndroidRecoveryConfig">AndroidRecoveryConfig</a></td>
+    <td>Details of Android recovery if it is selected.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/ArchivistConfig">ArchivistConfig</a></td>
     <td>Diagnostics configuration options for the archivist configuration area.</td>
 </tr>
