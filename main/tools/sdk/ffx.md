@@ -5417,7 +5417,7 @@ __Subcommands__ | &nbsp;
 | [list](#ffx_emu_list) | List running Fuchsia emulators.
 | [screenshot](#ffx_emu_screenshot) | Take a screenshot of the emulator's primary display.
 | [show](#ffx_emu_show) | Show Fuchsia emulator details.
-| [snapshot](#ffx_emu_snapshot) | Save, load and list snapshots of a Fuchsia emulator.
+| [snapshot](#ffx_emu_snapshot) | Save, load, list and delete snapshots of a Fuchsia emulator.
 | [start](#ffx_emu_start) | Start the Fuchsia emulator.
 | [stop](#ffx_emu_stop) | Shut down a running Fuchsia emulator.
 
@@ -5581,7 +5581,7 @@ __Options__ | &nbsp;
 
 ### snapshot {#ffx_emu_snapshot}
 
-Save, load and list snapshots of a Fuchsia emulator.
+Save, load, list and delete snapshots of a Fuchsia emulator.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -5596,6 +5596,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [delete](#ffx_emu_snapshot_delete) | Delete snapshots of a Fuchsia emulator.
 | [list](#ffx_emu_snapshot_list) | List the snapshots saved for a Fuchsia emulator.
 | [load](#ffx_emu_snapshot_load) | Restore a running Fuchsia emulator to a previously saved snapshot.
 | [save](#ffx_emu_snapshot_save) | Save a snapshot of a running Fuchsia emulator.
@@ -5629,6 +5630,43 @@ Snapshots are stored in the emulator's disk image, which is part of the
 instance's working directory. Use `ffx emu stop --persist` to keep them when
 stopping the emulator; otherwise they are deleted along with the rest of the
 instance.</pre>
+
+
+
+
+#### delete {#ffx_emu_snapshot_delete}
+
+Delete snapshots of a Fuchsia emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu snapshot delete [--all] [--name <name>] [snapshot]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | delete all of the emulator's snapshots.
+| <nobr>--name</nobr> | name of the emulator to delete the snapshot of, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu snapshot delete booted
+  $ ffx emu snapshot delete booted --name fuchsia-emulator
+  $ ffx emu snapshot delete --all</pre>
+
+
+
+__Notes__
+
+* <pre>The emulator does not have to be running. Deleting a snapshot frees the disk
+space which it took up in the emulator's disk image. --all deletes all of the
+emulator's snapshots, and keeps the emulator instance.</pre>
 
 
 
