@@ -20614,6 +20614,7 @@ __Subcommands__ | &nbsp;
 ----------- | ------
 | [connect](#ffx_uart_connect) | Start a background driver daemon to connect to a UART target
 | [disconnect](#ffx_uart_disconnect) | Stop the driver daemon and disconnect from a UART target
+| [doctor](#ffx_uart_doctor) | Diagnose and repair UART connection issues
 | [list](#ffx_uart_list) | List active UART connections
 | [probe](#ffx_uart_probe) | Probe a UART target connection health
 | [status](#ffx_uart_status) | Show real-time connection status and metrics for a UART target
@@ -20686,6 +20687,30 @@ Usage:  ffx uart disconnect
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### doctor {#ffx_uart_doctor}
+
+Diagnose and repair UART connection issues
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx uart doctor [--fix]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--fix</nobr> | automatically fix detected issues where possible
 
 
 
