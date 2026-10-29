@@ -7836,7 +7836,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>client_end:<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 23</span></div>
 </td>
         </tr>
         <tr id="StreamBufferPartialSettings.sysmem2_token">
