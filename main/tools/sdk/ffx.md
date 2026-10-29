@@ -5481,7 +5481,7 @@ Send input events to a running emulator.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx emu input [--name <name>] [subcommand...]
+Usage:  ffx emu input [--name <name>] [--interval <interval>] [subcommand...]
 
 ```
 
@@ -5489,18 +5489,26 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--name</nobr> | name of the emulator instance to send input to, as listed by `ffx emu list`. Defaults to the only running instance.
+| <nobr>--interval</nobr> | time in milliseconds between consecutive key combos. Defaults to 20.
 
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [key](#ffx_emu_input_key) | Press and release keys.
 | [raw](#ffx_emu_input_raw) | Send raw QMP input events, unchanged, in one QMP command.
 
 
 __Examples__
 
 
-<pre>Send raw QMP input events:
-  $ ffx emu input raw '\[&#123;&#123;"type":"rel","data":&#123;&#123;"axis":"x","value":7&#125;&#125;&#125;&#125;]'</pre>
+<pre>Press and release the 'a' key:
+  $ ffx emu input key a
+
+Send raw QMP input events:
+  $ ffx emu input raw '\[&#123;&#123;"type":"rel","data":&#123;&#123;"axis":"x","value":7&#125;&#125;&#125;&#125;]'
+
+Target a specific emulator and slow down the steps:
+  $ ffx emu input --name fuchsia-emulator --interval 100 key a b c</pre>
 
 
 
@@ -5514,6 +5522,55 @@ Only the qemu engine is supported.
 Each step, such as one key press or one key release, becomes one input report
 in the guest. The exception is `raw` key events given by scancode number:
 QEMU sends each of them as its own report.</pre>
+
+
+
+
+#### key {#ffx_emu_input_key}
+
+Press and release keys.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input key [--down <down>] [--up <up>] [--key-duration <key-duration>] [combos...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--down</nobr> | press the keys of this combo without releasing them.
+| <nobr>--up</nobr> | release the keys of this combo, in reverse order, without pressing them.
+| <nobr>--key-duration</nobr> | time in milliseconds between the last press and the first release of a combo. Defaults to 20.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input key a
+  $ ffx emu input key ctrl+alt+delete
+  $ ffx emu input key shift+f10 ret
+  $ ffx emu input key --down shift
+  $ ffx emu input key --up shift</pre>
+
+
+
+__Notes__
+
+* <pre>Each combo is one or more QEMU QKeyCode names joined with '+'. Names are
+case-sensitive and all lowercase, with no aliases: use `a`, not `A`, and `ret`
+for the Enter/Return key. Common names:
+  a..z  0..9  ret  esc  spc  tab  backspace  delete  insert
+  shift  shift_r  ctrl  ctrl_r  alt  alt_r  meta_l  meta_r  menu
+  up  down  left  right  home  end  pgup  pgdn  caps_lock
+  f1..f24  kp_0..kp_9  kp_enter  minus  equal  comma  dot  slash
+All names: https://www.qemu.org/docs/master/interop/qemu-qmp-ref.html#enum-QMP-ui.QKeyCode
+
+The keys of a combo go down in the given order and come back up in reverse
+order. --down and --up send only the presses or only the releases. They can't
+be combined with positional combos or with each other.</pre>
 
 
 
