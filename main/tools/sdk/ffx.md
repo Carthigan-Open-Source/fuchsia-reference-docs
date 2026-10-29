@@ -5414,6 +5414,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [console](#ffx_emu_console) | \[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+| [input](#ffx_emu_input) | Send input events to a running emulator.
 | [list](#ffx_emu_list) | List running Fuchsia emulators.
 | [screenshot](#ffx_emu_screenshot) | Take a screenshot of the emulator's primary display.
 | [show](#ffx_emu_show) | Show Fuchsia emulator details.
@@ -5470,6 +5471,85 @@ ffx emu console fuchsia-emulator --console-type serial</pre>
 
 
 
+
+
+
+
+### input {#ffx_emu_input}
+
+Send input events to a running emulator.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input [--name <name>] [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--name</nobr> | name of the emulator instance to send input to, as listed by `ffx emu list`. Defaults to the only running instance.
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [raw](#ffx_emu_input_raw) | Send raw QMP input events, unchanged, in one QMP command.
+
+
+__Examples__
+
+
+<pre>Send raw QMP input events:
+  $ ffx emu input raw '\[&#123;&#123;"type":"rel","data":&#123;&#123;"axis":"x","value":7&#125;&#125;&#125;&#125;]'</pre>
+
+
+
+__Notes__
+
+* <pre>Events are injected into the emulator's virtual input devices through the
+QEMU Machine Protocol (QMP), so they go through the guest's input drivers.
+Use `print-input-report` on the target to see the resulting reports.
+Only the qemu engine is supported.
+
+Each step, such as one key press or one key release, becomes one input report
+in the guest. The exception is `raw` key events given by scancode number:
+QEMU sends each of them as its own report.</pre>
+
+
+
+
+#### raw {#ffx_emu_input_raw}
+
+Send raw QMP input events, unchanged, in one QMP command.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input raw json
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input raw '\[&#123;&#123;"type":"rel","data":&#123;&#123;"axis":"x","value":7&#125;&#125;&#125;&#125;]'</pre>
+
+
+
+__Notes__
+
+* <pre>The argument is a JSON array of QMP InputEvent objects. It is sent as the
+`events` of one `input-send-event` command. See
+https://www.qemu.org/docs/master/interop/qemu-qmp-ref.html#command-QMP-ui.input-send-event
+
+The guest receives the events as one input report, except key events given by
+scancode number: QEMU sends each of them as its own report.</pre>
 
 
 
