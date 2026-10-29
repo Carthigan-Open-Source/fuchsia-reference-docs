@@ -5489,13 +5489,15 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--name</nobr> | name of the emulator instance to send input to, as listed by `ffx emu list`. Defaults to the only running instance.
-| <nobr>--interval</nobr> | time in milliseconds between consecutive key combos. Defaults to 20.
+| <nobr>--interval</nobr> | time in milliseconds between consecutive key combos, characters and scroll ticks. Defaults to 20.
 
 
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [key](#ffx_emu_input_key) | Press and release keys.
+| [mouse](#ffx_emu_input_mouse) | Send relative mouse events.
 | [raw](#ffx_emu_input_raw) | Send raw QMP input events, unchanged, in one QMP command.
+| [text](#ffx_emu_input_text) | Type printable ASCII text using a US QWERTY layout.
 
 
 __Examples__
@@ -5503,6 +5505,13 @@ __Examples__
 
 <pre>Press and release the 'a' key:
   $ ffx emu input key a
+
+Type text:
+  $ ffx emu input text 'Hello, world!'
+
+Move the mouse and click:
+  $ ffx emu input mouse move --dx 10 --dy -5
+  $ ffx emu input mouse click left
 
 Send raw QMP input events:
   $ ffx emu input raw '\[&#123;&#123;"type":"rel","data":&#123;&#123;"axis":"x","value":7&#125;&#125;&#125;&#125;]'
@@ -5575,6 +5584,190 @@ be combined with positional combos or with each other.</pre>
 
 
 
+#### mouse {#ffx_emu_input_mouse}
+
+Send relative mouse events.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [click](#ffx_emu_input_mouse_click) | Press and release a mouse button.
+| [down](#ffx_emu_input_mouse_down) | Press a mouse button without releasing it.
+| [move](#ffx_emu_input_mouse_move) | Move the mouse by a relative amount, in one report.
+| [scroll](#ffx_emu_input_mouse_scroll) | Scroll the mouse wheel along one axis.
+| [up](#ffx_emu_input_mouse_up) | Release a mouse button.
+
+
+
+
+__Notes__
+
+* <pre>The mouse commands need the virtual device's pointing device to be 'mouse'.
+Check it with `ffx emu show`.</pre>
+
+
+
+
+##### click {#ffx_emu_input_mouse_click}
+
+Press and release a mouse button.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse click [--button-duration <button-duration>] button
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--button-duration</nobr> | time in milliseconds the button is held down. Defaults to 20.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input mouse click left
+  $ ffx emu input mouse click right --button-duration 50</pre>
+
+
+
+
+
+
+
+##### down {#ffx_emu_input_mouse_down}
+
+Press a mouse button without releasing it.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse down button
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input mouse down left</pre>
+
+
+
+
+
+
+
+##### move {#ffx_emu_input_mouse_move}
+
+Move the mouse by a relative amount, in one report.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse move [--dx <dx>] [--dy <dy>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--dx</nobr> | horizontal motion. Positive moves right. Defaults to 0.
+| <nobr>--dy</nobr> | vertical motion. Positive moves down. Defaults to 0.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input mouse move --dx 10 --dy -5</pre>
+
+
+
+
+
+
+
+##### scroll {#ffx_emu_input_mouse_scroll}
+
+Scroll the mouse wheel along one axis.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse scroll [--dy <dy>] [--dx <dx>]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--dy</nobr> | vertical wheel ticks. Positive scrolls up.
+| <nobr>--dx</nobr> | horizontal wheel ticks. Positive scrolls right.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input mouse scroll --dy 3
+  $ ffx emu input mouse scroll --dx -1</pre>
+
+
+
+__Notes__
+
+* <pre>Specify exactly one of --dy and --dx. Each tick is one report.</pre>
+
+
+
+
+##### up {#ffx_emu_input_mouse_up}
+
+Release a mouse button.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input mouse up button
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input mouse up left</pre>
+
+
+
+
+
+
+
 #### raw {#ffx_emu_input_raw}
 
 Send raw QMP input events, unchanged, in one QMP command.
@@ -5607,6 +5800,39 @@ https://www.qemu.org/docs/master/interop/qemu-qmp-ref.html#command-QMP-ui.input-
 
 The guest receives the events as one input report, except key events given by
 scancode number: QEMU sends each of them as its own report.</pre>
+
+
+
+
+#### text {#ffx_emu_input_text}
+
+Type printable ASCII text using a US QWERTY layout.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx emu input text [--key-duration <key-duration>] text
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--key-duration</nobr> | time in milliseconds each key is held down. Defaults to 20.
+
+
+
+
+__Examples__
+
+
+<pre>  $ ffx emu input text 'Hello, world!'</pre>
+
+
+
+__Notes__
+
+* <pre>Only printable ASCII (0x20-0x7E) is accepted. Shift is added where needed.
+Use `ffx emu input key` for keys such as ret or tab.</pre>
 
 
 
