@@ -62,6 +62,15 @@ fields will be ignored and overwritten with the actual values for the thread.
 The buffer must point to a `zx_thread_state_single_step_t` value, which
 may contain either 0 (normal running), or 1 (single stepping enabled).
 
+### ZX_THREAD_STATE_ARM64_SVE
+
+The buffer must point to a `zx_arm64_thread_state_sve_regs_t` structure
+containing the 128-bit SVE predicate registers (`p`) and First Fault
+Register (`ffr`); the low 128 bits of SVE Z0-Z31 are shared with `v` in
+`ZX_THREAD_STATE_VECTOR_REGS`. Supported only on 64-bit ARM platforms
+when `ZX_ARM64_FEATURE_ISA_SVE` is present; returns
+`ZX_ERR_NOT_SUPPORTED` otherwise.
+
 ## Rights
 
 *handle* must be of type `ZX_OBJ_TYPE_THREAD` and have `ZX_RIGHT_READ`.
