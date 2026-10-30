@@ -485,6 +485,16 @@ What should happen if the device runs out-of-memory.</td>
     <td>Options for user page tables the reclamation policy.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/PeriodicCaptureConfig">PeriodicCaptureConfig</a></td>
+    <td>Failed to generate docs for complex PeriodicCaptureConfig enum: b/332348955 or b/436293725
+
+Configuration for periodic memory captures.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/PeriodicCaptureEnabledConfig">PeriodicCaptureEnabledConfig</a></td>
+    <td>Configuration for enabled periodic memory captures.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/PeriodicRtcUpdate">PeriodicRtcUpdate</a></td>
     <td>Failed to generate docs for complex PeriodicRtcUpdate enum: b/332348955 or b/436293725
 

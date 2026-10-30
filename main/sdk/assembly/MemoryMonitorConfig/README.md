@@ -32,6 +32,16 @@ seconds.</td>
 pressure is critical, in seconds.</td>
             <td></td>
         </tr>
+        <tr id="capture_periodically">
+            <td><code>capture_periodically</code></td>
+            <td><code><a class='link' href="../PeriodicCaptureConfig">PeriodicCaptureConfig</code></td>
+            <td>Control whether memory monitor periodically captures memory usage, to
+report it to Cobalt and record it in Inspect.
+
+This is either the string `"disabled"`, or an object containing the
+(optional) delay between periodic captures.</td>
+            <td></td>
+        </tr>
         <tr id="capture_on_pressure_change">
             <td><code>capture_on_pressure_change</code></td>
             <td><code>bool</code></td>
