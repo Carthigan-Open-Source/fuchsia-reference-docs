@@ -2,4 +2,4 @@
 
 Command | Description
 ------- | -----------
-[download-rust-toolchain](../cmd/download-rust-toolchain.md) | Download the Rust toolchain to the latest green build from toolchain.ci
+[download-toolchain](../cmd/download-toolchain.md) | Download prebuilt toolchains (clang, rust) from CI
