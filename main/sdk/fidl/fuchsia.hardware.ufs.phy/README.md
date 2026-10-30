@@ -120,6 +120,11 @@ back any partial changes (best-effort) and remains in its previous state.</li>
 <li><strong>Transitions to <code>POWER_DOWN</code></strong>: Every power-down step is attempted even if an earlier
 step fails, the first error is returned, and the PHY transitions to <code>POWER_DOWN</code>.</li>
 </ul>
+<h2>Reentrancy</h2>
+<p>The UFS driver may call <code>SetPowerState</code> while holding the locks that serialize its own
+UIC traffic (it does so for the <code>ACTIVE</code> and <code>LINK_IDLE</code> votes issued around doorbells and
+interrupts). Implementations must therefore complete <code>SetPowerState</code> without calling back
+into <code>Ufshci</code> (<code>DmeGet</code>/<code>DmeSet</code>); any DME work belongs in <code>Init</code> or <code>PrePowerModeChange</code>.</p>
 
 
 
@@ -252,7 +257,7 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
 &lt;EMPTY&gt;
 
 ### UfsPhy_SetPowerState_Response  {#UfsPhy_SetPowerState_Response data-text="UfsPhy_SetPowerState_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=126)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=133)*
 
 &lt;EMPTY&gt;
 
@@ -442,7 +447,7 @@ unset or false the controller driver only uses link hibernation for system suspe
 </table>
 
 ### UfsPhy_SetPowerState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_SetPowerState_Result data-text="UfsPhy_SetPowerState_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=126)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_SetPowerState_Result.response">
@@ -538,18 +543,18 @@ unset or false the controller driver only uses link hibernation for system suspe
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=129)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=136)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="phy">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=130">phy</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=137">phy</a></td>
             <td>
                 <code>fuchsia.hardware.ufs.phy/UfsPhy</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="inline_crypto">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=131">inline_crypto</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=138">inline_crypto</a></td>
             <td>
                 <code>fuchsia.hardware.inlineencryption/Controller</code>
             </td>
