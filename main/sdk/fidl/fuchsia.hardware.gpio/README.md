@@ -424,14 +424,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="InterruptOptions.WAKEABLE">
-<td><h3 id="InterruptOptions.WAKEABLE" class="add-link hide-from-toc">WAKEABLE</h3></td>
-            <td>1</td>
-            <td><p>The interrupt wakes up the system if the system is suspended.
-Must not be set if system suspend / resume is disabled.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span>  <span class="fidl-attribute fidl-version">Added: 27</span></div>
-</td>
-        </tr>
         <tr id="InterruptOptions.TIMESTAMP_MONO">
 <td><h3 id="InterruptOptions.TIMESTAMP_MONO" class="add-link hide-from-toc">TIMESTAMP_MONO</h3></td>
             <td>2</td>

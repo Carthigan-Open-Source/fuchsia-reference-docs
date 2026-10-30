@@ -511,51 +511,6 @@ monikers must start with "./".</p>
 <p>Offers detailed introspection into component instances under a realm.</p>
 
 
-### ConnectToStorageAdmin {#RealmQuery.ConnectToStorageAdmin}
-
-<p>Connects to the StorageAdmin protocol of a storage declared by an instance.
-Deprecated, use OpenStorageAdmin instead.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span>  <span class="fidl-attribute fidl-version">Added: 11</span></div>
-
-
-
-#### Request {#RealmQuery.ConnectToStorageAdmin_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>storage_name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#name'>name</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>server_end</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#StorageAdmin'>StorageAdmin</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RealmQuery.ConnectToStorageAdmin_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_ConnectToStorageAdmin_Result'>RealmQuery_ConnectToStorageAdmin_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### ConstructNamespace {#RealmQuery.ConstructNamespace}
 
 <p>Constructs the namespace of an instance as determined by its use declarations.
@@ -947,242 +902,6 @@ This function may cause components to be resolved.</p>
         </tr>
 </table>
 
-## StorageAdmin {#StorageAdmin}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=52)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
-
-
-### DeleteAllStorageContents {#StorageAdmin.DeleteAllStorageContents}
-
-<p>Deletes the contents of all the storage. Storage directories are retained so any components
-using storage will be able to continue using it to create new files and directories.
-Returns fuchsia.component.Error::INTERNAL only if no storage at all could be cleared.
-Returns successfully even if some errors happen during the deletion progress.</p>
-
-
-
-#### Request {#StorageAdmin.DeleteAllStorageContents_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#StorageAdmin.DeleteAllStorageContents_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_DeleteAllStorageContents_Result'>StorageAdmin_DeleteAllStorageContents_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
-
-<p>Deletes the contents of the storage for this component. The moniker can be a regular
-moniker (ie, "foo/bar") or a moniker with internal instance IDs (unusual, ie, "foo:0/bar:0").
-Preserves the component's subdirectory itself within the storage backing directory.</p>
-
-
-
-#### Request {#StorageAdmin.DeleteComponentStorage_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#StorageAdmin.DeleteComponentStorage_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Result'>StorageAdmin_DeleteComponentStorage_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetStatus {#StorageAdmin.GetStatus}
-
-<p>Get the current status of the storage.</p>
-
-
-
-#### Request {#StorageAdmin.GetStatus_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#StorageAdmin.GetStatus_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_GetStatus_Result'>StorageAdmin_GetStatus_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ListStorageInRealm {#StorageAdmin.ListStorageInRealm}
-
-<p>Lists the descendant components under the specified realm that use the storage
-capability.
-Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
-|relative_moniker| is malformed.</p>
-
-
-
-#### Request {#StorageAdmin.ListStorageInRealm_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>server_end:<a class='link' href='#StorageIterator'>StorageIterator</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#StorageAdmin.ListStorageInRealm_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_ListStorageInRealm_Result'>StorageAdmin_ListStorageInRealm_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### OpenComponentStorageById {#StorageAdmin.OpenComponentStorageById}
-
-<p>Opens the isolated directory for the given storage ID. The open request will provision
-the storage if it hasn't been already.</p>
-
-
-
-#### Request {#StorageAdmin.OpenComponentStorageById_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>string:64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#StorageAdmin.OpenComponentStorageById_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_OpenComponentStorageById_Result'>StorageAdmin_OpenComponentStorageById_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### OpenStorage {#StorageAdmin.OpenStorage}
-
-<p>Opens the isolated directory for the given component. The open request will provision
-the storage if it hasn't been already.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 25</span></div>
-
-
-
-#### Request {#StorageAdmin.OpenStorage_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_moniker</code></td>
-            <td>
-                <code>string:4096</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>server_end:<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#StorageAdmin.OpenStorage_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_OpenStorage_Result'>StorageAdmin_OpenStorage_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-## StorageIterator {#StorageIterator}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=109)*
-<p>An iterator protocol for returning a set of components using a storage capability. See
-|StorageAdmin.ListStorageInRealm| for more information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
-
-
-### Next {#StorageIterator.Next}
-
-<p>Retrieve the next set of components using the storage capability. The returned monikers
-are relative to the component that declares the storage capability. Returns an empty
-vector after all components have been returned.</p>
-
-
-
-#### Request {#StorageIterator.Next_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#StorageIterator.Next_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>relative_monikers</code></td>
-            <td>
-                <code>vector&lt;string:4096&gt;</code>
-            </td>
-        </tr>
-</table>
-
 ## SystemController {#SystemController}
 *Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=9)*
 <p>An interface implemented by ComponentManager that requests the
@@ -1271,11 +990,6 @@ is exited we expect the system will reboot.</p>
 
 ### LifecycleController_UnresolveInstance_Response  {#LifecycleController_UnresolveInstance_Response data-text="LifecycleController_UnresolveInstance_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=168)*
-
-&lt;EMPTY&gt;
-
-### RealmQuery_ConnectToStorageAdmin_Response  {#RealmQuery_ConnectToStorageAdmin_Response data-text="RealmQuery_ConnectToStorageAdmin_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=333)*
 
 &lt;EMPTY&gt;
 
@@ -1438,31 +1152,6 @@ from it.</p>
             <td>No default</td>
         </tr>
 </table>
-
-### StorageAdmin_DeleteAllStorageContents_Response  {#StorageAdmin_DeleteAllStorageContents_Response data-text="StorageAdmin_DeleteAllStorageContents_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=91)*
-
-&lt;EMPTY&gt;
-
-### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=82)*
-
-&lt;EMPTY&gt;
-
-### StorageAdmin_ListStorageInRealm_Response  {#StorageAdmin_ListStorageInRealm_Response data-text="StorageAdmin_ListStorageInRealm_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=68)*
-
-&lt;EMPTY&gt;
-
-### StorageAdmin_OpenComponentStorageById_Response  {#StorageAdmin_OpenComponentStorageById_Response data-text="StorageAdmin_OpenComponentStorageById_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=75)*
-
-&lt;EMPTY&gt;
-
-### StorageAdmin_OpenStorage_Response  {#StorageAdmin_OpenStorage_Response data-text="StorageAdmin_OpenStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=59)*
-
-&lt;EMPTY&gt;
 
 
 ## **ENUMS**
@@ -1662,41 +1351,6 @@ It will be available in the namespace of the component instance.</p>
             <td><code>3</code></td>
             <td><p>A capability that could be either a <code>use</code> or <code>expose</code> declaration. Used
 in inputs only, for fuzzy matching.</p>
-</td>
-        </tr>
-</table>
-
-### DeletionError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeletionError data-text="DeletionError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=35)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DeletionError.CONNECTION">
-<td><h3 id="DeletionError.CONNECTION" class="add-link hide-from-toc">CONNECTION</h3></td>
-            <td><code>1</code></td>
-            <td><p>There was an error sending a request to the storage provider.</p>
-</td>
-        </tr>
-        <tr id="DeletionError.PROTOCOL">
-<td><h3 id="DeletionError.PROTOCOL" class="add-link hide-from-toc">PROTOCOL</h3></td>
-            <td><code>2</code></td>
-            <td><p>The storage provider returned an error in response to a protocol
-request.</p>
-</td>
-        </tr>
-        <tr id="DeletionError.NONE_AVAILABLE">
-<td><h3 id="DeletionError.NONE_AVAILABLE" class="add-link hide-from-toc">NONE_AVAILABLE</h3></td>
-            <td><code>3</code></td>
-            <td><p>There was no storage available for deletion.</p>
-</td>
-        </tr>
-        <tr id="DeletionError.UNSUPPORTED">
-<td><h3 id="DeletionError.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
-            <td><code>4</code></td>
-            <td><p>This call is not supported.</p>
 </td>
         </tr>
 </table>
@@ -2165,42 +1819,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### StatusError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusError data-text="StatusError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=17)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="StatusError.PROVIDER">
-<td><h3 id="StatusError.PROVIDER" class="add-link hide-from-toc">PROVIDER</h3></td>
-            <td><code>1</code></td>
-            <td><p>The storage provider returned an error to a request or the connection
-to the provider unexpectedly closed.</p>
-</td>
-        </tr>
-        <tr id="StatusError.RESPONSE_INVALID">
-<td><h3 id="StatusError.RESPONSE_INVALID" class="add-link hide-from-toc">RESPONSE_INVALID</h3></td>
-            <td><code>2</code></td>
-            <td><p>Information returned by the storage provider appears to be invalid.</p>
-</td>
-        </tr>
-        <tr id="StatusError.STATUS_UNKNOWN">
-<td><h3 id="StatusError.STATUS_UNKNOWN" class="add-link hide-from-toc">STATUS_UNKNOWN</h3></td>
-            <td><code>3</code></td>
-            <td><p>A call to the storage provider succeeded, but it returned unexpectedly
-empty data.</p>
-</td>
-        </tr>
-        <tr id="StatusError.UNSUPPORTED">
-<td><h3 id="StatusError.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
-            <td><code>4</code></td>
-            <td><p>This call is not supported.</p>
-</td>
-        </tr>
-</table>
-
 ### StopError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StopError data-text="StopError"}
 Type: <code>uint32</code>
 
@@ -2567,33 +2185,6 @@ including the collection name if the component is a child.</p>
         </tr>
 </table>
 
-### StorageStatus  {#StorageStatus data-text="StorageStatus"}
-
-
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=120)*
-<p>Metadata about status of the storage</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageStatus.total_size">
-<td><h3 id="StorageStatus.total_size" class="add-link hide-from-toc">1</h3></td>
-            <td><code>total_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageStatus.used_size">
-<td><h3 id="StorageStatus.used_size" class="add-link hide-from-toc">2</h3></td>
-            <td><code>used_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **UNIONS**
 
@@ -2870,28 +2461,6 @@ including the collection name if the component is a child.</p>
         </tr>
 </table>
 
-### RealmQuery_ConnectToStorageAdmin_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmQuery_ConnectToStorageAdmin_Result data-text="RealmQuery_ConnectToStorageAdmin_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=333)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RealmQuery_ConnectToStorageAdmin_Result.response">
-<td><h3 id="RealmQuery_ConnectToStorageAdmin_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RealmQuery_ConnectToStorageAdmin_Response'>RealmQuery_ConnectToStorageAdmin_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="RealmQuery_ConnectToStorageAdmin_Result.err">
-<td><h3 id="RealmQuery_ConnectToStorageAdmin_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ConnectToStorageAdminError'>ConnectToStorageAdminError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### RealmQuery_ConstructNamespace_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmQuery_ConstructNamespace_Result data-text="RealmQuery_ConstructNamespace_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=313)*
 <table>
@@ -3112,138 +2681,6 @@ including the collection name if the component is a child.</p>
         </tr>
 </table>
 
-### StorageAdmin_DeleteAllStorageContents_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteAllStorageContents_Result data-text="StorageAdmin_DeleteAllStorageContents_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=91)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_DeleteAllStorageContents_Result.response">
-<td><h3 id="StorageAdmin_DeleteAllStorageContents_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_DeleteAllStorageContents_Response'>StorageAdmin_DeleteAllStorageContents_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_DeleteAllStorageContents_Result.err">
-<td><h3 id="StorageAdmin_DeleteAllStorageContents_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DeletionError'>DeletionError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=82)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_DeleteComponentStorage_Result.response">
-<td><h3 id="StorageAdmin_DeleteComponentStorage_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Response'>StorageAdmin_DeleteComponentStorage_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_DeleteComponentStorage_Result.err">
-<td><h3 id="StorageAdmin_DeleteComponentStorage_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### StorageAdmin_GetStatus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_GetStatus_Result data-text="StorageAdmin_GetStatus_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=85)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_GetStatus_Result.response">
-<td><h3 id="StorageAdmin_GetStatus_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageStatus'>StorageStatus</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_GetStatus_Result.err">
-<td><h3 id="StorageAdmin_GetStatus_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#StatusError'>StatusError</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### StorageAdmin_ListStorageInRealm_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_ListStorageInRealm_Result data-text="StorageAdmin_ListStorageInRealm_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=68)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_ListStorageInRealm_Result.response">
-<td><h3 id="StorageAdmin_ListStorageInRealm_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_ListStorageInRealm_Response'>StorageAdmin_ListStorageInRealm_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_ListStorageInRealm_Result.err">
-<td><h3 id="StorageAdmin_ListStorageInRealm_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### StorageAdmin_OpenComponentStorageById_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_OpenComponentStorageById_Result data-text="StorageAdmin_OpenComponentStorageById_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=75)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_OpenComponentStorageById_Result.response">
-<td><h3 id="StorageAdmin_OpenComponentStorageById_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_OpenComponentStorageById_Response'>StorageAdmin_OpenComponentStorageById_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_OpenComponentStorageById_Result.err">
-<td><h3 id="StorageAdmin_OpenComponentStorageById_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### StorageAdmin_OpenStorage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_OpenStorage_Result data-text="StorageAdmin_OpenStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=59)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="StorageAdmin_OpenStorage_Result.response">
-<td><h3 id="StorageAdmin_OpenStorage_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StorageAdmin_OpenStorage_Response'>StorageAdmin_OpenStorage_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="StorageAdmin_OpenStorage_Result.err">
-<td><h3 id="StorageAdmin_OpenStorage_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 
 ## **CONSTANTS**
@@ -3270,18 +2707,6 @@ in hex notation is 64 characters long.</p>
             <td><p>The maximum length of the human-readable start reason.
 This accounts for StartReason::AccessCapability which can have a length of
 MAX_MONIKER_LENGTH + MAX_NAME_LENGTH + 26 (4222 characters).</p>
-</td>
-        </tr>
-        <tr id="MAX_STORAGE_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=13">MAX_STORAGE_ID_LENGTH</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of a storage instance ID.
-A storage instance ID is a 256-bit UUID, which when encoded
-in hex notation is 64 characters long.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 30</span></div>
 </td>
         </tr>
 </table>
