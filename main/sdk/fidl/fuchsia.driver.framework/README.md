@@ -1048,7 +1048,7 @@ itself.</p>
         </tr>
 </table>
 
-### HealthCheckRequest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthCheckRequest data-text="HealthCheckRequest"}
+### HealthCheckRequest [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthCheckRequest data-text="HealthCheckRequest"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=10)*
@@ -1086,7 +1086,7 @@ sweeps. Recommended: &lt; 10s. Deadline: 2min.</p>
         </tr>
 </table>
 
-### HealthStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthStatus data-text="HealthStatus"}
+### HealthStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HealthStatus data-text="HealthStatus"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.framework/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/health.fidl;l=32)*
@@ -1851,8 +1851,8 @@ absent or empty.</p>
             <td>
                 <code><a class='link' href='#HealthStatus'>HealthStatus</a></code>
             </td>
-            <td><p>Severity of this condition. Consumers treat an omitted or unrecognized
-value as <code>UNHEALTHY</code>, so always set it.</p>
+            <td><p>Severity of this condition. Consumers treat an omitted value as
+<code>UNHEALTHY</code>, so always set it.</p>
 </td>
         </tr>
         <tr id="HealthCondition.reason_code">
