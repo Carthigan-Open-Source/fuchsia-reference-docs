@@ -15,7 +15,7 @@
 
 ### RecordAllocation {#Sampler.RecordAllocation}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -34,7 +34,7 @@
 
 ### RecordDeallocation {#Sampler.RecordDeallocation}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -73,7 +73,7 @@
 ### SetSharedSocket {#Sampler.SetSharedSocket}
 
 <p>Provide a socket for sending allocation records.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -166,7 +166,7 @@ the profiler. The main use case for this map is the symbolization of stack trace
 
 
 *Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=39)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -212,7 +212,7 @@ the profiler. The main use case for this map is the symbolization of stack trace
 
 
 *Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=51)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -285,7 +285,7 @@ the profiler. The main use case for this map is the symbolization of stack trace
 
 ### SamplerDatagram [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SamplerDatagram data-text="SamplerDatagram"}
 *Defined in [fuchsia.memory.sampler/sampler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory.sampler/sampler.fidl;l=59)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SamplerDatagram.record_allocation">
