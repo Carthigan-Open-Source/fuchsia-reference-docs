@@ -36,6 +36,25 @@
         </tr>
 </table>
 
+## BootNotifier {#BootNotifier}
+*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=31)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### OnBootComplete {#BootNotifier.OnBootComplete}
+
+<p>Emitted when the system has finished booting.</p>
+<p>If the system has already finished booting when the client connects, the server will
+immediately emit this event.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+
+#### Response {#BootNotifier.OnBootComplete_Response}
+
+&lt;EMPTY&gt;
+
 ## ConfigOverride {#ConfigOverride}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=360)*
 <p>Manages structured configuration override values for components.</p>
