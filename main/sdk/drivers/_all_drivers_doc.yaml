@@ -764,6 +764,30 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-rust-pci
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-rust-pdev
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
   - USB
   families:
   - generic
