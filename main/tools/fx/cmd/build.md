@@ -112,6 +112,11 @@ optional arguments:
 
   --experimental-tui       Enable terminal UI for monitoring build.
 
+  --summarize-failures     Generate structured reports and a human-readable
+                           summary of unsuccessful build actions upon completion.
+
+  --no-summarize-failures  Disable failure summarization.
+
   --host                   When building with Ninja, an alias for --toolchain=host.
                            When building with Bazel, an alias for --config=host
 
