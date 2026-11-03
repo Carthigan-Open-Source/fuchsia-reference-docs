@@ -426,16 +426,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Telephony
-  families: []
-  manufacturer: Qualcomm
-  models:
-  - EM7565
-  name: qmi-transport
-  path: //src/connectivity/telephony/drivers/qmi-usb-transport
-  short_description: USB QMI telephony driver
-  supported_system_configurations: []
-- areas:
-  - Telephony
   - Test
   families: []
   manufacturer: Sierra Wireless
