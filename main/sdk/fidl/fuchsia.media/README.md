@@ -2722,7 +2722,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=866)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=868)*
 <p>Overview of operation:</p>
 <ol>
 <li>Create</li>
@@ -4726,12 +4726,12 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioCompressedFormatAac  {#AudioCompressedFormatAac data-text="AudioCompressedFormatAac"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=104)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=105)*
 
 &lt;EMPTY&gt;
 
 ### AudioCompressedFormatSbc  {#AudioCompressedFormatSbc data-text="AudioCompressedFormatSbc"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=106)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=107)*
 
 &lt;EMPTY&gt;
 
@@ -4948,7 +4948,7 @@ blocks followed by the number of clear data blocks.</p>
 </table>
 
 ### Parameter  {#Parameter data-text="Parameter"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=34)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=35)*
 <p>Parameter</p>
 <p>Generic parameter.</p>
 <p>We want to minimize use of this generic "Parameter" structure by natively
@@ -4983,7 +4983,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=165)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=166)*
 <p>PcmFormat</p>
 <p>PCM audio format details.</p>
 
@@ -5192,7 +5192,7 @@ encoding) may differ from segment to segment.</p>
 </table>
 
 ### StreamProcessor_RemoveBuffer_Response  {#StreamProcessor_RemoveBuffer_Response data-text="StreamProcessor_RemoveBuffer_Response"}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1983)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1985)*
 
 &lt;EMPTY&gt;
 
@@ -5431,9 +5431,10 @@ displayed.</p>
 </table>
 
 ### VideoUncompressedFormat  {#VideoUncompressedFormat data-text="VideoUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=242)*
-<p>VideoUncompressedFormat</p>
-<p>Uncompressed video format details.</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=241)*
+<p>Legacy uncompressed video format details; prefer
+<code>FormatDetails.image_format</code> (<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ImageFormat'>ImageFormat</a>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5687,7 +5688,7 @@ varies based on input signal and other encoding settings.</p>
 ### AudioBitrateMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioBitrateMode data-text="AudioBitrateMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=94)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=95)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5799,7 +5800,7 @@ Voice/Video chat should use this.</p>
 ### AudioChannelId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId data-text="AudioChannelId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=140)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=141)*
 <p>AudioChannelId</p>
 <p>Used in specifying which audio channel is for which speaker location / type.</p>
 <p>TODO(b/529511595): Do we need/want more channel IDs than this?</p>
@@ -5895,7 +5896,7 @@ Type: <code>uint32</code>
 ### AudioPcmMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode data-text="AudioPcmMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=121)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=122)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6376,7 +6377,7 @@ Type: <code>uint32</code>
 ### StreamError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StreamError data-text="StreamError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=49)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=50)*
 <p>StreamError</p>
 <p>This error code encapsulates various errors that might emanate from a
 StreamProcessor server. It can be sent either as an OnStreamFailed event or
@@ -6450,7 +6451,7 @@ client may try again later if that key becomes available.</p>
 ### VideoColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VideoColorSpace data-text="VideoColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=233)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=234)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 32</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
@@ -6468,7 +6469,7 @@ Type: <code>uint32</code>
 ### AudioCompressedFormatCvsd  {#AudioCompressedFormatCvsd data-text="AudioCompressedFormatCvsd"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=112)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=113)*
 <p>AudioCompressedFormatCvsd contains no fields for now since we will be
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
@@ -6481,7 +6482,7 @@ section 9.2.</p>
 ### AudioCompressedFormatLc3  {#AudioCompressedFormatLc3 data-text="AudioCompressedFormatLc3"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=118)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=119)*
 <p>AudioCompressedFormatLc3 contains no fields. The required parameters
 for setting up the decoder would be embedded as Codec_Specific_Configuration
 (Assigned Numbers section 6.12.5) in <code>FormatDetails.oob_bytes</code>.</p>
@@ -6684,7 +6685,7 @@ decryptor.</li>
 ### FormatDetails  {#FormatDetails data-text="FormatDetails"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=735)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=733)*
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
 (separate instances for input vs. output).</p>
@@ -6744,7 +6745,24 @@ always sent before the first output packet of a new stream).</p>
             <td>
                 <code><a class='link' href='#DomainFormat'>DomainFormat</a></code>
             </td>
-            <td></td>
+            <td><p>Legacy domain-specific format details.</p>
+<p>Deprecated in favor of top-level fields on <code>FormatDetails</code>:</p>
+<ul>
+<li>Uncompressed video: <code>image_format</code>.</li>
+<li>Compressed decoder input: <code>mime_type</code> and <code>oob_bytes</code> (with <code>domain</code>
+left unset).</li>
+<li>Compressed encoder input / output: <code>mime_type</code> and <code>encoder_settings</code>
+on encoder input, and <code>mime_type</code> and <code>oob_bytes</code> on encoder output
+(with <code>domain</code> left unset). Encoders convert structured
+<code>encoder_settings</code> into the format's standard binary configuration in
+<code>oob_bytes</code> on output rather than setting <code>encoder_settings</code> on
+output, since downstream consumers and containers consume standard
+<code>oob_bytes</code>.</li>
+</ul>
+<p>When both a top-level replacement field and <code>domain</code> are set (for
+example, during soft transition bridging), the top-level field is
+authoritative.</p>
+</td>
         </tr>
         <tr id="FormatDetails.pass_through_parameters">
 <td><h3 id="FormatDetails.pass_through_parameters" class="add-link hide-from-toc">5</h3></td>
@@ -6800,6 +6818,30 @@ provided to the decoder. Certain formats like VP9 and AV1 include the encoded pr
 their elementary bitstream so it is possible for those decoders to figure out the profile
 the stream is encoded in. Regardless, clients should provide the encoded profile if
 possible.</p>
+</td>
+        </tr>
+        <tr id="FormatDetails.image_format">
+<td><h3 id="FormatDetails.image_format" class="add-link hide-from-toc">9</h3></td>
+            <td><code>image_format</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ImageFormat'>ImageFormat</a></code>
+            </td>
+            <td><p>Uncompressed video image format (<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ImageFormat'>ImageFormat</a>, for
+encoder input or decoder output).</p>
+<p>Replaces <code>domain.video.uncompressed</code> (<code>VideoUncompressedFormat</code>). Takes
+precedence over <code>domain.video.uncompressed</code> if both are set.</p>
+<p>Any conflict between <code>image_format</code> and the Sysmem-negotiated
+<code>BufferCollectionInfo</code> for the stream's buffers is an error and causes
+the stream (or channel) to fail.</p>
+<p>When creating an encoder (<code>CodecFactory.CreateEncoder</code>), <code>image_format</code>
+may specify partial input requirements (for example, <code>size</code> or
+<code>display_rect</code> while omitting <code>pixel_format</code> or <code>bytes_per_row</code> to be
+negotiated via Sysmem constraints). When conveyed via
+<code>QueueInputFormatDetails</code> or <code>OnOutputFormat</code>, <code>image_format</code> describes
+the complete image format matching the allocated buffers (for linear
+formats, omitting <code>bytes_per_row</code> implies unpadded rows per
+<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ImageFormat.bytes_per_row'>ImageFormat.bytes_per_row</a>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -7197,12 +7239,14 @@ for output data from the stream processor.</p>
 <p>For compressed formats and uncompressed audio, the data in
 [start_offset, start_offset + valid_length_bytes) is the contiguously
 valid data referred to by this packet.</p>
-<p>For uncompressed video frames, FormatDetails is the primary means of
-determining which bytes are relevant.  The offsets in FormatDetails
-are relative to the start_offset here.  The valid_length_bytes must be
-large enough to include the full last line of pixel data, including the
-full line stride of the last line (not just the width in pixels of the
-last line).</p>
+<p>For uncompressed video frames, <code>FormatDetails.image_format</code> (or legacy
+<code>FormatDetails.domain.video.uncompressed</code>) is the primary means of
+determining which bytes are relevant. Plane byte offsets derived from
+<code>FormatDetails.image_format</code> (or legacy <code>FormatDetails</code> plane offsets)
+are relative to <code>start_offset</code>. <code>valid_length_bytes</code> must be large
+enough to include the full last line of pixel data, including the full
+line stride of the last line (not just the width in pixels of the last
+line).</p>
 <p>Despite these being filled out, some uncompressed video buffers are of
 types that are not readable by the CPU.  These fields being here don't
 imply there's any way for the CPU to read an uncompressed frame.</p>
@@ -7859,7 +7903,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings  {#StreamBufferSettings data-text="StreamBufferSettings"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2194)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2196)*
 <p>Deprecated.  Use SetStreamBufferPartialSettings() and
 StreamBufferPartialSettings instead.</p>
 <p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
@@ -8099,7 +8143,7 @@ have a mid-stream format change.</p>
 ### StreamProcessorAddBufferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorAddBufferRequest data-text="StreamProcessorAddBufferRequest"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1747)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1749)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -8228,7 +8272,7 @@ server can close the StreamProcessor server_end.</p>
 ### StreamProcessorOnOutputTimestampHasNoOutputRequest  {#StreamProcessorOnOutputTimestampHasNoOutputRequest data-text="StreamProcessorOnOutputTimestampHasNoOutputRequest"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2178)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=2180)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -8260,7 +8304,7 @@ value.</p>
 ### StreamProcessorParticipateInBufferAllocationRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorParticipateInBufferAllocationRequest data-text="StreamProcessorParticipateInBufferAllocationRequest"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1543)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1545)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -8399,7 +8443,7 @@ buffers so that processing can make progress.</p>
 ### StreamProcessorRemoveBufferRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamProcessorRemoveBufferRequest data-text="StreamProcessorRemoveBufferRequest"}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1958)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1960)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -8603,7 +8647,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCompressedFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCompressedFormat data-text="AudioCompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=84)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=85)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioCompressedFormat.aac">
@@ -8702,7 +8746,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioFormat data-text="AudioFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=211)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=212)*
 <p>AudioFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -8725,7 +8769,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioUncompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioUncompressedFormat data-text="AudioUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=203)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=204)*
 <p>AudioUncompressedFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -8901,7 +8945,7 @@ formats.</p>
 </table>
 
 ### StreamProcessor_RemoveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#StreamProcessor_RemoveBuffer_Result data-text="StreamProcessor_RemoveBuffer_Result"}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1983)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1985)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="StreamProcessor_RemoveBuffer_Result.response">
@@ -8998,7 +9042,7 @@ formats.</p>
 </table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=16)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=17)*
 <p>Value</p>
 <p>Generic "value" for use within generic "Parameter" struct.</p>
 <table>
@@ -9046,7 +9090,7 @@ formats.</p>
 </table>
 
 ### VideoCompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoCompressedFormat data-text="VideoCompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=224)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=225)*
 <p>VideoCompressedFormat</p>
 <p>Compressed video format details.</p>
 <table>
@@ -9064,7 +9108,7 @@ field. Do not reference this field in code.</p>
 </table>
 
 ### VideoFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoFormat data-text="VideoFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=342)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=341)*
 <p>VideoFormat</p>
 <p>Video (compress or uncompressed) format details.  In this context,
 "uncompressed" can include block-based image compression formats that still
@@ -9085,7 +9129,8 @@ permit fairly fast random access to image data.</p>
             <td>
                 <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
         </tr>
 </table>
 
@@ -9311,7 +9356,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_ENCRYPTION_SCHEME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=10">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=11">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
                 <td>
                     <code>100</code>
                 </td>
@@ -9328,7 +9373,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
         <tr id="MAX_INIT_VECTOR_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=9">MAX_INIT_VECTOR_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=10">MAX_INIT_VECTOR_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -9336,7 +9381,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_KEY_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=8">MAX_KEY_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=9">MAX_KEY_ID_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
