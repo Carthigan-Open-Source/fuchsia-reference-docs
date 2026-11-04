@@ -22,6 +22,18 @@ Platform configuration options for the connectivity area.
             <td></td>
             <td></td>
         </tr>
+        <tr id="redact_network_identifiers">
+            <td><code>redact_network_identifiers</code></td>
+            <td><code>\[bool]</code></td>
+            <td>Whether WLAN and Netstack components redact MAC addresses, BSSIDs and
+SSIDs in logs and Inspect by replacing them with per-boot salted
+hashes (the 3-octet vendor OUI prefix of MAC addresses is preserved).
+
+Defaults to `true` on `user` and `userdebug` builds and `false` on
+`eng` builds, where engineers need raw identifiers to cross-reference
+against packet captures. Cannot be disabled on `user` builds.</td>
+            <td></td>
+        </tr>
         <tr id="network">
             <td><code>network</code></td>
             <td><code><a class='link' href="../PlatformNetworkConfig">PlatformNetworkConfig</code></td>
