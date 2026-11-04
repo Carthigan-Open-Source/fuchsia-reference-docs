@@ -53,9 +53,10 @@ changes.</p>
 <p>While this API guarantees that any state returned was a valid network
 state at some point, it does not guarantee observation of every
 intermediate state.</p>
-<p>It is not valid to call <code>Watch</code> concurrently. Calling <code>Watch</code> while
-another call over the same server end is in flight will result in the
-closing the channel.</p>
+<p>Only one call to <code>Watch</code> may be in flight at a time per <code>Monitor</code>
+connection. Calling <code>Watch</code> while another call over the same
+connection is already in flight will result in closing the channel
+with a <code>zx.Status.ALREADY_EXISTS</code> epitaph.</p>
 <ul>
 <li>response a snapshot of current system reachability state.</li>
 </ul>
@@ -96,7 +97,7 @@ closing the channel.</p>
 ### Snapshot  {#Snapshot data-text="Snapshot"}
 
 
-*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=50)*
+*Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=51)*
 <p>Information about network configuration and apparent reachability status
 of external networks.</p>
 
