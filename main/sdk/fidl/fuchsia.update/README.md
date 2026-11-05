@@ -77,11 +77,17 @@ is asserted on the EventPair, e.g. the signal is asserted before the
 EventPair is returned.</li>
 <li>If the commit is pending, no signals are asserted on the EventPair. When the
 system is committed, <code>ZX_USER_SIGNAL_0</code> is asserted on the EventPair.</li>
+<li>If the currently booted system was committed during this boot (as opposed to
+already being committed when booted), <code>ZX_USER_SIGNAL_1</code> is also asserted
+when <code>ZX_USER_SIGNAL_0</code> is asserted.</li>
 <li>If the system fails to commit the currently booted version, the system
 will reboot and terminate the component serving <a class='link' href='#CommitStatusProvider'>CommitStatusProvider</a>,
 which will assert <code>ZX_EVENTPAIR_PEER_CLOSED</code>. At this point, any remaining
 EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 </ul>
+<p>Additional <code>ZX_USER_SIGNAL_&#42;</code> signals may be added in the future; clients must
+filter the observed <code>zx.Signals</code> bitmask for the desired signals rather than
+testing for equality.</p>
 <ul>
 <li>response <code>event</code> an EventPair with rights <code>ZX_RIGHTS_BASIC</code>.</li>
 </ul>
