@@ -14821,7 +14821,7 @@ Construct a product bundle using a platform, product config, and board config.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--bib-set <bib-set...>] [--pib <pib...>] [--output-name <output-name>] [--tuf-keys <tuf-keys>] [--stage] [--developer-overrides <developer-overrides>] [--out <out>] [--auth <auth>] [--zbi-only] [product_config_board_config_combo]
+Usage:  ffx product-bundle create [--platform <platform>] [--product-config <product-config>] [--recovery-product-config <recovery-product-config>] [--board-config <board-config>] [--recovery-board-config <recovery-board-config>] [--bib-set <bib-set...>] [--pib <pib...>] [--output-name <output-name>] [--tuf-keys <tuf-keys>] [--stage] [--developer-overrides <developer-overrides>] [--out <out>] [--auth <auth>] [--zbi-only] [--android <android>] [--android-base-ota <android-base-ota>] [--android-build-prop <android-build-prop...>] [--android-ota-cert <android-ota-cert>] [product_config_board_config_combo]
 
 ```
 
@@ -14842,6 +14842,10 @@ __Options__ | &nbsp;
 | <nobr>--out</nobr> | the location to write the product bundle to.
 | <nobr>--auth</nobr> | authentication method to use.
 | <nobr>--zbi-only</nobr> | only build the ZBI and copy it to the top level of the output directory.
+| <nobr>--android</nobr> | directory to write Android-compatible partition images and an unsigned ota.zip to (requires --tuf-keys, and --android-base-ota or --android-build-prop).
+| <nobr>--android-base-ota</nobr> | base Android ota.zip whose Android build metadata is copied into the generated ota.zip.
+| <nobr>--android-build-prop</nobr> | android build.prop file to derive the Android build metadata of the generated ota.zip from. May be repeated; later files take precedence.
+| <nobr>--android-ota-cert</nobr> | optional PEM X.509 certificate to embed in the ota.zip as META-INF/com/android/otacert.
 
 
 
