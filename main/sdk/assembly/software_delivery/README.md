@@ -29,6 +29,16 @@ available to a product owner
             <td></td>
             <td></td>
         </tr>
+        <tr id="post_commit_gc_earliest_boot_seconds">
+            <td><code>post_commit_gc_earliest_boot_seconds</code></td>
+            <td><code>uint16</code></td>
+            <td>Earliest time, in seconds on the boot timeline (starting at 0), at which pkg-cache will
+trigger garbage collection after the system is committed during that boot. If the commit
+occurs after this time, garbage collection runs immediately. It is skipped if any garbage
+collection already completed during that boot, and it is not retried on later boots if the
+device reboots before it runs. If unset, post-commit garbage collection is disabled.</td>
+            <td></td>
+        </tr>
         <tr id="policy">
             <td><code>policy</code></td>
             <td><code><a class='link' href="../PolicyLabels">PolicyLabels</code></td>
