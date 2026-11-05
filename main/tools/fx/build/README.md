@@ -13,12 +13,10 @@ Command | Description
 [cleandead-build](../cmd/cleandead-build.md) | Delete stale generated files and then perform a full build.
 [cleanrepo](../cmd/cleanrepo.md) | Remove the published repsitory in amber-files/.
 [cleanrepo-build](../cmd/cleanrepo-build.md) | Remove the published repsitory in amber-files/ and perform a full build.
-[cmc](../cmd/cmc.md) | Component manifest compiler
 [fargo](../cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](../cmd/fetch-build-artifacts.md) | TODO(https://fxbug.dev/42139110): under construction.
 [gen](../cmd/gen.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-dir](../cmd/get-build-dir.md) | print the current fuchsia build directory
-[get-src-dir](../cmd/get-src-dir.md) | print the Fuchsia source directory (checkout root, aka "//")
 [get-workspace-dir](../cmd/get-workspace-dir.md) | print the Bazel workspace directory
 [gn](../cmd/gn.md) | meta-build system that generates build files for Ninja
 [go](../cmd/go.md) | Manage Go source code
@@ -43,7 +41,6 @@ Command | Description
 [compdb](../cmd/compdb.md) | DEPRECATED
 [dis](../cmd/dis.md) | Disassembles a given binary in the build.
 [fetch-toolchain](../cmd/fetch-toolchain.md) | Download toolchain from CAS and print instructions
-[get-main-pb-path](../cmd/get-main-pb-path.md) | get the output path to the provided product bundle
 [list-packages](../cmd/list-packages.md) | List which packages are built.
 [ls-buildid](../cmd/ls-buildid.md) | Find binaries among build directories, the checkout, and Google Cloud
 [update-bazel-vendor-dir](../cmd/update-bazel-vendor-dir.md) | Update the Bazel vendor directory to include all necessary Bazel deps.

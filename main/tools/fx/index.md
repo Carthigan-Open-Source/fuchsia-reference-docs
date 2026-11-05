@@ -33,7 +33,6 @@ Command | Category | Description
 [cleandead-build](cmd/cleandead-build.md) | [Build](build/README.md) | Delete stale generated files and then perform a full build.
 [cleanrepo](cmd/cleanrepo.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/.
 [cleanrepo-build](cmd/cleanrepo-build.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/ and perform a full build.
-[cmc](cmd/cmc.md) | [Build](build/README.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
 [create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
@@ -52,7 +51,6 @@ Command | Category | Description
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery/README.md) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery/README.md) | print the Fuchsia address of the current selected device
 [get-flash-source](cmd/get-flash-source.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
-[get-src-dir](cmd/get-src-dir.md) | [Build](build/README.md) | print the Fuchsia source directory (checkout root, aka "//")
 [get-workspace-dir](cmd/get-workspace-dir.md) | [Build](build/README.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | [Build](build/README.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | [Build](build/README.md) | Manage Go source code
@@ -182,7 +180,6 @@ Command | Category | Description
 [gen-watchman-config](cmd/gen-watchman-config.md) | [Developer tools](developer_tools/README.md) |  generates a .watchmanconfig file for use with jj
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
-[get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the

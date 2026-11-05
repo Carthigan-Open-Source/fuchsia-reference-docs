@@ -21,8 +21,6 @@ toc:
   path: /reference/tools/fx/cmd/cleanrepo.md
 - title: "cleanrepo-build"
   path: /reference/tools/fx/cmd/cleanrepo-build.md
-- title: "cmc"
-  path: /reference/tools/fx/cmd/cmc.md
 - title: "fargo"
   path: /reference/tools/fx/cmd/fargo.md
 - title: "fetch-build-artifacts"
@@ -31,8 +29,6 @@ toc:
   path: /reference/tools/fx/cmd/gen.md
 - title: "get-build-dir"
   path: /reference/tools/fx/cmd/get-build-dir.md
-- title: "get-src-dir"
-  path: /reference/tools/fx/cmd/get-src-dir.md
 - title: "get-workspace-dir"
   path: /reference/tools/fx/cmd/get-workspace-dir.md
 - title: "gn"
@@ -81,8 +77,6 @@ toc:
   path: /reference/tools/fx/cmd/dis.md
 - title: "fetch-toolchain"
   path: /reference/tools/fx/cmd/fetch-toolchain.md
-- title: "get-main-pb-path"
-  path: /reference/tools/fx/cmd/get-main-pb-path.md
 - title: "list-packages"
   path: /reference/tools/fx/cmd/list-packages.md
 - title: "ls-buildid"

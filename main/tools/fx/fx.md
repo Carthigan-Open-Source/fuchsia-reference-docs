@@ -28,6 +28,7 @@ Global fx options: fx [OPTION]  ...
   -x                               Print commands and their arguments as they are executed.
   -xx                              Print extra logging of the fx tool itself (implies -x)
   --no-build                       Skip building registered Bazel/GN host tools; fail if missing.
+  --build                          Force building registered Bazel host tools on invocation.
   --invoker=INVOKER                Override the command invoker for metrics and logging.
   --enable|disable=FEATURE  Enable or disable a feature (non-persistent). Valid features:
       fxtest_auto_publishes_packages
