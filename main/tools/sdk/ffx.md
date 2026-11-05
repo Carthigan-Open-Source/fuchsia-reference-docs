@@ -21038,7 +21038,7 @@ Start a background driver daemon to connect to a UART target
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx uart connect [--baud <baud>] [--socket <socket>] [--reconnect] [--protocol <protocol>] [--no-retry]
+Usage:  ffx uart connect [--baud <baud>] [--reconnect] [--protocol <protocol>] [--no-retry]
 
 ```
 
@@ -21046,7 +21046,6 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--baud</nobr> | baud rate for the UART port (default: 1000000, only used for TTY targets)
-| <nobr>--socket</nobr> | custom UNIX socket path to use
 | <nobr>--reconnect</nobr> | reconnect if already connected (reclaims stale daemon)
 | <nobr>--protocol</nobr> | protocol to use: "resend" (ResendSP)
 | <nobr>--no-retry</nobr> | do not retry connection if it fails or is lost
