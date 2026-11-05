@@ -111,8 +111,6 @@ toc:
     path: /reference/syscalls/task_kill.md
   - title: "zx_task_suspend"
     path: /reference/syscalls/task_suspend.md
-  - title: "zx_task_suspend_token"
-    path: /reference/syscalls/task_suspend_token.md
 - title: "Profiles"
   section:
   - title: "zx_profile_create"

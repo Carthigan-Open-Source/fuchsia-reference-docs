@@ -69,7 +69,6 @@
 * [task_create_exception_channel](task_create_exception_channel.md) - Create an exception channel for a given job, process, or thread.
 * [task_kill](task_kill.md) - Kill the provided job or process.
 * [task_suspend](task_suspend.md) - Suspend the given task. Currently only thread or process handles may be suspended.
-* [task_suspend_token](task_suspend_token.md) - Suspend the given task. Currently only thread or process handles may be suspended.
 
 ## Profiles
 
