@@ -4612,7 +4612,7 @@ events will eventually be disconnected.</p>
 ## **STRUCTS**
 
 ### AacConstantBitRate  {#AacConstantBitRate data-text="AacConstantBitRate"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=536)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=703)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4628,7 +4628,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacEncoderSettings  {#AacEncoderSettings data-text="AacEncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=568)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=735)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4667,13 +4667,13 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportAdts  {#AacTransportAdts data-text="AacTransportAdts"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=522)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=689)*
 <p>AAC inside ADTS</p>
 
 &lt;EMPTY&gt;
 
 ### AacTransportLatm  {#AacTransportLatm data-text="AacTransportLatm"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=516)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=683)*
 <p>AAC inside LATM</p>
 
 <table>
@@ -4690,7 +4690,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportRaw  {#AacTransportRaw data-text="AacTransportRaw"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=513)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=680)*
 <p>Raw AAC access units.</p>
 
 &lt;EMPTY&gt;
@@ -4905,7 +4905,7 @@ because those encodings are regarded as uncompressed.</p>
 </table>
 
 ### EncryptionPattern  {#EncryptionPattern data-text="EncryptionPattern"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=377)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=544)*
 <p>EncryptionPattern</p>
 <p>Pattern encryption utilizes a pattern of encrypted and clear 16 byte blocks
 over the protected range of a subsample (the encrypted_bytes of a
@@ -4983,9 +4983,10 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=166)*
-<p>PcmFormat</p>
-<p>PCM audio format details.</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=167)*
+<p>Legacy PCM audio format details; prefer <code>PcmFormat2</code>
+(<code>FormatDetails.pcm_format</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5047,7 +5048,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### SbcEncoderSettings  {#SbcEncoderSettings data-text="SbcEncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=500)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=667)*
 <p>Settings for an SBC Encoder.</p>
 <p>SBC Encoders take signed little endian 16 bit linear PCM samples and
 return encoded SBC frames. SBC encoder PCM data in batches of
@@ -5243,7 +5244,7 @@ stream.</p>
 &lt;EMPTY&gt;
 
 ### SubsampleEntry  {#SubsampleEntry data-text="SubsampleEntry"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=366)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=533)*
 <p>SubsampleEntry</p>
 <p>A subsample is a byte range within a sample consisting of a clear byte range
 followed by an encrypted byte range. This structure specifies the size of
@@ -5431,7 +5432,7 @@ displayed.</p>
 </table>
 
 ### VideoUncompressedFormat  {#VideoUncompressedFormat data-text="VideoUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=241)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=408)*
 <p>Legacy uncompressed video format details; prefer
 <code>FormatDetails.image_format</code> (<a class='link' href='../fuchsia.images2/'>fuchsia.images2</a>/<a class='link' href='../fuchsia.images2/#ImageFormat'>ImageFormat</a>).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
@@ -5611,7 +5612,7 @@ displayed.</p>
 ### AacAudioObjectType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacAudioObjectType data-text="AacAudioObjectType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=561)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=728)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5632,7 +5633,7 @@ Type: <code>uint32</code>
 ### AacChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacChannelMode data-text="AacChannelMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=531)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=698)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5651,7 +5652,7 @@ Type: <code>uint32</code>
 ### AacVariableBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacVariableBitRate data-text="AacVariableBitRate"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=546)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=713)*
 <p>Variable bit rate modes. The actual resulting bitrate
 varies based on input signal and other encoding settings.</p>
 <p>See https://wiki.hydrogenaud.io/index.php?title=Fraunhofer_FDK_AAC#Bitrate_Modes</p>
@@ -5800,10 +5801,10 @@ Voice/Video chat should use this.</p>
 ### AudioChannelId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId data-text="AudioChannelId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=141)*
-<p>AudioChannelId</p>
-<p>Used in specifying which audio channel is for which speaker location / type.</p>
-<p>TODO(b/529511595): Do we need/want more channel IDs than this?</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=142)*
+<p>Legacy channel role identifier; prefer <code>AudioChannelId2</code>
+(<code>FormatDetails.pcm_format</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5874,6 +5875,211 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### AudioChannelId2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId2 data-text="AudioChannelId2"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=211)*
+<p>Channel role identifier in a <code>PcmFormat2</code> <code>channel_map</code>.</p>
+<p>All non-<code>SKIP</code> enum member names (<code>FL</code>..<code>FWR</code>, including <code>LFE</code> and <code>LFE2</code>)
+and bit-position ordering (<code>value = bit_position + 1</code> for bits <code>0..25</code>) are
+consistent with Android's <code>AAUDIO_CHANNEL_&#42;</code> (<code>&lt;aaudio/AAudio.h&gt;</code>),
+<code>AudioChannelLayout.CHANNEL_&#42;</code>, and <code>android.media.AudioFormat</code>
+channel-diagram abbreviations (for example, <code>FL</code>, <code>FR</code>, <code>FC</code>, <code>LFE</code>, <code>BL</code>,
+<code>BR</code>, <code>FLC</code>, <code>FRC</code>, <code>BC</code>, <code>SL</code>, <code>SR</code>, ..., and <code>FWL</code>/<code>FWR</code> for
+<code>FRONT_WIDE_LEFT</code>/<code>FRONT_WIDE_RIGHT</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AudioChannelId2.SKIP">
+<td><h3 id="AudioChannelId2.SKIP" class="add-link hide-from-toc">SKIP</h3></td>
+            <td><code>0</code></td>
+            <td><p>Unused channel (skip).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FL">
+<td><h3 id="AudioChannelId2.FL" class="add-link hide-from-toc">FL</h3></td>
+            <td><code>1</code></td>
+            <td><p>Front Left (Android bit 0: <code>AAUDIO_CHANNEL_FRONT_LEFT = 1 &lt;&lt; 0</code>;
+legacy <a class='link' href='#AudioChannelId.LF'>AudioChannelId.LF</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FR">
+<td><h3 id="AudioChannelId2.FR" class="add-link hide-from-toc">FR</h3></td>
+            <td><code>2</code></td>
+            <td><p>Front Right (Android bit 1: <code>AAUDIO_CHANNEL_FRONT_RIGHT = 1 &lt;&lt; 1</code>;
+legacy <a class='link' href='#AudioChannelId.RF'>AudioChannelId.RF</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FC">
+<td><h3 id="AudioChannelId2.FC" class="add-link hide-from-toc">FC</h3></td>
+            <td><code>3</code></td>
+            <td><p>Front Center (Android bit 2: <code>AAUDIO_CHANNEL_FRONT_CENTER = 1 &lt;&lt; 2</code>;
+legacy <a class='link' href='#AudioChannelId.CF'>AudioChannelId.CF</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.LFE">
+<td><h3 id="AudioChannelId2.LFE" class="add-link hide-from-toc">LFE</h3></td>
+            <td><code>4</code></td>
+            <td><p>Low Frequency Effects (Android bit 3:
+<code>AAUDIO_CHANNEL_LOW_FREQUENCY = 1 &lt;&lt; 3</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BL">
+<td><h3 id="AudioChannelId2.BL" class="add-link hide-from-toc">BL</h3></td>
+            <td><code>5</code></td>
+            <td><p>Back Left (Android bit 4: <code>AAUDIO_CHANNEL_BACK_LEFT = 1 &lt;&lt; 4</code>;
+legacy <a class='link' href='#AudioChannelId.LR'>AudioChannelId.LR</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BR">
+<td><h3 id="AudioChannelId2.BR" class="add-link hide-from-toc">BR</h3></td>
+            <td><code>6</code></td>
+            <td><p>Back Right (Android bit 5: <code>AAUDIO_CHANNEL_BACK_RIGHT = 1 &lt;&lt; 5</code>;
+legacy <a class='link' href='#AudioChannelId.RR'>AudioChannelId.RR</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FLC">
+<td><h3 id="AudioChannelId2.FLC" class="add-link hide-from-toc">FLC</h3></td>
+            <td><code>7</code></td>
+            <td><p>Front Left of Center (Android bit 6:
+<code>AAUDIO_CHANNEL_FRONT_LEFT_OF_CENTER = 1 &lt;&lt; 6</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FRC">
+<td><h3 id="AudioChannelId2.FRC" class="add-link hide-from-toc">FRC</h3></td>
+            <td><code>8</code></td>
+            <td><p>Front Right of Center (Android bit 7:
+<code>AAUDIO_CHANNEL_FRONT_RIGHT_OF_CENTER = 1 &lt;&lt; 7</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BC">
+<td><h3 id="AudioChannelId2.BC" class="add-link hide-from-toc">BC</h3></td>
+            <td><code>9</code></td>
+            <td><p>Back Center (Android bit 8: <code>AAUDIO_CHANNEL_BACK_CENTER = 1 &lt;&lt; 8</code>;
+legacy <a class='link' href='#AudioChannelId.CS'>AudioChannelId.CS</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.SL">
+<td><h3 id="AudioChannelId2.SL" class="add-link hide-from-toc">SL</h3></td>
+            <td><code>10</code></td>
+            <td><p>Side Left (Android bit 9: <code>AAUDIO_CHANNEL_SIDE_LEFT = 1 &lt;&lt; 9</code>;
+legacy <a class='link' href='#AudioChannelId.LS'>AudioChannelId.LS</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.SR">
+<td><h3 id="AudioChannelId2.SR" class="add-link hide-from-toc">SR</h3></td>
+            <td><code>11</code></td>
+            <td><p>Side Right (Android bit 10: <code>AAUDIO_CHANNEL_SIDE_RIGHT = 1 &lt;&lt; 10</code>;
+legacy <a class='link' href='#AudioChannelId.RS'>AudioChannelId.RS</a>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TC">
+<td><h3 id="AudioChannelId2.TC" class="add-link hide-from-toc">TC</h3></td>
+            <td><code>12</code></td>
+            <td><p>Top Center (Android bit 11: <code>AAUDIO_CHANNEL_TOP_CENTER = 1 &lt;&lt; 11</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TFL">
+<td><h3 id="AudioChannelId2.TFL" class="add-link hide-from-toc">TFL</h3></td>
+            <td><code>13</code></td>
+            <td><p>Top Front Left (Android bit 12:
+<code>AAUDIO_CHANNEL_TOP_FRONT_LEFT = 1 &lt;&lt; 12</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TFC">
+<td><h3 id="AudioChannelId2.TFC" class="add-link hide-from-toc">TFC</h3></td>
+            <td><code>14</code></td>
+            <td><p>Top Front Center (Android bit 13:
+<code>AAUDIO_CHANNEL_TOP_FRONT_CENTER = 1 &lt;&lt; 13</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TFR">
+<td><h3 id="AudioChannelId2.TFR" class="add-link hide-from-toc">TFR</h3></td>
+            <td><code>15</code></td>
+            <td><p>Top Front Right (Android bit 14:
+<code>AAUDIO_CHANNEL_TOP_FRONT_RIGHT = 1 &lt;&lt; 14</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TBL">
+<td><h3 id="AudioChannelId2.TBL" class="add-link hide-from-toc">TBL</h3></td>
+            <td><code>16</code></td>
+            <td><p>Top Back Left (Android bit 15:
+<code>AAUDIO_CHANNEL_TOP_BACK_LEFT = 1 &lt;&lt; 15</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TBC">
+<td><h3 id="AudioChannelId2.TBC" class="add-link hide-from-toc">TBC</h3></td>
+            <td><code>17</code></td>
+            <td><p>Top Back Center (Android bit 16:
+<code>AAUDIO_CHANNEL_TOP_BACK_CENTER = 1 &lt;&lt; 16</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TBR">
+<td><h3 id="AudioChannelId2.TBR" class="add-link hide-from-toc">TBR</h3></td>
+            <td><code>18</code></td>
+            <td><p>Top Back Right (Android bit 17:
+<code>AAUDIO_CHANNEL_TOP_BACK_RIGHT = 1 &lt;&lt; 17</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TSL">
+<td><h3 id="AudioChannelId2.TSL" class="add-link hide-from-toc">TSL</h3></td>
+            <td><code>19</code></td>
+            <td><p>Top Side Left (Android bit 18:
+<code>AAUDIO_CHANNEL_TOP_SIDE_LEFT = 1 &lt;&lt; 18</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.TSR">
+<td><h3 id="AudioChannelId2.TSR" class="add-link hide-from-toc">TSR</h3></td>
+            <td><code>20</code></td>
+            <td><p>Top Side Right (Android bit 19:
+<code>AAUDIO_CHANNEL_TOP_SIDE_RIGHT = 1 &lt;&lt; 19</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BFL">
+<td><h3 id="AudioChannelId2.BFL" class="add-link hide-from-toc">BFL</h3></td>
+            <td><code>21</code></td>
+            <td><p>Bottom Front Left (Android bit 20:
+<code>AAUDIO_CHANNEL_BOTTOM_FRONT_LEFT = 1 &lt;&lt; 20</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BFC">
+<td><h3 id="AudioChannelId2.BFC" class="add-link hide-from-toc">BFC</h3></td>
+            <td><code>22</code></td>
+            <td><p>Bottom Front Center (Android bit 21:
+<code>AAUDIO_CHANNEL_BOTTOM_FRONT_CENTER = 1 &lt;&lt; 21</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.BFR">
+<td><h3 id="AudioChannelId2.BFR" class="add-link hide-from-toc">BFR</h3></td>
+            <td><code>23</code></td>
+            <td><p>Bottom Front Right (Android bit 22:
+<code>AAUDIO_CHANNEL_BOTTOM_FRONT_RIGHT = 1 &lt;&lt; 22</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.LFE2">
+<td><h3 id="AudioChannelId2.LFE2" class="add-link hide-from-toc">LFE2</h3></td>
+            <td><code>24</code></td>
+            <td><p>Low Frequency Effects 2 (Android bit 23:
+<code>AAUDIO_CHANNEL_LOW_FREQUENCY_2 = 1 &lt;&lt; 23</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FWL">
+<td><h3 id="AudioChannelId2.FWL" class="add-link hide-from-toc">FWL</h3></td>
+            <td><code>25</code></td>
+            <td><p>Front Wide Left (Android bit 24:
+<code>AAUDIO_CHANNEL_FRONT_WIDE_LEFT = 1 &lt;&lt; 24</code>).</p>
+</td>
+        </tr>
+        <tr id="AudioChannelId2.FWR">
+<td><h3 id="AudioChannelId2.FWR" class="add-link hide-from-toc">FWR</h3></td>
+            <td><code>26</code></td>
+            <td><p>Front Wide Right (Android bit 25:
+<code>AAUDIO_CHANNEL_FRONT_WIDE_RIGHT = 1 &lt;&lt; 25</code>).</p>
+</td>
+        </tr>
+</table>
+
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
@@ -5896,7 +6102,10 @@ Type: <code>uint32</code>
 ### AudioPcmMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode data-text="AudioPcmMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=122)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=125)*
+<p>Legacy PCM waveform encoding mode; prefer <code>AudioPcmMode2</code>
+(<code>FormatDetails.pcm_format</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -5914,6 +6123,41 @@ Type: <code>uint32</code>
 <td><h3 id="AudioPcmMode.MULAW" class="add-link hide-from-toc">MULAW</h3></td>
             <td><code>2</code></td>
             <td></td>
+        </tr>
+</table>
+
+### AudioPcmMode2 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode2 data-text="AudioPcmMode2"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=306)*
+<p>Waveform encoding mode for <code>PcmFormat2</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AudioPcmMode2.LINEAR">
+<td><h3 id="AudioPcmMode2.LINEAR" class="add-link hide-from-toc">LINEAR</h3></td>
+            <td><code>1</code></td>
+            <td><p>Linear PCM, host-endian, signed integer.</p>
+</td>
+        </tr>
+        <tr id="AudioPcmMode2.ALAW">
+<td><h3 id="AudioPcmMode2.ALAW" class="add-link hide-from-toc">ALAW</h3></td>
+            <td><code>2</code></td>
+            <td><p>G.711 A-law 8-bit format-defined waveform semantics (1 channel).</p>
+</td>
+        </tr>
+        <tr id="AudioPcmMode2.MULAW">
+<td><h3 id="AudioPcmMode2.MULAW" class="add-link hide-from-toc">MULAW</h3></td>
+            <td><code>3</code></td>
+            <td><p>G.711 mu-law 8-bit format-defined waveform semantics (1 channel).</p>
+</td>
+        </tr>
+        <tr id="AudioPcmMode2.FLOAT">
+<td><h3 id="AudioPcmMode2.FLOAT" class="add-link hide-from-toc">FLOAT</h3></td>
+            <td><code>4</code></td>
+            <td><p>Linear PCM, host-endian, IEEE 754 floating-point (nominal [-1.0, 1.0]).</p>
+</td>
         </tr>
 </table>
 
@@ -6087,7 +6331,7 @@ Type: <code>uint32</code>
 ### CodecProfile [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecProfile data-text="CodecProfile"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=687)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=855)*
 <p>A list of permitted codec profiles. This list should be flexible since codecs can and will be added
 in the future. This can contain both video and audio profiles if needed.</p>
 
@@ -6232,7 +6476,7 @@ Type: <code>uint32</code>
 ### Lc3FrameDuration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Lc3FrameDuration data-text="Lc3FrameDuration"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=643)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=810)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -6281,7 +6525,7 @@ field.</p>
 ### SbcAllocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcAllocation data-text="SbcAllocation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=480)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=647)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6300,7 +6544,7 @@ Type: <code>uint32</code>
 ### SbcBlockCount [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcBlockCount data-text="SbcBlockCount"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=472)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=639)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6329,7 +6573,7 @@ Type: <code>uint32</code>
 ### SbcChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcChannelMode data-text="SbcChannelMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=486)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=653)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6358,7 +6602,7 @@ Type: <code>uint32</code>
 ### SbcSubBands [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcSubBands data-text="SbcSubBands"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=466)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=633)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6451,7 +6695,7 @@ client may try again later if that key becomes available.</p>
 ### VideoColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VideoColorSpace data-text="VideoColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=234)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=401)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 32</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 <table>
@@ -6553,7 +6797,7 @@ packet can be. Values outside this range will be clipped.</p>
 ### CvsdEncoderSettings  {#CvsdEncoderSettings data-text="CvsdEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=640)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=807)*
 <p>Settings for CVSD Encoders. It contains no fields for now since we will be
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
@@ -6566,7 +6810,7 @@ section 9.2.</p>
 ### DecryptedFormat  {#DecryptedFormat data-text="DecryptedFormat"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=439)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=606)*
 <p>DecryptedFormat</p>
 <p>This describes the format of the decrypted content. It is required to be
 sent by the StreamProcessor server prior to the delivery of output packets.
@@ -6587,7 +6831,7 @@ Currently, there is no additional format details for decrypted output.</p>
 ### EncryptedFormat  {#EncryptedFormat data-text="EncryptedFormat"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=388)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=555)*
 <p>EncryptedFormat</p>
 <p>The stream format details payload of a decrypting stream processor. This is
 a sparsely populated table to specify parameters necessary for decryption
@@ -6685,7 +6929,7 @@ decryptor.</li>
 ### FormatDetails  {#FormatDetails data-text="FormatDetails"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=733)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=901)*
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
 (separate instances for input vs. output).</p>
@@ -6749,6 +6993,7 @@ always sent before the first output packet of a new stream).</p>
 <p>Deprecated in favor of top-level fields on <code>FormatDetails</code>:</p>
 <ul>
 <li>Uncompressed video: <code>image_format</code>.</li>
+<li>Uncompressed PCM audio: <code>pcm_format</code>.</li>
 <li>Compressed decoder input: <code>mime_type</code> and <code>oob_bytes</code> (with <code>domain</code>
 left unset).</li>
 <li>Compressed encoder input / output: <code>mime_type</code> and <code>encoder_settings</code>
@@ -6844,12 +7089,24 @@ formats, omitting <code>bytes_per_row</code> implies unpadded rows per
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
+        <tr id="FormatDetails.pcm_format">
+<td><h3 id="FormatDetails.pcm_format" class="add-link hide-from-toc">10</h3></td>
+            <td><code>pcm_format</code></td>
+            <td>
+                <code><a class='link' href='#PcmFormat2'>PcmFormat2</a></code>
+            </td>
+            <td><p>Uncompressed PCM audio format (for encoder input or decoder output).</p>
+<p>Replaces <code>domain.audio.uncompressed.pcm</code> (<code>PcmFormat</code>). Takes precedence
+over <code>domain.audio.uncompressed.pcm</code> if both are set.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
+        </tr>
 </table>
 
 ### H264EncoderSettings  {#H264EncoderSettings data-text="H264EncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=599)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=766)*
 <p>Settings for H264 Encoders.</p>
 
 <table>
@@ -6931,7 +7188,7 @@ change from encoder defaults is made.</p>
 ### H264QuantizationParameters  {#H264QuantizationParameters data-text="H264QuantizationParameters"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=583)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=750)*
 <p>Customization of h264 encoder parameters for macroblock quantization. The values
 can range from 0 to 51, with lower numbers indicating higher
 quality/bitrate. While encoders should support these fields if feasible,
@@ -7002,7 +7259,7 @@ the requested bitrate.</p>
 ### HevcEncoderSettings  {#HevcEncoderSettings data-text="HevcEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=626)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=793)*
 <p>Settings for HEVC/H265 Encoders.</p>
 
 <table>
@@ -7067,9 +7324,10 @@ input device.</p>
 ### Lc3EncoderSettings  {#Lc3EncoderSettings data-text="Lc3EncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=654)*
-<p>Settings for LC3 Encoders. Contains parameters stated in LC3 Specification v1.0.
-Contains fields that are not represented by PcmFormat.</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=822)*
+<p>Settings for LC3 Encoders. Contains parameters stated in LC3 Specification
+v1.0. Contains fields that are not represented by <code>PcmFormat2</code>
+(<code>FormatDetails.pcm_format</code>).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -7112,7 +7370,7 @@ a system output.</p>
 ### MSbcEncoderSettings  {#MSbcEncoderSettings data-text="MSbcEncoderSettings"}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=668)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=836)*
 <p>Settings for the mSBC encoder. There are no settings as the mSBC encoder uses the values
 required by HFP Spec v1.8.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -7481,6 +7739,89 @@ packet_index values will be unique among concurrently-outstanding
 packets.</p>
 <p>Servers should validate that a client isn't double-using a packet and
 clients may similarly validate <code>packet_index</code> values from the server.</p>
+</td>
+        </tr>
+</table>
+
+### PcmFormat2  {#PcmFormat2 data-text="PcmFormat2"}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=339)*
+<p>Uncompressed PCM audio format details.</p>
+<p>Whenever <code>FormatDetails.pcm_format</code> is set, <code>pcm_mode</code>, <code>bits_per_sample</code>,
+<code>frames_per_second</code>, and a non-empty <code>channel_map</code> are all required;
+<code>bytes_per_sample</code> is optional.</p>
+<p>For <code>bits_per_sample &gt; 8</code>, host-endian byte order is implied. For
+multi-channel streams (<code>channel_map</code> length &gt;= 2), interleaved sample layout
+in <code>channel_map</code> order is implied.</p>
+<p>When <code>bits_per_sample &lt; bytes_per_sample &#42; 8</code> (for <code>AudioPcmMode2.LINEAR</code>,
+such as <code>bits_per_sample == 24</code> with <code>bytes_per_sample == 4</code>), the
+<code>bits_per_sample</code> valid bits occupy the most-significant (high-order /
+left-justified) bits of the host-endian <code>bytes_per_sample</code>-byte sample
+container (for example, bits <code>31..8</code> for 24-in-32). Producers should set any
+remaining low-order padding bits (bits <code>7..0</code> for 24-in-32) to <code>0</code>, and
+receivers must ignore them.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PcmFormat2.pcm_mode">
+<td><h3 id="PcmFormat2.pcm_mode" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pcm_mode</code></td>
+            <td>
+                <code><a class='link' href='#AudioPcmMode2'>AudioPcmMode2</a></code>
+            </td>
+            <td><p>PCM waveform encoding mode. Required.</p>
+</td>
+        </tr>
+        <tr id="PcmFormat2.bits_per_sample">
+<td><h3 id="PcmFormat2.bits_per_sample" class="add-link hide-from-toc">2</h3></td>
+            <td><code>bits_per_sample</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of valid bits per single-channel sample (e.g. 16 for CD quality).
+Must be <code>&lt;= bytes_per_sample &#42; 8</code>. If less than <code>bytes_per_sample &#42; 8</code>,
+the valid bits are most-significant (left-justified) within the sample
+container and any low-order padding bits must be ignored by the
+receiver.
+Required.</p>
+</td>
+        </tr>
+        <tr id="PcmFormat2.frames_per_second">
+<td><h3 id="PcmFormat2.frames_per_second" class="add-link hide-from-toc">3</h3></td>
+            <td><code>frames_per_second</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of multi-channel frames per second (e.g. 44100 or 48000).
+Required.</p>
+</td>
+        </tr>
+        <tr id="PcmFormat2.channel_map">
+<td><h3 id="PcmFormat2.channel_map" class="add-link hide-from-toc">4</h3></td>
+            <td><code>channel_map</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioChannelId2'>AudioChannelId2</a>&gt;:64</code>
+            </td>
+            <td><p>Channel role assignment for each channel in interleaved frame order.
+Required; must be non-empty (<code>channel_map</code> length is the channel count).
+If a channel has no standard <code>AudioChannelId2</code>, an ad-hoc value in
+<code>[MIN_EXTENDED_AUDIO_CHANNEL_ID2, MAX_AUDIO_CHANNEL_ID2]</code> may be used.</p>
+</td>
+        </tr>
+        <tr id="PcmFormat2.bytes_per_sample">
+<td><h3 id="PcmFormat2.bytes_per_sample" class="add-link hide-from-toc">5</h3></td>
+            <td><code>bytes_per_sample</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Container size in bytes per single-channel sample (for example, <code>4</code> for
+24-bit signed PCM left-justified in a 32-bit container vs. <code>3</code> for
+packed 24-bit PCM). Must be <code>&gt;= (bits_per_sample + 7) / 8</code> (for <code>ALAW</code>,
+<code>MULAW</code>, and <code>FLOAT</code>, <code>bytes_per_sample &#42; 8 == bits_per_sample</code>).
+Optional; when omitted, packed <code>(bits_per_sample + 7) / 8</code> bytes per
+sample is implied.</p>
 </td>
         </tr>
 </table>
@@ -8528,7 +8869,7 @@ mute the volume of all streams with this usage.</p>
 ## **UNIONS**
 
 ### AacBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacBitRate data-text="AacBitRate"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=555)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=722)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AacBitRate.constant">
@@ -8550,7 +8891,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AacTransport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacTransport data-text="AacTransport"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=524)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=691)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AacTransport.raw">
@@ -8746,7 +9087,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioFormat data-text="AudioFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=212)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=378)*
 <p>AudioFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -8764,13 +9105,16 @@ mute the volume of all streams with this usage.</p>
             <td>
                 <code><a class='link' href='#AudioUncompressedFormat'>AudioUncompressedFormat</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
         </tr>
 </table>
 
 ### AudioUncompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioUncompressedFormat data-text="AudioUncompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=204)*
-<p>AudioUncompressedFormat</p>
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=370)*
+<p>Legacy uncompressed audio format details; prefer
+<code>FormatDetails.pcm_format</code> (<code>PcmFormat2</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioUncompressedFormat.pcm">
@@ -8784,7 +9128,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### CryptoFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CryptoFormat data-text="CryptoFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=448)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=615)*
 <p>CryptoFormat</p>
 <p>Crypto (encrypted or decrypted) format details.</p>
 <table>
@@ -8808,7 +9152,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### DomainFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DomainFormat data-text="DomainFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=457)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=624)*
 <p>DomainFormat</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -8839,7 +9183,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### EncoderSettings [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EncoderSettings data-text="EncoderSettings"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=672)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=840)*
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
 <table>
@@ -9090,7 +9434,7 @@ formats.</p>
 </table>
 
 ### VideoCompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoCompressedFormat data-text="VideoCompressedFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=225)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=392)*
 <p>VideoCompressedFormat</p>
 <p>Compressed video format details.</p>
 <table>
@@ -9108,7 +9452,7 @@ field. Do not reference this field in code.</p>
 </table>
 
 ### VideoFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoFormat data-text="VideoFormat"}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=341)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=508)*
 <p>VideoFormat</p>
 <p>Video (compress or uncompressed) format details.  In this context,
 "uncompressed" can include block-based image compression formats that still
@@ -9326,34 +9670,45 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CBC1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=354">ENCRYPTION_SCHEME_CBC1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=521">ENCRYPTION_SCHEME_CBC1</a></td>
                     <td><code>cbc1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CBCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=356">ENCRYPTION_SCHEME_CBCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=523">ENCRYPTION_SCHEME_CBCS</a></td>
                     <td><code>cbcs</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CENC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=353">ENCRYPTION_SCHEME_CENC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=520">ENCRYPTION_SCHEME_CENC</a></td>
                     <td><code>cenc</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_CENS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=355">ENCRYPTION_SCHEME_CENS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=522">ENCRYPTION_SCHEME_CENS</a></td>
                     <td><code>cens</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
         <tr id="ENCRYPTION_SCHEME_UNENCRYPTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=352">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=519">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
                     <td><code>unencrypted</code></td>
                     <td><code>String</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_AUDIO_CHANNEL_ID2">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=302">MAX_AUDIO_CHANNEL_ID2</a></td>
+                <td>
+                    <code>2147483647</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum valid <code>AudioChannelId2</code> value. Values with the high bit set are
+reserved.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
         <tr id="MAX_ENCRYPTION_SCHEME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=11">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
@@ -9395,6 +9750,16 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_PCM_FORMAT2_CHANNEL_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=319">MAX_PCM_FORMAT2_CHANNEL_COUNT</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of channels supported in <code>PcmFormat2.channel_map</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+</td>
         </tr>
         <tr id="MAX_PCM_FRAMES_PER_SECOND">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=26">MAX_PCM_FRAMES_PER_SECOND</a></td>
@@ -9493,6 +9858,18 @@ directly. This way, an increase in these consts will not cause an ABI-breaking c
                     <td><code>String</code></td>
             <td><p>The title of the source of the media, e.g. a player, streaming service, or
 website.</p>
+</td>
+        </tr>
+        <tr id="MIN_EXTENDED_AUDIO_CHANNEL_ID2">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=297">MIN_EXTENDED_AUDIO_CHANNEL_ID2</a></td>
+                <td>
+                    <code>1862270976</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Minimum value for format-specific (or ad-hoc) <code>AudioChannelId2</code> values, to
+avoid colliding with standard <code>AudioChannelId2</code> values. Values in this range
+are not guaranteed to avoid collision across different formats.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
         <tr id="MIN_PCM_CHANNEL_COUNT">
@@ -9623,7 +10000,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
         <tr id="kMaxOobBytesSize">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=463">kMaxOobBytesSize</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=630">kMaxOobBytesSize</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -9644,19 +10021,19 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
         <tr id="EncryptionScheme">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=351">EncryptionScheme</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=518">EncryptionScheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ENCRYPTION_SCHEME_SIZE'>MAX_ENCRYPTION_SCHEME_SIZE</a></code>]</td>
             <td></td>
         </tr>
         <tr id="InitVector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=359">InitVector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=526">InitVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_INIT_VECTOR_SIZE'>MAX_INIT_VECTOR_SIZE</a></code>]</td>
             <td></td>
         </tr>
         <tr id="KeyId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=358">KeyId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=525">KeyId</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_KEY_ID_SIZE'>MAX_KEY_ID_SIZE</a></code>]</td>
             <td></td>
