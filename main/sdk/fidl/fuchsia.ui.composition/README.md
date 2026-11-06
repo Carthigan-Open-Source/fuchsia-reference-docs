@@ -1031,6 +1031,33 @@ operation which forgets stored layer properties.</p>
 </table>
 
 
+### ResetLayerImage {#Flatland.ResetLayerImage}
+
+<p>Unbinds any Image bound to the layer while leaving all stored <a class='link' href='#LayerProperties'>LayerProperties</a>
+(including <code>composition_mode</code>) intact.</p>
+<p>Ending the binding drops any un-waited <code>acquire_fence</code> and schedules the binding's
+<code>release_fence</code> to be signaled on the next frame retire (see <a class='link' href='#SetLayerImage'>SetLayerImage</a>).
+Calling <code>ResetLayerImage</code> on a layer with no bound image is a no-op.</p>
+<p>While no image is bound, a layer in <code>IMAGE</code> composition mode contributes nothing to
+the frame (the same as a newly-created layer switched to <code>IMAGE</code> before its first
+<a class='link' href='#SetLayerImage'>SetLayerImage</a>).</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland.ResetLayerImage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetClipBoundary {#Flatland.SetClipBoundary}
 
 <p>Sets the bounds, expressed in the local coordinate space of the transform, that
@@ -1335,6 +1362,13 @@ other words, the region specifed by <a class='link' href='#rect'>rect</a> must n
 image_height) or if any of the values are negative, this will result in an error.</p>
 <p>If this method is not called, the default sample region is the rectangle with origin at
 (0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
+<p>Legacy floating-point tolerance: to tolerate minor precision errors when computing texel
+bounds in floating point, Scenic clamps <code>rect.width</code> and <code>rect.height</code> downward when
+<code>rect.x + rect.width - image_width</code> or <code>rect.y + rect.height - image_height</code> is in
+<code>(0, 1e-3)</code>. Negative <code>x</code>, <code>y</code>, <code>width</code>, or <code>height</code> values (even within <code>1e-3</code> of <code>0</code>),
+and right/bottom overshoot <code>&gt;= 1e-3</code>, are not clamped and close the connection with
+<code>BAD_OPERATION</code>. Note when migrating to Flatland2 that <code>LayerProperties.sample_rect</code> does
+not apply any epsilon clamping.</p>
 <p><code>image_id</code> must refer to a valid, unreleased Image.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 33</span></div>
 
@@ -1395,8 +1429,8 @@ Transform to "no hit testing": send an empty vector with <a class='link' href='#
 <p>Associates an Image with the Layer.</p>
 <p>The binding is legal in any composition mode, and is sticky: it survives composition
 mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
-<a class='link' href='#ResetLayer'>ResetLayer</a>). The image is displayed only while the layer's composition mode is
-<code>IMAGE</code>.</p>
+<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). The image is displayed only while the layer's
+composition mode is <code>IMAGE</code>.</p>
 <p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
 checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
 <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
@@ -1410,7 +1444,7 @@ once every one of them has signaled.</p>
 <p>A binding is ended by:</p>
 <ul>
 <li>being superseded by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> on the same layer</li>
-<li><a class='link' href='#ResetLayer'>ResetLayer</a></li>
+<li><a class='link' href='#ResetLayer'>ResetLayer</a> or <a class='link' href='#ResetLayerImage'>ResetLayerImage</a></li>
 <li>the layer ref-count reaching zero, either via <a class='link' href='#ReleaseLayer'>ReleaseLayer</a> or by being released
 by a layer stack</li>
 <li>destruction of the session, which ends every binding it holds</li>
@@ -1820,7 +1854,7 @@ be set using this function.</p>
 
 
 ## Flatland2 {#Flatland2}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=289)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=294)*
 <p>This protocol is composed into the "classic" <a class='link' href='#Flatland'>Flatland</a> protocol, and
 cleans up some "warts" in the original design.</p>
 <p>All methods defined in this protocol are ONLY available when Flatland2 is enabled
@@ -2117,13 +2151,40 @@ operation which forgets stored layer properties.</p>
 </table>
 
 
+### ResetLayerImage {#Flatland2.ResetLayerImage}
+
+<p>Unbinds any Image bound to the layer while leaving all stored <a class='link' href='#LayerProperties'>LayerProperties</a>
+(including <code>composition_mode</code>) intact.</p>
+<p>Ending the binding drops any un-waited <code>acquire_fence</code> and schedules the binding's
+<code>release_fence</code> to be signaled on the next frame retire (see <a class='link' href='#SetLayerImage'>SetLayerImage</a>).
+Calling <code>ResetLayerImage</code> on a layer with no bound image is a no-op.</p>
+<p>While no image is bound, a layer in <code>IMAGE</code> composition mode contributes nothing to
+the frame (the same as a newly-created layer switched to <code>IMAGE</code> before its first
+<a class='link' href='#SetLayerImage'>SetLayerImage</a>).</p>
+<p><code>layer_id</code> must refer to a valid, unreleased Layer.</p>
+
+
+
+#### Request {#Flatland2.ResetLayerImage_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code><a class='link' href='#LayerId'>LayerId</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetLayerImage {#Flatland2.SetLayerImage}
 
 <p>Associates an Image with the Layer.</p>
 <p>The binding is legal in any composition mode, and is sticky: it survives composition
 mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
-<a class='link' href='#ResetLayer'>ResetLayer</a>). The image is displayed only while the layer's composition mode is
-<code>IMAGE</code>.</p>
+<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). The image is displayed only while the layer's
+composition mode is <code>IMAGE</code>.</p>
 <p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
 checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
 <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
@@ -2137,7 +2198,7 @@ once every one of them has signaled.</p>
 <p>A binding is ended by:</p>
 <ul>
 <li>being superseded by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> on the same layer</li>
-<li><a class='link' href='#ResetLayer'>ResetLayer</a></li>
+<li><a class='link' href='#ResetLayer'>ResetLayer</a> or <a class='link' href='#ResetLayerImage'>ResetLayerImage</a></li>
 <li>the layer ref-count reaching zero, either via <a class='link' href='#ReleaseLayer'>ReleaseLayer</a> or by being released
 by a layer stack</li>
 <li>destruction of the session, which ends every binding it holds</li>
@@ -2301,7 +2362,7 @@ Unlike classic <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1131)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1139)*
 <p>This API connects to the singleton "primary display", and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -3688,6 +3749,10 @@ matter: a rect and an image of matching size may be set in either order, and a
 rect set while no image is bound (or while another mode is in effect) is stored
 without complaint. A violation at <code>Present</code> closes the connection with
 <code>BAD_OPERATION</code>.</p>
+<p>Unlike <a class='link' href='#Flatland.SetImageSampleRegion'>Flatland.SetImageSampleRegion</a>, no <code>1e-3</code> tolerance is applied when
+<code>x + width &gt; image_width</code> or <code>y + height &gt; image_height</code>. Clients computing texel
+rects in floating point must clamp to <code>[0, image_size]</code> themselves (or pass
+<code>(0, 0, 0, 0)</code> for the full image).</p>
 </td>
         </tr>
         <tr id="LayerProperties.transform">
@@ -4476,7 +4541,7 @@ equal to 0.</p>
 </table>
 
 ### SignalFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SignalFence data-text="SignalFence"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=246)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=251)*
 <p>A fence that will be signaled by Scenic when some condition becomes true.
 For more details, refer to the method the fence appears in.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -4504,7 +4569,7 @@ the corresponding event into the counter.</p>
 </table>
 
 ### TransformContent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TransformContent data-text="TransformContent"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=227)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=232)*
 <p>Content that can be attached to a Transform when Flatland2 is enabled.</p>
 <p>This union defines the types of content that can be attached to a Transform
 using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransformContent</a>.</p>
@@ -4552,7 +4617,7 @@ using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransform
 </table>
 
 ### WaitFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WaitFence data-text="WaitFence"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=235)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=240)*
 <p>A fence that will be signaled when the associated resource is ready for Scenic to use.
 For context-specific usage info, refer to the method the fence appears in.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
