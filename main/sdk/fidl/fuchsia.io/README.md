@@ -1322,6 +1322,43 @@ status.</p>
         </tr>
 </table>
 
+### DeprecatedLinkInto {#File.DeprecatedLinkInto}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#File.DeprecatedLinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File.DeprecatedLinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_DeprecatedLinkInto_Result'>Linkable_DeprecatedLinkInto_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Describe {#File.Describe}
 
 
@@ -1578,7 +1615,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 ### LinkInto {#File.LinkInto}
 
-<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<p>Creates a link to this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
@@ -1595,6 +1632,7 @@ object is linkable, if not, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
 <p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
 which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
 because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -1612,6 +1650,12 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
             <td><code>dst</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LinkIntoOptions'>LinkIntoOptions</a></code>
             </td>
         </tr>
 </table>
@@ -2240,13 +2284,50 @@ successful write of zero bytes.</li>
 </table>
 
 ## Linkable {#Linkable}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=622)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=639)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
+### DeprecatedLinkInto {#Linkable.DeprecatedLinkInto}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Linkable.DeprecatedLinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Linkable.DeprecatedLinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_DeprecatedLinkInto_Result'>Linkable_DeprecatedLinkInto_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### LinkInto {#Linkable.LinkInto}
 
-<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<p>Creates a link to this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
@@ -2263,6 +2344,7 @@ object is linkable, if not, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
 <p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
 which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
 because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -2280,6 +2362,12 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
             <td><code>dst</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LinkIntoOptions'>LinkIntoOptions</a></code>
             </td>
         </tr>
 </table>
@@ -2959,6 +3047,43 @@ status.</p>
         </tr>
 </table>
 
+### DeprecatedLinkInto {#Symlink.DeprecatedLinkInto}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Symlink.DeprecatedLinkInto_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='#Token'>Token</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Symlink.DeprecatedLinkInto_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_DeprecatedLinkInto_Result'>Linkable_DeprecatedLinkInto_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Describe {#Symlink.Describe}
 
 
@@ -3121,7 +3246,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 ### LinkInto {#Symlink.LinkInto}
 
-<p>Creates a link to this this object with name <code>dst</code> in the directory represented by
+<p>Creates a link to this object with name <code>dst</code> in the directory represented by
 <code>dst_parent_token</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including "/" in the string will return
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
@@ -3138,6 +3263,7 @@ object is linkable, if not, it will fail with <code>ZX_ERR_NOT_FOUND</code>.</p>
 <p>This method does not have the same atomicity properties has the <code>Directory::Link</code> method,
 which means that calling <code>Open</code> then <code>LinkInto</code> is not equivalent to <code>Directory::Link</code>
 because <code>LinkInto</code> will not prevent the source from being renamed or unlinked.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
@@ -3155,6 +3281,12 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
             <td><code>dst</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LinkIntoOptions'>LinkIntoOptions</a></code>
             </td>
         </tr>
 </table>
@@ -3934,8 +4066,13 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
+### Linkable_DeprecatedLinkInto_Response  {#Linkable_DeprecatedLinkInto_Response data-text="Linkable_DeprecatedLinkInto_Response"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=674)*
+
+&lt;EMPTY&gt;
+
 ### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=649)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=704)*
 
 &lt;EMPTY&gt;
 
@@ -4505,6 +4642,24 @@ This <code>id</code> should be unique among all entries of a directory.</p>
         </tr>
 </table>
 
+### LinkIntoOptions  {#LinkIntoOptions data-text="LinkIntoOptions"}
+
+
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=633)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LinkIntoOptions.flags">
+<td><h3 id="LinkIntoOptions.flags" class="add-link hide-from-toc">1</h3></td>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#LinkIntoFlags'>LinkIntoFlags</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### MutableNodeAttributes  {#MutableNodeAttributes data-text="MutableNodeAttributes"}
 
 
@@ -5064,8 +5219,30 @@ into a vmo buffer.</p>
         </tr>
 </table>
 
+### Linkable_DeprecatedLinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_DeprecatedLinkInto_Result data-text="Linkable_DeprecatedLinkInto_Result"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=674)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Linkable_DeprecatedLinkInto_Result.response">
+<td><h3 id="Linkable_DeprecatedLinkInto_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Linkable_DeprecatedLinkInto_Response'>Linkable_DeprecatedLinkInto_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Linkable_DeprecatedLinkInto_Result.err">
+<td><h3 id="Linkable_DeprecatedLinkInto_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Linkable_LinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_LinkInto_Result data-text="Linkable_LinkInto_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=649)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=704)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Linkable_LinkInto_Result.response">
@@ -5081,6 +5258,14 @@ into a vmo buffer.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Linkable_LinkInto_Result.framework_err">
+<td><h3 id="Linkable_LinkInto_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
             </td>
             <td></td>
         </tr>
@@ -5766,6 +5951,27 @@ number (<code>FSCRYPT_POLICY_FLAG_IV_INO_LBLK_64</code>).</p>
             <td>16</td>
             <td><p>Derive IVs/DUNs by hashing the main key and inode number and adding the 32-bit logical
 block number (<code>FSCRYPT_POLICY_FLAG_IV_INO_LBLK_32</code>).</p>
+</td>
+        </tr>
+</table>
+
+### LinkIntoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LinkIntoFlags data-text="LinkIntoFlags"}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=623)*
+<p>Servers should return <code>ZX_ERR_INVALID_ARGS</code> for unknown flags. If a flag is known but not
+supported by the server, it should return <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LinkIntoFlags.REPLACE_EXISTING">
+<td><h3 id="LinkIntoFlags.REPLACE_EXISTING" class="add-link hide-from-toc">REPLACE_EXISTING</h3></td>
+            <td>1</td>
+            <td><p>If set, and if there is an existing link with the destination name, the existing link will
+be atomically replaced to point to this object. This is semantically equivalent to unlinking
+the destination and then linking the new object.</p>
+<p>If the existing destination is a directory, the request fails with <code>ZX_ERR_NOT_FILE</code>.</p>
 </td>
         </tr>
 </table>
