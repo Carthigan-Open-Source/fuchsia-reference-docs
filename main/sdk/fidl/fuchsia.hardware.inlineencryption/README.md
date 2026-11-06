@@ -43,6 +43,37 @@
         </tr>
 </table>
 
+### EvictKeySlot {#Controller.EvictKeySlot}
+
+<p>Evicts any key material previously programmed into hardware key <code>slot</code>.</p>
+
+
+
+#### Request {#Controller.EvictKeySlot_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>slot</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Controller.EvictKeySlot_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_EvictKeySlot_Result'>Controller_EvictKeySlot_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### ProgramKeySlot {#Controller.ProgramKeySlot}
 
 
@@ -75,6 +106,30 @@
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Controller_ProgramKeySlot_Result'>Controller_ProgramKeySlot_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### RestoreKeys {#Controller.RestoreKeys}
+
+<p>Re-imports active hardware-wrapped keys into the inline encryption engine after a host
+controller power-down clears volatile keyslot registers.</p>
+
+
+
+#### Request {#Controller.RestoreKeys_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.RestoreKeys_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_RestoreKeys_Result'>Controller_RestoreKeys_Result</a></code>
             </td>
         </tr>
 </table>
@@ -179,7 +234,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 </table>
 
 ## DriverDevice {#DriverDevice}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=71)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=80)*
 <p>A driver transport variant of the <code>Controller</code> protocol.</p>
 
 
@@ -209,6 +264,37 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Controller_DeriveRawSecret_Result'>Controller_DeriveRawSecret_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### EvictKeySlot {#DriverDevice.EvictKeySlot}
+
+<p>Evicts any key material previously programmed into hardware key <code>slot</code>.</p>
+
+
+
+#### Request {#DriverDevice.EvictKeySlot_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>slot</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DriverDevice.EvictKeySlot_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_EvictKeySlot_Result'>Controller_EvictKeySlot_Result</a></code>
             </td>
         </tr>
 </table>
@@ -249,6 +335,30 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
+### RestoreKeys {#DriverDevice.RestoreKeys}
+
+<p>Re-imports active hardware-wrapped keys into the inline encryption engine after a host
+controller power-down clears volatile keyslot registers.</p>
+
+
+
+#### Request {#DriverDevice.RestoreKeys_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverDevice.RestoreKeys_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Controller_RestoreKeys_Result'>Controller_RestoreKeys_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -267,6 +377,11 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
+### Controller_EvictKeySlot_Response  {#Controller_EvictKeySlot_Response data-text="Controller_EvictKeySlot_Response"}
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=70)*
+
+&lt;EMPTY&gt;
+
 ### Controller_ProgramKeySlot_Response  {#Controller_ProgramKeySlot_Response data-text="Controller_ProgramKeySlot_Response"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=57)*
 
@@ -281,6 +396,11 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
             <td>No default</td>
         </tr>
 </table>
+
+### Controller_RestoreKeys_Response  {#Controller_RestoreKeys_Response data-text="Controller_RestoreKeys_Response"}
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=74)*
+
+&lt;EMPTY&gt;
 
 ### Device_DeriveRawSecret_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_DeriveRawSecret_Response data-text="Device_DeriveRawSecret_Response"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=46)*
@@ -339,6 +459,28 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
+### Controller_EvictKeySlot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_EvictKeySlot_Result data-text="Controller_EvictKeySlot_Result"}
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=70)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_EvictKeySlot_Result.response">
+<td><h3 id="Controller_EvictKeySlot_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_EvictKeySlot_Response'>Controller_EvictKeySlot_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_EvictKeySlot_Result.err">
+<td><h3 id="Controller_EvictKeySlot_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Controller_ProgramKeySlot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ProgramKeySlot_Result data-text="Controller_ProgramKeySlot_Result"}
 *Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=57)*
 <table>
@@ -353,6 +495,28 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
         <tr id="Controller_ProgramKeySlot_Result.err">
 <td><h3 id="Controller_ProgramKeySlot_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Controller_RestoreKeys_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_RestoreKeys_Result data-text="Controller_RestoreKeys_Result"}
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=74)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Controller_RestoreKeys_Result.response">
+<td><h3 id="Controller_RestoreKeys_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_RestoreKeys_Response'>Controller_RestoreKeys_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Controller_RestoreKeys_Result.err">
+<td><h3 id="Controller_RestoreKeys_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
