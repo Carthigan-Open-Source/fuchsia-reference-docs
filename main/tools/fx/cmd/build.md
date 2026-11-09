@@ -99,6 +99,13 @@ optional arguments:
   --skip-auth-check        Bypass pre-flight build service authentication
                            checks.
 
+  --auth-mode=MODE         Authentication mode for remote build services
+                           (RBE, ResultStore): 'auto' (default), 'user',
+                           'machine' or 'none'. 'machine' uses the GCE
+                           metadata server credentials of the host, e.g. on
+                           a cloud VM without gcert or gcloud credentials.
+                           Can also be set with FX_BUILD_AUTH_MODE.
+
   --resultstore[=VAL]      Enable uploading build events to ResultStore.
                            VAL can be 'all', 'ninja', 'bazel', or 'none'.
                            If VAL is omitted, 'all' is assumed.
