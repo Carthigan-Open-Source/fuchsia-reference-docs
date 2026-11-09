@@ -3057,6 +3057,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: fake-usb-peripheral
+  path: //src/devices/usb/testing/usb-function-fidl-test/fake-usb-peripheral
+  short_description: Fake USB Peripheral driver for function FIDL tests
+  supported_system_configurations: []
+- areas:
+  - USB
   - Test
   families: []
   manufacturer: ''
