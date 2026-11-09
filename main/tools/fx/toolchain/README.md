@@ -2,4 +2,4 @@
 
 Command | Description
 ------- | -----------
-[download-toolchain](../cmd/download-toolchain.md) | Download prebuilt toolchains (clang, rust) from CI
+[download-cas-packages](../cmd/download-cas-packages.md) | Download prebuilt CAS packages from CI

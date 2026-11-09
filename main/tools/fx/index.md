@@ -157,8 +157,8 @@ Command | Category | Description
 [crosvm](cmd/crosvm.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run crosvm
 [dis](cmd/dis.md) | [Build](build/README.md) | Disassembles a given binary in the build.
 [download-baseline](cmd/download-baseline.md) | [Other](other/README.md) | Finds the most recent successful sample build for a given builder and downloads its metrics.
+[download-cas-packages](cmd/download-cas-packages.md) | [Toolchain](toolchain/README.md) | Download prebuilt CAS packages from CI
 [download-metrics](cmd/download-metrics.md) | [Other](other/README.md) | Downloads metrics artifacts from CAS.
-[download-toolchain](cmd/download-toolchain.md) | [Toolchain](toolchain/README.md) | Download prebuilt toolchains (clang, rust) from CI
 [dtsfmt](cmd/dtsfmt.md) | [Source tree](source_tree/README.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [dupefinder](cmd/dupefinder.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Report on duplicate allocations from a heap dump.
 [enable-ffx-usb](cmd/enable-ffx-usb.md) | [Other](other/README.md) | Enable support for ffx's USB protocol
