@@ -9,6 +9,8 @@ toc:
   path: /reference/tools/fx/cmd/jiri.md
 - title: "lint"
   path: /reference/tools/fx/cmd/lint.md
+- title: "registry"
+  path: /reference/tools/fx/cmd/registry.md
 - title: "rfc"
   path: /reference/tools/fx/cmd/rfc.md
 - title: "sync"
@@ -25,8 +27,6 @@ toc:
   path: /reference/tools/fx/cmd/clang-tidy.md
 - title: "dtsfmt"
   path: /reference/tools/fx/cmd/dtsfmt.md
-- title: "gen-cargo"
-  path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "list-owners"
   path: /reference/tools/fx/cmd/list-owners.md
 - title: "min-owners"

@@ -33,9 +33,10 @@ Command | Category | Description
 [cleandead-build](cmd/cleandead-build.md) | [Build](build/README.md) | Delete stale generated files and then perform a full build.
 [cleanrepo](cmd/cleanrepo.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/.
 [cleanrepo-build](cmd/cleanrepo-build.md) | [Build](build/README.md) | Remove the published repsitory in amber-files/ and perform a full build.
+[cmc](cmd/cmc.md) | [Build](build/README.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management/README.md) | copy a file to/from a target device
-[create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [create](cmd/create.md) | [Source tree](source_tree/README.md) | Scaffold new projects
+[create-pb-zip](cmd/create-pb-zip.md) | [Other](other/README.md) | Create pb.zip suitable for flashing based on product\_bundles.json file.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Starts target-side zxdb debug sessions
 [doc-checker](cmd/doc-checker.md) | [Code submission and review](code_submission_and_review/README.md) | Check the markdown documentation using a variety of checks.
 [emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Emulate a device and interact with it (forwarded to ffx emu).
@@ -51,6 +52,7 @@ Command | Category | Description
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery/README.md) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery/README.md) | print the Fuchsia address of the current selected device
 [get-flash-source](cmd/get-flash-source.md) | [Internal api](internal_api/README.md) | Builds and returns a list of a desired set of build artifacts
+[get-src-dir](cmd/get-src-dir.md) | [Build](build/README.md) | print the Fuchsia source directory (checkout root, aka "//")
 [get-workspace-dir](cmd/get-workspace-dir.md) | [Build](build/README.md) | print the Bazel workspace directory
 [gn](cmd/gn.md) | [Build](build/README.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | [Build](build/README.md) | Manage Go source code
@@ -84,6 +86,7 @@ Command | Category | Description
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start fuchsia in qemu with a FVM disk
 [rbe](cmd/rbe.md) | [Build](build/README.md) | check remote build configuration
 [reboot](cmd/reboot.md) | [Device management](device_management/README.md) | reboot a target fuchsia system
+[registry](cmd/registry.md) | [Source tree](source_tree/README.md) | Manage fx\_host\_tools.json command registrations.
 [repro](cmd/repro.md) | [Build](build/README.md) | Locally replicate the result of infra builds and tests
 [resultstore](cmd/resultstore.md) | [Build](build/README.md) | Manage build ResultStore configuration.  ResultStore is a service
 [rfc](cmd/rfc.md) | [Source tree](source_tree/README.md) | Scaffold new RFCs
@@ -147,7 +150,6 @@ Command | Category | Description
 [cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Print the gerrit review URL and attempts to open it in the user's default browser.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree/README.md) | runs clang-tidy on specified files
 [clippy](cmd/clippy.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
-[clippy](cmd/clippy.md) | [Diagnostic](diagnostic/README.md) | 
 [compdb](cmd/compdb.md) | [Build](build/README.md) | DEPRECATED
 [core-tests](cmd/core-tests.md) | [Test](test/README.md) | run zircon core-tests
 [coverage](cmd/coverage.md) | [Test](test/README.md) | Runs test and exports coverage data.
@@ -176,10 +178,10 @@ Command | Category | Description
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! run a fuzz test on target a device
 [gc](cmd/gc.md) | [Software delivery](software_delivery/README.md) | garbage collect packages on the target (reboots!)
 [gen-cargo](cmd/gen-cargo.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
-[gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree/README.md) | generate symlinks to Rust Cargo.toml output files
 [gen-watchman-config](cmd/gen-watchman-config.md) | [Developer tools](developer_tools/README.md) |  generates a .watchmanconfig file for use with jj
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
+[get-main-pb-path](cmd/get-main-pb-path.md) | [Build](build/README.md) | get the output path to the provided product bundle
 [gum](cmd/gum.md) | [Other](other/README.md) | gum is a utility for adding interactivity to scripts
 [iquery](cmd/iquery.md) | [Other](other/README.md) | 
 [list-owners](cmd/list-owners.md) | [Source tree](source_tree/README.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
@@ -207,9 +209,7 @@ Command | Category | Description
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Remotely build a ZBI test, fetch and run it
 [rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
-[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Diagnostic](diagnostic/README.md) | 
 [rustdoc-link](cmd/rustdoc-link.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
-[rustdoc-link](cmd/rustdoc-link.md) | [Documentation](documentation/README.md) | Link generated documentation for Rust code. Replaces `fx rustdoc`
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree/README.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other/README.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | [Other](other/README.md) | Set up the checkout for Go development.
@@ -219,7 +219,6 @@ Command | Category | Description
 [shush](cmd/shush.md) | [Source tree](source_tree/README.md) | silence rust lints with allows or compiler suggested fixes
 [size-check](cmd/size-check.md) | [Other](other/README.md) | Convenience wrapper for running the product size checker.
 [smoke-test](cmd/smoke-test.md) | [Other](other/README.md) | Runs a Python helper script inside the fx environment
-[smoke-test](cmd/smoke-test.md) | [Test](test/README.md) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Fuchsia packet capture and display tool
 [sniff.py](cmd/sniff.py.md) | [Other](other/README.md) | 

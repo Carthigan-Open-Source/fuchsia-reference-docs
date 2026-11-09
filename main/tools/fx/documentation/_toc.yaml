@@ -9,5 +9,3 @@ toc:
   path: /reference/tools/fx/cmd/move-docs.md
 - title: "readme_fuchsia"
   path: /reference/tools/fx/cmd/readme_fuchsia.md
-- title: "rustdoc-link"
-  path: /reference/tools/fx/cmd/rustdoc-link.md

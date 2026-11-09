@@ -7,6 +7,7 @@ Command | Description
 [format-code](../cmd/format-code.md) | runs source formatters on modified files via SHAC
 [jiri](../cmd/jiri.md) | multi-purpose tool for multi-repo development.
 [lint](../cmd/lint.md) | runs static analysis checks on modified files via SHAC
+[registry](../cmd/registry.md) | Manage fx\_host\_tools.json command registrations.
 [rfc](../cmd/rfc.md) | Scaffold new RFCs
 [sync](../cmd/sync.md) | Bootstrap and synchronize local dependencies for a Fuchsia git checkout
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
@@ -15,7 +16,6 @@ Command | Description
 [check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
 [dtsfmt](../cmd/dtsfmt.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
-[gen-cargo](../cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
 [min-owners](../cmd/min-owners.md) | Suggests a minimal set of code owners to review a commit.
 [pending-commits](../cmd/pending-commits.md) | view commits not yet published to global integration
