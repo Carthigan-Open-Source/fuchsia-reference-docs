@@ -29,9 +29,10 @@ Platform configuration options for the connectivity area.
 SSIDs in logs and Inspect by replacing them with per-boot salted
 hashes (the 3-octet vendor OUI prefix of MAC addresses is preserved).
 
-Defaults to `true` on `user` and `userdebug` builds and `false` on
-`eng` builds, where engineers need raw identifiers to cross-reference
-against packet captures. Cannot be disabled on `user` builds.</td>
+Defaults to `true` on `userdebug` builds and `false` on `user` builds
+(while redaction is being rolled out) and on `eng` builds (where
+engineers need raw identifiers to cross-reference against packet
+captures). Products may override the default on any build type.</td>
             <td></td>
         </tr>
         <tr id="network">
