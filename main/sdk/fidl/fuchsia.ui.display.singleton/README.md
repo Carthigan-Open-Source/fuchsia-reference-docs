@@ -53,7 +53,7 @@ does not support the requested power mode.</li>
 </table>
 
 ## Info {#Info}
-*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=32)*
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=90)*
 <p>Get information about Scenic's primary display.</p>
 
 
@@ -134,6 +134,64 @@ race with a server receiving this and extra <code>OnVsync</code> may be received
 
 &lt;EMPTY&gt;
 
+### FrameIntervalPowerHint  {#FrameIntervalPowerHint data-text="FrameIntervalPowerHint"}
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=18)*
+<p>Maps a target presentation cadence to the physical panel's average refresh
+period when panel self-refresh or frame insertion causes extra panel scans.</p>
+<p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#FrameIntervalPowerHint'>FrameIntervalPowerHint</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="FrameIntervalPowerHint.frame_interval">
+            <td><code>frame_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#FrameIntervalPowerHint.frame_interval'>FrameIntervalPowerHint.frame_interval</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="FrameIntervalPowerHint.average_refresh_period">
+            <td><code>average_refresh_period</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#FrameIntervalPowerHint.average_refresh_period'>FrameIntervalPowerHint.average_refresh_period</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NotifyExpectedPresentConfig  {#NotifyExpectedPresentConfig data-text="NotifyExpectedPresentConfig"}
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=30)*
+<p>Advance-notice parameters for waking or retiming a variable-refresh-rate
+display after idle periods or cadence transitions.</p>
+<p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#NotifyExpectedPresentConfig'>NotifyExpectedPresentConfig</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NotifyExpectedPresentConfig.heads_up">
+            <td><code>heads_up</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#NotifyExpectedPresentConfig.heads_up'>NotifyExpectedPresentConfig.heads_up</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="NotifyExpectedPresentConfig.timeout">
+            <td><code>timeout</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#NotifyExpectedPresentConfig.timeout'>NotifyExpectedPresentConfig.timeout</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -194,7 +252,7 @@ is identical to <code>DOZE</code>.</p>
 ### Metrics  {#Metrics data-text="Metrics"}
 
 
-*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=9)*
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=53)*
 <p>Describes the physical display, and how to map between physical and logical pixels.</p>
 
 <table>
@@ -243,6 +301,72 @@ This is the display's maximum vertical refresh rate, in millihertz (0.001 Hz).</
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 16</span></div>
 </td>
         </tr>
+        <tr id="Metrics.vsync_period">
+<td><h3 id="Metrics.vsync_period" class="add-link hide-from-toc">5</h3></td>
+            <td><code>vsync_period</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Nominal hardware VSync scheduling grid period for the active display mode.</p>
+<p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig.vsync_period'>VrrConfig.vsync_period</a>, or
+the reciprocal of <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#Mode.refresh_rate_millihertz'>Mode.refresh_rate_millihertz</a>
+(<code>(1e12 / refresh_rate_millihertz)</code> nanoseconds) when omitted or on
+fixed-refresh modes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="Metrics.vrr_config">
+<td><h3 id="Metrics.vrr_config" class="add-link hide-from-toc">6</h3></td>
+            <td><code>vrr_config</code></td>
+            <td>
+                <code><a class='link' href='#VrrConfig'>VrrConfig</a></code>
+            </td>
+            <td><p>Present iff the active display mode has
+<a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#ModeFlags.VARIABLE_REFRESH_RATE'>ModeFlags.VARIABLE_REFRESH_RATE</a>.</p>
+<p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig'>VrrConfig</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
+
+### VrrConfig  {#VrrConfig data-text="VrrConfig"}
+
+
+*Defined in [fuchsia.ui.display.singleton/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=42)*
+<p>Variable-refresh-rate capabilities for Scenic's primary display.</p>
+<p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig'>VrrConfig</a>, with <code>vsync_period</code>
+surfaced on <a class='link' href='#Metrics.vsync_period'>Metrics.vsync_period</a> for both fixed and variable modes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="VrrConfig.min_frame_interval">
+<td><h3 id="VrrConfig.min_frame_interval" class="add-link hide-from-toc">1</h3></td>
+            <td><code>min_frame_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig.min_frame_interval'>VrrConfig.min_frame_interval</a>.</p>
+</td>
+        </tr>
+        <tr id="VrrConfig.frame_interval_power_hints">
+<td><h3 id="VrrConfig.frame_interval_power_hints" class="add-link hide-from-toc">2</h3></td>
+            <td><code>frame_interval_power_hints</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FrameIntervalPowerHint'>FrameIntervalPowerHint</a>&gt;:32</code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig.frame_interval_power_hints'>VrrConfig.frame_interval_power_hints</a>.</p>
+</td>
+        </tr>
+        <tr id="VrrConfig.notify_expected_present_config">
+<td><h3 id="VrrConfig.notify_expected_present_config" class="add-link hide-from-toc">3</h3></td>
+            <td><code>notify_expected_present_config</code></td>
+            <td>
+                <code><a class='link' href='#NotifyExpectedPresentConfig'>NotifyExpectedPresentConfig</a></code>
+            </td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#VrrConfig.notify_expected_present_config'>VrrConfig.notify_expected_present_config</a>.</p>
+</td>
+        </tr>
 </table>
 
 
@@ -280,3 +404,18 @@ This is the display's maximum vertical refresh rate, in millihertz (0.001 Hz).</
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_COUNT_FRAME_INTERVAL_POWER_HINTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/info.fidl;l=11">MAX_COUNT_FRAME_INTERVAL_POWER_HINTS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#MAX_COUNT_FRAME_INTERVAL_POWER_HINTS'>MAX_COUNT_FRAME_INTERVAL_POWER_HINTS</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+</table>
