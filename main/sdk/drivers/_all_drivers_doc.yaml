@@ -3917,14 +3917,3 @@ drivers_documentation:
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
   supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  families: []
-  manufacturer: Intel
-  models:
-  - e1000
-  name: e1000
-  path: //zircon/third_party/dev/ethernet/e1000
-  short_description: FreeBSD Intel ethernet driver
-  supported_system_configurations: []
