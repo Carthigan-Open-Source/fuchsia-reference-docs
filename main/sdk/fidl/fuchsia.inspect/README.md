@@ -106,7 +106,7 @@ server can use to read Inspect data, including lazy nodes.</p>
 
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=46)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=56)*
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
 named files that contain a continuation of the data for the overall
@@ -147,6 +147,28 @@ requests for the same Tree.</p>
         </tr>
 </table>
 
+### ListBlobChildNames {#Tree.ListBlobChildNames}
+
+<p>Iterate over the names of Blob children (<code>BlobProperty</code>) of this Tree.</p>
+<p>The underlying list of blob children may change in between calls to
+ListBlobChildNames and OpenBlobChild.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Tree.ListBlobChildNames_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>tree_iterator</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#TreeNameIterator'>TreeNameIterator</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### ListChildNames {#Tree.ListChildNames}
 
 <p>Iterate over the names of Trees that are children of this Tree.</p>
@@ -167,6 +189,52 @@ ListChildNames and OpenChild.</p>
         </tr>
 </table>
 
+
+### OpenBlobChild {#Tree.OpenBlobChild}
+
+<p>Open a Blob child by <code>child_name</code> (the <code>content</code> field of a
+<code>LINK_VALUE</code> block with <code>LinkNodeDisposition::Blob</code>).</p>
+<p>Returns a read-only VMO handle (<code>BlobVmo</code>) containing the 32-byte "BLOB"
+header (which stores the logical byte length in <code>vmo_size</code>) followed by
+the raw payload bytes. Readers MUST bound reads using <code>vmo_size</code> inside
+the 32-byte "BLOB" header rather than <code>zx_vmo_get_size</code> or
+<code>ZX_PROP_VMO_CONTENT_SIZE</code>, because Copy-on-Write (<code>Frozen</code>) and <code>Live</code>
+blob VMOs are padded up to page boundaries and their VMO size properties
+include trailing padding bytes.</p>
+<p>Returns <code>zx.Status.NOT_FOUND</code> if no blob child with <code>child_name</code> exists,
+or <code>zx.Status.UNAVAILABLE</code> if the blob VMO cannot currently be
+snapshotted or duplicated.</p>
+<p>Note: Unlike <code>GetContent</code>, this method returns a typed VMO handle
+directly instead of <code>fuchsia.mem.Buffer</code>, since <code>fuchsia.mem.Buffer</code> is
+deprecated for new FIDL APIs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Tree.OpenBlobChild_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>child_name</code></td>
+            <td>
+                <code><a class='link' href='#TreeName'>TreeName</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Tree.OpenBlobChild_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Tree_OpenBlobChild_Result'>Tree_OpenBlobChild_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### OpenChild {#Tree.OpenChild}
 
@@ -195,7 +263,7 @@ ListChildNames and OpenChild.</p>
 
 
 ## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=24)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=34)*
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
 
@@ -237,6 +305,21 @@ Implementors may eagerly close the channel after sending the last batch.</p>
             <td><code>token</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Tree_OpenBlobChild_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Tree_OpenBlobChild_Response data-text="Tree_OpenBlobChild_Response"}
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=116)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Tree_OpenBlobChild_Response.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code><a class='link' href='#BlobVmo'>BlobVmo</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -398,7 +481,7 @@ previously published trees.</p>
 ### TreeContent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TreeContent data-text="TreeContent"}
 
 
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=18)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=28)*
 <p>The content of a specific Inspect Tree.</p>
 
 <table>
@@ -439,6 +522,36 @@ previously published trees.</p>
         </tr>
 </table>
 
+### Tree_OpenBlobChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Tree_OpenBlobChild_Result data-text="Tree_OpenBlobChild_Result"}
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=116)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Tree_OpenBlobChild_Result.response">
+<td><h3 id="Tree_OpenBlobChild_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Tree_OpenBlobChild_Response'>Tree_OpenBlobChild_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Tree_OpenBlobChild_Result.err">
+<td><h3 id="Tree_OpenBlobChild_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Tree_OpenBlobChild_Result.framework_err">
+<td><h3 id="Tree_OpenBlobChild_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -462,7 +575,7 @@ previously published trees.</p>
 </td>
         </tr>
         <tr id="MAX_TREE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=9">MAX_TREE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=10">MAX_TREE_NAME_LENGTH</a></td>
                 <td>
                     <code>2040</code>
                 </td>
@@ -476,6 +589,17 @@ previously published trees.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BlobVmo">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=24">BlobVmo</a></td>
+            <td>
+                <code>zx/Handle</code></td>
+            <td><p>A read-only VMO handle returned by <a class='link' href='#Tree.OpenBlobChild'>Tree.OpenBlobChild</a>.</p>
+<p>Note: New methods on <a class='link' href='#Tree'>Tree</a> transfer a typed read-only VMO handle directly
+rather than <code>fuchsia.mem.Buffer</code> (used by the older <a class='link' href='#Tree.GetContent'>Tree.GetContent</a>
+method) because <code>fuchsia.mem.Buffer</code> is deprecated for new FIDL APIs.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
         <tr id="EscrowedVmo">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/inspect_sink.fidl;l=14">EscrowedVmo</a></td>
             <td>
@@ -484,7 +608,7 @@ previously published trees.</p>
 </td>
         </tr>
         <tr id="TreeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=15">TreeName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=16">TreeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_TREE_NAME_LENGTH'>MAX_TREE_NAME_LENGTH</a></code>]</td>
             <td></td>
