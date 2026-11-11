@@ -40,6 +40,23 @@ prove ownership of the interface (e.g. by converting the credential into a
         </tr>
 </table>
 
+### NetworkToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NetworkToken data-text="NetworkToken"}
+*Defined in [fuchsia.net.resources/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.resources/resources.fidl;l=46)*
+<p>An opaque token minted by network policy services that represents a logical
+network for the purpose of accessing network properties or binding traffic.</p>
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NetworkToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ProofOfInterfaceAuthorization [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProofOfInterfaceAuthorization data-text="ProofOfInterfaceAuthorization"}
 *Defined in [fuchsia.net.resources/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.resources/resources.fidl;l=28)*
 <p>A credential passed into the <code>fuchsia.net.&#42;</code> family of APIs to authenticate
