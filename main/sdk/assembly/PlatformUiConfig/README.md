@@ -75,6 +75,12 @@ input handlers. Default to an empty set.</td>
 Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
             <td>true</td>
         </tr>
+        <tr id="image_import">
+            <td><code>image_import</code></td>
+            <td><code><a class='link' href="../ImageImportConfig">ImageImportConfig</code></td>
+            <td>Configuration for Scenic client image import worker pool and scheduling policy.</td>
+            <td></td>
+        </tr>
         <tr id="frame_scheduler_min_predicted_frame_duration_in_us">
             <td><code>frame_scheduler_min_predicted_frame_duration_in_us</code></td>
             <td><code>uint64</code></td>

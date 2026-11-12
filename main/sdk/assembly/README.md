@@ -370,6 +370,27 @@ See HFP v1.9 Appendix B</td>
     <td>no description</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/ImageImportConfig">ImageImportConfig</a></td>
+    <td>Configuration for Scenic client image import worker pool and scheduling policy.
+
+Every policy field other than `workers` is optional. An unset (`None`) field is omitted from
+`fuchsia.scenic.ImageImportPolicy`, so Scenic's built-in default applies (and may change
+between releases). Setting a field pins that policy value for the product, even if Scenic's
+default later changes.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ImageImportKinds">ImageImportKinds</a></td>
+    <td>Scheduling policy across display and GPU import kinds.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ImageImportNeverShown">ImageImportNeverShown</a></td>
+    <td>Background import policy for client images that have not yet been presented.</td>
+</tr>
+<tr>
+    <td><a href="/reference/assembly/ImageImportOffScreenOrder">ImageImportOffScreenOrder</a></td>
+    <td>Priority order among off-screen client images.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/ImageName">ImageName</a></td>
     <td>The filename to use for the zbi and vbmeta.</td>
 </tr>
