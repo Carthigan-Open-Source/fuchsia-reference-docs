@@ -8,11 +8,16 @@ usage: fx update-bazel-vendor-dir [--no-build]
 Options:
   --no-build    Do not build prerequisite targets before running `bazel vendor`.
 
-Versions of vendored repositories are based on the content of
-//build/bazel/toplevel.MODULE.bazel. If any of the direct or transitive
-dependencies there are updated to newer versions, make sure to rerun this
-script to update content of the Bazel vendor directory, otherwise the build
-will fail.
+Versions of vendored repositories are based on the content of:
+  - //build/bazel/toplevel.MODULE.bazel (for //third_party/bazel_vendor/fuchsia_in_tree)
+  - //build/bazel_sdk/tests/MODULE.bazel (for //third_party/bazel_vendor/bazel_sdk_oot)
+
+Both workspaces share the merged BCR registry at
+//third_party/bazel_registries/bcr.bazel.build.
+
+If any of the direct or transitive dependencies in those MODULE.bazel files
+are updated to newer versions, make sure to rerun this script to update the
+Bazel vendor directories, otherwise the build will fail.
 
 NOTE: It's possible for transitive dependencies to change when local
 repositories (e.g. rules_fuchsia) update their dependencies, which will
