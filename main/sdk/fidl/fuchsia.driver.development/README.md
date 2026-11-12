@@ -682,6 +682,70 @@ check.</p>
         </tr>
 </table>
 
+### StartSuspendSession {#Manager.StartSuspendSession}
+
+<p>Allows the driver node at the given |topological_path| and its descendants to
+power down by removing the power dependencies that the AllDrivers element holds
+on each bound leaf node in the subtree rooted at the node (or on the node itself
+if it is a leaf).</p>
+<p>The driver remains suspended as long as |token| is held alive. Closing or dropping
+the client end of |token| automatically resumes the driver subtree by restoring
+its power dependencies. If the target node is restarted while suspended, its suspend
+session is cancelled.</p>
+<p>Errors:</p>
+<ul>
+<li><code>ZX_ERR_INTERNAL</code>: If an internal error occurred.</li>
+<li><code>ZX_ERR_NOT_FOUND</code>: If no node matches |topological_path|, or a power
+dependency was not found in Power Broker.</li>
+<li><code>ZX_ERR_BAD_STATE</code>: If the target node or a node in its subtree is
+not bound to a driver (for example, if the target or a descendant leaf
+driver is stopped, unbinding, or mid-restart).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: If driver suspend is not enabled on the
+system, or the target node is a hermetic power test node.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code>: If modifying power dependencies is not
+authorized.</li>
+<li><code>ZX_ERR_BAD_HANDLE</code>: If an invalid suspend session token handle was
+provided.</li>
+<li><code>ZX_ERR_ALREADY_EXISTS</code>: If a suspend session is already running for
+the target node, an ancestor, or all leaf drivers in its subtree.</li>
+<li><code>ZX_ERR_UNAVAILABLE</code>: If the system startup transition has not yet
+completed.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Manager.StartSuspendSession_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>topological_path</code></td>
+            <td>
+                <code>string:1024</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Manager.StartSuspendSession_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Manager_StartSuspendSession_Result'>Manager_StartSuspendSession_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WaitForBootup {#Manager.WaitForBootup}
 
 <p>Waits for bootup to complete.</p>
@@ -842,6 +906,11 @@ Releasing this will reset the operation.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Manager_StartSuspendSession_Response  {#Manager_StartSuspendSession_Response data-text="Manager_StartSuspendSession_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=254)*
+
+&lt;EMPTY&gt;
 
 ### NodePowerTokenOverride [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodePowerTokenOverride data-text="NodePowerTokenOverride"}
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=26)*
@@ -1880,6 +1949,36 @@ start, and the node is no longer running its driver instance.</p>
         </tr>
         <tr id="Manager_RunHealthCheck_Result.framework_err">
 <td><h3 id="Manager_RunHealthCheck_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### Manager_StartSuspendSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_StartSuspendSession_Result data-text="Manager_StartSuspendSession_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=254)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Manager_StartSuspendSession_Result.response">
+<td><h3 id="Manager_StartSuspendSession_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Manager_StartSuspendSession_Response'>Manager_StartSuspendSession_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_StartSuspendSession_Result.err">
+<td><h3 id="Manager_StartSuspendSession_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Manager_StartSuspendSession_Result.framework_err">
+<td><h3 id="Manager_StartSuspendSession_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
