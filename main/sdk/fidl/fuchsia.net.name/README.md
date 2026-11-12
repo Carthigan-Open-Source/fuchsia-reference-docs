@@ -272,6 +272,24 @@ was not encoded correctly, or was too long).</p>
 
 ## **TABLES**
 
+### DelegatedDnsServerSource  {#DelegatedDnsServerSource data-text="DelegatedDnsServerSource"}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=36)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DelegatedDnsServerSource.source_interface">
+<td><h3 id="DelegatedDnsServerSource.source_interface" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source_interface</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The interface index over which this server was discovered.</p>
+</td>
+        </tr>
+</table>
+
 ### DhcpDnsServerSource  {#DhcpDnsServerSource data-text="DhcpDnsServerSource"}
 
 
@@ -440,24 +458,6 @@ preference, most preferred destination address first.</p>
         </tr>
 </table>
 
-### SocketProxyDnsServerSource  {#SocketProxyDnsServerSource data-text="SocketProxyDnsServerSource"}
-
-
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=37)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SocketProxyDnsServerSource.source_interface">
-<td><h3 id="SocketProxyDnsServerSource.source_interface" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source_interface</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The interface index over which this server was discovered.</p>
-</td>
-        </tr>
-</table>
-
 ### StaticDnsServerSource  {#StaticDnsServerSource data-text="StaticDnsServerSource"}
 
 
@@ -511,15 +511,14 @@ preference, most preferred destination address first.</p>
             <td><p>The server was discovered through DHCPv6.</p>
 </td>
         </tr>
-        <tr id="DnsServerSource.socket_proxy">
-<td><h3 id="DnsServerSource.socket_proxy" class="add-link hide-from-toc">5</h3></td>
-            <td><code>socket_proxy</code></td>
+        <tr id="DnsServerSource.delegated">
+<td><h3 id="DnsServerSource.delegated" class="add-link hide-from-toc">5</h3></td>
+            <td><code>delegated</code></td>
             <td>
-                <code><a class='link' href='#SocketProxyDnsServerSource'>SocketProxyDnsServerSource</a></code>
+                <code><a class='link' href='#DelegatedDnsServerSource'>DelegatedDnsServerSource</a></code>
             </td>
-            <td><p>The server was discovered through the socketproxy component, which
-communicates DNS information from networks that are provisioned by
-an agent other than Fuchsia.</p>
+            <td><p>The server was discovered on a network provisioned by an agent
+other than Fuchsia.</p>
 </td>
         </tr>
 </table>
