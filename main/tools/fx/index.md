@@ -145,7 +145,7 @@ Command | Category | Description
 [build-main-pb](cmd/build-main-pb.md) | [Build](build/README.md) | build the current default product bundle
 [build-zbi](cmd/build-zbi.md) | [Kernel](kernel/README.md) | Publish a product zbi to be flashed to a device for development.
 [check-deps](cmd/check-deps.md) | [Build](build/README.md) | checks dependency graph in areas
-[check-goldens](cmd/check-goldens.md) | [Source tree](source_tree/README.md) | Checks all golden file comparisons in the GN build graph.
+[check-goldens](cmd/check-goldens.md) | [Source tree](source_tree/README.md) | Checks all golden file comparisons in the GN and Bazel build graphs.
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory
 [cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Print the gerrit review URL and attempts to open it in the user's default browser.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree/README.md) | runs clang-tidy on specified files

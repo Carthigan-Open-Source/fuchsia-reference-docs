@@ -1,6 +1,6 @@
 # fx check-goldens
 
-Checks all golden file comparisons in the GN build graph.
+Checks all golden file comparisons in the GN and Bazel build graphs.
 
 ~~~~none
 No help found. Try `fx check-goldens -h`

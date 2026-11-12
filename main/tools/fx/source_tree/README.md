@@ -13,7 +13,7 @@ Command | Description
 [sync-to](../cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [worktree](../cmd/worktree.md) | Manage Fuchsia worktrees
 [bazel2gn](../cmd/bazel2gn.md) | Syncs BUILD.gn and BUILD.bazel for targets that are dual-building in both.
-[check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
+[check-goldens](../cmd/check-goldens.md) | Checks all golden file comparisons in the GN and Bazel build graphs.
 [clang-tidy](../cmd/clang-tidy.md) | runs clang-tidy on specified files
 [dtsfmt](../cmd/dtsfmt.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [list-owners](../cmd/list-owners.md) | Finds the nearest OWNERS file corresponding to the provided path, or the
