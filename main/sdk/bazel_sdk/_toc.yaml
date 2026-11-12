@@ -85,8 +85,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_package_directory.md
     - title: fuchsia_package_group
       path: /reference/bazel_sdk/fuchsia_package_group.md
-    - title: fuchsia_package_resource
-      path: /reference/bazel_sdk/fuchsia_package_resource.md
     - title: fuchsia_package_resource_collection
       path: /reference/bazel_sdk/fuchsia_package_resource_collection.md
     - title: fuchsia_package_resource_group

@@ -22,4 +22,5 @@ scripts).
 | strip_prefix | A path to remove from the srcs | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | basename_only | The dir will be removed from srcs attribute, and installed in dest + basename | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 | allow_binary_output_dir | Whether to allow installing non-ELF files (such as shell scripts) into `bin/`. | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
+| data_deps | Additional resource targets to include in the package when this resource group is included. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 
