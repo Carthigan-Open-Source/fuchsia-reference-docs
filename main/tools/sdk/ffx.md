@@ -9449,8 +9449,6 @@ __Subcommands__ | &nbsp;
 | [bound-device-names](#ffx_net_dhcpd_get_parameter_bound-device-names) | The names of the network devices on which the server will listen.
 | [ip-addrs](#ffx_net_dhcpd_get_parameter_ip-addrs) | The IPv4 addresses to which the server is bound.
 | [lease-length](#ffx_net_dhcpd_get_parameter_lease-length) | The duration of leases offered by the server.
-| [permitted-macs](#ffx_net_dhcpd_get_parameter_permitted-macs) | The client MAC addresses which the server will issue leases to.
-| [statically-assigned-addrs](#ffx_net_dhcpd_get_parameter_statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
 
 
@@ -9571,55 +9569,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--default</nobr> | the default lease length, in seconds, to be issued to clients.
 | <nobr>--max</nobr> | the maximum lease length value, in seconds, which the server will issue to clients who have requested a specific lease length. With the default value of 0, the max lease length is equivalent to the default lease length.
-
-
-
-
-
-
-
-
-
-
-###### permitted-macs {#ffx_net_dhcpd_get_parameter_permitted-macs}
-
-The client MAC addresses which the server will issue leases to.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net dhcpd get parameter permitted-macs [--macs <macs...>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--macs</nobr> | the client MAC addresses which the server will issue leases to. By default, the server will not have a permitted MAC list, in which case it will attempt to issue a lease to every client which requests one. If permitted_macs has a non-zero length then the server will only respond to lease requests from clients with a MAC in the list.
-
-
-
-
-
-
-
-
-
-
-###### statically-assigned-addrs {#ffx_net_dhcpd_get_parameter_statically-assigned-addrs}
-
-Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net dhcpd get parameter statically-assigned-addrs [--hosts <hosts...>] [--assigned-addrs <assigned-addrs...>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--hosts</nobr> | hosts which will be leased the addresses reserved by `assigned_addrs`.
-| <nobr>--assigned-addrs</nobr> | addresses in the AddressPool which will not be leased to clients. Typically, a network administrator will statically assign these addresses to always-on network devices which should always have the same IP address, such as network printers.
 
 
 
@@ -11572,8 +11521,6 @@ __Subcommands__ | &nbsp;
 | [bound-device-names](#ffx_net_dhcpd_set_parameter_bound-device-names) | The names of the network devices on which the server will listen.
 | [ip-addrs](#ffx_net_dhcpd_set_parameter_ip-addrs) | The IPv4 addresses to which the server is bound.
 | [lease-length](#ffx_net_dhcpd_set_parameter_lease-length) | The duration of leases offered by the server.
-| [permitted-macs](#ffx_net_dhcpd_set_parameter_permitted-macs) | The client MAC addresses which the server will issue leases to.
-| [statically-assigned-addrs](#ffx_net_dhcpd_set_parameter_statically-assigned-addrs) | Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
 
 
 
@@ -11694,55 +11641,6 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--default</nobr> | the default lease length, in seconds, to be issued to clients.
 | <nobr>--max</nobr> | the maximum lease length value, in seconds, which the server will issue to clients who have requested a specific lease length. With the default value of 0, the max lease length is equivalent to the default lease length.
-
-
-
-
-
-
-
-
-
-
-###### permitted-macs {#ffx_net_dhcpd_set_parameter_permitted-macs}
-
-The client MAC addresses which the server will issue leases to.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net dhcpd set parameter permitted-macs [--macs <macs...>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--macs</nobr> | the client MAC addresses which the server will issue leases to. By default, the server will not have a permitted MAC list, in which case it will attempt to issue a lease to every client which requests one. If permitted_macs has a non-zero length then the server will only respond to lease requests from clients with a MAC in the list.
-
-
-
-
-
-
-
-
-
-
-###### statically-assigned-addrs {#ffx_net_dhcpd_set_parameter_statically-assigned-addrs}
-
-Addresses in the AddressPool which will only be leased to specified clients. Assigned addresses will be paired with hosts in order, e.g. hosts (A, B, C) and addresses (1, 2, 3) pair as ((A, 1), (B, 2), (C, 3)).
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage:  ffx net dhcpd set parameter statically-assigned-addrs [--hosts <hosts...>] [--assigned-addrs <assigned-addrs...>]
-
-```
-
-__Options__ | &nbsp;
------------ | ------
-| <nobr>--help</nobr> | display usage information
-| <nobr>--hosts</nobr> | hosts which will be leased the addresses reserved by `assigned_addrs`.
-| <nobr>--assigned-addrs</nobr> | addresses in the AddressPool which will not be leased to clients. Typically, a network administrator will statically assign these addresses to always-on network devices which should always have the same IP address, such as network printers.
 
 
 
