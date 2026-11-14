@@ -37,6 +37,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [agent](#ffx_agent) | Manage Fuchsia target ownership claims for AI agent sessions.
 | [assembly](#ffx_assembly) | Assemble images
 | [audio](#ffx_audio) | Interact with the audio subsystem.
 | [auth](#ffx_auth) | Generate Fuchsia authorization credentials.
@@ -87,6 +88,80 @@ __Subcommands__ | &nbsp;
 | [version](#ffx_version) | Print out ffx tool and daemon versions
 | [wlan](#ffx_wlan) | Developer tool for manipulating WLAN state.
 | [wm](#ffx_wm) | Control views presented by the window manager.
+
+
+
+
+
+
+
+
+## agent {#ffx_agent}
+
+Manage Fuchsia target ownership claims for AI agent sessions.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agent [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [claim](#ffx_agent_claim) | Claim exclusive ownership of a Fuchsia target for this agent session.
+| [release](#ffx_agent_release) | Release an agent session claim on a Fuchsia target.
+
+
+
+
+
+
+
+
+### claim {#ffx_agent_claim}
+
+Claim exclusive ownership of a Fuchsia target for this agent session.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agent claim target
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+
+
+
+
+
+
+
+
+### release {#ffx_agent_release}
+
+Release an agent session claim on a Fuchsia target.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx agent release [--unsafe] target
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--unsafe</nobr> | force release unconditionally without verifying ownership
+
+
 
 
 
