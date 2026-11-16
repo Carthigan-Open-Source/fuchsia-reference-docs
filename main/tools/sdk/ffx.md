@@ -4368,6 +4368,7 @@ __Subcommands__ | &nbsp;
 | [restart](#ffx_driver_restart) | Restart all driver hosts containing the driver specified by driver_path.
 | [show](#ffx_driver_show) | Show driver details
 | [static-checks](#ffx_driver_static-checks) | Run static checks against a driver file.
+| [suspend](#ffx_driver_suspend) | Allows, but does not force suspend of the power elements of the matching driver node and its dependents.
 | [test-node](#ffx_driver_test-node) | Commands to interact with test nodes.
 
 
@@ -5296,6 +5297,59 @@ __Options__ | &nbsp;
 
 
 
+
+
+### suspend {#ffx_driver_suspend}
+
+Allows, but does not force suspend of the power elements of the matching driver node and its dependents.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx driver suspend [--disambiguator <disambiguator>] [-s] moniker
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--disambiguator</nobr> | 16-character structural disambiguator (from `driver node list -v` or `driver node show`) to disambiguate colliding monikers.
+| <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+
+
+__Examples__
+
+
+<pre>To suspend a node by moniker
+
+    $ driver suspend dev.sys.platform.example.example-device
+
+To disambiguate colliding monikers
+
+    $ driver suspend dev.sys.example#0123456789abcdef
+    $ driver suspend dev.sys.example --disambiguator 0123456789abcdef</pre>
+
+
+
+__Notes__
+
+* <pre>This does not force suspend: it only removes the system-wide power dependency
+keeping the node (and the nodes bound beneath it) active while the system is
+awake (for example, from wake leases or execution/activity leases). If another
+entity holds a direct lease on the driver's power element (or another element
+that depends on it), the driver will remain active and will not suspend. The
+node must have a driver bound to it. `driver node list -v` and `driver node show`
+report a node's moniker, disambiguator, and owner (which is a driver URL if a
+driver is bound to it). When multiple nodes share a moniker, pass
+--disambiguator (or `<moniker>#<disambiguator>`) to disambiguate.
+The suspend session remains active until the command is interrupted (e.g. with
+Ctrl+C).</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | Failed to connect to the driver development service
 
 
 ### test-node {#ffx_driver_test-node}
