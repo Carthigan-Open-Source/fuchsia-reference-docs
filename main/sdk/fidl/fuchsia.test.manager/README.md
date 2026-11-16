@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DebugDataIterator {#DebugDataIterator}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=467)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=473)*
 <p>An iterator protocol over which a client may retrieve debug data information.</p>
 
 
@@ -66,7 +66,7 @@ data is available. After all data has been returned, the call returns an empty v
 </table>
 
 ## EarlyBootProfile {#EarlyBootProfile}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=538)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=544)*
 <p>Protocol to manage Early boot profiles. This should be called by our clients
 after running all the tests.</p>
 
@@ -268,7 +268,7 @@ iteration is complete.</p>
 ## **STRUCTS**
 
 ### DirectoryAndToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryAndToken data-text="DirectoryAndToken"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=456)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=462)*
 <p>A handle to a directory and a token used to indicate when the client has
 completed inspecting the directory. The server end will retain all resources,
 such as subdirectories and files, within |directory| while |release_fence| remains open.
@@ -325,7 +325,7 @@ closed, the directory is no longer retained.</p>
 ### LaunchError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LaunchError data-text="LaunchError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=495)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=501)*
 <p>Error for <code>LaunchSuite</code> call.</p>
 
 <table>
@@ -415,7 +415,7 @@ can be used remote (e.g. from the host). When this type is selected. artifacts o
 ### SuiteResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuiteResult data-text="SuiteResult"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=389)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=395)*
 <p>Represents the result of a suite run.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -463,7 +463,7 @@ test case result for one or more test cases.</p>
 ### TestCaseResult [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TestCaseResult data-text="TestCaseResult"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=370)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=376)*
 <p>Represent the result of a test case run.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -507,7 +507,7 @@ Type: <code>uint32</code>
 ### CustomArtifact [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CustomArtifact data-text="CustomArtifact"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=442)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=448)*
 <p>Describes a directory containing 'custom' (unclassified) artifacts produced by a test.</p>
 
 <table>
@@ -536,7 +536,7 @@ the root of the test realm.</p>
 ### DebugData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebugData data-text="DebugData"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=486)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=492)*
 <p>Describes available debug data.</p>
 
 <table>
@@ -800,7 +800,7 @@ support stopping running test suites.</p>
 ### SuiteArtifactGeneratedEventDetails [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteArtifactGeneratedEventDetails data-text="SuiteArtifactGeneratedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=353)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=359)*
 <p>Details for <code>suite_artifact_generated</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -826,12 +826,24 @@ support stopping running test suites.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SuiteStartedEventDetails.runner">
+<td><h3 id="SuiteStartedEventDetails.runner" class="add-link hide-from-toc">1</h3></td>
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The runner name declared in the test root's manifest, e.g.
+<code>gtest_runner</code>. May not match a standard runner name. Absent if the
+root declares no runner. Clients must handle unknown or absent values.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### SuiteStoppedEventDetails  {#SuiteStoppedEventDetails data-text="SuiteStoppedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=360)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=366)*
 <p>Details for <code>suite_stopped</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -870,7 +882,7 @@ support stopping running test suites.</p>
 ### TestCaseArtifactGeneratedEventDetails [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestCaseArtifactGeneratedEventDetails data-text="TestCaseArtifactGeneratedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=323)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=329)*
 <p>Details for <code>test_case_artifact_generated</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -900,7 +912,7 @@ support stopping running test suites.</p>
 ### TestCaseFinishedEventDetails  {#TestCaseFinishedEventDetails data-text="TestCaseFinishedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=345)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=351)*
 <p>Details for <code>test_case_finished</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -921,7 +933,7 @@ support stopping running test suites.</p>
 ### TestCaseFoundEventDetails  {#TestCaseFoundEventDetails data-text="TestCaseFoundEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=304)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=310)*
 <p>Details for <code>test_case_found</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -951,7 +963,7 @@ and is unique for a given <code>SuiteController</code>.</p>
 ### TestCaseStartedEventDetails  {#TestCaseStartedEventDetails data-text="TestCaseStartedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=315)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=321)*
 <p>Details for <code>test_case_started</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -972,7 +984,7 @@ and is unique for a given <code>SuiteController</code>.</p>
 ### TestCaseStoppedEventDetails  {#TestCaseStoppedEventDetails data-text="TestCaseStoppedEventDetails"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=334)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=340)*
 <p>Details for <code>test_case_stopped</code> events.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 20</span></div>
 
@@ -1003,7 +1015,7 @@ and is unique for a given <code>SuiteController</code>.</p>
 ## **UNIONS**
 
 ### Artifact [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Artifact data-text="Artifact"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=412)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=418)*
 <p>Describes one or more artifacts.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1162,7 +1174,7 @@ is always the last event for a given test case.</p>
 </table>
 
 ### LogsIterator [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LogsIterator data-text="LogsIterator"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=526)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=532)*
 <p>Holds the server end of an iterator over the isolated logs of a test.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1210,7 +1222,7 @@ This uses the protocol specified in fuchsia.diagnostics.host.ArchiveReader.</p>
 </table>
 
 ### Syslog [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Syslog data-text="Syslog"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=433)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=439)*
 <p>Delivery method for syslog.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -1358,7 +1370,7 @@ This uses the protocol specified in fuchsia.diagnostics.host.ArchiveReader.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="TestCaseId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=366">TestCaseId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=372">TestCaseId</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>Test case identifier. Unique in a suite run.</p>
