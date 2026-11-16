@@ -26,7 +26,7 @@ Command | Description
 [clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment
 [download-baseline](../cmd/download-baseline.md) | Finds the most recent successful sample build for a given builder and downloads its metrics.
 [download-metrics](../cmd/download-metrics.md) | Downloads metrics artifacts from CAS.
-[enable-ffx-usb](../cmd/enable-ffx-usb.md) | Enable support for ffx's USB protocol
+[enable-ffx-usb](../cmd/enable-ffx-usb.md) | DEPRECATED! Enable support for ffx's USB protocol
 [extract-metrics](../cmd/extract-metrics.md) | Extracts metrics from Fuchsia performance results.
 [extract-zbi](../cmd/extract-zbi.md) | 
 [ffx](../cmd/ffx.md) | execute ffx - developer tools for fuchsia devices.

@@ -47,7 +47,7 @@ toc:
   path: /reference/tools/fx/cmd/download-baseline.md
 - title: "download-metrics"
   path: /reference/tools/fx/cmd/download-metrics.md
-- title: "enable-ffx-usb"
+- title: "DEPRECATED! enable-ffx-usb"
   path: /reference/tools/fx/cmd/enable-ffx-usb.md
 - title: "extract-metrics"
   path: /reference/tools/fx/cmd/extract-metrics.md

@@ -161,7 +161,7 @@ Command | Category | Description
 [download-metrics](cmd/download-metrics.md) | [Other](other/README.md) | Downloads metrics artifacts from CAS.
 [dtsfmt](cmd/dtsfmt.md) | [Source tree](source_tree/README.md) | dtsfmt is a utility for formatting device tree source (.dts) files.
 [dupefinder](cmd/dupefinder.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Report on duplicate allocations from a heap dump.
-[enable-ffx-usb](cmd/enable-ffx-usb.md) | [Other](other/README.md) | Enable support for ffx's USB protocol
+[enable-ffx-usb](cmd/enable-ffx-usb.md) | [Other](other/README.md) | DEPRECATED! Enable support for ffx's USB protocol
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test/README.md) | 
 [extract-metrics](cmd/extract-metrics.md) | [Other](other/README.md) | Extracts metrics from Fuchsia performance results.
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Extract pprof data from inspect.json

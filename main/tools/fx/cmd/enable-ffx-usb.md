@@ -1,6 +1,6 @@
-# fx enable-ffx-usb
+# DEPRECATED! fx enable-ffx-usb
 
-Enable support for ffx's USB protocol
+DEPRECATED! Enable support for ffx's USB protocol
 
 ~~~~none
 See go/enable-usb-ffx for more information.
