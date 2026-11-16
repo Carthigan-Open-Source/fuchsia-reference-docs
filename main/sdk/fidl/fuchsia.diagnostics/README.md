@@ -69,7 +69,7 @@ specifies how to configure the stream.</p>
 
 <p>Stream diagnostics data directly to a socket.
 This is intended for host tools or components that prefer socket-based streaming.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
 
