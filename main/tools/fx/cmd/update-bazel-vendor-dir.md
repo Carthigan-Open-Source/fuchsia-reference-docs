@@ -10,9 +10,10 @@ Options:
 
 Versions of vendored repositories are based on the content of:
   - //build/bazel/toplevel.MODULE.bazel (for //third_party/bazel_vendor/fuchsia_in_tree)
-  - //build/bazel_sdk/tests/MODULE.bazel (for //third_party/bazel_vendor/bazel_sdk_oot)
+  - //build/bazel_sdk/tests/MODULE.bazel (for //third_party/bazel_vendor/bazel_sdk_in_tree
+    and //third_party/bazel_vendor/bazel_sdk_oot)
 
-Both workspaces share the merged BCR registry at
+All workspaces share the merged BCR registry at
 //third_party/bazel_registries/bcr.bazel.build.
 
 If any of the direct or transitive dependencies in those MODULE.bazel files
