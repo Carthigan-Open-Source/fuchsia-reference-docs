@@ -397,10 +397,10 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
 
 ### WatchPeers {#Access.WatchPeers}
 
-<p>Returns a list of all peers (connectable Bluetooth devices) known to the system. The first
-call results in a snapshot of all known peers to be sent immediately in the <code>updated</code> return
-paremeter. Subsequent calls receive a response only when one or more entries have been
-added, modified, or removed from the entries reported since the most recent call.</p>
+<p>Monitor the peers (connectable Bluetooth devices) known to the system. The first call
+returns a snapshot of all known peers immediately in the <code>updated</code> return parameter.
+Subsequent calls receive a response only when one or more entries have been added, modified,
+or removed since the most recent call.</p>
 <ul>
 <li>response <code>updated</code> Peers that were added or updated since the last call to WatchPeers().</li>
 <li>response <code>removed</code> Ids of peers that were removed since the last call to WatchPeers().</li>
@@ -473,7 +473,7 @@ added, modified, or removed from the entries reported since the most recent call
 determine the identity of this device as perceived by other Bluetooth devices.</p>
 <p>This protocol can be obtained only before the core Bluetooth host subsystem has generated its
 own identity. Once initial data is committed, this capability becomes unavailable and remains
-unavailable even if new Bluetooth adapters are attached.</p>
+unavailable even if new Bluetooth controllers are attached.</p>
 <p>Due to the privacy and bonding secrets involved, as well as the capability to make this device
 assume the Bluetooth identity of another device, this protocol should only be exposed to
 privileged components that can vouchsafe the origin of the data.</p>
@@ -585,7 +585,7 @@ settings are applied.</li>
 over this host. Any previously assigned active host will be disabled and all of its pending
 procedures will be terminated.</p>
 <ul>
-<li>error This can fail if a host with <code>id</code> was not found.</li>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if a host with <code>id</code> was not found.</li>
 </ul>
 
 
@@ -753,8 +753,9 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 <p>Sending local keypress events can allow the user additional time for
 pairing when entering a passkey.</p>
 <p>This should only be sent after an OnPairingRequest has been received
-with a PASSKEY_ENTRY method, and before the reponse for that pairing
+with a PASSKEY_ENTRY method, and before the response for that pairing
 request.</p>
+<p>Note: local keypress events are not guaranteed to be propagated to the peer.</p>
 <ul>
 <li>request <code>id</code> id of a peer with a pairing request active</li>
 <li>request <code>keypress</code> the type of notification which should be sent</li>
@@ -917,7 +918,7 @@ once for each keypress.</p>
 
 
 ## PairingDelegate2 {#PairingDelegate2}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=292)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=296)*
 <p>A Bluetooth Pairing Delegate is responsible for confirming or denying
 pairing requests received from Bluetooth peers that connect or are
 being connected to the local device.</p>
@@ -988,7 +989,7 @@ automatically reject the pairing.</p>
 
 
 ## PairingRequest {#PairingRequest}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=245)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=247)*
 <p>This protocol is active when a pairing is in progress, and provided to the
 PairingDelegate via the <code>PairingDelegate.StartRequest</code>
 The server will close this protocol with an epitaph if the pairing process
@@ -1029,6 +1030,7 @@ method is used, ignored otherwise.</p>
 <p>Used to communicate local keypresses to update the remote peer on
 the progress of the pairing. The responses to this method should
 be used for flow control.</p>
+<p>Note: local keypresses are not guaranteed to be propagated to the peer.</p>
 
 
 
@@ -1172,7 +1174,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 &lt;EMPTY&gt;
 
 ### Consent  {#Consent data-text="Consent"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=220)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=222)*
 
 &lt;EMPTY&gt;
 
@@ -1263,7 +1265,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### PasskeyEntry  {#PasskeyEntry data-text="PasskeyEntry"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=232)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=234)*
 
 &lt;EMPTY&gt;
 
@@ -1891,7 +1893,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
             <td>
                 <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
             </td>
-            <td><p>The Bluetooth technologies that are supported by this adapter.</p>
+            <td><p>The Bluetooth technologies that are supported by this controller.</p>
 <p>This field is always present.</p>
 </td>
         </tr>
@@ -1921,7 +1923,7 @@ host is in the discoverable mode.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether or not the local adapter is currently discoverable over BR/EDR and
+            <td><p>Whether or not this host is currently discoverable over BR/EDR and
 LE physical channels.</p>
 </td>
         </tr>
@@ -2053,7 +2055,7 @@ LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
 ### PairingDelegate2StartRequestRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PairingDelegate2StartRequestRequest data-text="PairingDelegate2StartRequestRequest"}
 
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=304)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=308)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2134,7 +2136,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 ### PairingRequestAcceptRequest  {#PairingRequestAcceptRequest data-text="PairingRequestAcceptRequest"}
 
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=249)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=251)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2175,8 +2177,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
             <td><p>Bluetooth device address that identifies this peer. Clients
 should display this field to the user when <code>name</code> is not available.</p>
 <p>This field is always present.</p>
-<p>NOTE: Clients should use the <code>identifier</code> field to keep track of peers instead of their
-address.</p>
+<p>NOTE: Clients should use the <code>id</code> field to keep track of peers instead of their address.</p>
 </td>
         </tr>
         <tr id="Peer.technology">
@@ -2595,7 +2596,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### PairingProperties [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PairingProperties data-text="PairingProperties"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=215)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=217)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

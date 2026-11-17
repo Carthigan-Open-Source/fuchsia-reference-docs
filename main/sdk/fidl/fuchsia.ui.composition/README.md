@@ -557,6 +557,37 @@ destroyed.</p>
 </table>
 
 
+### NotifyExpectedPresent {#Flatland.NotifyExpectedPresent}
+
+<p>Hints that upcoming presentations from this session are expected with
+target <code>frame_interval</code>, and the first frame with such timing is
+expected at <code>expected_present_time</code>.</p>
+<p>Unlike scene-graph commands (which take effect at
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>), <code>NotifyExpectedPresent</code> is
+an immediate advisory scheduling hint that may be sent ahead of
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> (for example, to wake up a
+variable-refresh-rate display panel out of idle) or immediately before
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> when presentation cadence
+changes.</p>
+<p>Refer to <a class='link' href='#LayerProperties'>LayerProperties</a> for the general safety and performance
+semantics of hints: Scenic may arbitrate or ignore hints across
+concurrent sessions, and rendering correctness does not depend on them.</p>
+
+
+
+#### Request {#Flatland.NotifyExpectedPresent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Flatland2NotifyExpectedPresentRequest'>Flatland2NotifyExpectedPresentRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### OnError {#Flatland.OnError}
 
 <p>If an error occurs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire with associated
@@ -2019,6 +2050,37 @@ composition mode.</li>
             <td><code>child_view_watcher</code></td>
             <td>
                 <code>server_end:<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### NotifyExpectedPresent {#Flatland2.NotifyExpectedPresent}
+
+<p>Hints that upcoming presentations from this session are expected with
+target <code>frame_interval</code>, and the first frame with such timing is
+expected at <code>expected_present_time</code>.</p>
+<p>Unlike scene-graph commands (which take effect at
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>), <code>NotifyExpectedPresent</code> is
+an immediate advisory scheduling hint that may be sent ahead of
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> (for example, to wake up a
+variable-refresh-rate display panel out of idle) or immediately before
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> when presentation cadence
+changes.</p>
+<p>Refer to <a class='link' href='#LayerProperties'>LayerProperties</a> for the general safety and performance
+semantics of hints: Scenic may arbitrate or ignore hints across
+concurrent sessions, and rendering correctness does not depend on them.</p>
+
+
+
+#### Request {#Flatland2.NotifyExpectedPresent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Flatland2NotifyExpectedPresentRequest'>Flatland2NotifyExpectedPresentRequest</a></code>
             </td>
         </tr>
 </table>
@@ -3553,6 +3615,36 @@ is invalid or if the system is unable to create a new Flatland session.</p>
 
 
 ## **TABLES**
+
+### Flatland2NotifyExpectedPresentRequest  {#Flatland2NotifyExpectedPresentRequest data-text="Flatland2NotifyExpectedPresentRequest"}
+
+
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=522)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Flatland2NotifyExpectedPresentRequest.expected_present_time">
+<td><h3 id="Flatland2NotifyExpectedPresentRequest.expected_present_time" class="add-link hide-from-toc">1</h3></td>
+            <td><code>expected_present_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantMono'>InstantMono</a></code>
+            </td>
+            <td><p>Monotonic timestamp (<code>CLOCK_MONOTONIC</code>) when the next frame is
+expected to be presented. When omitted or non-positive, the expected
+presentation time is unspecified.</p>
+</td>
+        </tr>
+        <tr id="Flatland2NotifyExpectedPresentRequest.frame_interval">
+<td><h3 id="Flatland2NotifyExpectedPresentRequest.frame_interval" class="add-link hide-from-toc">2</h3></td>
+            <td><code>frame_interval</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>Expected monotonic interval between upcoming frames. When omitted or
+non-positive, the cadence is unspecified or unchanged.</p>
+</td>
+        </tr>
+</table>
 
 ### FlatlandConfig  {#FlatlandConfig data-text="FlatlandConfig"}
 
