@@ -138,6 +138,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>target</nobr> | target specifier in `id:<serial>` or `serial:<serial>` format
+
+
 
 
 
@@ -160,6 +165,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--unsafe</nobr> | force release unconditionally without verifying ownership
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>target</nobr> | target specifier in `id:<serial>` or `serial:<serial>` format
 
 
 
@@ -536,6 +546,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>enable</nobr> | enable or disable AGC. Accepted values: on, off
+
+
 
 
 
@@ -762,6 +777,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--element-id</nobr> | signal processing element ID, for an Endpoint element of type Dai
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>format</nobr> | DAI format
 
 
 
@@ -1438,6 +1458,11 @@ __Options__ | &nbsp;
 | <nobr>--minor</nobr> | specify the device's minor class (an integer between 0 and 63). The meaning of the minor class depends on the major class. Setting this option without specifying a major class will result in an error. Default value is 0. See the Bluetooth Assigned Numbers specification for more information: https://www.bluetooth.com/specifications/assigned-numbers/baseband
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>service_classes</nobr> | specify any number of service classes for the device. Allowed values are "limited-discoverable-mode", "le-audio", "positioning", "networking", "rendering", "capturing", "object-transfer", "audio", "telephony", and "information". If none are specified, no service classes will be set
+
+
 
 
 __Examples__
@@ -1556,6 +1581,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | 
+
+
 
 
 __Examples__
@@ -1582,6 +1612,11 @@ Usage:  ffx bluetooth controller set id
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id</nobr> | 
 
 
 
@@ -2006,6 +2041,11 @@ __Options__ | &nbsp;
 | <nobr>--with-pairing</nobr> | start a pairing delegate before connecting. Use this when connecting to unbonded devices to ensure the connection isn't rejected when pairing is required
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id_or_addr</nobr> | 
+
+
 
 
 __Examples__
@@ -2034,6 +2074,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id_or_addr</nobr> | 
+
+
 
 
 __Examples__
@@ -2060,6 +2105,11 @@ Usage:  ffx bluetooth peer forget id_or_addr
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id_or_addr</nobr> | 
 
 
 
@@ -2091,6 +2141,11 @@ __Options__ | &nbsp;
 | <nobr>--details</nobr> | show details for all known peers
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>filter</nobr> | filter all known peers by id, address, or name (case-insensitive)
+
+
 
 
 __Examples__
@@ -2120,6 +2175,11 @@ __Options__ | &nbsp;
 | <nobr>--le-security-level</nobr> | only relevant for LE. Setting this option when transport is "classic" will throw an error. Specify the Security Manager security level to pair with. Allowed values are "encrypted"/"enc" and "authenticated"/"auth". Default value is "authenticated"
 | <nobr>--non-bondable</nobr> | prevent the device from forming a bond during pairing. Bonding is enabled by default. If transport is "classic", this option must be absent or an error will be thrown (non bondable mode is not currently supported for the "classic" transport)
 | <nobr>-t, --transport</nobr> | specify the technology type to pair over. Allowed values are "lowenergy"/"le", "classic"/"bredr"/"c", and "dualmode"/"both"/"dual"/"dm". Default value is "dualmode"
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id_or_addr</nobr> | specify peer by id or address
 
 
 
@@ -2156,6 +2216,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>id_or_addr</nobr> | 
+
+
 
 
 __Examples__
@@ -2182,6 +2247,11 @@ Usage:  ffx completion shell
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>shell</nobr> | the shell to generate completions for: "bash", "zsh", or "fish"
 
 
 
@@ -2261,6 +2331,11 @@ Usage:  ffx component capability capability
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>capability</nobr> | name of a capability. Partial matches allowed.
 
 
 
@@ -2343,6 +2418,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | name of collection. Partial matches allowed.
+
+
 
 
 
@@ -2394,6 +2474,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
+
+
 
 
 
@@ -2416,6 +2501,12 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-r, --reload</nobr> | if enabled, component instance will be immediately reloaded so overrides take effect.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
+| <nobr>key_values</nobr> | key-value pairs of the configuration capability to be overridden. Takes the form 'key="value"'.
 
 
 
@@ -2458,6 +2549,11 @@ __Options__ | &nbsp;
 | <nobr>-r, --reload</nobr> | if enabled, component instance will be immediately reloaded so overrides take effect.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed. If empty, unsets structured config overrides for all components.
+
+
 
 
 __Examples__
@@ -2493,6 +2589,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-v, --verbose</nobr> | verbose output: outputs a line for each file copied.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>paths</nobr> | paths to copy where the last argument is the destination, formatted as one of: a local path (/some/dir/file.txt), or a remote component directory path (/some/moniker::dirtype::/some/file.txt) where dirtype is one of "in" (for the component's namespace), "out" (outgoing directory), or "pkg" (package directory). If dirtype is omitted, defaults to "in".
 
 
 
@@ -2546,6 +2647,12 @@ __Options__ | &nbsp;
 | <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: \[ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>moniker</nobr> | moniker of a component instance in an existing collection. See https://fuchsia.dev/fuchsia-src/reference/components/moniker The component instance will be added to the collection if the command succeeds.
+| <nobr>url</nobr> | url of the component to create.
+
+
 
 
 __Examples__
@@ -2577,6 +2684,11 @@ Usage:  ffx component debug query
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
 
 
 
@@ -2619,6 +2731,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed. This component instance will be removed from the collection if this command succeeds.
+
+
 
 
 __Examples__
@@ -2651,6 +2768,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-p, --plain</nobr> | whether or not to display the output without color and wrapping.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
 
 
 
@@ -2687,6 +2809,11 @@ __Options__ | &nbsp;
 | <nobr>--tools</nobr> | list of URLs of tools packages to include in the shell environment. the PATH variable will be updated to include binaries from these tools packages. repeat `--tools url` for each package to be included.          The path preference is given by command line order.
 | <nobr>-c, --command</nobr> | execute a command instead of reading from stdin. the exit code of the command will be forwarded to the host.
 | <nobr>-l, --layout</nobr> | changes the namespace layout that is created for the shell. nested: nests all instance directories under subdirs (default) namespace: sets the instance namespace as the root (works better for tools)
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
 
 
 
@@ -2868,6 +2995,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
+
+
 
 
 __Examples__
@@ -2901,6 +3033,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
+
+
 
 
 __Examples__
@@ -2929,6 +3066,12 @@ Usage:  ffx component route target [filter]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>target</nobr> | component URL, moniker or instance ID of target component. Partial matches allowed.
+| <nobr>filter</nobr> | optional filter of comma-separated capability names or <decl type>:<capability> pairs. If provided, <decl type> is one of `use` or `expose`, otherwise it will match both used and exposed capabilities. Partial matches on <capability> are allowed. Examples: - fuchsia.pkg.FontResolver - use:fuchsia.pkg.FontResolver - expose:fuchsia.fonts.Provider - fuchsia.pkg.FontResolver,expose:fuchsia.fonts.Provider - fuchsia.pkg
 
 
 
@@ -2990,6 +3133,12 @@ __Options__ | &nbsp;
 | <nobr>--config</nobr> | provide a configuration override to the component being run. Requires `mutability: \[ "parent" ]` on the configuration field. Specified in the format `KEY=VALUE` where `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>moniker</nobr> | moniker of a component instance in an existing collection. The component instance will be added to the collection.
+| <nobr>url</nobr> | url of the component to create and then start.
+
+
 
 
 __Examples__
@@ -3026,6 +3175,11 @@ Usage:  ffx component show query
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
 
 
 
@@ -3066,6 +3220,11 @@ __Options__ | &nbsp;
 | <nobr>--debug</nobr> | start the component in the debugger. To debug a component that is already running, consider `ffx component debug`.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
+
+
 
 
 __Examples__
@@ -3101,6 +3260,11 @@ Usage:  ffx component stop query
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | component URL, moniker or instance ID. Partial matches allowed.
 
 
 
@@ -3168,6 +3332,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>source_path</nobr> | the source path of the file to be copied
+| <nobr>destination_path</nobr> | the destination path of the file to be copied
+
+
 
 
 __Examples__
@@ -3207,6 +3377,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>path</nobr> | the path of the file to be deleted
+
+
 
 
 __Examples__
@@ -3242,6 +3417,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>moniker</nobr> | the moniker for the specific component to delete storage
+
+
 
 
 __Examples__
@@ -3272,6 +3452,11 @@ Usage:  ffx component storage list path
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>path</nobr> | a path to a remote directory
 
 
 
@@ -3315,6 +3500,11 @@ Usage:  ffx component storage make-directory path
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>path</nobr> | a path to a non-existent remote directory
 
 
 
@@ -3386,6 +3576,12 @@ Usage:  ffx config add name value
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the property to set
+| <nobr>value</nobr> | value to add to name
 
 
 
@@ -3586,6 +3782,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>level</nobr> | config level. Possible values are "user", "build", "global".
+
+
 
 
 
@@ -3608,6 +3809,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-l, --level</nobr> | config level. Possible values are "user", "build", "global". Defaults to "user".
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>file</nobr> | path to the config file for the configuration level provided
 
 
 
@@ -3633,6 +3839,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-p, --process</nobr> | how to process results. Possible values are "r/raw", "s/sub/substitute", or "f/file". Defaults to "substitute". Currently only supported if a name is given. The process type "file" returns a scalar value. In the case of the configuration being a list, it is treated as an ordered list of alternatives and takes the first value that exists.
 | <nobr>-s, --select</nobr> | how to collect results. Possible values are "first" and "all".  Defaults to "first".  If the value is "first", the first value found in terms of priority is returned. If the value is "all", all values across all configuration levels are aggregrated and returned. Currently only supported if a name is given.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the config property
 
 
 
@@ -3661,6 +3872,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the config property
+
+
 
 
 
@@ -3685,6 +3901,12 @@ Usage:  ffx config set name value
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the property to set
+| <nobr>value</nobr> | value to associate with name
 
 
 
@@ -3719,6 +3941,11 @@ __Options__ | &nbsp;
 | <nobr>--include-filename-regex</nobr> | regular expression pattern to only include matching source files
 | <nobr>--ignore-filename-regex</nobr> | regular expression pattern to skip matching source files
 | <nobr>-v, --verbose</nobr> | if set, print verbose information about each command being run, for debugging
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>src_files</nobr> | paths to source files to show coverage for
 
 
 
@@ -3781,6 +4008,11 @@ __Options__ | &nbsp;
 | <nobr>--new-agent</nobr> | always spawn a new DebugAgent instance for this zxdb invocation.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>zxdb_args</nobr> | extra arguments passed to zxdb. Any arguments starting with "-" must be after a "--" separator.
+
+
 
 
 
@@ -3803,6 +4035,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--zxdb-args</nobr> | extra arguments passed to zxdb.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>minidump</nobr> | minidump.dmp file to open. If left empty, the tool will list available minidumps on the device and ask for a choice to open.
 
 
 
@@ -3869,6 +4106,11 @@ __Options__ | &nbsp;
 | <nobr>--extra-component</nobr> | like "--remote-component" but for these components, monitoring starts only when one of the "--remote-name" or "--remote-component" is launched. Also, fidlcat stops when the last "--remote-name" or "--remote-component" stops, even if some "--extra-component" are still running. You must specify at least one filter with "--remote-name" or "--remote-component" if you use this option. This option can be specified multiple times.
 | <nobr>--fidl-ir-path</nobr> | add the given path as a repository for FIDL IR, in the form of .fidl.json files.  Passing a file adds the given file.  Passing a directory adds all of the .fidl.json files in that directory and any directory transitively reachable from there. An argfile contains a newline-separated list of .fidl.json files relative to the directory containing the argfile; passing an argfile (starting with the '@' character) adds all files listed in that argfile. This option can be specified multiple times.
 | <nobr>--stay-alive</nobr> | don't quit fidlcat when all the monitored processes have ended.  This allows to keep monitoring upcoming process.  At the end you have to use control-c to quit fidlcat.  This is useful when you monitor a process and restart this process.";
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>extra_args</nobr> | extra arguments passed to fidlcat. Any arguments starting with "-" must be after a "--" separator.
 
 
 
@@ -3993,6 +4235,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>pid</nobr> | the koid of the process to release.
+
+
 
 
 
@@ -4071,6 +4318,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--build-dir</nobr> | optional build directory used by zxdb to locate the source code
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>source</nobr> | the source to add
 
 
 
@@ -4157,6 +4409,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>source</nobr> | the source to remove
+
+
 
 
 
@@ -4189,10 +4446,37 @@ __Options__ | &nbsp;
 | <nobr>--no-prettify</nobr> | do not prettify the backtraces.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>symbolizer_args</nobr> | extra arguments passed to the symbolizer. Any arguments starting with "-" must be after a "--" separator.
 
 
 
 
+__Examples__
+
+
+<pre>Symbolize piped logs:
+  cat raw_log.txt | ffx debug symbolize
+
+Pass flags to the underlying symbolizer:
+  ffx debug symbolize -- -s /path/to/symbols --verbose
+
+Show underlying symbolizer help:
+  ffx debug symbolize -- --help</pre>
+
+
+
+__Notes__
+
+* <pre>Parses logs from stdin and converts symbolizer markup into human-readable
+stack traces using local or remote debug symbols.
+
+By default, passes --prettify-backtrace and --omit-module-lines to the
+underlying symbolizer. Use --no-prettify to disable.
+
+Arguments starting with '-' for the symbolizer must follow '--'.
+To see available symbolizer flags, run: `ffx debug symbolize -- --help`</pre>
 
 
 
@@ -4219,6 +4503,11 @@ __Options__ | &nbsp;
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
 | <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nodename</nobr> | 
 
 
 
@@ -4422,6 +4711,11 @@ __Options__ | &nbsp;
 | <nobr>-o, --only</nobr> | filter the list by a criteria: bound, unbound, incomplete
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | optional name filter. Partial matches allowed.
+
+
 
 
 __Examples__
@@ -4459,6 +4753,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | name of the composite node spec. Partial matches allowed.
+
+
 
 
 __Examples__
@@ -4492,6 +4791,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | component URL of the driver to be disabled.
 
 
 
@@ -4568,6 +4872,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>device</nobr> | the device name to dump. All devices with this name will have their subtree printed. If this is not supplied then the entire device tree will be dumped.
+
+
 
 
 __Examples__
@@ -4614,6 +4923,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | component URL of the driver to be enabled.
+
+
 
 
 __Examples__
@@ -4650,6 +4964,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-l, --level</nobr> | health check depth level: ping, fast (default), or deep.
 | <nobr>-a, --all</nobr> | run health checks across all bound driver nodes.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>moniker</nobr> | exact component moniker or topological path of the target node.
 
 
 
@@ -4746,6 +5065,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 | <nobr>-r, --runtime</nobr> | whether to print driver runtime info for the driver host.
 | <nobr>-t, --stack-trace</nobr> | whether to print stack traces for the driver host.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>pid_or_name</nobr> | the koid or name of the driver host to show.
 
 
 
@@ -4906,6 +5230,11 @@ __Options__ | &nbsp;
 | <nobr>-u, --unbound</nobr> | list only unbound nodes.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>device</nobr> | device filter - either an exact topo path, or a fuzzy match on the device's name.
+
+
 
 
 __Examples__
@@ -5001,6 +5330,12 @@ Usage:  ffx driver node add name property
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | the name of the node.
+| <nobr>property</nobr> | the node's property. Should be in the format key=value.
 
 
 
@@ -5116,6 +5451,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | the name of the node.
+
+
 
 
 __Examples__
@@ -5147,6 +5487,11 @@ Usage:  ffx driver node show query
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | driver URL or moniker. Partial matches allowed.
 
 
 
@@ -5189,6 +5534,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | component URL of the driver to be registered.
+
+
 
 
 __Examples__
@@ -5223,6 +5573,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>driver_path</nobr> | path of the driver to be restarted.
+
+
 
 
 __Examples__
@@ -5255,6 +5610,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>query</nobr> | driver URL or name. Partial matches allowed.
 
 
 
@@ -5314,6 +5674,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--disambiguator</nobr> | 16-character structural disambiguator (from `driver node list -v` or `driver node show`) to disambiguate colliding monikers.
 | <nobr>-s, --select</nobr> | if this exists, the user will be prompted for a component to select.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>moniker</nobr> | component moniker of the node to be suspended (optionally `<moniker>#<disambiguator>`).
 
 
 
@@ -5395,6 +5760,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | the name of the test node.
+| <nobr>property</nobr> | the test node's property. Should be in the format key=value.
+
+
 
 
 __Examples__
@@ -5428,6 +5799,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | the name of the test node.
+
+
 
 
 __Examples__
@@ -5459,6 +5835,11 @@ Usage:  ffx echo [text]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>text</nobr> | text string to echo back and forth
 
 
 
@@ -5590,6 +5971,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --serial</nobr> | attach to the Fuchsia serial console. Equivalent to "--console-type serial".
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the emulator to connect to, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
 
 
 __Examples__
@@ -5682,6 +6068,11 @@ __Options__ | &nbsp;
 | <nobr>--key-duration</nobr> | time in milliseconds between the last press and the first release of a combo. Defaults to 20.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>combos</nobr> | key combos to press and release in turn, e.g. `a` or `ctrl+alt+delete`.
+
+
 
 
 __Examples__
@@ -5763,6 +6154,11 @@ __Options__ | &nbsp;
 | <nobr>--button-duration</nobr> | time in milliseconds the button is held down. Defaults to 20.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>button</nobr> | the button: left, right, middle, side or extra.
+
+
 
 
 __Examples__
@@ -5790,6 +6186,11 @@ Usage:  ffx emu input mouse down button
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>button</nobr> | the button: left, right, middle, side or extra.
 
 
 
@@ -5884,6 +6285,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>button</nobr> | the button: left, right, middle, side or extra.
+
+
 
 
 __Examples__
@@ -5910,6 +6316,11 @@ Usage:  ffx emu input raw json
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>json</nobr> | a JSON array of QMP InputEvent objects.
 
 
 
@@ -5947,6 +6358,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--key-duration</nobr> | time in milliseconds each key is held down. Defaults to 20.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>text</nobr> | the text to type.
 
 
 
@@ -6006,6 +6422,11 @@ __Options__ | &nbsp;
 | <nobr>-o, --output</nobr> | path to save the screenshot. Relative (to the current directory) or absolute paths are both supported. The output will always be in PNG format.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the emulator instance to take a screenshot on. If not specified, the default instance is used. See a list of available instances by running `ffx emu list`.
+
+
 
 
 __Examples__
@@ -6061,6 +6482,11 @@ __Options__ | &nbsp;
 | <nobr>--device</nobr> | show the virtual device information used to launch this emulator, in a format consistent with the 'start' command's --device flag.
 | <nobr>--instance</nobr> | show the instance information.
 | <nobr>--net</nobr> | switch to show network details.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the emulator instance to show details for. See a list of available instances by running `ffx emu list`. If only one instance is running, this defaults to that instance name.
 
 
 
@@ -6143,6 +6569,11 @@ __Options__ | &nbsp;
 | <nobr>--name</nobr> | name of the emulator to delete the snapshot of, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>snapshot</nobr> | name of the snapshot to delete, as specified to `ffx emu snapshot save`.
+
+
 
 
 __Examples__
@@ -6214,6 +6645,11 @@ __Options__ | &nbsp;
 | <nobr>--name</nobr> | name of the emulator to restore, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>snapshot</nobr> | name of the snapshot to load, as specified to `ffx emu snapshot save`.
+
+
 
 
 __Examples__
@@ -6254,6 +6690,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--name</nobr> | name of the emulator to snapshot, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be selected.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>snapshot</nobr> | name to save the snapshot under. May contain letters, digits, '.', '_' and '-', and must start with a letter or digit.
 
 
 
@@ -6325,6 +6766,11 @@ __Options__ | &nbsp;
 | <nobr>-V, --verbose</nobr> | enables extra logging for debugging.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle</nobr> | use named product information from Product Bundle Metadata (PBM). If no product bundle is specified and there is an obvious choice, that will be used (e.g. if there is only one PBM available).
+
+
 
 
 __Examples__
@@ -6370,6 +6816,11 @@ __Options__ | &nbsp;
 | <nobr>-p, --persist</nobr> | don't remove the state directory on stop, just terminate the emulator.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the emulator to shutdown, as specified to the start command. See a list of available instances by running `ffx emu list`. If no name is specified, and only one emulator is running, it will be terminated.
+
+
 
 
 __Examples__
@@ -6411,6 +6862,11 @@ __Options__ | &nbsp;
 | <nobr>-q, --quiet</nobr> | omits all interactive terminal output
 | <nobr>-i, --ui-interval</nobr> | UI refresh interval in ms
 | <nobr>--once</nobr> | exit upon failure to communicate with the target If specified, errors cause forward to exit. Otherwise, the default behavior is to keep attempting target connection.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>spec</nobr> | forwarding rules Forwarding rules are given as a list of forwarding specifications that take the form: \[host fwd spec]\[<=\|=>]\[target fwd spec]. The arrows inform the directionality: => forwards host to target, <= forwards target to host (i.e. reverse forwarding). A forwarding spec takes the form \[proto:]\[address:]port. If proto is omitted, tcp is used. If address is omitted the protocol equivalent for localhost/loopback is used. The IPv4 localhost address is used for omitted IP-based addresses. Note that IPv6 addresses may have square brackets in the address position, but they're not required. port may only be zero on the listener side (host for forward, target for reverse). Supported protocols: - tcp. Address is an IPv4 or IPv6 address.
 
 
 
@@ -6486,6 +6942,12 @@ __Options__ | &nbsp;
 | <nobr>-s, --seed</nobr> | add to the seed corpus; default is to add to live corpus
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>input</nobr> | input(s) to add; may be a filename, a directory path or a hex string
+
+
 
 
 
@@ -6512,6 +6974,12 @@ __Options__ | &nbsp;
 | <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
 | <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>input</nobr> | input to cleanse.
 
 
 
@@ -6543,6 +7011,11 @@ __Options__ | &nbsp;
 | <nobr>-s, --seed</nobr> | fetch the seed corpus; default is to fetch the live corpus
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+
+
 
 
 
@@ -6569,6 +7042,12 @@ __Options__ | &nbsp;
 | <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
 | <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>name</nobr> | option name; default is to display all values
 
 
 
@@ -6624,6 +7103,11 @@ __Options__ | &nbsp;
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+
+
 
 
 
@@ -6652,6 +7136,12 @@ __Options__ | &nbsp;
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
 | <nobr>-r, --runs</nobr> | convenient shortcut for "set runs <n>"
 | <nobr>-t, --time</nobr> | convenient shortcut for "set max_total_time <n>"
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>input</nobr> | input to minimize.
 
 
 
@@ -6684,6 +7174,11 @@ __Options__ | &nbsp;
 | <nobr>-t, --time</nobr> | convenient shortcut for "set max_total_time <n>"
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+
+
 
 
 
@@ -6710,6 +7205,13 @@ __Options__ | &nbsp;
 | <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
 | <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>name</nobr> | option name
+| <nobr>value</nobr> | option value
 
 
 
@@ -6764,6 +7266,11 @@ __Options__ | &nbsp;
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+
+
 
 
 
@@ -6786,6 +7293,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-q, --quiet</nobr> | if present, suppress non-error output from the ffx tool itself
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer. The attached fuzzer is stopped by default.
 
 
 
@@ -6814,6 +7326,12 @@ __Options__ | &nbsp;
 | <nobr>--no-stdout</nobr> | disables forwarding standard output from the fuzzer
 | <nobr>--no-stderr</nobr> | disables forwarding standard error from the fuzzer
 | <nobr>--no-syslog</nobr> | disables forwarding system logs from the fuzzer
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | package URL for the fuzzer
+| <nobr>input</nobr> | input to execute; may be a filename or hex string
 
 
 
@@ -6902,6 +7420,11 @@ __Options__ | &nbsp;
 | <nobr>--start</nobr> | start byte offset for reading output.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the instance.
+
+
 
 
 
@@ -6925,6 +7448,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
 | <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the instance.
 
 
 
@@ -6959,6 +7487,11 @@ __Options__ | &nbsp;
 | <nobr>--vbmeta-metadata</nobr> | optional path to VBMeta key metadata (.bin).
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle</nobr> | product bundle directory path. If unset, uses default `product.path` from config.
+
+
 
 
 __Examples__
@@ -6990,6 +7523,11 @@ __Options__ | &nbsp;
 | <nobr>--project</nobr> | GCP Project ID. If unset, uses default from config.
 | <nobr>--zone</nobr> | GCE zone. If unset, uses default from config.
 | <nobr>--keep</nobr> | if true, only stop the instance without deleting it.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the instance.
 
 
 
@@ -7056,6 +7594,11 @@ __Options__ | &nbsp;
 | <nobr>--snapshot-file</nobr> | path to the inspect json file to read this file contains inspect.json data from snapshot.zip. If not provided, DiagnosticsProvider will be used to get inspect data.
 | <nobr>--moniker</nobr> | moniker of the component to apply the command.
 | <nobr>--accessor-path</nobr> | the path from where to get the ArchiveAccessor connection. If the given path is a directory, the command will look for a `fuchsia.diagnostics.ArchiveAccessor` service file. If the given path is a service file, the command will attempt to connect to it as an ArchiveAccessor.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>selector_file</nobr> | path to the selector file to apply to the snapshot.
 
 
 
@@ -7132,6 +7675,11 @@ __Options__ | &nbsp;
 | <nobr>--accessor</nobr> | a string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessor.pipeline_name
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>selectors</nobr> | component query, component selector, or component and tree selector. Minimum: 1 unless `--component` is set. When `--component` is provided then the selectors should be tree selectors, otherwise they can be component selectors or component and tree selectors. Full selectors (including a property segment) are allowed but not informative.
+
+
 
 
 
@@ -7156,6 +7704,11 @@ __Options__ | &nbsp;
 | <nobr>--data</nobr> | tree selectors to splice onto a component query specified as a positional argument For example, `show foo.cm --data root:bar` becomes the selector `path/to/foo:root:bar`.
 | <nobr>--accessor</nobr> | string specifying what `fuchsia.diagnostics.ArchiveAccessor` to connect to. This can be copied from the output of `ffx inspect list-accessors`. The selector will be in the form of: <moniker>:fuchsia.diagnostics.ArchiveAccessorName
 | <nobr>--name</nobr> | specifies a tree published by a component by name. If a selector is also provided, the specified name will be added to the selector.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>selectors</nobr> | queries for accessing Inspect data. If no selectors are provided, Inspect data for the whole system will be returned. If --data is specified, this should be exactly one component fuzzy search query.
 
 
 
@@ -7335,6 +7888,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--no-persist</nobr> | if true, doesn't persist the interest setting and blocks forever, keeping the connection open. Interest settings will be reset when the command exits.
 | <nobr>--force</nobr> | if enabled, selectors will be passed directly to Archivist without any filtering. If disabled and no matching components are found, the user will be prompted to either enable this or be given a list of selectors to choose from.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>interest_selector</nobr> | configure the log settings on the target device for components matching the given selector. This modifies the minimum log severity level emitted by components during the logging session. Specify using the format <component-selector>#<log-level>, with level as one of FATAL\|ERROR\|WARN\|INFO\|DEBUG\|TRACE. May be repeated.
 
 
 
@@ -7620,6 +8178,12 @@ __Options__ | &nbsp;
 | <nobr>--capture-size</nobr> | buffer size in bytes for the rolling capture Must be between 262144 (256 KiB) and 16777216 (16 MiB). Defaults to 2097152 (2 MiB) if 0 or absent.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>interface</nobr> | interface to capture on Must specify one interface using a prefix format: `id:<id>`, `name:<name>`, or `ip:<address>` (e.g. `name:lo`, `id:1`, `ip:fe80::1`).
+| <nobr>pcap_filter</nobr> | pcap-filter string describing which packets are captured
+
+
 
 
 
@@ -7696,6 +8260,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+
+
 
 
 
@@ -7717,6 +8286,11 @@ Usage:  ffx net dhcp stop nicid or name:ifname
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -9649,6 +10223,11 @@ Usage:  ffx net dhcpd get parameter bound-device-names [names...]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>names</nobr> | the names of the network devices on which the server will listen. If this vector is empty, the server will listen on all devices and will process incoming DHCP messages regardless of the device on which they arrive. If this vector is not empty, then the server will only listen for incoming DHCP messages on the named network devices contained by this vector.
 
 
 
@@ -11723,6 +12302,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>names</nobr> | the names of the network devices on which the server will listen. If this vector is empty, the server will listen on all devices and will process incoming DHCP messages regardless of the device on which they arrive. If this vector is not empty, then the server will only listen for incoming DHCP messages on the named network devices contained by this vector.
+
+
 
 
 
@@ -11868,6 +12452,11 @@ __Options__ | &nbsp;
 | <nobr>--ipv4</nobr> | include ipv4 results (defaults to true)
 | <nobr>--ipv6</nobr> | include ipv6 results (defaults to true)
 | <nobr>--sort</nobr> | sort addresses in order of preference (defaults to true)
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>hostname</nobr> | 
 
 
 
@@ -12090,6 +12679,11 @@ Usage:  ffx net filter create rule jump target
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>target</nobr> | the routine to jump to
 
 
 
@@ -12401,6 +12995,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | 
+
+
 
 
 
@@ -12453,6 +13052,13 @@ __Options__ | &nbsp;
 | <nobr>--no-subnet-route</nobr> | skip adding a local subnet route for this interface and address
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>addr</nobr> | 
+| <nobr>prefix</nobr> | 
+
+
 
 
 
@@ -12474,6 +13080,13 @@ Usage:  ffx net if addr del nicid or name:ifname addr [prefix]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>addr</nobr> | 
+| <nobr>prefix</nobr> | 
 
 
 
@@ -12498,6 +13111,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--ipv6</nobr> | wait for an IPv6 address
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -12588,6 +13206,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>options</nobr> | the config parameter names and the
+
+
 
 
 
@@ -12609,6 +13232,11 @@ Usage:  ffx net if disable nicid or name:ifname
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -12634,6 +13262,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+
+
 
 
 
@@ -12655,6 +13288,11 @@ Usage:  ffx net if get nicid or name:ifname
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -12707,6 +13345,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+
+
 
 
 
@@ -12729,6 +13372,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--version</nobr> | the version of IGMP to perform.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -12781,6 +13429,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip_version</nobr> | 
+
+
 
 
 
@@ -12804,6 +13458,13 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip_version</nobr> | 
+| <nobr>enable</nobr> | 
+
+
 
 
 
@@ -12825,6 +13486,11 @@ Usage:  ffx net if list [name_pattern]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name_pattern</nobr> | 
 
 
 
@@ -12877,6 +13543,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+
+
 
 
 
@@ -12901,6 +13572,11 @@ __Options__ | &nbsp;
 | <nobr>--version</nobr> | the version of MLD to perform.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+
+
 
 
 
@@ -12922,6 +13598,11 @@ Usage:  ffx net if remove nicid or name:ifname
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
 
 
 
@@ -12971,6 +13652,11 @@ Usage:  ffx net log set-packets enabled
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>enabled</nobr> | 
 
 
 
@@ -13027,6 +13713,13 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip</nobr> | 
+| <nobr>mac</nobr> | 
+
+
 
 
 
@@ -13048,6 +13741,12 @@ Usage:  ffx net neigh clear nicid or name:ifname ip_version
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip_version</nobr> | 
 
 
 
@@ -13100,6 +13799,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip_version</nobr> | 
+
+
 
 
 
@@ -13124,6 +13829,12 @@ __Options__ | &nbsp;
 | <nobr>--base-reachable-time</nobr> | a base duration, in nanoseconds, for computing the random reachable time
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip_version</nobr> | 
+
+
 
 
 
@@ -13145,6 +13856,12 @@ Usage:  ffx net neigh del nicid or name:ifname ip
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nicid or name:ifname</nobr> | 
+| <nobr>ip</nobr> | 
 
 
 
@@ -13463,6 +14180,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>archive</nobr> | package archive
+| <nobr>far_path</nobr> | path of the file within the archive to write
+
+
 
 
 
@@ -13487,6 +14210,11 @@ __Options__ | &nbsp;
 | <nobr>-o, --out</nobr> | output package archive
 | <nobr>-r, --root-dir</nobr> | root directory for paths in package_manifest.json
 | <nobr>--depfile</nobr> | produce a depfile file at the provided path
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>package_manifest</nobr> | package_manifest.json to archive
 
 
 
@@ -13543,6 +14271,11 @@ __Options__ | &nbsp;
 | <nobr>--namespace</nobr> | extract the package namespace into /pkg
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>archive</nobr> | package archive
+
+
 
 
 
@@ -13565,6 +14298,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-l, --long-format</nobr> | show long information for each entry
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>archive</nobr> | package archive
 
 
 
@@ -13647,6 +14385,11 @@ __Options__ | &nbsp;
 | <nobr>--hash-as-name</nobr> | use the merkle root of each file as its output name
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>paths</nobr> | compress these files
+
+
 
 
 
@@ -13671,6 +14414,11 @@ __Options__ | &nbsp;
 | <nobr>-o, --output</nobr> | output decompressed blobs into this directory
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>paths</nobr> | decompress these files
+
+
 
 
 
@@ -13693,6 +14441,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-u, --uncompressed</nobr> | blobs are uncompressed instead of delivery blobs
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>paths</nobr> | for each file, its root hash will be computed and displayed
 
 
 
@@ -13724,6 +14477,11 @@ __Options__ | &nbsp;
 | <nobr>--blobs-json</nobr> | produce a blobs.json file
 | <nobr>--blobs-manifest</nobr> | produce a blobs.manifest file
 | <nobr>--subpackages-build-manifest-path</nobr> | path to the subpackages build manifest file
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>package_build_manifest_path</nobr> | path to the package build manifest file
 
 
 
@@ -13778,6 +14536,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>far_file</nobr> | 
+| <nobr>path</nobr> | a path within the FAR file
+
+
 
 
 
@@ -13799,6 +14563,12 @@ Usage:  ffx package far create input_directory output_file
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input_directory</nobr> | directory containing files to be archived
+| <nobr>output_file</nobr> | file name of the resulting FAR file -- should probably end in ".far"
 
 
 
@@ -13826,6 +14596,12 @@ __Options__ | &nbsp;
 | <nobr>-o, --output-dir</nobr> | output directory (defaults to current directory, creates the directory if it doesn't exist)
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>far_file</nobr> | 
+| <nobr>paths</nobr> | path(s) within the FAR file. If no paths are specified, extract everything.
+
+
 
 
 
@@ -13850,6 +14626,11 @@ __Options__ | &nbsp;
 | <nobr>-l, --long-format</nobr> | show detailed information for each entry (does nothing if --machine json is specified, which shows everything)
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>far_file</nobr> | 
+
+
 
 
 
@@ -13871,6 +14652,11 @@ Usage:  ffx package file-hash [paths...]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>paths</nobr> | for each file, its root hash will be computed and displayed
 
 
 
@@ -13953,6 +14739,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--public-key</nobr> | optional public key file for verifying the manifest signature
 | <nobr>--print-blobs</nobr> | whether to print the full list of blobs (default is false outside of machine mode)
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>manifest</nobr> | path to the manifest file
 
 
 
@@ -14237,6 +15028,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>process_koids</nobr> | process koids
+
+
 
 
 
@@ -14281,6 +15077,11 @@ Usage:  ffx process kill task_to_kill
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>task_to_kill</nobr> | koid or name process to kill.
 
 
 
@@ -14328,6 +15129,11 @@ Usage:  ffx process stack_trace task
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>task</nobr> | koid or name of process to get stack trace of.
 
 
 
@@ -14453,6 +15259,12 @@ __Options__ | &nbsp;
 | <nobr>--branch</nobr> | filter on products of <branch>. The branch is either in the form of f<N> (e.g. f18) or `LATEST`. This option is exclusive with version option.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>manifest_url</nobr> | url to the transfer manifest of the product bundle to download, or the product name to fetch.
+| <nobr>product_dir</nobr> | path to the local directory to download the product bundle.
+
+
 
 
 __Examples__
@@ -14530,6 +15342,11 @@ __Options__ | &nbsp;
 | <nobr>-r, --relative-path</nobr> | return relative path or not
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle</nobr> | path to product bundle directory. Defaults to the configured path in `product.path`.
+
+
 
 
 
@@ -14557,6 +15374,11 @@ __Options__ | &nbsp;
 | <nobr>-r, --relative-path</nobr> | return relative path or not
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle</nobr> | path to product bundle directory. Defaults to the configured path in `product.path`.
+
+
 
 
 
@@ -14578,6 +15400,11 @@ Usage:  ffx product get-repository product_bundle
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle</nobr> | path to product bundle directory.
 
 
 
@@ -14602,6 +15429,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--include-dependencies</nobr> | when true, return version info for all included assembly artifacts.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>artifact</nobr> | path to product bundle or assembly artifact directory.
 
 
 
@@ -14681,6 +15513,12 @@ __Options__ | &nbsp;
 | <nobr>--base-url</nobr> | where to look for product bundles manifest.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | filter on products with <name>.
+| <nobr>version</nobr> | filter on products of <version>.
+
+
 
 
 __Examples__
@@ -14713,6 +15551,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--devices</nobr> | list the virtual devices linked to this product bundle.
 | <nobr>--device</nobr> | print the details of a virtual device linked to this product bundle.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle_path</nobr> | the path to the product bundle to inspect.
 
 
 
@@ -14770,6 +15613,11 @@ __Options__ | &nbsp;
 | <nobr>--gen-dir</nobr> | directory to write intermediate files. Defaults to ~/<plan_directory>/gen
 | <nobr>--script</nobr> | script to run for automated bisection.
 | <nobr>--auth</nobr> | authentication method to use.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the product bundle being bisected.
 
 
 
@@ -14876,6 +15724,11 @@ __Options__ | &nbsp;
 | <nobr>--android-base-ota</nobr> | base Android ota.zip whose Android build metadata is copied into the generated ota.zip.
 | <nobr>--android-build-prop</nobr> | android build.prop file to derive the Android build metadata of the generated ota.zip from. May be repeated; later files take precedence.
 | <nobr>--android-ota-cert</nobr> | optional PEM X.509 certificate to embed in the ota.zip as META-INF/com/android/otacert.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_config_board_config_combo</nobr> | product_config.board_config combination to build when inside a fuchsia checkout.
 
 
 
@@ -15414,6 +16267,11 @@ Usage:  ffx profile memory signal level
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>level</nobr> | memory pressure level. Can be CRITICAL, WARNING or NORMAL.
 
 
 
@@ -16010,6 +16868,12 @@ __Options__ | &nbsp;
 | <nobr>--output-format</nobr> | output format for the symbolized profile. "pprof" (default) writes a pprof protobuf; "perfetto" writes a standalone Perfetto trace (.pftrace) with PerfSample packets; "fxt" writes the same packets in FXT BlobType::Perfetto records so it can be concatenated with an `ffx trace` .fxt.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | path to the unsymbolized .fxt profile
+| <nobr>output</nobr> | path to which to write the symbolized profile
+
+
 
 
 
@@ -16064,6 +16928,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>--time-versioning</nobr> | set repository version based on the current time rather than monotonically increasing version
 | <nobr>--keys</nobr> | path to the repository keys directory. Default to generate keys at 'repo_path'/keys.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>repo_path</nobr> | path to the repository directory
 
 
 
@@ -16160,6 +17029,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-l, --level</nobr> | config level, such as 'user', 'build', or 'global'
 | <nobr>-b, --build-dir</nobr> | optional directory to associate the provided build config
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the repository
 
 
 
@@ -16284,6 +17158,11 @@ __Options__ | &nbsp;
 | <nobr>--repo-path</nobr> | list packages stored in the repository stored on disk.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>package</nobr> | extract this package.
+
+
 
 
 
@@ -16341,6 +17220,11 @@ __Options__ | &nbsp;
 | <nobr>--include-subpackages</nobr> | if true, show contents of subpackages contained in the package.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>package</nobr> | list this package's contents.
+
+
 
 
 
@@ -16382,6 +17266,11 @@ __Options__ | &nbsp;
 | <nobr>--blob-repo-dir</nobr> | path to the blobs directory (default '$repo_path/repository/blobs')
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>repo_path</nobr> | path to the repository directory
+
+
 
 
 
@@ -16408,6 +17297,11 @@ __Options__ | &nbsp;
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
 | <nobr>--tunnel-addr</nobr> | the address used to listen on target-side when tunneling is used.
 | <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>archive</nobr> | path to the package archive (.far)
 
 
 
@@ -16527,6 +17421,11 @@ __Options__ | &nbsp;
 | <nobr>-p, --port</nobr> | repository server port number. Required to disambiguate multiple repositories with the same name.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | stop the repository server with the given name.
+
+
 
 
 
@@ -16609,6 +17508,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | 
+| <nobr>output</nobr> | 
+
+
 
 
 __Examples__
@@ -16640,6 +17545,12 @@ Usage:  ffx scrutiny extract fvm input output
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | 
+| <nobr>output</nobr> | 
 
 
 
@@ -16742,6 +17653,12 @@ Usage:  ffx scrutiny extract zbi input output
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | 
+| <nobr>output</nobr> | 
 
 
 
@@ -16909,6 +17826,11 @@ Usage:  ffx scrutiny shell command
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>command</nobr> | 
 
 
 
@@ -17329,6 +18251,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>path</nobr> | path to the location to install the `fuchsia-sdk-run` links
+
+
 
 
 
@@ -17350,6 +18277,12 @@ Usage:  ffx sdk run name args
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | the name of the host-tool to run from the active sdk
+| <nobr>args</nobr> | the host tool command to run, starting with the
 
 
 
@@ -17399,6 +18332,11 @@ Usage:  ffx sdk set root path
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>path</nobr> | path to the sdk root
 
 
 
@@ -17489,6 +18427,11 @@ __Options__ | &nbsp;
 | <nobr>--name</nobr> | name for the element which defaults to random if not specified
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | component URL for the element to add
+
+
 
 
 __Examples__
@@ -17547,6 +18490,11 @@ __Options__ | &nbsp;
 | <nobr>--config</nobr> | provide additional configuration capabilities to the component being run. Specified in the format `fully.qualified.Name=VALUE` where `fully.qualified.Name` is the name of the configuration capability, and `VALUE` is a JSON string which can be resolved as the correct type of configuration value.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | the component URL of a session.
+
+
 
 
 __Examples__
@@ -17579,6 +18527,11 @@ Usage:  ffx session remove name
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name</nobr> | name of the element to remove
 
 
 
@@ -18403,6 +19356,11 @@ __Options__ | &nbsp;
 | <nobr>-e, --env</nobr> | environment variables to pass to the program.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>argv</nobr> | full path to the program to run in the console and its arguments.
+
+
 
 
 __Examples__
@@ -18574,6 +19532,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>volume</nobr> | 
+| <nobr>profile</nobr> | 
+
+
 
 
 __Examples__
@@ -18601,6 +19565,12 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-v, --volume</nobr> | the volume to affect instead of all unlocked volumes.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>profile</nobr> | 
+| <nobr>duration_secs</nobr> | 
 
 
 
@@ -18631,6 +19601,12 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-v, --volume</nobr> | the volume to affect.
 | <nobr>-b, --blob</nobr> | whether the identifier is a 64-character hex blob hash instead of an object ID.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>identifier</nobr> | 
+| <nobr>duration_secs</nobr> | 
 
 
 
@@ -18748,6 +19724,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>-n, --nowait</nobr> | do not wait for a connection to be verified on the Fuchsia device.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>addr</nobr> | IP of the target.
 
 
 
@@ -19069,6 +20050,11 @@ __Options__ | &nbsp;
 | <nobr>--repeat</nobr> | run the echo test repeatedly until the command is killed
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>text</nobr> | text string to echo back and forth
+
+
 
 
 
@@ -19185,6 +20171,12 @@ __Options__ | &nbsp;
 | <nobr>--streaming-flash</nobr> | use streaming fastboot flash if supported by the device
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>partition</nobr> | which partition
+| <nobr>file</nobr> | what file to flash
+
+
 
 
 
@@ -19206,6 +20198,11 @@ Usage:  ffx target fastboot getvar var_name
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>var_name</nobr> | variable to get (special case for `all`)
 
 
 
@@ -19231,6 +20228,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>command</nobr> | oem-specific command to run
+
+
 
 
 
@@ -19252,6 +20254,11 @@ Usage:  ffx target fastboot reboot [bootloader]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>bootloader</nobr> | state to reboot to (e.g. bootloader)
 
 
 
@@ -19276,6 +20283,12 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--size</nobr> | size to split the image into. If unset defaults to target's max download size
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>file</nobr> | what file to flash
+| <nobr>out_dir</nobr> | where to put the sparse images
 
 
 
@@ -19305,6 +20318,11 @@ Usage:  ffx target fastboot stage file
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>file</nobr> | what file to upload
 
 
 
@@ -19338,6 +20356,11 @@ __Options__ | &nbsp;
 | <nobr>--timeout-rate</nobr> | flash timeout rate in mb/second.
 | <nobr>--min-timeout-secs</nobr> | minimum timeout in seconds to wait while flashing per-partition
 | <nobr>--streaming-flash</nobr> | use streaming fastboot flash if supported by the device
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>manifest_path</nobr> | path to flashing manifest or zip file containing images and manifest
 
 
 
@@ -19436,6 +20459,11 @@ __Options__ | &nbsp;
 | <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>nodename</nobr> | 
+
+
 
 
 __Examples__
@@ -19510,6 +20538,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 | <nobr>-t, --tag</nobr> | the log tag to use
 | <nobr>-s, --severity</nobr> | trace, debug, info, warn, error, fatal
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>message</nobr> | 
 
 
 
@@ -19614,6 +20647,11 @@ __Options__ | &nbsp;
 | <nobr>--fuchsia-pkg-resolver</nobr> | the resolver to use when resolving package URLs with scheme "fuchsia-pkg". Possible values are "base" and "full". Defaults to "full".
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>url</nobr> | the package URL to resolve. If `subpackages` is empty the resolved package directory will be loaded into the shell's namespace at `/pkg`.
+
+
 
 
 __Examples__
@@ -19693,6 +20731,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>package</nobr> | the absolute package URL to resolve
+
+
 
 
 
@@ -19755,6 +20798,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--all</nobr> | remove all manually added targets
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>name_or_addr</nobr> | name or IP address of the target.
 
 
 
@@ -20001,6 +21049,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>shell_command</nobr> | optional command and arguments to pass to the shell. Drops into interactive shell otherwise.
+
+
 
 
 
@@ -20109,6 +21162,11 @@ __Options__ | &nbsp;
 | <nobr>--sshconfig</nobr> | path to the custom ssh config file to use.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>command</nobr> | command to run on the target. If blank drops into a shell
+
+
 
 
 __Examples__
@@ -20142,6 +21200,11 @@ Usage:  ffx target status [proxy_connect_timeout]
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>proxy_connect_timeout</nobr> | the timeout in fractional seconds for connecting to the device ID component.
 
 
 
@@ -20324,6 +21387,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>channel</nobr> | 
+
+
 
 
 __Examples__
@@ -20374,6 +21442,11 @@ __Options__ | &nbsp;
 | <nobr>--product-bundle-port</nobr> | port to start the OTA repo server on when using --product_bundle. This is configured by `repository.ota_port` and defaults to 0, which indicates a random unassigned port.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>product_bundle_path</nobr> | optionally specify the product bundle to use as the source of the update when `--product-bundle` is set. The default is to use the product bundle configured with `product.path`.
+
+
 
 
 __Examples__
@@ -20418,6 +21491,11 @@ __Options__ | &nbsp;
 | <nobr>--product-bundle-port</nobr> | port to start the OTA repo server on when using --product_bundle. This is configured by `repository.ota_port` and defaults to 0, which indicates a random unassigned port.
 | <nobr>--product-bundle-path</nobr> | optionally specify the product bundle to use as the source of the update, implies `--product-bundle`. The default is to use the product bundle configured with `product.path`.
 | <nobr>--packageless</nobr> | use a default packageless update url if no update_url is provided
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>update_url</nobr> | the url of the update to install, can be a fuchsia-pkg update package url or a http(s) manifest url
 
 
 
@@ -20603,6 +21681,11 @@ __Options__ | &nbsp;
 | <nobr>--realm</nobr> | the realm to enumerate the test in. This field is optional and takes the form: /path/to/realm:test_collection.
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>test_url</nobr> | test url
+
+
 
 
 
@@ -20648,6 +21731,11 @@ __Options__ | &nbsp;
 | <nobr>--no-exception-channel</nobr> | when set, prevents test_manager from creating exception channels that may confilict with those created by the test.
 | <nobr>--no-cases-equals-success</nobr> | when set, the test_filter selecting an empty set of cases to run is treated as success rather than failure.
 | <nobr>--capture-syslog</nobr> | indicates whether a syslog that covers the duration of the test run should be captured in the test output.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>test_args</nobr> | test suite url, and any arguments passed to tests, following `--`. When --test-file is specified test_args should not be specified.
 
 
 
@@ -20993,6 +22081,11 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--bucket</nobr> | GCS bucket to upload the trace file to.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>trace_file</nobr> | path to trace file (.fxt) to upload. Defaults to "trace.fxt".
 
 
 
@@ -21738,6 +22831,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>serialized_config</nobr> | structured representation of WLAN credentials.
+
+
 
 
 __Examples__
@@ -22117,6 +23215,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>mac</nobr> | WLAN MAC address
+
+
 
 
 __Examples__
@@ -22203,6 +23306,11 @@ __Options__ | &nbsp;
 | <nobr>--help</nobr> | display usage information
 
 
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>position</nobr> | position of the window that should be brought into focus
+
+
 
 
 
@@ -22247,6 +23355,12 @@ Usage:  ffx wm set-order old-position new-position
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>old-position</nobr> | original position of the window that should be moved
+| <nobr>new-position</nobr> | new position the window should be moved to
 
 
 
