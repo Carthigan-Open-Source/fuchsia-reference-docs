@@ -432,7 +432,7 @@ Transported as a side channel for each handle type, these propagate some signal 
 ### PeerMessage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeerMessage data-text="PeerMessage"}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=19)*
 <p>Peer-to-peer protocol between two Overnet nodes.
-Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
+Client QUIC connections send this union to servers over QUIC stream 0.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PeerMessage.connect_to_service">
