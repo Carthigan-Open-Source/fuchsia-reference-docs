@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/min-owners.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
+- title: "revert"
+  path: /reference/tools/fx/cmd/revert.md
 - title: "set-petal"
   path: /reference/tools/fx/cmd/set-petal.md
 - title: "shush"

@@ -9,5 +9,3 @@ toc:
   path: /reference/tools/fx/cmd/gerrit-split-cl.md
 - title: "gerrit-submit"
   path: /reference/tools/fx/cmd/gerrit-submit.md
-- title: "revert"
-  path: /reference/tools/fx/cmd/revert.md

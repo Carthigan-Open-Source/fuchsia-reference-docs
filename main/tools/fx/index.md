@@ -201,7 +201,7 @@ Command | Category | Description
 [readme_fuchsia](cmd/readme_fuchsia.md) | [Documentation](documentation/README.md) | parse, format, and validate README.fuchsia files
 [refresh-bazel-compdb](cmd/refresh-bazel-compdb.md) | [Other](other/README.md) | 
 [remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery/README.md) | unregister a repository package server as a device's update source
-[revert](cmd/revert.md) | [Code submission and review](code_submission_and_review/README.md) | Generate a pure revert for a submitted Gerrit CL
+[revert](cmd/revert.md) | [Source tree](source_tree/README.md) | Generate a pure revert for a submitted Gerrit CL
 [roll-compiler](cmd/roll-compiler.md) | [Other](other/README.md) | 
 [run-boot-test](cmd/run-boot-test.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a ZBI test
 [run-boot-test.py](cmd/run-boot-test.py.md) | [Other](other/README.md) | 
