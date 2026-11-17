@@ -188,6 +188,9 @@ toc:
   - title: fuchsia.driver.token
     path: /reference/fidl/fuchsia.driver.token
     version_added: "HEAD"
+  - title: fuchsia.ebpf
+    path: /reference/fidl/fuchsia.ebpf
+    version_added: "HEAD"
   - title: fuchsia.element
     path: /reference/fidl/fuchsia.element
     version_added: "7"

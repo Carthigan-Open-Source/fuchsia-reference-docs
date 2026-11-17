@@ -250,6 +250,10 @@ This API is not to be used within the Fuchsia tree.</td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ebpf/index">fuchsia.ebpf</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.element/index">fuchsia.element</a></td>
     <td></td>
 </tr>
