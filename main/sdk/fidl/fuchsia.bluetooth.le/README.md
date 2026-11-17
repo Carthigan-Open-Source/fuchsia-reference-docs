@@ -1246,8 +1246,7 @@ a new advertisement after an empty response is returned.</p>
 advertising will be stopped. If the handle is closed before the request
 is fulfilled, advertising may be briefly enabled before it is
 terminated. AdvertisedPeripheral lifetime is bounded by the lifetime of
-the Peripheral protocol, but this may be changed in the future
-(https://fxbug.dev/42157682).</p>
+the Peripheral protocol.</p>
 <ul>
 <li>request <code>parameters</code> Parameters used while configuring the advertising
 instance.</li>
@@ -1906,7 +1905,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## PrivilegedPeripheral {#PrivilegedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=248)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=247)*
 <p>Privileged version of the Peripheral protocol.
 This protocol should only be routed to trusted and system components. Using this protocol will
 enable the client to break normal privacy restrictions which could leak information about the
@@ -1929,8 +1928,7 @@ a new advertisement after an empty response is returned.</p>
 advertising will be stopped. If the handle is closed before the request
 is fulfilled, advertising may be briefly enabled before it is
 terminated. AdvertisedPeripheral lifetime is bounded by the lifetime of
-the Peripheral protocol, but this may be changed in the future
-(https://fxbug.dev/42157682).</p>
+the Peripheral protocol.</p>
 <ul>
 <li>request <code>parameters</code> Parameters used while configuring the advertising
 instance.</li>
@@ -2342,12 +2340,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### Peripheral_Advertise_Response  {#Peripheral_Advertise_Response data-text="Peripheral_Advertise_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=193)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=192)*
 
 &lt;EMPTY&gt;
 
 ### Peripheral_StartAdvertising_Response  {#Peripheral_StartAdvertising_Response data-text="Peripheral_StartAdvertising_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=219)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=218)*
 
 &lt;EMPTY&gt;
 
@@ -5026,7 +5024,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=193)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=192)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_Advertise_Result.response">
@@ -5048,7 +5046,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_StartAdvertising_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_StartAdvertising_Result data-text="Peripheral_StartAdvertising_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=219)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=218)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_StartAdvertising_Result.response">
