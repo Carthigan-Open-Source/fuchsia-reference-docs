@@ -71,4 +71,11 @@ this number of seconds (excluding waiting for reboot).</td>
             <td></td>
             <td></td>
         </tr>
+        <tr id="delivery_blob_type">
+            <td><code>delivery_blob_type</code></td>
+            <td><code>uint32</code></td>
+            <td>The type of delivery blob to generate when publishing packages and fetch in pkg-resolver.
+Defaults to 1.</td>
+            <td></td>
+        </tr>
 </table>
