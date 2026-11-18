@@ -20339,7 +20339,7 @@ Flash an image to a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [--streaming-flash <streaming-flash>] [manifest_path]
+Usage:  ffx target flash [-p <product>] [-b <product-bundle>] [-m <manifest>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify] [--timeout-rate <timeout-rate>] [--min-timeout-secs <min-timeout-secs>] [--streaming-flash <streaming-flash>] [--skip-partition <skip-partition...>] [manifest_path]
 
 ```
 
@@ -20356,6 +20356,7 @@ __Options__ | &nbsp;
 | <nobr>--timeout-rate</nobr> | flash timeout rate in mb/second.
 | <nobr>--min-timeout-secs</nobr> | minimum timeout in seconds to wait while flashing per-partition
 | <nobr>--streaming-flash</nobr> | use streaming fastboot flash if supported by the device
+| <nobr>--skip-partition</nobr> | base name of a partition not to flash, without any slot suffix (e.g. `modem` skips `modem_a` and `modem_b`) - can be supplied multiple times. It's up to the caller to ensure the device already has compatible images in these partitions, or else the device may exhibit unexpected behavior or refuse to boot at all
 
 
 __Positional Arguments__ | &nbsp;
