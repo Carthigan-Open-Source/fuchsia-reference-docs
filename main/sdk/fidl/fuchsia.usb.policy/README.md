@@ -46,11 +46,25 @@ reconnect alarm.</p>
 ### DisconnectCable {#Configuration.DisconnectCable}
 
 <p>Disconnects the Type-C port CC lines via the USB power debug service
-to simulate a physical cable unplug. If <code>duration</code> is positive,
-schedules an automatic Type-C cable reconnect after <code>duration</code> using a
-hardware wake alarm in the persistent usb-policy service so reconnect
-still completes even if the calling CLI session is terminated when the
-USB link drops.</p>
+to simulate a physical cable unplug.</p>
+<p>If <code>duration</code> is positive, schedules an automatic Type-C cable reconnect
+after <code>duration</code> using a hardware wake alarm in the persistent usb-policy
+service so reconnect still completes even if the calling CLI session is
+terminated when the USB link drops.</p>
+<p>If <code>wait</code> is true, the reply is sent once the scheduled reconnect has
+restored the CC lines instead of right after the disconnect. Closing the
+channel while waiting doesn't cancel the reconnect.</p>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: <code>duration &lt; 0</code>, or <code>wait</code> is true with
+<code>duration == 0</code>.</li>
+<li><code>ZX_ERR_UNAVAILABLE</code>: USB power debug or wake alarm service is
+unavailable.</li>
+<li><code>ZX_ERR_CANCELED</code>: The pending reconnect was cancelled by a concurrent
+<code>ConnectCable</code> or <code>DisconnectCable</code> while waiting.</li>
+<li><code>ZX_ERR_INTERNAL</code>: Failed to arm the wake alarm or update the Type-C
+cable connection state.</li>
+</ul>
 
 
 
@@ -62,6 +76,12 @@ USB link drops.</p>
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>wait</code></td>
+            <td>
+                <code>bool</code>
             </td>
         </tr>
 </table>
@@ -219,12 +239,12 @@ Returns a table containing the updated device state.</p>
 ## **STRUCTS**
 
 ### Configuration_ConnectCable_Response  {#Configuration_ConnectCable_Response data-text="Configuration_ConnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=152)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_DisconnectCable_Response  {#Configuration_DisconnectCable_Response data-text="Configuration_DisconnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=147)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=164)*
 
 &lt;EMPTY&gt;
 
@@ -528,7 +548,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 ## **UNIONS**
 
 ### Configuration_ConnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_ConnectCable_Result data-text="Configuration_ConnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=152)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_ConnectCable_Result.response">
@@ -558,7 +578,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 </table>
 
 ### Configuration_DisconnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_DisconnectCable_Result data-text="Configuration_DisconnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=147)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=164)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_DisconnectCable_Result.response">
