@@ -5738,22 +5738,26 @@ row.</p>
 <p>When sending <code>ImageFormatConstraints</code> to sysmem, setting this field is
 optional. Not setting this field is recommended unless the participant
 needs to force the <code>bytes_per_row</code> to be larger than the minimum value
-implied by <code>min_size.width</code>, the "stride bytes per width pixel" of the
-<code>pixel_format</code> plus <code>pixel_format_modifier</code> (see also
-<code>ImageFormatStrideBytesPerWidthPixel</code>), and <code>bytes_per_row_divisor</code>.</p>
+implied by <code>min_size.width</code>, <code>size_alignment.width</code>, the "stride bytes
+per width pixel" of the <code>pixel_format</code> plus <code>pixel_format_modifier</code> (see
+also <code>ImageFormatStrideBytesPerWidthPixel</code>), format/modifier
+tile/block/header-tile row-byte alignment
+(<code>ImageFormatRowBytesMinDivisor</code>), and <code>bytes_per_row_divisor</code>.</p>
 <p>When this structure is received from sysmem, this field will always be
 set (when the parent structure is present), and will always be at least
-the value implied by <code>min_size.width</code>, the "stride bytes per width
-pixel" of the <code>pixel_format</code> plus <code>pixel_format_modifier</code>, and
-<code>bytes_per_row_divisor</code>.</p>
+the value implied by <code>min_size.width</code>, <code>size_alignment.width</code>, the
+"stride bytes per width pixel" of the <code>pixel_format</code> plus
+<code>pixel_format_modifier</code>, format/modifier row-byte alignment
+(<code>ImageFormatRowBytesMinDivisor</code>), and <code>bytes_per_row_divisor</code>.</p>
 <p>Some producer participants may prefer to simply set
 <code>ImageFormat.bytes_per_row</code> to
 <code>ImageFormatConstraints.min_bytes_per_row</code> since sysmem is guaranteeing
 that <code>min_bytes_per_row</code> is compatible with an image of width
 <code>min_size.width</code>. However, producer participants that need to have
 <code>size.width</code> &gt; <code>min_size.width</code> can get a corresponding
-<code>min_bytes_per_row</code> from <code>ImageFormatMinimumRowBytes</code> (in C++), or can
-just calculate the <code>bytes_per_row</code> directly.</p>
+<code>min_bytes_per_row</code> from <code>ImageFormatMinimumRowBytes</code> (in C++) or
+<code>minimum_row_bytes</code> (in Rust), or can calculate a valid <code>bytes_per_row</code>
+directly.</p>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.max_bytes_per_row">
@@ -5764,13 +5768,17 @@ just calculate the <code>bytes_per_row</code> directly.</p>
             </td>
             <td><p>The maximum number of bytes per row, including any padding beyond the
 last image data in a row.</p>
-<p>When sent to sysmem, must be &gt;= the value implied by <code>max_size.width</code>,
-"stride bytes per width pixel", and <code>bytes_per_row_divisor</code>, or
-constraints aggregation will fail. Un-set means the participant doesn't
-need/want to set a strict max.</p>
+<p>When sent to sysmem, must be &gt;= the minimum row bytes implied by
+<code>min_size.width</code> and any <code>required_max_size_list</code> / <code>required_max_size</code>
+widths (accounting for <code>size_alignment.width</code>, format/modifier row-byte
+alignment, and <code>bytes_per_row_divisor</code>), or that format candidate will
+be rejected. Un-set means the participant doesn't need/want to set a
+strict max.</p>
 <p>Sending to sysmem, un-set is treated as 0xFFFFFFFF.</p>
-<p>When received from sysmem, this field will always be set. If the max is
-effectively infinite, the value will be 0xFFFFFFFF (not zero).</p>
+<p>When received from sysmem in <code>BufferCollectionInfo</code>, this field will
+always be set. Finite values are rounded down to a multiple of the
+aggregated <code>bytes_per_row_divisor</code>. If the max is effectively infinite,
+the value will be 0xFFFFFFFF (not zero, and not rounded down).</p>
 </td>
         </tr>
         <tr id="ImageFormatConstraints.max_width_times_height">
@@ -5781,14 +5789,14 @@ effectively infinite, the value will be 0xFFFFFFFF (not zero).</p>
             </td>
             <td><p>The maximum number of pixels.</p>
 <p>The max image area in pixels is limited indirectly via
-<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferMemoryConstraints.max_size_bytes'>BufferMemoryConstraints.max_size_bytes</a> and the
-resulting <a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferSettings.size_bytes'>BufferSettings.size_bytes</a>, and can also be
-enforced directly via this field.</p>
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferMemoryConstraints.max_size_bytes'>BufferMemoryConstraints.max_size_bytes</a> and the
+resulting <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferMemorySettings.size_bytes'>BufferMemorySettings.size_bytes</a>, and can
+also be enforced directly via this field.</p>
 <p>In contrast to the <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ImageFormatConstraints.max_size'>ImageFormatConstraints.max_size</a>
 field which limits width and height separately, this field limits the
 total number of pixels.</p>
 <p>In contrast to
-<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferMemoryConstraints.max_size_bytes'>BufferMemoryConstraints.max_size_bytes</a>, this field
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferMemoryConstraints.max_size_bytes'>BufferMemoryConstraints.max_size_bytes</a>, this field
 doesn't limit the number of non-pixel padding bytes after each row of
 pixels, and doesn't limit the number of non-pixel bytes in the case of
 tiled <code>pixel_format_modifier</code>.</p>
@@ -5796,7 +5804,7 @@ tiled <code>pixel_format_modifier</code>.</p>
 per pixel in comparison to more typical aspect ratios. Padding and/or
 memory bandwidth overheads tend to increase for extreme aspect ratios.
 Participants can indicate lack of support for very narrow or very short
-dimensions using ['fuchsia.sysmem/ImageFormatConstraints.min_size`].</p>
+dimensions using <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ImageFormatConstraints.min_size'>ImageFormatConstraints.min_size</a>.</p>
 <p>Sending to sysmem, un-set is treated as 0xFFFFFFFF.</p>
 <p>Receiving from sysmem, this field will always be set, and can be set to
 0xFFFFFFFF.</p>
@@ -5914,7 +5922,7 @@ using required_max_size_list.</p>
             <td><p><code>fuchsia_images2.ImageFormat.bytes_per_row % bytes_per_row_divisor</code> must
 be 0. Un-set is treated as 1.</p>
 <p>Prefer to use <code>require_bytes_per_row_at_pixel_boundary</code> when the intent
-is to ensure that `bytes_per_row' will be a multiple of the pixel size
+is to ensure that <code>bytes_per_row</code> will be a multiple of the pixel size
 in bytes.</p>
 <p>Prefer to use <code>size_alignment.width</code> when the intent is to ensure that
 the width in pixels is aligned. In contrast, this field can specify that
@@ -5926,6 +5934,14 @@ used, it's not uncommon for a participant to need each row of pixels to
 start at a 4 byte aligned offset from the start of the image, which can
 imply some padding bytes at the end of each row of pixels, before the
 start of the next row of pixels.</p>
+<p>In allocated <code>BufferCollectionInfo</code> settings, sysmem folds in any
+format/modifier-required row-byte alignment (<code>ImageFormatSampleAlignment</code>
+and <code>ImageFormatRowBytesMinDivisor</code>, as well as
+<code>ImageFormatStrideBytesPerWidthPixel</code> when
+<code>require_bytes_per_row_at_pixel_boundary</code> is <code>true</code>) via
+least-common-multiple, so clients do not need to set
+<code>bytes_per_row_divisor</code> solely to match a tiled or block-compressed
+modifier's own tile width.</p>
 <p>While any value of <code>bytes_per_row_divisor</code> could instead be enforced by
 setting <code>size_alignment.width</code> to the least-common-multiple of the
 "stride bytes per width pixel" and the stride alignment requirement,

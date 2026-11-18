@@ -13,7 +13,7 @@
 ### ColorSpace [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=369)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=378)*
 <p>Expresses the color space used to interpret video pixel values.</p>
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -115,7 +115,7 @@ color space is chosen / used.</p>
 ### PixelFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat data-text="PixelFormat"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=164)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=173)*
 <p>Expresses the manner in which video pixels are encoded.</p>
 <p>The ordering of the channels in the format name reflects the actual layout
 of the channel.</p>
@@ -544,24 +544,37 @@ not to be displayed.  See <code>display_rect</code>.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Number of bytes per row. For multi-plane YUV formats, this is the number
-of bytes per row in the Y plane.</p>
-<p>When this field is not set, there is no padding at the end of each row
-of pixels. In other words, when not set, the stride is equal to the
-"stride bytes per width pixel" times the <code>size.width</code>.</p>
-<p>When set, the value in this field must be &gt;= the "stride bytes per width
-pixel" times the <code>size.width</code>. If equal, there is no padding at the end
-of each row of pixels. If greater, the difference is how much padding is
-at the end of each row of pixels, in bytes.</p>
-<p>This field has no assigned meaning when 'pixel_format_modifier' isn't
-'PixelFormatModifier::Linear'. Instead participants are expected to
-implicitly know that a tiled (not linear) format will contain <code>size</code>
-pixels by rounding up to the closest tile boundary greater than or equal
-to width and same separately for height, without any "extra" tiles in
-either direction. Tiled (not linear) formats don't have any way to
-specify more blocks in either direction than are implied by <code>size</code>. When
-relevant consumers support display_rect, <code>size</code> can imply more tiles
-than display_rect touches.</p>
+            <td><p>Number of bytes per row in plane 0 (for multi-plane YUV formats, the Y
+plane).</p>
+<p>This field is required whenever image layout (<code>ImageFormatImageSize</code>,
+<code>ImageFormatPlaneByteOffset</code>, or <code>ImageFormatPlaneRowBytes</code>) is queried,
+for both linear and non-linear formats. Callers constructing an
+<code>ImageFormat</code> from sysmem constraints should populate it via
+<code>ImageConstraintsToFormat</code> / <code>ImageFormatMinimumRowBytes</code> (or
+<code>constraints_to_image_format</code> / <code>minimum_row_bytes</code> in Rust).</p>
+<p>For <code>PixelFormatModifier.LINEAR</code> (as well as modifiers whose plane 0 is
+linear, such as <code>ARM_LINEAR_TE</code> and <code>GOOGLE_GOLDFISH_OPTIMAL</code>), this is
+the byte offset from the start of row N of plane 0 to the start of row
+N+1 of plane 0, and must be &gt;= the "stride bytes per width pixel" times
+<code>size.width</code>. If equal, there is no padding at the end of each row of
+pixels; if greater, the difference is the per-row padding in bytes.</p>
+<p>For tiled or block-compressed modifiers (<code>INTEL_I915_&#42;_TILED&#42;</code>,
+<code>PVR_FBCDC_&#42;</code>, <code>ARM_AFBC_&#42;</code>), this is the byte stride of one uncompressed
+pixel row of the linearized plane 0 surface, aligned up to a multiple of
+the format's tile/block row-byte width (<code>ImageFormatRowBytesMinDivisor</code>),
+must be &gt;= <code>size.width</code> times "stride bytes per width pixel" rounded up
+to <code>ImageFormatRowBytesMinDivisor</code>, and determines the horizontal
+tile/block count in <code>image-format</code> layout calculations. Converting sysmem
+<code>ImageFormatConstraints</code> to an <code>ImageFormat</code> via the <code>image-format</code>
+library's <code>ImageConstraintsToFormat</code> (C++) or
+<code>constraints_to_image_format</code> (Rust) utility function fills out this
+field for callers. Note that ARM AFBC hardware unpackers configure
+surface dimensions from <code>size</code> without a separate compressed row-stride
+register, so AFBC producers and consumers should not pad <code>bytes_per_row</code>
+beyond the row byte width implied by the block/tiled-header-aligned
+<code>size.width</code> (4 bytes per pixel times aligned <code>size.width</code>, as produced
+by <code>ImageConstraintsToFormat</code> / <code>constraints_to_image_format</code> when row
+constraints do not add extra padding).</p>
 <p>This is not "row stride in pixels", nor is it "per-pixel stride" (which
 themselves are two different things both distinct from bytes_per_row).</p>
 <p>The number in this field is also known as the "row stride in bytes",
@@ -575,9 +588,6 @@ offset from the start of the image. That padding's size is not
 necessarily divisible by the size in bytes of a pixel ("stride bytes per
 width pixel"), so we indicate the padding using this field rather than
 trying to incorporate the padding as a larger "fake" <code>size.width</code>.</p>
-<p>When <code>pixel_format_modifier</code> == <code>PixelFormatModifier.Linear</code>, this is
-the offset in bytes of byte 0 of row 1 of plane 0 minus the offset in
-bytes of byte 0 of row 0 of plane 0.</p>
 </td>
         </tr>
         <tr id="ImageFormat.display_rect">

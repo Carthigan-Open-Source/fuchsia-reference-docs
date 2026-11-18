@@ -3532,7 +3532,10 @@ Can be &lt; the width implied by stride_bytes.</p>
             </td>
             <td><p>Stride in bytes of plane 0.  Planes beyond plane 0 (if any, depending on
 pixel_format) have a known fixed relationship with plane 0's stride.
-For Intel tiled textures, the stride is for the linearized version of the texture.</p>
+For tiled or block-compressed formats, this is the row byte stride of
+the linearized plane 0 surface, aligned to the tile/block byte width
+(filled out by <code>ImageConstraintsToFormat</code> when converting from
+<code>ImageFormatConstraints</code>).</p>
 </td>
             <td>No default</td>
         </tr>
