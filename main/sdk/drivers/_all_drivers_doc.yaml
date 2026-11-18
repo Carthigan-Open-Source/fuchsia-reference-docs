@@ -1934,7 +1934,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: fidl-async-llcpp-driver
+  name: fidl-async-wire-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
@@ -1944,7 +1944,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: fidl-llcpp-driver
+  name: fidl-wire-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
