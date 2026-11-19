@@ -126,7 +126,7 @@ a ViewRef for that View.</p>
 </table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=465)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=467)*
 <p>Each Flatland session contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
@@ -1197,19 +1197,24 @@ see the <a class='link' href='#SetRootTransform'>SetRootTransform</a> documentat
 <p>Precedence rules
 Within a Transform, if multiple hit regions overlap, the hit test examines each
 intersecting hit region for a possible interaction. Thus, for a regular hit test R and an
-accessibility hit test A, where R and A both intersect two hit regions D (<a class='link' href='#DEFAULT'>DEFAULT</a>) and
-S (<a class='link' href='#SEMANTICALLY_INVISIBLE'>SEMANTICALLY_INVISIBLE</a>) on the same Transform, (1) R interacts with both D and S,
-and (2) A only interacts with D. Generally, hit regions that overlap in a single Transform
-can cause confusing behavior.</p>
+accessibility hit test A, where R and A both intersect two hit regions D
+(<a class='link' href='#HitTestInteraction.DEFAULT'>HitTestInteraction.DEFAULT</a>) and S (<a class='link' href='#HitTestInteraction.SEMANTICALLY_INVISIBLE'>HitTestInteraction.SEMANTICALLY_INVISIBLE</a>) on
+the same Transform, (1) R interacts with both D and S, and (2) A only interacts with D.
+Generally, hit regions that overlap in a single Transform can cause confusing behavior.</p>
 <p>Within a View, for a given hit test, the front-most Transform's hit regions take
 precedence over those behind. This follows the expected reverse "render order" of
 Transforms (described in <a class='link' href='#CreateTransform'>CreateTransform</a>), where a user expects to interact with
-Content that is visible, or front-most.</p>
+Content that is visible, or front-most. For an accessibility hit test, if a Transform's
+intersecting hit regions are all <a class='link' href='#HitTestInteraction.SEMANTICALLY_INVISIBLE'>HitTestInteraction.SEMANTICALLY_INVISIBLE</a>, that
+Transform is skipped in favor of Transforms behind it in the same View.</p>
 <p>Across Flatland sessions, for a given hit test, the front-most session's front-most
 Transform's hit regions take precedence over those behind. This follows the expected
 reverse "render order" of views, where a user expects to interact with the View that is
 visible, or front-most. For example, if a child View owns Content that is rendered over
-the parent View, the user expects to interact with the child's Content.</p>
+the parent View, the user expects to interact with the child's Content. For an
+accessibility hit test, skipping a <a class='link' href='#HitTestInteraction.SEMANTICALLY_INVISIBLE'>HitTestInteraction.SEMANTICALLY_INVISIBLE</a> region on
+a View can pass hits through to that same View and any Views embedded inside it, but never
+to a parent or sibling View behind it.</p>
 
 
 
@@ -2424,7 +2429,7 @@ Unlike classic <a class='link' href='#Flatland.SetContent'>Flatland.SetContent</
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1139)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1146)*
 <p>This API connects to the singleton "primary display", and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -3030,7 +3035,7 @@ space. They are not gamma-corrected nor premultiplied.</p>
 &lt;EMPTY&gt;
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=443)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=445)*
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
 <table>
@@ -3356,9 +3361,11 @@ and accessibility hit testing.</p>
         <tr id="HitTestInteraction.SEMANTICALLY_INVISIBLE">
 <td><h3 id="HitTestInteraction.SEMANTICALLY_INVISIBLE" class="add-link hide-from-toc">SEMANTICALLY_INVISIBLE</h3></td>
             <td><code>1</code></td>
-            <td><p>Some use cases require that a hit region to interact with regular hit testing, but not
-interact with accessibility hit testing. Here, "semantics" refers to accessibility's
-semantic tree data, which describes UI elements in a View.</p>
+            <td><p>Interacts with regular hit testing, but is skipped by accessibility hit testing so hits can
+pass through to Transforms behind it in the same View and to any Views embedded inside that
+View. Never passes accessibility hit tests through to a parent or sibling View behind that
+View. Here, "semantics" refers to accessibility's semantic tree data, which describes UI
+elements in a View.</p>
 </td>
         </tr>
 </table>
