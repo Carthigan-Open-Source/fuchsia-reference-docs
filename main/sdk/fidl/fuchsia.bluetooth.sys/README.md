@@ -823,6 +823,11 @@ repsonse.</p>
 <p>The pairing can fail (usually by timeout or peer disconnect) before the
 response is received. The OnPairingComplete method will be called when this
 occurs.  Any response sent in this case will be ignored.</p>
+<p>This request is not ordered with respect to other protocols such as
+<code>fuchsia.bluetooth.le</code> or <code>Access.WatchPeers</code>. A delegate may receive a
+pairing request for a peer before being notified of that peer or its
+connection on another protocol, and should use the provided <code>peer</code>
+information rather than assuming prior notification.</p>
 <ul>
 <li>request <code>peer</code> information about the peer being paired</li>
 <li>request <code>method</code> method of pairing active. See <code>PairingMethod</code></li>
@@ -918,7 +923,7 @@ once for each keypress.</p>
 
 
 ## PairingDelegate2 {#PairingDelegate2}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=296)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=302)*
 <p>A Bluetooth Pairing Delegate is responsible for confirming or denying
 pairing requests received from Bluetooth peers that connect or are
 being connected to the local device.</p>
@@ -971,6 +976,11 @@ what type of interaction is intended locally.</p>
 <p>Multiple requests can be active at one time for different peers, and
 requests can outlive this protocol.  Dropping the request protocol will
 automatically reject the pairing.</p>
+<p>This request is not ordered with respect to other protocols such as
+<code>fuchsia.bluetooth.le</code> or <code>Access.WatchPeers</code>. A delegate may receive a
+pairing request for a peer before being notified of that peer or its
+connection on another protocol, and should use the provided <code>peer</code>
+information rather than assuming prior notification.</p>
 <p>All fields will always be present.</p>
 
 
@@ -989,7 +999,7 @@ automatically reject the pairing.</p>
 
 
 ## PairingRequest {#PairingRequest}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=247)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=253)*
 <p>This protocol is active when a pairing is in progress, and provided to the
 PairingDelegate via the <code>PairingDelegate.StartRequest</code>
 The server will close this protocol with an epitaph if the pairing process
@@ -1174,7 +1184,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 &lt;EMPTY&gt;
 
 ### Consent  {#Consent data-text="Consent"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=222)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=228)*
 
 &lt;EMPTY&gt;
 
@@ -1265,7 +1275,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### PasskeyEntry  {#PasskeyEntry data-text="PasskeyEntry"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=234)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=240)*
 
 &lt;EMPTY&gt;
 
@@ -2055,7 +2065,7 @@ LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
 ### PairingDelegate2StartRequestRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PairingDelegate2StartRequestRequest data-text="PairingDelegate2StartRequestRequest"}
 
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=308)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=320)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2136,7 +2146,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 ### PairingRequestAcceptRequest  {#PairingRequestAcceptRequest data-text="PairingRequestAcceptRequest"}
 
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=251)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=257)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2596,7 +2606,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### PairingProperties [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PairingProperties data-text="PairingProperties"}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=217)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=223)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>

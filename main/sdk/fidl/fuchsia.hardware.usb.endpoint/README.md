@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=122)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=159)*
 <p>Endpoint Interface.
 Pre-registered VMOs associated with the Endpoint are tied to the lifetime of the Endpoint. When
 the Endpoint is closed, all outstanding registered VMOs are unregistered, references to their
@@ -39,6 +39,31 @@ handles dropped and any necessary actions for DisableEndpoint will be called.</p
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Endpoint_CancelAll_Result'>Endpoint_CancelAll_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetAlignmentInfo {#Endpoint.GetAlignmentInfo}
+
+<p>Gets DMA alignment and boundary constraints for client-supplied VMOs.
+Callers supplying existing VMOs via <code>VmoInfo.vmo</code> in <code>RegisterVmos()</code> should query
+<code>GetAlignmentInfo()</code> to ensure their buffers satisfy controller DMA constraints.</p>
+
+
+
+#### Request {#Endpoint.GetAlignmentInfo_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Endpoint.GetAlignmentInfo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Endpoint_GetAlignmentInfo_Result'>Endpoint_GetAlignmentInfo_Result</a></code>
             </td>
         </tr>
 </table>
@@ -144,10 +169,14 @@ this will be communicated by the <code>lead_time</code> parameter returned by <c
 
 ### RegisterVmos {#Endpoint.RegisterVmos}
 
-<p>Registers and pins VMOs to the vmo_ids. Returns</p>
+<p>Registers and pins VMOs to the <code>vmo_ids</code>. Returns</p>
 <ul>
-<li>vmo: Handles to successfully registered vmo_ids.
-VMO IDs that are already are registered to will fail.</li>
+<li><code>vmos</code>: Handles to successfully registered <code>vmo_ids</code> (populated for both server-allocated
+and client-supplied VMOs).
+Entries fail registration and are omitted from <code>vmos</code> if <code>id</code> is missing or already
+registered, if both or neither of <code>size</code> and <code>vmo</code> are provided, if <code>size</code> (or the supplied
+VMO's size) is zero, if a supplied <code>vmo</code> lacks required rights or is resizable or
+pager-backed, or if pinning/mapping the VMO fails.</li>
 </ul>
 
 
@@ -222,12 +251,27 @@ VMO IDs that are already are registered to will fail.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=241)*
 
 &lt;EMPTY&gt;
 
+### Endpoint_GetAlignmentInfo_Response  {#Endpoint_GetAlignmentInfo_Response data-text="Endpoint_GetAlignmentInfo_Response"}
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=168)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Endpoint_GetAlignmentInfo_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#AlignmentInfo'>AlignmentInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Endpoint_GetInfo_Response  {#Endpoint_GetInfo_Response data-text="Endpoint_GetInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=124)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=161)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -244,6 +288,38 @@ VMO IDs that are already are registered to will fail.</li>
 
 
 ## **TABLES**
+
+### AlignmentInfo  {#AlignmentInfo data-text="AlignmentInfo"}
+
+
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=55)*
+<p>DMA alignment and boundary constraints for client-supplied VMOs registered via <code>RegisterVmos()</code>.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AlignmentInfo.buffer_alignment">
+<td><h3 id="AlignmentInfo.buffer_alignment" class="add-link hide-from-toc">1</h3></td>
+            <td><code>buffer_alignment</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Minimum byte alignment required for DMA buffer addresses (and VMO offsets/sizes).
+Must be a non-zero power of two (e.g. 1 for byte-aligned, 4 for 32-bit word-aligned,
+or the system page size).</p>
+</td>
+        </tr>
+        <tr id="AlignmentInfo.dma_boundary_alignment">
+<td><h3 id="AlignmentInfo.dma_boundary_alignment" class="add-link hide-from-toc">2</h3></td>
+            <td><code>dma_boundary_alignment</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Physical address boundary (in bytes) that a single DMA transfer segment must not cross,
+or 0 if there is no boundary constraint (e.g. 65536 for a 64 KiB boundary).
+Must be 0 or a power of two.</p>
+</td>
+        </tr>
+</table>
 
 ### BulkEndpointInfo  {#BulkEndpointInfo data-text="BulkEndpointInfo"}
 
@@ -270,7 +346,7 @@ multiple buffer regions).</p>
 ### Completion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Completion data-text="Completion"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=86)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=123)*
 <p>Completion</p>
 
 <table>
@@ -401,8 +477,8 @@ multiple buffer regions).</p>
 ### VmoHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoHandle data-text="VmoHandle"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78)*
-<p>VMO handle returned for registered VMOs. Only used as a return value for <code>UnregisterVmos()</code> to
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=115)*
+<p>VMO handle returned for registered VMOs. Only used as a return value for <code>RegisterVmos()</code> to
 associate a VMO handle with the VmoId it was registered to.</p>
 
 <table>
@@ -427,12 +503,13 @@ associate a VMO handle with the VmoId it was registered to.</p>
         </tr>
 </table>
 
-### VmoInfo  {#VmoInfo data-text="VmoInfo"}
+### VmoInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoInfo data-text="VmoInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=69)*
-<p>VMO information for registering VMOs. Only used for <code>RegisterVmos()</code> to convey the ID to register
-a VMO to and its size.</p>
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=83)*
+<p>VMO information for registering VMOs. Only used for <code>RegisterVmos()</code> to convey the ID to
+register a VMO to, and either the size of a new VMO to allocate or an existing client-supplied
+VMO handle (<code>size</code> and <code>vmo</code> are mutually exclusive).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -442,7 +519,7 @@ a VMO to and its size.</p>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.usb.request/'>fuchsia.hardware.usb.request</a>/<a class='link' href='../fuchsia.hardware.usb.request/#VmoId'>VmoId</a></code>
             </td>
-            <td><p>ID corresponding to the VMO to be registered.</p>
+            <td><p>ID corresponding to the VMO to be registered. Required.</p>
 </td>
         </tr>
         <tr id="VmoInfo.size">
@@ -451,7 +528,38 @@ a VMO to and its size.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Size of VMO to register.</p>
+            <td><p>Size (in bytes) of a new VMO for the endpoint server to allocate and pin under <code>id</code>.
+Must be non-zero, and must be omitted when <code>vmo</code> is provided.</p>
+</td>
+        </tr>
+        <tr id="VmoInfo.vmo">
+<td><h3 id="VmoInfo.vmo" class="add-link hide-from-toc">3</h3></td>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>Client-supplied VMO handle to register and pin across its full kernel size (<code>zx_vmo_get_size</code>,
+which must be non-zero) under <code>id</code>. Must be omitted when <code>size</code> is provided.</p>
+<p>Supplying an existing VMO handle allows multiple endpoints (or external buffer
+producers/consumers) to share the same underlying physical memory for zero-copy transfers.
+Client-supplied VMOs must satisfy the following requirements:</p>
+<ul>
+<li><strong>Rights</strong>: The handle must carry <code>ZX_RIGHT_TRANSFER</code>, <code>ZX_RIGHT_DUPLICATE</code>,
+<code>ZX_RIGHT_MAP</code>, <code>ZX_RIGHT_READ</code>, and <code>ZX_RIGHT_WRITE</code>.</li>
+<li><strong>Backing properties</strong>: The VMO must be non-resizable and non-pager-backed (servers pin
+and map VMOs synchronously while holding internal endpoint locks).</li>
+<li><strong>DMA alignment and contiguity</strong>: Buffers must satisfy the controller constraints
+reported by <code>GetAlignmentInfo()</code>, and must be physically contiguous
+(<code>zx_vmo_create_contiguous</code>) on endpoints where <code>supports_scatter_gather</code> (from
+<code>GetInfo()</code>) is <code>false</code>.</li>
+<li><strong>Cache coherency</strong>: In addition to the per-request rules on <code>QueueRequests()</code>, callers
+must perform an initial cache clean-and-invalidate (<code>ZX_VMO_OP_CACHE_CLEAN_INVALIDATE</code> or
+<code>ZX_CACHE_FLUSH_DATA | ZX_CACHE_FLUSH_INVALIDATE</code>) before the first DMA transfer if the
+VMO was newly allocated or ever touched by the CPU (including initial page zeroing), and
+must align sub-region offsets and sizes to the CPU data cache-line size
+(<code>zx_system_get_dcache_line_size()</code>) if sharing distinct sub-regions of the VMO
+concurrently with CPU buffers.</li>
+</ul>
 </td>
         </tr>
 </table>
@@ -503,7 +611,7 @@ a VMO to and its size.</p>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=193)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=241)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
@@ -524,8 +632,30 @@ a VMO to and its size.</p>
         </tr>
 </table>
 
+### Endpoint_GetAlignmentInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetAlignmentInfo_Result data-text="Endpoint_GetAlignmentInfo_Result"}
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=168)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Endpoint_GetAlignmentInfo_Result.response">
+<td><h3 id="Endpoint_GetAlignmentInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Endpoint_GetAlignmentInfo_Response'>Endpoint_GetAlignmentInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Endpoint_GetAlignmentInfo_Result.err">
+<td><h3 id="Endpoint_GetAlignmentInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Endpoint_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetInfo_Result data-text="Endpoint_GetInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=124)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=161)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetInfo_Result.response">
@@ -553,7 +683,7 @@ a VMO to and its size.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_COMPLETIONS_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=65">MAX_COMPLETIONS_PER_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78">MAX_COMPLETIONS_PER_EVENT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -564,7 +694,7 @@ scatter-gather buffer chaining.</p>
 </td>
         </tr>
         <tr id="REQUEST_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=60">REQUEST_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=73">REQUEST_MAX</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -573,14 +703,15 @@ scatter-gather buffer chaining.</p>
 </td>
         </tr>
         <tr id="VMO_VECTOR_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=57">VMO_VECTOR_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=70">VMO_VECTOR_MAX</a></td>
                 <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Limit on the number of VMOs in one call to <code>RegisterVmos()</code> or <code>UnregisterVmos()</code>.
 Bounded by the Zircon channel handle limit (<code>ZX_CHANNEL_MAX_MSG_HANDLES</code> = 64) since
-<code>RegisterVmos()</code> returns a vector of VMO handles.</p>
+<code>RegisterVmos()</code> transfers vectors of VMO handles in both its request (when client-supplied
+VMOs are passed) and response.</p>
 </td>
         </tr>
 </table>
