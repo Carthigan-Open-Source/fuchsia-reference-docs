@@ -9,33 +9,30 @@
 ## **PROTOCOLS**
 
 ## Debug {#Debug}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=52)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=29)*
 <p>The Debug protocol provides information about devices on a particular bus.
 It is used for tools like lspci and not for driver operations.</p>
 
 
 ### GetDevices {#Debug.GetDevices}
 
-<p>Retrieve all Devices on the Bus.</p>
+<p>Starts an enumeration of all devices on the bus. Devices are read
+from |iterator|.</p>
 
 
 
 #### Request {#Debug.GetDevices_Request}
 
-&lt;EMPTY&gt;
-
-
-#### Response {#Debug.GetDevices_Response}
-
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>devices</code></td>
+            <td><code>iterator</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PciDevice'>PciDevice</a>&gt;:64</code>
+                <code>server_end:<a class='link' href='#DeviceIterator'>DeviceIterator</a></code>
             </td>
         </tr>
 </table>
+
 
 ### GetRootInfo {#Debug.GetRootInfo}
 
@@ -723,6 +720,36 @@ ranges of |offset| for writes are [0x40, 0xFF] if PCI, or [0x40,
         </tr>
 </table>
 
+## DeviceIterator {#DeviceIterator}
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=67)*
+<p>Iterates over the devices on a bus. The server closes the channel after
+replying with an empty vector.</p>
+
+
+### GetNext {#DeviceIterator.GetNext}
+
+<p>Returns the next batch of devices, or an empty vector when all
+devices have been returned.</p>
+
+
+
+#### Request {#DeviceIterator.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DeviceIterator.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeviceSnapshot'>DeviceSnapshot</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -801,61 +828,6 @@ For an I/O BAR, this is the same port address as |IoBar.address|.</p>
         </tr>
 </table>
 
-### BaseAddress  {#BaseAddress data-text="BaseAddress"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=20)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BaseAddress.address">
-            <td><code>address</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="BaseAddress.size">
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="BaseAddress.is_memory">
-            <td><code>is_memory</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="BaseAddress.is_prefetchable">
-            <td><code>is_prefetchable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="BaseAddress.is_64bit">
-            <td><code>is_64bit</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="BaseAddress.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Bdf  {#Bdf data-text="Bdf"}
 *Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=18)*
 <p>Bus/device/function address used by the PCI root protocols.</p>
@@ -888,31 +860,8 @@ For an I/O BAR, this is the same port address as |IoBar.address|.</p>
         </tr>
 </table>
 
-### Capability  {#Capability data-text="Capability"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=29)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Capability.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="Capability.offset">
-            <td><code>offset</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Debug_ReadBar_Response  {#Debug_ReadBar_Response data-text="Debug_ReadBar_Response"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=82)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=60)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1013,6 +962,40 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
                 <code><a class='link' href='#Padding'>Padding</a></code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeviceSnapshot  {#DeviceSnapshot data-text="DeviceSnapshot"}
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=17)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="DeviceSnapshot.bdf">
+            <td><code>bdf</code></td>
+            <td>
+                <code><a class='link' href='#Bdf'>Bdf</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceSnapshot.bar_sizes">
+            <td><code>bar_sizes</code></td>
+            <td>
+                <code>array&lt;uint64,&nbsp;6&gt;</code>
+            </td>
+            <td><p>The size of each BAR, or 0 if the BAR is unused.</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="DeviceSnapshot.config">
+            <td><code>config</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;:4096</code>
+            </td>
+            <td><p>The device's configuration space. This is 4096 bytes for PCIe devices
+on an extended ECAM and 256 bytes otherwise.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1137,29 +1120,6 @@ PCI Local Bus Specification v3, chapter 6.1.</p>
 
 &lt;EMPTY&gt;
 
-### ExtendedCapability  {#ExtendedCapability data-text="ExtendedCapability"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=34)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ExtendedCapability.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="ExtendedCapability.offset">
-            <td><code>offset</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### InterruptModes  {#InterruptModes data-text="InterruptModes"}
 *Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=182)*
 <p>Returned by |GetInterruptModes|. Contains the number of interrupts supported
@@ -1227,71 +1187,8 @@ range of [0, 0x8) depending on device support.</p>
 
 &lt;EMPTY&gt;
 
-### PciDevice  {#PciDevice data-text="PciDevice"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=39)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PciDevice.base_addresses">
-            <td><code>base_addresses</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#BaseAddress'>BaseAddress</a>&gt;:6</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.capabilities">
-            <td><code>capabilities</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;:32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.ext_capabilities">
-            <td><code>ext_capabilities</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ExtendedCapability'>ExtendedCapability</a>&gt;:32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.config">
-            <td><code>config</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;:256</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.bus_id">
-            <td><code>bus_id</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.device_id">
-            <td><code>device_id</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="PciDevice.function_id">
-            <td><code>function_id</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### RootInfo  {#RootInfo data-text="RootInfo"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=13)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=10)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1942,7 +1839,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Debug_ReadBar_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ReadBar_Result data-text="Debug_ReadBar_Result"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=82)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=60)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Debug_ReadBar_Result.response">
@@ -2405,15 +2302,6 @@ Type: <code>uint16</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="MAX_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=8">MAX_DEVICES</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>At the time of writing, a Device is 571 bytes.</p>
-</td>
-        </tr>
         <tr id="MAX_EXT_CAPABILITIES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=9">MAX_EXT_CAPABILITIES</a></td>
                 <td>
@@ -2423,7 +2311,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="MAX_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=11">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=8">MAX_NAME_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -2431,7 +2319,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
         <tr id="READBAR_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=9">READBAR_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=7">READBAR_MAX_SIZE</a></td>
                 <td>
                     <code>1024</code>
                 </td>
@@ -2468,11 +2356,11 @@ Type: <code>uint16</code>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=88)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=76)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="debug">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=89">debug</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=77">debug</a></td>
             <td>
                 <code>fuchsia.hardware.pci/Debug</code>
             </td>
