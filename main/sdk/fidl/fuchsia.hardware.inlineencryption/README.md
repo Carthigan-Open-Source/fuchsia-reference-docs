@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=53)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=62)*
 <p>Protocol used between block drivers and hardware inline encryption controllers.</p>
 
 
@@ -74,6 +74,29 @@
         </tr>
 </table>
 
+### GetProperties {#Controller.GetProperties}
+
+<p>Returns the static capabilities of this controller.</p>
+
+
+
+#### Request {#Controller.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerProperties'>ControllerProperties</a></code>
+            </td>
+        </tr>
+</table>
+
 ### ProgramKeySlot {#Controller.ProgramKeySlot}
 
 
@@ -112,8 +135,9 @@
 
 ### RestoreKeys {#Controller.RestoreKeys}
 
-<p>Re-imports active hardware-wrapped keys into the inline encryption engine after a host
-controller power-down clears volatile keyslot registers.</p>
+<p>Re-imports all active hardware wrapped keys into the inline encryption engine after a
+host controller power-down. Callers should check the <code>supports_restore_keys</code> field
+first via <code>GetProperties</code> to ensure that the controller supports key restoration.</p>
 
 
 
@@ -135,7 +159,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=10)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=12)*
 
 
 ### DeriveRawSecret {#Device.DeriveRawSecret}
@@ -234,7 +258,7 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 </table>
 
 ## DriverDevice {#DriverDevice}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=80)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=93)*
 <p>A driver transport variant of the <code>Controller</code> protocol.</p>
 
 
@@ -299,6 +323,29 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
         </tr>
 </table>
 
+### GetProperties {#DriverDevice.GetProperties}
+
+<p>Returns the static capabilities of this controller.</p>
+
+
+
+#### Request {#DriverDevice.GetProperties_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverDevice.GetProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerProperties'>ControllerProperties</a></code>
+            </td>
+        </tr>
+</table>
+
 ### ProgramKeySlot {#DriverDevice.ProgramKeySlot}
 
 
@@ -337,8 +384,9 @@ fails authentication (e.g. wrapped_key is from a previous boot).</li>
 
 ### RestoreKeys {#DriverDevice.RestoreKeys}
 
-<p>Re-imports active hardware-wrapped keys into the inline encryption engine after a host
-controller power-down clears volatile keyslot registers.</p>
+<p>Re-imports all active hardware wrapped keys into the inline encryption engine after a
+host controller power-down. Callers should check the <code>supports_restore_keys</code> field
+first via <code>GetProperties</code> to ensure that the controller supports key restoration.</p>
 
 
 
@@ -363,7 +411,7 @@ controller power-down clears volatile keyslot registers.</p>
 ## **STRUCTS**
 
 ### Controller_DeriveRawSecret_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_DeriveRawSecret_Response data-text="Controller_DeriveRawSecret_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=63)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -378,12 +426,12 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Controller_EvictKeySlot_Response  {#Controller_EvictKeySlot_Response data-text="Controller_EvictKeySlot_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=70)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=82)*
 
 &lt;EMPTY&gt;
 
 ### Controller_ProgramKeySlot_Response  {#Controller_ProgramKeySlot_Response data-text="Controller_ProgramKeySlot_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=57)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=69)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -398,12 +446,12 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Controller_RestoreKeys_Response  {#Controller_RestoreKeys_Response data-text="Controller_RestoreKeys_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=74)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=87)*
 
 &lt;EMPTY&gt;
 
 ### Device_DeriveRawSecret_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_DeriveRawSecret_Response data-text="Device_DeriveRawSecret_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=46)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=48)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -418,7 +466,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Device_ProgramKey_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_ProgramKey_Response data-text="Device_ProgramKey_Response"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=30)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=32)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -434,11 +482,33 @@ controller power-down clears volatile keyslot registers.</p>
 
 
 
+## **TABLES**
+
+### ControllerProperties  {#ControllerProperties data-text="ControllerProperties"}
+
+
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=54)*
+<p>Static capabilities reported by a hardware inline encryption controller.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerProperties.supports_restore_keys">
+<td><h3 id="ControllerProperties.supports_restore_keys" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supports_restore_keys</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, indicates that this controller supports <code>Controller.RestoreKeys</code> which shall
+re-import all active hardware wrapped keys after a power-down or reset clears the slots.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### Controller_DeriveRawSecret_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Controller_DeriveRawSecret_Result data-text="Controller_DeriveRawSecret_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=63)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=75)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_DeriveRawSecret_Result.response">
@@ -460,7 +530,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Controller_EvictKeySlot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_EvictKeySlot_Result data-text="Controller_EvictKeySlot_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=70)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=82)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_EvictKeySlot_Result.response">
@@ -482,7 +552,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Controller_ProgramKeySlot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_ProgramKeySlot_Result data-text="Controller_ProgramKeySlot_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=57)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=69)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_ProgramKeySlot_Result.response">
@@ -504,7 +574,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Controller_RestoreKeys_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_RestoreKeys_Result data-text="Controller_RestoreKeys_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=74)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=87)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Controller_RestoreKeys_Result.response">
@@ -526,7 +596,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Device_DeriveRawSecret_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_DeriveRawSecret_Result data-text="Device_DeriveRawSecret_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=46)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=48)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_DeriveRawSecret_Result.response">
@@ -548,7 +618,7 @@ controller power-down clears volatile keyslot registers.</p>
 </table>
 
 ### Device_ProgramKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_ProgramKey_Result data-text="Device_ProgramKey_Result"}
-*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=30)*
+*Defined in [fuchsia.hardware.inlineencryption/inlineencryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.inlineencryption/inlineencryption.fidl;l=32)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ProgramKey_Result.response">
