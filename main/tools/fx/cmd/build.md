@@ -136,6 +136,13 @@ optional arguments:
   --fidl                   Alias for --toolchain=fidl
                            (incompatible with Bazel build mode)
 
+  --export-test-package=PATH
+                           With --fuchsia_platform, also export the Bazel
+                           test package manifest PATH (relative to the build
+                           directory) after building, even if it's not in
+                           bazel_test_packages.list. `fx test` uses this for
+                           tests that aren't in tests.json.
+
   -- [ARGS...]             Pass all following arguments directly to Ninja or
                            Bazel.
 
