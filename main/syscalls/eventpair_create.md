@@ -39,8 +39,8 @@ When all the handles to one of the objects have been closed, the
 `ZX_EVENTPAIR_PEER_CLOSED` signal will be asserted on the opposing object.
 
 The newly-created handles will have the `ZX_RIGHT_TRANSFER`,
-`ZX_RIGHT_DUPLICATE`, `ZX_RIGHT_READ`, `ZX_RIGHT_WRITE`, `ZX_RIGHT_SIGNAL`,
-and `ZX_RIGHT_SIGNAL_PEER` rights.
+`ZX_RIGHT_DUPLICATE`, `ZX_RIGHT_WAIT`, `ZX_RIGHT_INSPECT`,
+`ZX_RIGHT_SIGNAL`, and `ZX_RIGHT_SIGNAL_PEER` rights.
 
 Currently, no options are supported, so *options* must be set to 0.
 
@@ -55,9 +55,8 @@ error code is returned.
 
 ## Errors
 
-`ZX_ERR_INVALID_ARGS`  *out0* or *out1* is an invalid pointer or NULL.
-
-`ZX_ERR_NOT_SUPPORTED`  *options* has an unsupported flag set (i.e., is not 0).
+`ZX_ERR_INVALID_ARGS`  *out0* or *out1* is an invalid pointer or NULL, or
+*options* is nonzero.
 
 `ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.
