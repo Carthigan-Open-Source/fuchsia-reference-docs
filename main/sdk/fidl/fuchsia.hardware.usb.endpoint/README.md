@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=159)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=158)*
 <p>Endpoint Interface.
 Pre-registered VMOs associated with the Endpoint are tied to the lifetime of the Endpoint. When
 the Endpoint is closed, all outstanding registered VMOs are unregistered, references to their
@@ -251,12 +251,12 @@ pager-backed, or if pinning/mapping the VMO fails.</li>
 ## **STRUCTS**
 
 ### Endpoint_CancelAll_Response  {#Endpoint_CancelAll_Response data-text="Endpoint_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=241)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=240)*
 
 &lt;EMPTY&gt;
 
 ### Endpoint_GetAlignmentInfo_Response  {#Endpoint_GetAlignmentInfo_Response data-text="Endpoint_GetAlignmentInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=168)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=167)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -271,7 +271,7 @@ pager-backed, or if pinning/mapping the VMO fails.</li>
 </table>
 
 ### Endpoint_GetInfo_Response  {#Endpoint_GetInfo_Response data-text="Endpoint_GetInfo_Response"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=161)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=160)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -297,26 +297,25 @@ pager-backed, or if pinning/mapping the VMO fails.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AlignmentInfo.buffer_alignment">
-<td><h3 id="AlignmentInfo.buffer_alignment" class="add-link hide-from-toc">1</h3></td>
-            <td><code>buffer_alignment</code></td>
+        <tr id="AlignmentInfo.alignment_log2">
+<td><h3 id="AlignmentInfo.alignment_log2" class="add-link hide-from-toc">1</h3></td>
+            <td><code>alignment_log2</code></td>
             <td>
-                <code>uint64</code>
+                <code>uint32</code>
             </td>
-            <td><p>Minimum byte alignment required for DMA buffer addresses (and VMO offsets/sizes).
-Must be a non-zero power of two (e.g. 1 for byte-aligned, 4 for 32-bit word-aligned,
-or the system page size).</p>
+            <td><p>Required byte alignment as a base-2 exponent (e.g. 13 for an 8KiB alignment). If given,
+will be nonzero. If not given, no alignment constraints exist.</p>
 </td>
         </tr>
-        <tr id="AlignmentInfo.dma_boundary_alignment">
-<td><h3 id="AlignmentInfo.dma_boundary_alignment" class="add-link hide-from-toc">2</h3></td>
-            <td><code>dma_boundary_alignment</code></td>
+        <tr id="AlignmentInfo.boundary">
+<td><h3 id="AlignmentInfo.boundary" class="add-link hide-from-toc">2</h3></td>
+            <td><code>boundary</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Physical address boundary (in bytes) that a single DMA transfer segment must not cross,
-or 0 if there is no boundary constraint (e.g. 65536 for a 64 KiB boundary).
-Must be 0 or a power of two.</p>
+            <td><p>Physical address boundary (in bytes) that a single DMA transfer segment must not cross. If
+given, will be a nonzero power of two (e.g. 65536 for a 64KiB boundary). If not given, no
+boundary constraints exist.</p>
 </td>
         </tr>
 </table>
@@ -346,7 +345,7 @@ multiple buffer regions).</p>
 ### Completion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Completion data-text="Completion"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=123)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=122)*
 <p>Completion</p>
 
 <table>
@@ -477,7 +476,7 @@ multiple buffer regions).</p>
 ### VmoHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoHandle data-text="VmoHandle"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=115)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=114)*
 <p>VMO handle returned for registered VMOs. Only used as a return value for <code>RegisterVmos()</code> to
 associate a VMO handle with the VmoId it was registered to.</p>
 
@@ -506,7 +505,7 @@ associate a VMO handle with the VmoId it was registered to.</p>
 ### VmoInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoInfo data-text="VmoInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=83)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=82)*
 <p>VMO information for registering VMOs. Only used for <code>RegisterVmos()</code> to convey the ID to
 register a VMO to, and either the size of a new VMO to allocate or an existing client-supplied
 VMO handle (<code>size</code> and <code>vmo</code> are mutually exclusive).</p>
@@ -611,7 +610,7 @@ concurrently with CPU buffers.</li>
 </table>
 
 ### Endpoint_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_CancelAll_Result data-text="Endpoint_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=241)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=240)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_CancelAll_Result.response">
@@ -633,7 +632,7 @@ concurrently with CPU buffers.</li>
 </table>
 
 ### Endpoint_GetAlignmentInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetAlignmentInfo_Result data-text="Endpoint_GetAlignmentInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=168)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=167)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetAlignmentInfo_Result.response">
@@ -655,7 +654,7 @@ concurrently with CPU buffers.</li>
 </table>
 
 ### Endpoint_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Endpoint_GetInfo_Result data-text="Endpoint_GetInfo_Result"}
-*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=161)*
+*Defined in [fuchsia.hardware.usb.endpoint/endpoint.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=160)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Endpoint_GetInfo_Result.response">
@@ -683,7 +682,7 @@ concurrently with CPU buffers.</li>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_COMPLETIONS_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=78">MAX_COMPLETIONS_PER_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=77">MAX_COMPLETIONS_PER_EVENT</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -694,7 +693,7 @@ scatter-gather buffer chaining.</p>
 </td>
         </tr>
         <tr id="REQUEST_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=73">REQUEST_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=72">REQUEST_MAX</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -703,7 +702,7 @@ scatter-gather buffer chaining.</p>
 </td>
         </tr>
         <tr id="VMO_VECTOR_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=70">VMO_VECTOR_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.endpoint/endpoint.fidl;l=69">VMO_VECTOR_MAX</a></td>
                 <td>
                     <code>64</code>
                 </td>
