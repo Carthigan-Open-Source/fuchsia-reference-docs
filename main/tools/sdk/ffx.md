@@ -15209,7 +15209,7 @@ Create a Product Bundle using the outputs of Product Assembly.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx product create-old --product-name <product-name> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>]
+Usage:  ffx product create-old --product-name <product-name> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] [--update-package-version-file <update-package-version-file>] [--update-package-epoch <update-package-epoch>] [--virtual-device <virtual-device...>] [--recommended-device <recommended-device>] --out-dir <out-dir> [--delivery-blob-type <delivery-blob-type>] [--with-deprecated-flash-manifest] [--gerrit-size-report <gerrit-size-report>] [--skip-zbi-size-check]
 
 ```
 
@@ -15229,6 +15229,7 @@ __Options__ | &nbsp;
 | <nobr>--delivery-blob-type</nobr> | the type of delivery blob the product needs.
 | <nobr>--with-deprecated-flash-manifest</nobr> | create a deprecated flash manifest for backward compatibility.
 | <nobr>--gerrit-size-report</nobr> | an optional image size report to generate that indicates the sizes of the images when mapped to partitions.
+| <nobr>--skip-zbi-size-check</nobr> | skip checking that ZBI images fit within their partition size budgets.
 
 
 
