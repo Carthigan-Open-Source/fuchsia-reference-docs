@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=18)*
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=17)*
 <p>A component can implement the Lifecycle protocol to be notified of lifecycle
 events. It can also store some state in the framework, to be redelivered to
 the component the next time it is started (a practice called "escrowing").</p>
@@ -68,7 +68,7 @@ before it closes the <code>Lifecycle</code> channel.</p>
 ### LifecycleOnEscrowRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LifecycleOnEscrowRequest data-text="LifecycleOnEscrowRequest"}
 
 
-*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=38)*
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=37)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -81,25 +81,6 @@ before it closes the <code>Lifecycle</code> channel.</p>
             <td><p>Escrow the outgoing directory server endpoint. Whenever the
 component is started again, this will be returned as the
 <code>PA_DIRECTORY_REQUEST</code> processargs entry.</p>
-</td>
-        </tr>
-        <tr id="LifecycleOnEscrowRequest.escrowed_dictionary">
-<td><h3 id="LifecycleOnEscrowRequest.escrowed_dictionary" class="add-link hide-from-toc">2</h3></td>
-            <td><code>escrowed_dictionary</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component.sandbox/'>fuchsia.component.sandbox</a>/<a class='link' href='../fuchsia.component.sandbox/#DictionaryRef'>DictionaryRef</a></code>
-            </td>
-            <td><p>Escrow some user defined state. Whenever the component is started
-again, this will be returned as the <code>PA_ESCROWED_DICTIONARY</code>
-processargs entry.</p>
-<p>The framework will not wait for any signals on these objects.</p>
-<h2>Example</h2>
-<p>Let's say a component needs to escrow an event pair that represents
-the result of some expensive calculation. It can create a
-dictionary, put the event pair inside with an appropriate key
-(e.g. <code>"my_event_pair"</code>), then check for that entry on startup.
-Note that this is deprecated, please use
-<code>escrowed_dictionary_handle</code> instead.</p>
 </td>
         </tr>
         <tr id="LifecycleOnEscrowRequest.escrowed_dictionary_handle">

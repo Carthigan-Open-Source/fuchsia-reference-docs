@@ -995,7 +995,7 @@ manifest and config parser library used to resolve the final configuration.</p>
 ### Configuration  {#Configuration data-text="Configuration"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=196)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=198)*
 <p>Declares a configuration capability.</p>
 <p>To learn more about configuration capabilities, see:
 https://fuchsia.dev/fuchsia-src/glossary#configuration-capability
@@ -1122,8 +1122,8 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#dictionary_path'>dictionary_path</a></code>
             </td>
-            <td><p>(Optional) Path in a dictionary provided by <code>ref</code> which contains the contents
-that will be used to initialize the dictionary.</p>
+            <td><p>(Optional) Path in a dictionary provided by <code>ref</code> which contains the
+contents that will be used to initialize the dictionary.</p>
 <p>This must be set iff <code>source</code> is set.</p>
 </td>
         </tr>
@@ -1134,10 +1134,12 @@ that will be used to initialize the dictionary.</p>
                 <code>string:1024</code>
             </td>
             <td><p>(Optional) Path in the component's outgoing directory to a
-[fuchsia.component.sandbox/DictionaryRouter] that returns a
-[fuchsia.component.sandbox/DirectoryRef] for this dictionary.</p>
-<p>If this is set, it means the dictionary is provided by the program directly, not component
-manager. <code>source</code> and <code>source_dictionary</code> must be <code>null</code> if this is set.</p>
+[fuchsia.component.runtime/DictionaryRouter] that returns an event pair
+(initialized with fuchsia.component.runtime.Capabilities) for this
+dictionary.</p>
+<p>If this is set, it means the dictionary is provided by the program
+directly, not component manager. <code>source</code> and <code>source_dictionary</code> must
+be <code>null</code> if this is set.</p>
 </td>
         </tr>
 </table>
