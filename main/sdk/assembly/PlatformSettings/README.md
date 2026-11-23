@@ -115,6 +115,12 @@ SetUI is added to the platform config on all Standard systems.</td>
             <td>Platform configuration options for the media area.</td>
             <td></td>
         </tr>
+        <tr id="keymint">
+            <td><code>keymint</code></td>
+            <td><code><a class='link' href="../KeymintConfig">KeymintConfig</code></td>
+            <td>Platform configuration options for KeyMint.</td>
+            <td></td>
+        </tr>
         <tr id="kernel">
             <td><code>kernel</code></td>
             <td><code><a class='link' href="../PlatformKernelConfig">PlatformKernelConfig</code></td>

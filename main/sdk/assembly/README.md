@@ -407,6 +407,13 @@ default later changes.</td>
     <td>Whether the kernel has a debug serial console.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/KeymintConfig">KeymintConfig</a></td>
+    <td>Platform configuration options for KeyMint.
+
+KeyMint binds every key it creates to these versions, and requires a key
+upgrade whenever they increase.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/KtraceConfig">KtraceConfig</a></td>
     <td>Options for ktrace behaviors.</td>
 </tr>
