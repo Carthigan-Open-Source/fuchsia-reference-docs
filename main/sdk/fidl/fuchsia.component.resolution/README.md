@@ -108,7 +108,7 @@ path to its containing subpackage (for example,
 ## **STRUCTS**
 
 ### Context  {#Context data-text="Context"}
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=79)*
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=82)*
 <p>A component resolution context, used when resolving component URLs relative
 to another component. The context is stored in a byte array that persists a
 value used by the target <code>Resolver</code> to locate and resolve a component by
@@ -292,7 +292,8 @@ rights in order to run the resolved component.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Data'>Data</a></code>
             </td>
             <td><p>Binary representation of the component's configuration values
-(<code>fuchsia.component.config.ValuesData</code>).</p>
+(<code>fuchsia.component.decl.ConfigValuesData</code>).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
         <tr id="Component.resolution_context">
@@ -418,7 +419,7 @@ resolution <code>Context</code>.</p>
 </td>
         </tr>
         <tr id="MAX_RESOLUTION_CONTEXT_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=73">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=76">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
                 <td>
                     <code>8192</code>
                 </td>
