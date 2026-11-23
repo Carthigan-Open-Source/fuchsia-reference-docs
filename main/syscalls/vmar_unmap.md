@@ -32,7 +32,7 @@ be fully in the range (i.e. partial overlaps are an error).  If a mapping is
 only partially in the range, the mapping is split and the requested portion is
 unmapped.
 
-*len* must be page-aligned.
+*len* must be non-zero and will be internally rounded up to be page-aligned.
 
 ## Rights
 
@@ -48,9 +48,10 @@ TODO(https://fxbug.dev/42107318)
 
 `ZX_ERR_WRONG_TYPE`  *handle* is not a VMAR handle.
 
-`ZX_ERR_INVALID_ARGS`  *addr* is not page-aligned, *len* is 0 or not page-aligned,
-or the requested range partially overlaps a sub-region, or the requested range overlapped
-a sub-region and *handle* did not have `ZX_RIGHT_OP_CHILDREN`.
+`ZX_ERR_INVALID_ARGS`  *addr* is not page-aligned, *len* is 0 or overflows
+when rounded up to a page boundary, or the requested range partially overlaps
+a sub-region, or the requested range overlapped a sub-region and *handle*
+did not have `ZX_RIGHT_OP_CHILDREN`.
 
 `ZX_ERR_BAD_STATE`  *handle* refers to a destroyed handle.
 
