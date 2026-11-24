@@ -486,7 +486,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 </table>
 
 ## MapperSession {#MapperSession}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=579)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=594)*
 <p>Represents an active driver mapping session.</p>
 
 
@@ -578,7 +578,7 @@ Page faults on this VMO are handled directly by the driver mapper.</p>
 
 ### OpenChildSession {#MapperSession.OpenChildSession}
 
-<p>Opens a child mapper session whose reads map through <code>parent_key</code> in the parent session.
+<p>Opens a child mapper session backed by mappings in this parent session.
 When a parent session is closed, all child sessions opened from it are closed as well.</p>
 
 
@@ -600,21 +600,9 @@ When a parent session is closed, all child sessions opened from it are closed as
             </td>
         </tr>
         <tr>
-            <td><code>parent_key</code></td>
+            <td><code>options</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>port</code></td>
-            <td>
-                <code>handle&lt;port&gt;?</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>delivery_queue</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
+                <code><a class='link' href='#ChildSessionOptions'>ChildSessionOptions</a></code>
             </td>
         </tr>
 </table>
@@ -664,7 +652,7 @@ When a parent session is closed, all child sessions opened from it are closed as
 </table>
 
 ## Recording {#Recording}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=618)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=628)*
 <p>Represents an active profile recording on a <code>MapperSession</code>.</p>
 
 
@@ -1211,7 +1199,7 @@ a partition.</p>
 </table>
 
 ### MapperSession_CreateVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Response data-text="MapperSession_CreateVmo_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=587)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=602)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1234,12 +1222,12 @@ a partition.</p>
 </table>
 
 ### MapperSession_OpenChildSession_Response  {#MapperSession_OpenChildSession_Response data-text="MapperSession_OpenChildSession_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=609)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=619)*
 
 &lt;EMPTY&gt;
 
 ### MapperSession_RecordProfile_Response  {#MapperSession_RecordProfile_Response data-text="MapperSession_RecordProfile_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=614)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=624)*
 
 &lt;EMPTY&gt;
 
@@ -1249,7 +1237,7 @@ a partition.</p>
 &lt;EMPTY&gt;
 
 ### Recording_Stop_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Response data-text="Recording_Stop_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=621)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=631)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1495,6 +1483,47 @@ internally.</p>
 
 ## **TABLES**
 
+### ChildSessionOptions [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChildSessionOptions data-text="ChildSessionOptions"}
+
+
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=579)*
+<p>Options for <code>MapperSession.OpenChildSession</code>.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ChildSessionOptions.parent_key">
+<td><h3 id="ChildSessionOptions.parent_key" class="add-link hide-from-toc">1</h3></td>
+            <td><code>parent_key</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Key in the parent session identifying a single parent mapping to route all reads through.</p>
+<p>If omitted, the parent session must be verifier-backed, <code>port</code> must be provided,
+<code>delivery_queue</code> must be omitted (sharing the parent's delivery queue), and each
+<code>ChildMappings</code> command in <code>mapping_vmo</code> specifies its own <code>parent_key</code>.</p>
+</td>
+        </tr>
+        <tr id="ChildSessionOptions.port">
+<td><h3 id="ChildSessionOptions.port" class="add-link hide-from-toc">2</h3></td>
+            <td><code>port</code></td>
+            <td>
+                <code>handle&lt;port&gt;</code>
+            </td>
+            <td><p>Page requests will be delivered on the port.</p>
+</td>
+        </tr>
+        <tr id="ChildSessionOptions.delivery_queue">
+<td><h3 id="ChildSessionOptions.delivery_queue" class="add-link hide-from-toc">3</h3></td>
+            <td><code>delivery_queue</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>Completed requests are delivered on this queue when opening a verifier-backed child session
+with <code>parent_key</code> set. Must be omitted when <code>parent_key</code> is omitted.</p>
+</td>
+        </tr>
+</table>
+
 ### PartitionInfo  {#PartitionInfo data-text="PartitionInfo"}
 
 
@@ -1631,7 +1660,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_CreateVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MapperSession_CreateVmo_Result data-text="MapperSession_CreateVmo_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=587)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=602)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_CreateVmo_Result.response">
@@ -1661,7 +1690,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_OpenChildSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_OpenChildSession_Result data-text="MapperSession_OpenChildSession_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=609)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=619)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_OpenChildSession_Result.response">
@@ -1691,7 +1720,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_RecordProfile_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_RecordProfile_Result data-text="MapperSession_RecordProfile_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=614)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=624)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_RecordProfile_Result.response">
@@ -1751,7 +1780,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### Recording_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Result data-text="Recording_Stop_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=621)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=631)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recording_Stop_Result.response">
