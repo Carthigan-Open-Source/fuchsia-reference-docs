@@ -891,7 +891,17 @@ no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/UsbPeripheralFunction">UsbPeripheralFunction</a></td>
-    <td>no description</td>
+    <td>Supported USB peripheral functions and their allowed `(feature_set_level, build_type)`
+combinations:
+- `adb`: `utility` / `standard` on `userdebug` / `eng`.
+- `cdc`: `utility` / `standard` on all build types; `bootstrap` / `embeddable` on
+  `userdebug` / `eng`.
+- `fastboot`: `utility` / `standard` on `userdebug` / `eng`.
+- `vsock_bridge`: `utility` / `standard` on `userdebug` / `eng`.
+- `rndis`: `utility` / `standard` on all build types; `bootstrap` / `embeddable` on
+  `userdebug` / `eng`.
+- `test`: `utility` / `standard` on `eng`.
+- `ums`: `utility` / `standard` on `eng`.</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/VerificationFailureAction">VerificationFailureAction</a></td>
