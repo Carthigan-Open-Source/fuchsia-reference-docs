@@ -23,6 +23,14 @@ used</td>
             <td></td>
             <td></td>
         </tr>
+        <tr id="cup_public_key">
+            <td><code>cup_public_key</code></td>
+            <td><code><a class='link' href="../CupPublicKey">CupPublicKey</code></td>
+            <td>Public key used for Omaha Client Update Protocol (CUP) ECDSA verification.
+Ignored if `eager_package_config.json` is also present, in which case omaha-client uses
+the public keys from `eager_package_config.json`.</td>
+            <td></td>
+        </tr>
         <tr id="channels_path">
             <td><code>channels_path</code></td>
             <td><code>Option<Utf8PathBuf></code></td>

@@ -178,6 +178,10 @@ need to be migrated to a new location.</td>
     <td>Options for cprng behaviors</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/CupPublicKey">CupPublicKey</a></td>
+    <td>An Omaha CUP ECDSA P-256 public key paired with its numeric key ID.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/DataFilesystemFormat">DataFilesystemFormat</a></td>
     <td>The data format to use inside the fvm.</td>
 </tr>
