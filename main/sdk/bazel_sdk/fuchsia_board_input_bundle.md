@@ -12,7 +12,7 @@ Generates a board input bundle.
 | name | A unique name for this target. | <a href="https://bazel.build/concepts/labels#target-names">Name</a> | required | - |
 | base_driver_packages | Base-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_driver_packages | Bootfs-driver packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
-| bootfs_or_base_driver_packages | driver packages to include in board which are placed in boot or base package set based on product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| bootfs_or_base_driver_packages | Driver packages to include in board which are placed in boot or base package set based on product. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | base_packages | Base packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_packages | Bootfs packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | bootfs_or_base_packages | Bootfs-or-base packages to include in board. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
@@ -29,5 +29,5 @@ Generates a board input bundle.
 | include_in | Which build types to include this BIB | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"all"` |
 | version | Release version string | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"__unset"` |
 | version_file | Path to a file containing the current release version. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
-| repo | Name of the release repository. Overrides _release_repository_flag when set. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
+| repo | Name of the release repository. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 
