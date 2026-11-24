@@ -4487,7 +4487,7 @@ List all targets (alias for ffx target list)
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx devices [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [--register] [nodename]
+Usage:  ffx devices [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
 
 ```
 
@@ -4502,7 +4502,6 @@ __Options__ | &nbsp;
 | <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
-| <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
 
 
 __Positional Arguments__ | &nbsp;
@@ -19681,6 +19680,7 @@ __Subcommands__ | &nbsp;
 | [off](#ffx_target_off) | Powers off a target
 | [package](#ffx_target_package) | Interact with target package management
 | [reboot](#ffx_target_reboot) | Reboots a target
+| [registry](#ffx_target_registry) | Manage strict mode's target registry
 | [remove](#ffx_target_remove) | Make the daemon forget a specific target
 | [repository](#ffx_target_repository) | Interact with target repository registration
 | [screenshot](#ffx_target_screenshot) | Takes a screenshot of the target
@@ -20443,7 +20443,7 @@ List all targets
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [--register] [nodename]
+Usage:  ffx target list [-f <format>] [--no-ipv4] [--no-ipv6] [--allow-addrs <allow-addrs>] [--deny-addrs <deny-addrs>] [--no-probe] [--no-mdns] [--no-usb] [nodename]
 
 ```
 
@@ -20458,7 +20458,6 @@ __Options__ | &nbsp;
 | <nobr>--no-probe</nobr> | do not connect to targets (direct mode only)
 | <nobr>--no-mdns</nobr> | do not do mDNS discovery (direct mode only)
 | <nobr>--no-usb</nobr> | do not do USB discovery (direct mode only)
-| <nobr>--register</nobr> | register discovered targets in $SHARED_DATA/targets.json (strict mode only)
 
 
 __Positional Arguments__ | &nbsp;
@@ -20784,6 +20783,91 @@ select` or `ffx component knock` can be used.</pre>
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | Timeout while powering off target.
+
+
+### registry {#ffx_target_registry}
+
+Manage strict mode's target registry
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target registry [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [set](#ffx_target_registry_set) | Replace the registry with the targets that match the queries
+
+
+
+
+__Notes__
+
+* <pre>In strict mode (`ffx --strict`), ffx does not discover targets when it
+resolves a target name or serial number (`id:<serial>`). It looks the target up
+in the registry, `$SHARED_DATA/targets.json`, and connects to the address
+recorded there.
+
+The registry is authoritative: an entry stays until the registry is replaced,
+whether or not the target is currently reachable.</pre>
+
+
+
+
+#### set {#ffx_target_registry_set}
+
+Replace the registry with the targets that match the queries
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target registry set [queries...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>queries</nobr> | targets to register: serial numbers (`id:<serial>`), nodenames, or addresses
+
+
+
+
+__Examples__
+
+
+<pre>To register two devices by serial number and one by address:
+
+    $ ffx --strict -c shared_data=/tmp/session ... target registry set \
+        id:0123456789 id:ABCDEF0123 127.0.0.1:8022</pre>
+
+
+
+__Notes__
+
+* <pre>Finds one target for each query and writes the results as the entire
+registry. Targets that were in the registry before and match none of the
+queries are dropped.
+
+A query that names a target by serial number or nodename is found by discovery.
+A query that is an address is connected to directly to learn the target's name
+and serial number, so it also works for targets that discovery cannot see.
+
+Nothing is written unless every query matches exactly one target.</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | A query matched no target or several targets, or two queries matched the same target.
 
 
 ### remove {#ffx_target_remove}
