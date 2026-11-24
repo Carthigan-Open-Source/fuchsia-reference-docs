@@ -188,7 +188,7 @@
     <td>Instantiates a prebuilt partitions configuration.</td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_prebuilt_product_configuration.md">fuchsia_prebuilt_product_configuration</a></td>
-    <td></td>
+    <td>Use a prebuilt product configuration directory for hybrid assembly.</td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_prebuilt_product_configuration_extract_package.md">fuchsia_prebuilt_product_configuration_extract_package</a></td>
     <td>Extract a package from a prebuilt product config</td>
