@@ -20803,6 +20803,7 @@ __Options__ | &nbsp;
 __Subcommands__ | &nbsp;
 ----------- | ------
 | [set](#ffx_target_registry_set) | Replace the registry with the targets that match the queries
+| [watch](#ffx_target_registry_watch) | Keep the registry current for the targets that match the queries
 
 
 
@@ -20815,7 +20816,10 @@ in the registry, `$SHARED_DATA/targets.json`, and connects to the address
 recorded there.
 
 The registry is authoritative: an entry stays until the registry is replaced,
-whether or not the target is currently reachable.</pre>
+whether or not the target is currently reachable.
+
+Use `set` to replace the registry once, and `watch` to keep the addresses of
+targets current while they change, for example across reboots.</pre>
 
 
 
@@ -20868,6 +20872,62 @@ Nothing is written unless every query matches exactly one target.</pre>
 __Errors__ | &nbsp;
 ----------- | ------
 | 1 | A query matched no target or several targets, or two queries matched the same target.
+
+
+#### watch {#ffx_target_registry_watch}
+
+Keep the registry current for the targets that match the queries
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx target registry watch [queries...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>queries</nobr> | targets to keep registered: serial numbers (`id:<serial>`) or nodenames
+
+
+
+
+__Examples__
+
+
+<pre>To keep two devices registered while a test reboots them:
+
+    $ ffx --strict -c shared_data=/tmp/session ... target registry watch \
+        id:0123456789 id:ABCDEF0123</pre>
+
+
+
+__Notes__
+
+* <pre>Runs until it is stopped. Each time discovery sees a target that matches
+one of the queries, its entry in the registry is added or updated with the
+address it was seen at. Entries are never removed, so a target that is
+rebooting keeps its last address until it is seen again.
+
+Discovery runs without a timeout, using the configured transports. A target is
+recorded only while it is running Fuchsia; seeing it in the bootloader leaves
+its entry unchanged.
+
+The command prints one line when it starts watching and one line each time it
+changes the registry. With `--machine json`, each line is a JSON object.
+
+Queries are serial numbers (`id:<serial>`) or nodenames. An address can't change
+while it identifies the target, so register addresses with
+`ffx target registry set` instead.</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 1 | A query is an address, or discovery stopped.
 
 
 ### remove {#ffx_target_remove}
