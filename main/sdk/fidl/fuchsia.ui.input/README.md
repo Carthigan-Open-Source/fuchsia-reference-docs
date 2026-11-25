@@ -1901,7 +1901,7 @@ Type: <code>uint32</code>
 ### ConsumerControlDescriptor  {#ConsumerControlDescriptor data-text="ConsumerControlDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=200)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=207)*
 <p>A Fuchsia ConsumerControl represents a device that changes values on the host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1920,7 +1920,7 @@ Type: <code>uint32</code>
 ### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=194)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=201)*
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1940,7 +1940,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputDescriptor  {#ContactInputDescriptor data-text="ContactInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=159)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=166)*
 <p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1991,7 +1991,7 @@ ConsumerControl device to the host.</p>
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=219)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=226)*
 <p><code>DeviceDescriptor</code> describes a physical input device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2169,12 +2169,31 @@ Must be non-empty if present.</p>
 Must be non-empty if present.</p>
 </td>
         </tr>
+        <tr id="DeviceInformation.physical_location">
+<td><h3 id="DeviceInformation.physical_location" class="add-link hide-from-toc">8</h3></td>
+            <td><code>physical_location</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Physical location of the device (e.g., Linux <code>phys</code> string). Optional.
+Must be non-empty if present.</p>
+</td>
+        </tr>
+        <tr id="DeviceInformation.bus_type">
+<td><h3 id="DeviceInformation.bus_type" class="add-link hide-from-toc">9</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type of the device. Optional; when omitted, the bus type is unspecified.</p>
+</td>
+        </tr>
 </table>
 
 ### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=152)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=159)*
 <p>The capabilities of a keyboard device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2201,7 +2220,7 @@ Must be non-empty if present.</p>
 ### KeyboardInputDescriptor  {#KeyboardInputDescriptor data-text="KeyboardInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=138)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=145)*
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -2222,7 +2241,7 @@ to the device.</p>
 ### KeyboardOutputDescriptor  {#KeyboardOutputDescriptor data-text="KeyboardOutputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=145)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=152)*
 <p>Describes the format of the output report that can be sent to the keyboard.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2352,7 +2371,7 @@ report each button's state independently.</p>
 ### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=130)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=137)*
 <p>The capabilities of a mouse device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2372,7 +2391,7 @@ report each button's state independently.</p>
 ### MouseInputDescriptor  {#MouseInputDescriptor data-text="MouseInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=105)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=112)*
 <p>Describes the format of the input report that will be sent from the mouse
 to the device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -2447,7 +2466,7 @@ to the device.</p>
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=213)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=220)*
 <p>The capabilities of a sensor device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2466,7 +2485,7 @@ to the device.</p>
 ### SensorInputDescriptor  {#SensorInputDescriptor data-text="SensorInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=207)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=214)*
 <p>Describes the format of the input report that will be sent from the sensor
 to the device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -2538,7 +2557,7 @@ to the device.</p>
 ### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=186)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=193)*
 <p>The capabilities of a touch device.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2586,7 +2605,7 @@ Required.</p>
 ### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=179)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=186)*
 <p>Describes the format of the touchpad configuration's feature report.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2613,7 +2632,7 @@ Required.</p>
 ### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
 
 
-*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=170)*
+*Defined in [fuchsia.ui.input/device_descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/device_descriptor.fidl;l=177)*
 <p>Describes the format of the input report that will be sent from the touch device
 to the host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>

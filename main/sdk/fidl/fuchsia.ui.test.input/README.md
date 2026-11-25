@@ -281,7 +281,7 @@ fixture).</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=56)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=59)*
 <p>&#42;&#42;&#42; This protocol must not be used in production. &#42;&#42;&#42;</p>
 <p>Enables clients to register fake input devices, which can be used to
 inject input events directly into Input Pipeline.</p>
@@ -750,7 +750,7 @@ with a total number of move events equal to <code>move_event_count</code>.</p>
 ## **STRUCTS**
 
 ### DisplayDimensions  {#DisplayDimensions data-text="DisplayDimensions"}
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=40)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=43)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
 <table>
@@ -799,7 +799,7 @@ with a total number of move events equal to <code>move_event_count</code>.</p>
 ### CoordinateUnit [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoordinateUnit data-text="CoordinateUnit"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=10)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=13)*
 <p>Indicates the units used to specify spatial event parameters (unless otherwise
 noted).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
@@ -1313,7 +1313,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoRequest data-text="RegistryRegisterKeyboardAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=156)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=191)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1325,12 +1325,46 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.device_information">
+<td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.device_information" class="add-link hide-from-toc">2</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p>Device identification metadata for the registered device.
+Optional; when omitted, synthetic fallback identification metadata is used for the
+keyboard descriptor. When present (including partially populated tables), fields are
+forwarded verbatim.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.physical_location">
+<td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.physical_location" class="add-link hide-from-toc">3</h3></td>
+            <td><code>physical_location</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Physical location of the device (e.g., Linux <code>phys</code> string).
+Optional; empty strings are treated as absent.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.bus_type">
+<td><h3 id="RegistryRegisterKeyboardAndGetDeviceInfoRequest.bus_type" class="add-link hide-from-toc">4</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type of the device. Optional; when omitted, the bus type is unspecified.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### RegistryRegisterKeyboardAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardAndGetDeviceInfoResponse data-text="RegistryRegisterKeyboardAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=158)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=209)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1347,7 +1381,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardRequest data-text="RegistryRegisterKeyboardRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=142)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=177)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1364,7 +1398,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=127)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=146)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1376,12 +1410,46 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.device_information">
+<td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.device_information" class="add-link hide-from-toc">2</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p>Device identification metadata for the registered device.
+Optional; when omitted, no <code>device_information</code> is attached to the media buttons
+descriptor. When present (including partially populated tables), fields are
+forwarded verbatim without synthesizing missing <code>vendor_id</code> or <code>product_id</code> values.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.physical_location">
+<td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.physical_location" class="add-link hide-from-toc">3</h3></td>
+            <td><code>physical_location</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Physical location of the device (e.g., Linux <code>phys</code> string).
+Optional; empty strings are treated as absent.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.bus_type">
+<td><h3 id="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoRequest.bus_type" class="add-link hide-from-toc">4</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type of the device. Optional; when omitted, the bus type is unspecified.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse data-text="RegistryRegisterMediaButtonsDeviceAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=129)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=164)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1398,7 +1466,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceRequest data-text="RegistryRegisterMediaButtonsDeviceRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=113)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=132)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1415,7 +1483,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoRequest data-text="RegistryRegisterMouseAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=185)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=236)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1427,12 +1495,46 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="RegistryRegisterMouseAndGetDeviceInfoRequest.device_information">
+<td><h3 id="RegistryRegisterMouseAndGetDeviceInfoRequest.device_information" class="add-link hide-from-toc">2</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p>Device identification metadata for the registered device.
+Optional; when omitted, synthetic fallback identification metadata is used for the
+mouse descriptor. When present (including partially populated tables), fields are
+forwarded verbatim.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterMouseAndGetDeviceInfoRequest.physical_location">
+<td><h3 id="RegistryRegisterMouseAndGetDeviceInfoRequest.physical_location" class="add-link hide-from-toc">3</h3></td>
+            <td><code>physical_location</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Physical location of the device (e.g., Linux <code>phys</code> string).
+Optional; empty strings are treated as absent.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterMouseAndGetDeviceInfoRequest.bus_type">
+<td><h3 id="RegistryRegisterMouseAndGetDeviceInfoRequest.bus_type" class="add-link hide-from-toc">4</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type of the device. Optional; when omitted, the bus type is unspecified.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### RegistryRegisterMouseAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseAndGetDeviceInfoResponse data-text="RegistryRegisterMouseAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=187)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=254)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1449,7 +1551,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseRequest data-text="RegistryRegisterMouseRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=171)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=222)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1466,7 +1568,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterTouchScreenAndGetDeviceInfoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoRequest data-text="RegistryRegisterTouchScreenAndGetDeviceInfoRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=90)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=93)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1498,12 +1600,46 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 </td>
         </tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.device_information">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.device_information" class="add-link hide-from-toc">4</h3></td>
+            <td><code>device_information</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#DeviceInformation'>DeviceInformation</a></code>
+            </td>
+            <td><p>Device identification metadata for the registered device.
+Optional; when omitted, no <code>device_information</code> is attached to the touchscreen
+descriptor. When present (including partially populated tables), fields are
+forwarded verbatim without synthesizing missing <code>vendor_id</code> or <code>product_id</code> values.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.physical_location">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.physical_location" class="add-link hide-from-toc">5</h3></td>
+            <td><code>physical_location</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Physical location of the device (e.g., Linux <code>phys</code> string).
+Optional; empty strings are treated as absent.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
+        <tr id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.bus_type">
+<td><h3 id="RegistryRegisterTouchScreenAndGetDeviceInfoRequest.bus_type" class="add-link hide-from-toc">6</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type of the device. Optional; when omitted, the bus type is unspecified.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### RegistryRegisterTouchScreenAndGetDeviceInfoResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenAndGetDeviceInfoResponse data-text="RegistryRegisterTouchScreenAndGetDeviceInfoResponse"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=100)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=119)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1520,7 +1656,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterTouchScreenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenRequest data-text="RegistryRegisterTouchScreenRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=67)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=70)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

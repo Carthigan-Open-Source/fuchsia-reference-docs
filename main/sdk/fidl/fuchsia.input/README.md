@@ -88,6 +88,132 @@ E.g: Nanometers would have type METERS and exponent -9.</p>
 
 ## **ENUMS**
 
+### BusType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BusType data-text="BusType"}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.input/bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/bus.fidl;l=8)*
+<p>Bus type of an input device, matching <code>&lt;linux/input.h&gt;</code> <code>BUS_&#42;</code> constants.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BusType.PCI">
+<td><h3 id="BusType.PCI" class="add-link hide-from-toc">PCI</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.ISAPNP">
+<td><h3 id="BusType.ISAPNP" class="add-link hide-from-toc">ISAPNP</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.USB">
+<td><h3 id="BusType.USB" class="add-link hide-from-toc">USB</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.HIL">
+<td><h3 id="BusType.HIL" class="add-link hide-from-toc">HIL</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.BLUETOOTH">
+<td><h3 id="BusType.BLUETOOTH" class="add-link hide-from-toc">BLUETOOTH</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.VIRTUAL">
+<td><h3 id="BusType.VIRTUAL" class="add-link hide-from-toc">VIRTUAL</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.ISA">
+<td><h3 id="BusType.ISA" class="add-link hide-from-toc">ISA</h3></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.I8042">
+<td><h3 id="BusType.I8042" class="add-link hide-from-toc">I8042</h3></td>
+            <td><code>17</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.XTKBD">
+<td><h3 id="BusType.XTKBD" class="add-link hide-from-toc">XTKBD</h3></td>
+            <td><code>18</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.RS232">
+<td><h3 id="BusType.RS232" class="add-link hide-from-toc">RS232</h3></td>
+            <td><code>19</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.GAMEPORT">
+<td><h3 id="BusType.GAMEPORT" class="add-link hide-from-toc">GAMEPORT</h3></td>
+            <td><code>20</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.PARPORT">
+<td><h3 id="BusType.PARPORT" class="add-link hide-from-toc">PARPORT</h3></td>
+            <td><code>21</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.AMIGA">
+<td><h3 id="BusType.AMIGA" class="add-link hide-from-toc">AMIGA</h3></td>
+            <td><code>22</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.ADB">
+<td><h3 id="BusType.ADB" class="add-link hide-from-toc">ADB</h3></td>
+            <td><code>23</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.I2C">
+<td><h3 id="BusType.I2C" class="add-link hide-from-toc">I2C</h3></td>
+            <td><code>24</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.HOST">
+<td><h3 id="BusType.HOST" class="add-link hide-from-toc">HOST</h3></td>
+            <td><code>25</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.GSC">
+<td><h3 id="BusType.GSC" class="add-link hide-from-toc">GSC</h3></td>
+            <td><code>26</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.ATARI">
+<td><h3 id="BusType.ATARI" class="add-link hide-from-toc">ATARI</h3></td>
+            <td><code>27</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.SPI">
+<td><h3 id="BusType.SPI" class="add-link hide-from-toc">SPI</h3></td>
+            <td><code>28</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.RMI">
+<td><h3 id="BusType.RMI" class="add-link hide-from-toc">RMI</h3></td>
+            <td><code>29</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.CEC">
+<td><h3 id="BusType.CEC" class="add-link hide-from-toc">CEC</h3></td>
+            <td><code>30</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.INTEL_ISHTP">
+<td><h3 id="BusType.INTEL_ISHTP" class="add-link hide-from-toc">INTEL_ISHTP</h3></td>
+            <td><code>31</code></td>
+            <td></td>
+        </tr>
+        <tr id="BusType.AMD_SFH">
+<td><h3 id="BusType.AMD_SFH" class="add-link hide-from-toc">AMD_SFH</h3></td>
+            <td><code>32</code></td>
+            <td></td>
+        </tr>
+</table>
+
 ### ConsumerControlButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsumerControlButton data-text="ConsumerControlButton"}
 Type: <code>uint32</code>
 
