@@ -1642,7 +1642,7 @@ If not provided, 1 is the assumed version.</p>
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=38)*
+*Defined in [fuchsia.driver.framework/driver_start_args.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=37)*
 <p>Arguments for starting a driver.</p>
 
 <table>
@@ -1786,10 +1786,12 @@ if they want to have the same scheduler profile applied to them.</p>
             </td>
             <td><p>Handles related to the driver's power elements on products where suspend is enabled by the
 <code>fuchsia.power.SuspendEnabled</code> config capability.
-If the driver's manifest contains <code>suspend_enabled = "true"</code> in the program section of its
-manifest, the <code>element_server</code>, <code>lessor_client</code>, and <code>token</code> are passed to the driver,
-otherwise the handles are retained by the driver host. <code>control_client</code> is always retained
-by the driver host and never passed to the driver.</p>
+If the driver's manifest contains <code>power_managed_dispatchers_enabled = "true"</code> in its
+program section, <code>runner_server</code> is retained by the driver host and only <code>token</code> is passed
+to the driver; otherwise, if it contains <code>suspend_enabled = "true"</code>, <code>runner_server</code> and
+<code>token</code> are passed to the driver; otherwise all handles are dropped. The driver host also
+drops all handles if any of <code>control_client</code>, <code>runner_server</code>, or <code>token</code> is missing.
+<code>control_client</code> is never passed to the driver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
@@ -2149,14 +2151,6 @@ Will not be provided when the symbol originates from the primary parent.</p>
             <td><code>runner_server</code></td>
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#ElementRunner'>ElementRunner</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="PowerElementArgs.lessor_client">
-<td><h3 id="PowerElementArgs.lessor_client" class="add-link hide-from-toc">3</h3></td>
-            <td><code>lessor_client</code></td>
-            <td>
-                <code>client_end:<a class='link' href='../fuchsia.power.broker/'>fuchsia.power.broker</a>/<a class='link' href='../fuchsia.power.broker/#Lessor'>Lessor</a></code>
             </td>
             <td></td>
         </tr>
@@ -2924,7 +2918,7 @@ offer for all other purposes (eg. bind property generation).</p>
             <td></td>
         </tr>
         <tr id="NodePropertyDictionary2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=35">NodePropertyDictionary2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_start_args.fidl;l=34">NodePropertyDictionary2</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td></td>
