@@ -579,7 +579,8 @@ Page faults on this VMO are handled directly by the driver mapper.</p>
 ### OpenChildSession {#MapperSession.OpenChildSession}
 
 <p>Opens a child mapper session backed by mappings in this parent session.
-When a parent session is closed, all child sessions opened from it are closed as well.</p>
+When a parent session is closed, all child sessions opened from it are closed as well.
+On error, <code>session</code> is closed with an epitaph.</p>
 
 
 
@@ -607,18 +608,6 @@ When a parent session is closed, all child sessions opened from it are closed as
         </tr>
 </table>
 
-
-#### Response {#MapperSession.OpenChildSession_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#MapperSession_OpenChildSession_Result'>MapperSession_OpenChildSession_Result</a></code>
-            </td>
-        </tr>
-</table>
 
 ### RecordProfile {#MapperSession.RecordProfile}
 
@@ -652,7 +641,7 @@ When a parent session is closed, all child sessions opened from it are closed as
 </table>
 
 ## Recording {#Recording}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=628)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=629)*
 <p>Represents an active profile recording on a <code>MapperSession</code>.</p>
 
 
@@ -1221,13 +1210,8 @@ a partition.</p>
         </tr>
 </table>
 
-### MapperSession_OpenChildSession_Response  {#MapperSession_OpenChildSession_Response data-text="MapperSession_OpenChildSession_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=619)*
-
-&lt;EMPTY&gt;
-
 ### MapperSession_RecordProfile_Response  {#MapperSession_RecordProfile_Response data-text="MapperSession_RecordProfile_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=624)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=625)*
 
 &lt;EMPTY&gt;
 
@@ -1237,7 +1221,7 @@ a partition.</p>
 &lt;EMPTY&gt;
 
 ### Recording_Stop_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Response data-text="Recording_Stop_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=631)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=632)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1689,38 +1673,8 @@ field will be absent for composite partitions.</p>
         </tr>
 </table>
 
-### MapperSession_OpenChildSession_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_OpenChildSession_Result data-text="MapperSession_OpenChildSession_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=619)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MapperSession_OpenChildSession_Result.response">
-<td><h3 id="MapperSession_OpenChildSession_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MapperSession_OpenChildSession_Response'>MapperSession_OpenChildSession_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MapperSession_OpenChildSession_Result.err">
-<td><h3 id="MapperSession_OpenChildSession_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MapperSession_OpenChildSession_Result.framework_err">
-<td><h3 id="MapperSession_OpenChildSession_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
-            <td><code>framework_err</code></td>
-            <td>
-                <code>internal</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### MapperSession_RecordProfile_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_RecordProfile_Result data-text="MapperSession_RecordProfile_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=624)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=625)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_RecordProfile_Result.response">
@@ -1780,7 +1734,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### Recording_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Result data-text="Recording_Stop_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=631)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=632)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recording_Stop_Result.response">
