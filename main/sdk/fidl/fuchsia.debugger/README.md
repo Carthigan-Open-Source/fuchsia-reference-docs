@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## AgentIterator {#AgentIterator}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=282)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=345)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -63,7 +63,7 @@
 </table>
 
 ## DebugAgent {#DebugAgent}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=198)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=239)*
 
 
 ### AttachTo {#DebugAgent.AttachTo}
@@ -154,6 +154,61 @@ the socket is closed, the DebugAgent will exit.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#DebugAgent_Connect_Result'>DebugAgent_Connect_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Dump {#DebugAgent.Dump}
+
+<p>Collect a Zircon core dump of the process or job identified by |target|
+and stream the zstd-compressed payload to |socket|: a zstd-compressed
+ELF core (<code>ET_CORE</code>) for a process target, or a zstd-compressed <code>ar</code> job
+archive for a job target.</p>
+<p>Clients must drain |socket| concurrently with this call so the socket
+buffer does not fill and stall collection. Closing the client end of
+|socket| cancels an in-progress dump.</p>
+<p>The server always closes |socket| before replying, both on success and
+on error. Clients must discard any partial bytes read from |socket| if
+|Dump| returns an error.</p>
+<p>A dump of a large job can take several minutes. Clients must not use a
+short timeout for this call.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#DebugAgent.Dump_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#DumpTarget'>DumpTarget</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#DumpOptions'>DumpOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#DebugAgent.Dump_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#DebugAgent_Dump_Result'>DebugAgent_Dump_Result</a></code>
             </td>
         </tr>
 </table>
@@ -290,7 +345,7 @@ crashing.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=295)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=358)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -438,7 +493,7 @@ will be iterated before another process's threads.</p>
 ## **STRUCTS**
 
 ### Agent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Agent data-text="Agent"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=276)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=339)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -462,7 +517,7 @@ will be iterated before another process's threads.</p>
 </table>
 
 ### DebugAgent_AttachTo_Response  {#DebugAgent_AttachTo_Response data-text="DebugAgent_AttachTo_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=234)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=275)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -477,17 +532,22 @@ will be iterated before another process's threads.</p>
 </table>
 
 ### DebugAgent_Connect_Response  {#DebugAgent_Connect_Response data-text="DebugAgent_Connect_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=204)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=245)*
+
+&lt;EMPTY&gt;
+
+### DebugAgent_Dump_Response  {#DebugAgent_Dump_Response data-text="DebugAgent_Dump_Response"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=324)*
 
 &lt;EMPTY&gt;
 
 ### DebugAgent_GetMinidumps_Response  {#DebugAgent_GetMinidumps_Response data-text="DebugAgent_GetMinidumps_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=261)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=302)*
 
 &lt;EMPTY&gt;
 
 ### DebugAgent_GetProcessInfo_Response  {#DebugAgent_GetProcessInfo_Response data-text="DebugAgent_GetProcessInfo_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=252)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=293)*
 
 &lt;EMPTY&gt;
 
@@ -534,7 +594,7 @@ pattern will result in a NO_PATTERN error.</p>
 </table>
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=303)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=366)*
 
 &lt;EMPTY&gt;
 
@@ -613,6 +673,59 @@ ThreadDetailsInterest given to |GetProcessInfo|.</p>
 
 
 ## **ENUMS**
+
+### DumpError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DumpError data-text="DumpError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=221)*
+<p>Error returned by |DebugAgent.Dump|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DumpError.NOT_FOUND">
+<td><h3 id="DumpError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+            <td><code>1</code></td>
+            <td><p>No running process or job matched |target|.</p>
+</td>
+        </tr>
+        <tr id="DumpError.AMBIGUOUS_TARGET">
+<td><h3 id="DumpError.AMBIGUOUS_TARGET" class="add-link hide-from-toc">AMBIGUOUS_TARGET</h3></td>
+            <td><code>2</code></td>
+            <td><p>|target.filter| matched more than one task.</p>
+</td>
+        </tr>
+        <tr id="DumpError.INVALID_ARGS">
+<td><h3 id="DumpError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+            <td><code>3</code></td>
+            <td><p>|target| or |options| is empty or invalid.</p>
+</td>
+        </tr>
+        <tr id="DumpError.BAD_HANDLE">
+<td><h3 id="DumpError.BAD_HANDLE" class="add-link hide-from-toc">BAD_HANDLE</h3></td>
+            <td><code>4</code></td>
+            <td><p>The agent could not obtain or duplicate a kernel handle for the target.</p>
+</td>
+        </tr>
+        <tr id="DumpError.BAD_STATE">
+<td><h3 id="DumpError.BAD_STATE" class="add-link hide-from-toc">BAD_STATE</h3></td>
+            <td><code>5</code></td>
+            <td><p>The agent is not in a state to collect a dump.</p>
+</td>
+        </tr>
+        <tr id="DumpError.NOT_SUPPORTED">
+<td><h3 id="DumpError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
+            <td><code>6</code></td>
+            <td><p>Dump collection is not supported by this agent.</p>
+</td>
+        </tr>
+        <tr id="DumpError.INTERNAL_ERROR">
+<td><h3 id="DumpError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td><code>7</code></td>
+            <td><p>An internal error occurred while suspending, collecting, or streaming.</p>
+</td>
+        </tr>
+</table>
 
 ### FilterError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FilterError data-text="FilterError"}
 Type: <code>uint32</code>
@@ -737,7 +850,7 @@ Type: <code>uint32</code>
 ### DebugAgentOnFatalExceptionRequest  {#DebugAgentOnFatalExceptionRequest data-text="DebugAgentOnFatalExceptionRequest"}
 
 
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=267)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=330)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -759,6 +872,18 @@ Type: <code>uint32</code>
             <td><p>A stack trace from the faulting thread in symbolizer markup format.</p>
 </td>
         </tr>
+</table>
+
+### DumpOptions  {#DumpOptions data-text="DumpOptions"}
+
+
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=217)*
+<p>Options controlling |DebugAgent.Dump| behavior. Reserved as an extensible
+table for future dump options (such as pruning thresholds or format flags).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
 ### FilterOptions  {#FilterOptions data-text="FilterOptions"}
@@ -835,7 +960,7 @@ false. See ThreadDetailsInterest for descriptions of possible data.</p>
 ### LaunchOptions  {#LaunchOptions data-text="LaunchOptions"}
 
 
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=289)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=352)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -918,7 +1043,7 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
 ## **UNIONS**
 
 ### DebugAgent_AttachTo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_AttachTo_Result data-text="DebugAgent_AttachTo_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=234)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=275)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_AttachTo_Result.response">
@@ -948,7 +1073,7 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
 </table>
 
 ### DebugAgent_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_Connect_Result data-text="DebugAgent_Connect_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=204)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=245)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_Connect_Result.response">
@@ -977,8 +1102,38 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
         </tr>
 </table>
 
+### DebugAgent_Dump_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_Dump_Result data-text="DebugAgent_Dump_Result"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=324)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugAgent_Dump_Result.response">
+<td><h3 id="DebugAgent_Dump_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DebugAgent_Dump_Response'>DebugAgent_Dump_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DebugAgent_Dump_Result.err">
+<td><h3 id="DebugAgent_Dump_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DumpError'>DumpError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DebugAgent_Dump_Result.framework_err">
+<td><h3 id="DebugAgent_Dump_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### DebugAgent_GetMinidumps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_GetMinidumps_Result data-text="DebugAgent_GetMinidumps_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=261)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=302)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_GetMinidumps_Result.response">
@@ -1008,7 +1163,7 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
 </table>
 
 ### DebugAgent_GetProcessInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugAgent_GetProcessInfo_Result data-text="DebugAgent_GetProcessInfo_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=252)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=293)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DebugAgent_GetProcessInfo_Result.response">
@@ -1037,8 +1192,41 @@ ThreadDetails yielded by ProcessInfoIterator.</p>
         </tr>
 </table>
 
+### DumpTarget [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DumpTarget data-text="DumpTarget"}
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=199)*
+<p>Identifies the process or job to dump in |DebugAgent.Dump|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="DumpTarget.koid">
+<td><h3 id="DumpTarget.koid" class="add-link hide-from-toc">1</h3></td>
+            <td><code>koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Koid'>Koid</a></code>
+            </td>
+            <td><p>A process or job koid. A process koid produces a single ELF core
+(<code>ET_CORE</code>), and a job koid produces a recursive job archive (<code>ar</code>).</p>
+</td>
+        </tr>
+        <tr id="DumpTarget.filter">
+<td><h3 id="DumpTarget.filter" class="add-link hide-from-toc">2</h3></td>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='#Filter'>Filter</a></code>
+            </td>
+            <td><p>A component filter resolved once against currently running tasks without
+installing a persistent filter. Resolves to a single job (producing a
+job archive) when |options.job_only| is true, or a single process
+(producing an <code>ET_CORE</code>) when |options.job_only| is false or unset.
+Setting |options.recursive| expands the match across child components in
+the matched realm; if more than one task matches, |Dump| fails with
+|DumpError.AMBIGUOUS_TARGET|.</p>
+</td>
+        </tr>
+</table>
+
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=303)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=366)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
