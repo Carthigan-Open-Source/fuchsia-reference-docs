@@ -86,7 +86,8 @@ aligned, or *options* is nonzero.
 `ZX_RIGHT_READ`, or *dst_vmo* does not have `ZX_RIGHT_WRITE`.
 
 `ZX_ERR_BAD_STATE` Pages in the specified range in `src_vmo` or
-`dst_vmo` are pinned.
+`dst_vmo` are pinned, or `src_vmo` or `dst_vmo` does not have the
+`ZX_CACHE_POLICY_CACHED` cache policy.
 
 `ZX_ERR_NOT_SUPPORTED` Either *src_vmo* or *dst_vmo* is physical,
 contiguous, or pager-backed.
