@@ -343,7 +343,7 @@ token(s) to other participants.</li>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=742)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=746)*
 <p><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> is a connection directly from a
 participant to sysmem re. a buffer collection; often the buffer collection
 is shared with other participants which have their own <code>BufferCollection</code>
@@ -1256,7 +1256,7 @@ any sub-tree of tokens derived from the attached token.</li>
 </table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=495)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=497)*
 <p>A <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> is not a buffer collection, but
 rather is a way to identify a specific potential shared buffer collection,
 and a way to distribute that potential shared buffer collection to
@@ -2100,7 +2100,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1151)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1158)*
 <p>The sysmem implementation is consistent with a logical / conceptual model of
 allocation / logical allocation as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -2871,7 +2871,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## Node {#Node}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=38)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=39)*
 <p>This protocol is the parent protocol for all nodes in the tree established
 by <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> creation and
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> creation, including
@@ -3830,12 +3830,12 @@ server propagation of failures.</li>
 ## **STRUCTS**
 
 ### BufferCollection_CheckAllBuffersAllocated_Response  {#BufferCollection_CheckAllBuffersAllocated_Response data-text="BufferCollection_CheckAllBuffersAllocated_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=862)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=866)*
 
 &lt;EMPTY&gt;
 
 ### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=72)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=73)*
 
 &lt;EMPTY&gt;
 
@@ -4422,7 +4422,7 @@ or similar.</p>
 ### BufferCollectionAttachLifetimeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachLifetimeTrackingRequest data-text="BufferCollectionAttachLifetimeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1055)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1059)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4447,7 +4447,7 @@ or similar.</p>
 ### BufferCollectionAttachTokenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachTokenRequest data-text="BufferCollectionAttachTokenRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=963)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=967)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4727,7 +4727,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionSetConstraintsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionSetConstraintsRequest data-text="BufferCollectionSetConstraintsRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=755)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=759)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4796,7 +4796,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenCreateBufferCollectionTokenGroupRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenCreateBufferCollectionTokenGroupRequest data-text="BufferCollectionTokenCreateBufferCollectionTokenGroupRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=714)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=716)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4813,7 +4813,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenDuplicateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenDuplicateRequest data-text="BufferCollectionTokenDuplicateRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=596)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=598)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4838,7 +4838,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenDuplicateSyncRequest  {#BufferCollectionTokenDuplicateSyncRequest data-text="BufferCollectionTokenDuplicateSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=540)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4855,7 +4855,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1179)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1186)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4882,7 +4882,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroupCreateChildrenSyncRequest  {#BufferCollectionTokenGroupCreateChildrenSyncRequest data-text="BufferCollectionTokenGroupCreateChildrenSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1217)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1224)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4899,7 +4899,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroup_CreateChildrenSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Response data-text="BufferCollectionTokenGroup_CreateChildrenSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1219)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1226)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4916,7 +4916,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionToken_DuplicateSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Response data-text="BufferCollectionToken_DuplicateSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=544)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4933,7 +4933,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollection_WaitForAllBuffersAllocated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Response data-text="BufferCollection_WaitForAllBuffersAllocated_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=846)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=850)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6220,7 +6220,7 @@ writing to pixel data is permitted.</p>
 ### NodeAttachNodeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAttachNodeTrackingRequest data-text="NodeAttachNodeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=474)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=475)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6240,7 +6240,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeIsAlternateForRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeIsAlternateForRequest data-text="NodeIsAlternateForRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=322)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=323)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6257,7 +6257,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetDebugClientInfoRequest  {#NodeSetDebugClientInfoRequest data-text="NodeSetDebugClientInfoRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=190)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=191)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6282,7 +6282,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetDebugTimeoutLogDeadlineRequest  {#NodeSetDebugTimeoutLogDeadlineRequest data-text="NodeSetDebugTimeoutLogDeadlineRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=209)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=210)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6299,7 +6299,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetNameRequest  {#NodeSetNameRequest data-text="NodeSetNameRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=156)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=157)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6324,7 +6324,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetWeakOkRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeSetWeakOkRequest data-text="NodeSetWeakOkRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=446)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=447)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6341,7 +6341,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_GetBufferCollectionId_Response  {#Node_GetBufferCollectionId_Response data-text="Node_GetBufferCollectionId_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=357)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=358)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6358,7 +6358,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_GetNodeRef_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetNodeRef_Response data-text="Node_GetNodeRef_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=257)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=258)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6375,7 +6375,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_IsAlternateFor_Response  {#Node_IsAlternateFor_Response data-text="Node_IsAlternateFor_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=324)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=325)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6888,7 +6888,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollectionTokenGroup_CreateChildrenSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Result data-text="BufferCollectionTokenGroup_CreateChildrenSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1219)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1226)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.response">
@@ -6910,7 +6910,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollectionToken_DuplicateSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Result data-text="BufferCollectionToken_DuplicateSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=544)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionToken_DuplicateSync_Result.response">
@@ -6932,7 +6932,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_CheckAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BufferCollection_CheckAllBuffersAllocated_Result data-text="BufferCollection_CheckAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=862)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=866)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_CheckAllBuffersAllocated_Result.response">
@@ -6962,7 +6962,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_WaitForAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Result data-text="BufferCollection_WaitForAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=846)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=850)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_WaitForAllBuffersAllocated_Result.response">
@@ -6992,7 +6992,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_GetBufferCollectionId_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetBufferCollectionId_Result data-text="Node_GetBufferCollectionId_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=357)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=358)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetBufferCollectionId_Result.response">
@@ -7014,7 +7014,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_GetNodeRef_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetNodeRef_Result data-text="Node_GetNodeRef_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=257)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=258)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetNodeRef_Result.response">
@@ -7036,7 +7036,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_IsAlternateFor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_IsAlternateFor_Result data-text="Node_IsAlternateFor_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=324)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=325)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_IsAlternateFor_Result.response">
@@ -7066,7 +7066,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=72)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=73)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_Sync_Result.response">
