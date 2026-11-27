@@ -13,7 +13,7 @@ regeneration instructions.
 
 ## Summary
 
-TODO(https://fxbug.dev/42108078)
+Start, stop, or rewind kernel tracing.
 
 ## Declaration
 
@@ -28,11 +28,26 @@ zx_status_t zx_ktrace_control(zx_handle_t handle,
 
 ## Description
 
-To use the `zx_ktrace_control()` function, you must specify
-`kernel.enable-debugging-syscalls=true` on the kernel command line. Otherwise,
-the function returns `ZX_ERR_NOT_SUPPORTED`.
+`zx_ktrace_control()` controls the kernel's per-CPU FXT trace buffers
+according to *action* (defined in `<lib/zircon-internal/ktrace.h>`):
 
-TODO(https://fxbug.dev/42108078)
+- `KTRACE_ACTION_START`: Allocates per-CPU trace buffers if not yet
+  allocated, enables trace writes, emits initial FXT metadata records
+  (magic number, initialization, interned strings, and live CPU,
+  process, and thread kernel-object records) if tracing was stopped,
+  and sets the enabled category bitmask to *options* (or
+  `KTRACE_GRP_ALL` when *options* is `0`). If tracing is already
+  active, updates the enabled category bitmask without re-emitting
+  startup metadata.
+- `KTRACE_ACTION_STOP`: Disables all trace categories and writes,
+  synchronizes across all online CPUs, and emits any pending
+  dropped-record statistics events into each per-CPU buffer.
+- `KTRACE_ACTION_REWIND`: Disables all trace categories and writes,
+  synchronizes across all online CPUs, drains all unread bytes from
+  each per-CPU buffer, and resets dropped-record statistics without
+  emitting drop-stats events.
+
+*ptr* is ignored.
 
 ## Rights
 
@@ -41,12 +56,26 @@ TODO(https://fxbug.dev/42108078)
 
 ## Return value
 
-TODO(https://fxbug.dev/42108078)
+`zx_ktrace_control()` returns `ZX_OK` on success.
 
 ## Errors
 
-TODO(https://fxbug.dev/42108078)
+`ZX_ERR_BAD_HANDLE` *handle* is not a valid handle.
+
+`ZX_ERR_WRONG_TYPE` *handle* is not a resource handle, or is not of kind
+`ZX_RSRC_KIND_SYSTEM`.
+
+`ZX_ERR_OUT_OF_RANGE` *handle* does not cover
+`ZX_RSRC_SYSTEM_TRACING_BASE`.
+
+`ZX_ERR_INVALID_ARGS` *action* is not a recognized `KTRACE_ACTION_*`
+value.
+
+`ZX_ERR_NO_MEMORY` *action* is `KTRACE_ACTION_START` and kernel tracing
+is disabled (`ktrace.bufsize=0`) or per-CPU buffer allocation failed.
 
 ## See also
 
-TODO(https://fxbug.dev/42108078)
+ - [`zx_ktrace_read()`]
+
+[`zx_ktrace_read()`]: ktrace_read.md

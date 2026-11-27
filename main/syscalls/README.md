@@ -276,8 +276,8 @@
 
 ## Tracing
 
-* [ktrace_control](ktrace_control.md) - TODO(https://fxbug.dev/42108078)
-* [ktrace_read](ktrace_read.md) - TODO(https://fxbug.dev/42108078)
+* [ktrace_control](ktrace_control.md) - Start, stop, or rewind kernel tracing.
+* [ktrace_read](ktrace_read.md) - Read FXT kernel trace records from the kernel trace buffers.
 
 ## Memory Barriers
 
