@@ -129,6 +129,15 @@ Please tune to specific CPU prior to setting and provide validation data like
 entropy rating to associated CL (similar process to go/fuchsia-per-device:jitter)</td>
             <td></td>
         </tr>
+        <tr id="include_args_forwarder">
+            <td><code>include_args_forwarder</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include the `kernel-args-forwarder` component on `embeddable`
+products so userspace components (such as `console-launcher`) receive
+boot arguments as structured config capabilities. Always included on
+`bootstrap`, `utility`, and `standard` feature set levels.</td>
+            <td></td>
+        </tr>
         <tr id="heap">
             <td><code>heap</code></td>
             <td><code><a class='link' href="../HeapConfig">HeapConfig</code></td>
