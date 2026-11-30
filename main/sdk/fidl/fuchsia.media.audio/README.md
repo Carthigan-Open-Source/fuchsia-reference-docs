@@ -27,7 +27,8 @@ effect named <code>effect_name</code>.</p>
 <p>Returns <code>UpdateEffectError.INVALID_CONFIG</code> if an effect with the name
 <code>effect_name</code> was found, but the <code>config</code> message was rejected.</p>
 <p>Returns <code>UpdateEffectError.NOT_FOUND</code> if no effect with name <code>effect_name</code>
-could be located.</p>
+could be located, or if that effect is reserved for system policy (for
+example, thermal throttling) and cannot be updated through this protocol.</p>
 
 
 
@@ -272,7 +273,7 @@ the value is clamped before application.</p>
 ## **STRUCTS**
 
 ### EffectsController_UpdateEffect_Response  {#EffectsController_UpdateEffect_Response data-text="EffectsController_UpdateEffect_Response"}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=36)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=37)*
 
 &lt;EMPTY&gt;
 
@@ -319,7 +320,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### EffectsController_UpdateEffect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EffectsController_UpdateEffect_Result data-text="EffectsController_UpdateEffect_Result"}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=36)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=37)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EffectsController_UpdateEffect_Result.response">
