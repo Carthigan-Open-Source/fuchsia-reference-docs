@@ -971,7 +971,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 <td><h3 id="Node.bti" class="add-link hide-from-toc">8</h3></td>
             <td><code>bti</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Bti'>Bti</a>&gt;:10</code>
+                <code>vector&lt;<a class='link' href='#Bti'>Bti</a>&gt;:32</code>
             </td>
             <td><p>BTIs.</p>
 </td>
@@ -1370,7 +1370,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
         <tr id="MAX_BTI">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=18">MAX_BTI</a></td>
                 <td>
-                    <code>10</code>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
