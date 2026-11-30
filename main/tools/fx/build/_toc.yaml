@@ -9,6 +9,8 @@ toc:
   path: /reference/tools/fx/cmd/build.md
 - title: "build-and-upload"
   path: /reference/tools/fx/cmd/build-and-upload.md
+- title: "build-forkserver"
+  path: /reference/tools/fx/cmd/build-forkserver.md
 - title: "clean"
   path: /reference/tools/fx/cmd/clean.md
 - title: "clean-build"

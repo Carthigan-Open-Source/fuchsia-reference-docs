@@ -7,6 +7,7 @@ Command | Description
 [bazel-tool](../cmd/bazel-tool.md) | Run the bazel-tool script in the Fuchsia Bazel workspace.
 [build](../cmd/build.md) | Run Ninja to build Fuchsia
 [build-and-upload](../cmd/build-and-upload.md) | Build and upload to GCS.
+[build-forkserver](../cmd/build-forkserver.md) | turn the Python build forkserver on or off
 [clean](../cmd/clean.md) | clean the current Fuchsia build artifacts
 [clean-build](../cmd/clean-build.md) | Clean the build directory and then perform a full build
 [cleandead](../cmd/cleandead.md) | Delete stale generated files in the build output directory.
