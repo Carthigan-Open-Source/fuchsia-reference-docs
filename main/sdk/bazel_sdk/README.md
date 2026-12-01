@@ -200,7 +200,7 @@
     <td></td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_product.md">fuchsia_product</a></td>
-    <td></td>
+    <td>Assembles a Fuchsia product and creates its system images.</td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_product_bundle.md">fuchsia_product_bundle</a></td>
     <td>Build a fuchsia product bundle.</td>
