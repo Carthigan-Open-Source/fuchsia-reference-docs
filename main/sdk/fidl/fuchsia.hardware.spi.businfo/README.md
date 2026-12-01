@@ -35,7 +35,7 @@ Type: <code>uint32</code>
 ### SpiBusMetadata  {#SpiBusMetadata data-text="SpiBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.spi.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi.businfo/businfo.fidl;l=45)*
+*Defined in [fuchsia.hardware.spi.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi.businfo/businfo.fidl;l=38)*
 <p>Passed to the spi driver in platform device metadata.</p>
 
 <table>
@@ -75,33 +75,6 @@ nodes added by the SPI core driver.</p>
                 <code>uint32</code>
             </td>
             <td><p>Chip select number for the device.</p>
-</td>
-        </tr>
-        <tr id="SpiChannel.vid">
-<td><h3 id="SpiChannel.vid" class="add-link hide-from-toc">2</h3></td>
-            <td><code>vid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
-</td>
-        </tr>
-        <tr id="SpiChannel.pid">
-<td><h3 id="SpiChannel.pid" class="add-link hide-from-toc">3</h3></td>
-            <td><code>pid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Product ID. Used when binding via platform bus device IDs.</p>
-</td>
-        </tr>
-        <tr id="SpiChannel.did">
-<td><h3 id="SpiChannel.did" class="add-link hide-from-toc">4</h3></td>
-            <td><code>did</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Device ID. Used when binding via platform bus device IDs.</p>
 </td>
         </tr>
         <tr id="SpiChannel.cs_polarity_high">
