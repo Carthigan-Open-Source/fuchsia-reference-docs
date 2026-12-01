@@ -287,7 +287,7 @@
     <td>A macro for defining a test-only product bundle.</td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_toolchain_info.md">fuchsia_toolchain_info</a></td>
-    <td>Fuchsia toolchain info rule, to be passed to the native `toolchain` rule.</td>
+    <td>Defines a Fuchsia toolchain info target.</td>
 </tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_unittest_package.md">fuchsia_unittest_package</a></td>
     <td>A wrapper around fuchsia_test_package which doesn't require components.</td>
