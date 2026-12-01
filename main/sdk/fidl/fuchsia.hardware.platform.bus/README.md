@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Firmware {#Firmware}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=293)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=298)*
 
 
 ### GetFirmware {#Firmware.GetFirmware}
@@ -79,7 +79,7 @@ devices.</p>
 </table>
 
 ## PlatformBus {#PlatformBus}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=227)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=232)*
 
 
 ### AddCompositeNodeSpec {#PlatformBus.AddCompositeNodeSpec}
@@ -318,7 +318,7 @@ object with the kernel based on the parameters passed in.</p>
 </table>
 
 ## SysSuspend {#SysSuspend}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=200)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=205)*
 <p>Servers that implement this protocol can be registered to the platform
 bus to receive callbacks on why the platform bus is suspending.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -365,7 +365,7 @@ bus to receive callbacks on why the platform bus is suspending.</p>
 ## **STRUCTS**
 
 ### ArmSmmu  {#ArmSmmu data-text="ArmSmmu"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=214)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=219)*
 <p>An ARM SMMU</p>
 
 <table>
@@ -383,7 +383,7 @@ to use when the hardware supports multiple SMMUs.</p>
 </table>
 
 ### FirmwareBlob [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FirmwareBlob data-text="FirmwareBlob"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=286)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=291)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -406,7 +406,7 @@ to use when the hardware supports multiple SMMUs.</p>
 </table>
 
 ### Firmware_GetFirmware_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Firmware_GetFirmware_Response data-text="Firmware_GetFirmware_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=296)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=301)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -451,12 +451,12 @@ it will not yet be present.</p>
 </table>
 
 ### PlatformBus_AddCompositeNodeSpec_Response  {#PlatformBus_AddCompositeNodeSpec_Response data-text="PlatformBus_AddCompositeNodeSpec_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=269)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=274)*
 
 &lt;EMPTY&gt;
 
 ### PlatformBus_GetBoardInfo_Response  {#PlatformBus_GetBoardInfo_Response data-text="PlatformBus_GetBoardInfo_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=237)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=242)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -471,38 +471,38 @@ it will not yet be present.</p>
 </table>
 
 ### PlatformBus_NodeAdd_Response  {#PlatformBus_NodeAdd_Response data-text="PlatformBus_NodeAdd_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=233)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=238)*
 
 &lt;EMPTY&gt;
 
 ### PlatformBus_RegisterIommu_Response  {#PlatformBus_RegisterIommu_Response data-text="PlatformBus_RegisterIommu_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=277)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=282)*
 
 &lt;EMPTY&gt;
 
 ### PlatformBus_RegisterSysSuspendCallback_Response  {#PlatformBus_RegisterSysSuspendCallback_Response data-text="PlatformBus_RegisterSysSuspendCallback_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=256)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=261)*
 
 &lt;EMPTY&gt;
 
 ### PlatformBus_SetBoardInfo_Response  {#PlatformBus_SetBoardInfo_Response data-text="PlatformBus_SetBoardInfo_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=244)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=249)*
 
 &lt;EMPTY&gt;
 
 ### PlatformBus_SetBootloaderInfo_Response  {#PlatformBus_SetBootloaderInfo_Response data-text="PlatformBus_SetBootloaderInfo_Response"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=250)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=255)*
 
 &lt;EMPTY&gt;
 
 ### StubIommu  {#StubIommu data-text="StubIommu"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=211)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=216)*
 <p>A Stub IOMMU</p>
 
 &lt;EMPTY&gt;
 
 ### TemporaryBoardInfo  {#TemporaryBoardInfo data-text="TemporaryBoardInfo"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=185)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=190)*
 <p>This is originally from the Banjo fuchsia.hardware.platform.device library,
 but it is temporarily included here until that is migrated to FIDL.</p>
 
@@ -578,7 +578,7 @@ but it is temporarily included here until that is migrated to FIDL.</p>
 ### FirmwareType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FirmwareType data-text="FirmwareType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=280)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=285)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1039,6 +1039,17 @@ specified, fuchsia.hardware.interrupt.ControllerRegistry will be served to this 
 value must match <code>UserspaceIrq</code>s to be provided by this controller.</p>
 </td>
         </tr>
+        <tr id="Node.bus_type">
+<td><h3 id="Node.bus_type" class="add-link hide-from-toc">16</h3></td>
+            <td><code>bus_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.driver.framework/'>fuchsia.driver.framework</a>/<a class='link' href='../fuchsia.driver.framework/#BusType'>BusType</a></code>
+            </td>
+            <td><p>Bus type reported in the created node's <code>BusInfo</code>. When omitted, defaults to
+<code>BusType.PLATFORM</code> (or <code>BusType.DEVICE_TREE</code> for legacy <code>PDEV_DID_DEVICETREE_NODE</code> nodes
+during transition).</p>
+</td>
+        </tr>
 </table>
 
 ### Smc  {#Smc data-text="Smc"}
@@ -1094,7 +1105,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 ## **UNIONS**
 
 ### Firmware_GetFirmware_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Firmware_GetFirmware_Result data-text="Firmware_GetFirmware_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=296)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=301)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Firmware_GetFirmware_Result.response">
@@ -1162,7 +1173,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### Iommu [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Iommu data-text="Iommu"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=220)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=225)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Iommu.stub_iommu">
@@ -1208,7 +1219,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_AddCompositeNodeSpec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_AddCompositeNodeSpec_Result data-text="PlatformBus_AddCompositeNodeSpec_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=269)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=274)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_AddCompositeNodeSpec_Result.response">
@@ -1230,7 +1241,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_GetBoardInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_GetBoardInfo_Result data-text="PlatformBus_GetBoardInfo_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=237)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=242)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_GetBoardInfo_Result.response">
@@ -1252,7 +1263,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_NodeAdd_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_NodeAdd_Result data-text="PlatformBus_NodeAdd_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=233)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=238)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_NodeAdd_Result.response">
@@ -1274,7 +1285,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_RegisterIommu_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_RegisterIommu_Result data-text="PlatformBus_RegisterIommu_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=277)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=282)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_RegisterIommu_Result.response">
@@ -1296,7 +1307,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_RegisterSysSuspendCallback_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_RegisterSysSuspendCallback_Result data-text="PlatformBus_RegisterSysSuspendCallback_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=256)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=261)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_RegisterSysSuspendCallback_Result.response">
@@ -1318,7 +1329,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_SetBoardInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_SetBoardInfo_Result data-text="PlatformBus_SetBoardInfo_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=244)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=249)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_SetBoardInfo_Result.response">
@@ -1340,7 +1351,7 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 
 ### PlatformBus_SetBootloaderInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PlatformBus_SetBootloaderInfo_Result data-text="PlatformBus_SetBootloaderInfo_Result"}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=250)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=255)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PlatformBus_SetBootloaderInfo_Result.response">
@@ -1446,18 +1457,18 @@ to be retrieved using <a class='link' href='../fuchsia.hardware.platform.device/
 </table>
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=301)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=306)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="platform_bus">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=302">platform_bus</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=307">platform_bus</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/PlatformBus</code>
             </td>
             <td>Driver</td>
         </tr>
         <tr id="firmware">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=303">firmware</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.platform.bus/platform-bus.fidl;l=308">firmware</a></td>
             <td>
                 <code>fuchsia.hardware.platform.bus/Firmware</code>
             </td>
