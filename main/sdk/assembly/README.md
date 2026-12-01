@@ -35,6 +35,12 @@ no description</td>
     <td>The method to play audio when sink is enabled.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/A2dpSourceFlushTimeout">A2dpSourceFlushTimeout</a></td>
+    <td>Failed to generate docs for complex A2dpSourceFlushTimeout enum: b/332348955 or b/436293725
+
+Configuration for the automatic flush timeout on A2DP source L2CAP media transport channels.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/A2dpSourceOnly">A2dpSourceOnly</a></td>
     <td>no description</td>
 </tr>
