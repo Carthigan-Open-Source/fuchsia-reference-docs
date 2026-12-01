@@ -14,7 +14,7 @@
 ### I2CBusMetadata  {#I2CBusMetadata data-text="I2CBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=43)*
+*Defined in [fuchsia.hardware.i2c.businfo/businfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c.businfo/businfo.fidl;l=36)*
 <p>Provided by the i2c platform device as metadata.</p>
 
 <table>
@@ -64,33 +64,6 @@ devices added by the I2C core driver.</p>
             </td>
             <td><p>Class of the device.
 TODO(https://fxbug.dev/42158297): remove this once x86 uses ACPI properly.</p>
-</td>
-        </tr>
-        <tr id="I2CChannel.vid">
-<td><h3 id="I2CChannel.vid" class="add-link hide-from-toc">3</h3></td>
-            <td><code>vid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
-</td>
-        </tr>
-        <tr id="I2CChannel.pid">
-<td><h3 id="I2CChannel.pid" class="add-link hide-from-toc">4</h3></td>
-            <td><code>pid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Product ID. Used when binding via platform bus device IDs.</p>
-</td>
-        </tr>
-        <tr id="I2CChannel.did">
-<td><h3 id="I2CChannel.did" class="add-link hide-from-toc">5</h3></td>
-            <td><code>did</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Device ID. Used when binding via platform bus device IDs.</p>
 </td>
         </tr>
         <tr id="I2CChannel.is_bus_controller">
