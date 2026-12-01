@@ -3,15 +3,21 @@
 Suggests a minimal set of code owners to review a commit.
 
 ~~~~none
-Usage: fx min-owners [-v] [--all] [--include-root] [--author EMAIL] [--branch BRANCH] [REV]
+Usage: fx min-owners [-v] [--all] [--include-root] [--author EMAIL] [--branch BRANCH] [TARGET]
 
-Looks up the owners of each file changed in REV (a commit or a range like
-main..HEAD, default HEAD) using Gerrit's code-owners plugin, then finds the
-fewest owners who together cover every file. Run it from inside the git repo
-that the commit belongs to, e.g. vendor/google.
+Looks up the owners of each file changed in TARGET using Gerrit's code-owners
+plugin, then finds the fewest owners who together cover every file. TARGET
+can be:
+  - a git commit or range like main..HEAD (default: HEAD), run from inside
+    the git repo that the commit belongs to, e.g. vendor/google
+  - a Gerrit CL URL, e.g. https://fuchsia-review.git.corp.google.com/c/fuchsia/+/2006606/10
+  - a Gerrit shortlink, e.g. fxr/1234, fxrev.dev/1234, or tqr/1234
 
-Owners come from OWNERS files on the BRANCH branch, so OWNERS changes in
-the commit itself aren't taken into account.
+Owners come from OWNERS files on the BRANCH branch (default: main for local
+commits, or the CL's target branch for Gerrit CLs), so OWNERS changes in
+the change itself aren't taken into account. When given a Gerrit CL's
+current patchset (without --author or --branch), files already approved on
+the CL are skipped.
 
 If more than 5 reviewers are needed, it points to the docs for asking for
 an owners override.
@@ -33,9 +39,10 @@ Flags:
   --include-root    Consider root OWNERS members for every file, not just
                     for files with no other owners
   --author EMAIL    Email that gets implicit approval (default: the commit
-                    author); set this if your git email differs from your
-                    Gerrit account's
-  --branch BRANCH   Branch whose OWNERS files to use (default: main)
+                    author or CL uploader); set this if your git email
+                    differs from your Gerrit account's
+  --branch BRANCH   Branch whose OWNERS files to use (default: main for local
+                    commits, or the CL's target branch for Gerrit CLs)
 
 ~~~~
 
