@@ -4356,7 +4356,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=118)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=115)*
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
@@ -4395,7 +4395,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ## UsageGainReporter {#UsageGainReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=75)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=73)*
 <p>A protocol for setting up watchers of usage gain.</p>
 
 
@@ -4411,7 +4411,8 @@ a <code>device_unique_id</code> is needed to identify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-<p><b>DEPRECATED </b>- Use RegisterListener2 and Usage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#UsageGainReporter.RegisterListener_Request}
@@ -4480,13 +4481,14 @@ an id at runtime.</p>
 
 
 ## UsageReporter {#UsageReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=29)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=28)*
 <p>A protocol for setting up watchers of audio usages.</p>
 
 
 ### Watch {#UsageReporter.Watch}
 
-<p><b>DEPRECATED </b>- Use Watch2, Usage2 and UsageWatcher2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#UsageReporter.Watch_Request}
@@ -4533,10 +4535,11 @@ an id at runtime.</p>
 
 
 ## UsageWatcher {#UsageWatcher}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=46)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=45)*
 <p>A protocol for listening to changes to the policy state of an audio usage.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this API.</p>
-<p><b>DEPRECATED </b>- Use Watch2, Usage2 and UsageWatcher2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 ### OnStateChanged {#UsageWatcher.OnStateChanged}
 
@@ -4572,7 +4575,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ## UsageWatcher2 {#UsageWatcher2}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=60)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=58)*
 
 
 ### OnStateChanged {#UsageWatcher2.OnStateChanged}
