@@ -784,35 +784,61 @@ They track the lifecycle of individual layer bindings, not the client's <code>im
 </table>
 
 
-### ReleaseImageImmediately {#Flatland.ReleaseImageImmediately}
-
-<p>Releases an image immediately, without waiting for the next present.</p>
-
-
-
-#### Request {#Flatland.ReleaseImageImmediately_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code><a class='link' href='#ContentId'>ContentId</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### ReleaseImageImmediately2 {#Flatland.ReleaseImageImmediately2}
 
-<p>Releases an Image immediately, without waiting for the next present. This is a trusted
-memory-eviction path.</p>
-<p>The Image is forcibly unbound from any Layers that currently reference it. Those Layers
-behave as if their image was simply never set (they are invisible, but retain their image
-properties) until their next <code>SetLayerImage()</code>.</p>
-<p>Any pending release fences for the evicted Image's bindings will signal at the earliest
-safe point.</p>
-<p>This method is only available if Flatland2 is enabled and the session is trusted.</p>
+<p>Releases an <code>Image</code> immediately, bypassing <a class='link' href='#Flatland.Present'>Flatland.Present</a> and frame-retirement
+gating. This is a privileged memory-eviction path for trusted clients.</p>
+<h2>Preconditions</h2>
+<p>Violating any precondition closes the channel with <a class='link' href='#FlatlandError.BAD_OPERATION'>FlatlandError.BAD_OPERATION</a>:</p>
+<ul>
+<li>The session must have been created via <a class='link' href='#TrustedFlatlandFactory'>TrustedFlatlandFactory</a> with
+<a class='link' href='#TrustedFlatlandConfig.use_flatland2_api'>TrustedFlatlandConfig.use_flatland2_api</a> set to <code>true</code>.</li>
+<li><code>image_id</code> must refer to a valid, unreleased <code>Image</code> created via
+<a class='link' href='#Flatland2.CreateImage2'>Flatland2.CreateImage2</a> (not <code>0</code>, unknown, or already passed to
+<a class='link' href='#Flatland2.ReleaseImage2'>Flatland2.ReleaseImage2</a> or <code>ReleaseImageImmediately2</code>).</li>
+</ul>
+<p>On success, <code>image_id</code> is freed for reuse immediately.</p>
+<h2>Immediate resource teardown and client safety requirements</h2>
+<p>Unlike <a class='link' href='#Flatland2.ReleaseImage2'>Flatland2.ReleaseImage2</a>, <code>ReleaseImageImmediately2</code> does not wait for a
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> or vsync retirement: Scenic immediately marks the image released,
+drops its import token, and tears down its display-coordinator
+(<code>fuchsia.hardware.display/Coordinator.ReleaseImage</code>) and Vulkan resources on Scenic's main
+thread (once any in-flight asynchronous import finishes), even if a previously presented
+scene still referenced the image.</p>
+<p>Scenic does &#42;&#42;not&#42;&#42; verify that the image is off-screen before releasing it:</p>
+<ul>
+<li>Calling <code>ReleaseImageImmediately2</code> while the image is actively displayed on a powered-on
+display immediately retires the image from the display coordinator's active hardware
+configuration and drops its layer(s) from any subsequent Scenic frame without waiting for
+a replacement frame from this session, causing visible flicker or missing content.</li>
+<li><code>ReleaseImageImmediately2</code> <strong>does not wait</strong> for in-flight GPU composition or display
+scanout to finish reading the underlying Sysmem buffer.</li>
+</ul>
+<p>Before calling <code>ReleaseImageImmediately2</code> (and before reclaiming, unpinning, or overwriting
+the backing Sysmem buffer), the client <strong>must</strong> ensure the image is not actively displayed
+or being read by an in-flight render or scanout, specifically either:</p>
+<ol>
+<li>The image was never presented in a visible layer stack, or</li>
+<li>The client has already presented a scene that no longer displays the image (for example,
+removing its layer(s) from the active <code>LayerStack</code> via <a class='link' href='#Flatland2.SetStackLayers'>Flatland2.SetStackLayers</a>,
+switching <code>composition_mode</code> away from <a class='link' href='#CompositionMode.IMAGE'>CompositionMode.IMAGE</a>, or presenting a blank
+scene before powering off the display) <strong>and</strong> waited for that replacement or blanking
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> to take effect (or powered off the display after blanking).</li>
+</ol>
+<h2>Layer unbinding and fence semantics</h2>
+<ul>
+<li>Every <code>Layer</code> in this session currently bound to <code>image_id</code> has its image binding
+forcibly ended (equivalent to <a class='link' href='#Flatland2.ResetLayerImage'>Flatland2.ResetLayerImage</a>): all stored
+<a class='link' href='#LayerProperties'>LayerProperties</a> (including <code>composition_mode</code>) remain intact, so a layer in
+<a class='link' href='#CompositionMode.IMAGE'>CompositionMode.IMAGE</a> mode contributes nothing until its next
+<a class='link' href='#Flatland2.SetLayerImage'>Flatland2.SetLayerImage</a>, and any un-waited <code>acquire_fence</code> on those bindings is
+dropped so a subsequent <a class='link' href='#Flatland.Present'>Flatland.Present</a> will not block on it.</li>
+<li>Each ended binding's <code>release_fence</code> is &#42;&#42;not&#42;&#42; signaled synchronously by
+<code>ReleaseImageImmediately2</code>; it is staged to signal on the first frame retire after &#42;&#42;this
+session's next <a class='link' href='#Flatland.Present'>Flatland.Present</a>&#42;&#42; (matching <a class='link' href='#Flatland2.ResetLayerImage'>Flatland2.ResetLayerImage</a>). Clients
+must not block waiting on an evicted binding's <code>release_fence</code> before issuing their next
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> (for example, while the display is off).</li>
+</ul>
 
 
 
@@ -1890,7 +1916,7 @@ be set using this function.</p>
 
 
 ## Flatland2 {#Flatland2}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=294)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=293)*
 <p>This protocol is composed into the "classic" <a class='link' href='#Flatland'>Flatland</a> protocol, and
 cleans up some "warts" in the original design.</p>
 <p>All methods defined in this protocol are ONLY available when Flatland2 is enabled
@@ -1922,7 +1948,6 @@ to migrate to this modernized API.  The disabled methods are:</p>
 <li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetSolidFill'>Flatland.SetSolidFill</a></li>
 <li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetImageSampleRegion'>Flatland.SetImageSampleRegion</a></li>
 <li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.SetViewportProperties'>Flatland.SetViewportProperties</a></li>
-<li><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatland.ReleaseImageImmediately'>TrustedFlatland.ReleaseImageImmediately</a></li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2836,35 +2861,61 @@ are only available if the Flatland session was created via [TrustedFlatlandFacto
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
-### ReleaseImageImmediately {#TrustedFlatland.ReleaseImageImmediately}
-
-<p>Releases an image immediately, without waiting for the next present.</p>
-
-
-
-#### Request {#TrustedFlatland.ReleaseImageImmediately_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code><a class='link' href='#ContentId'>ContentId</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### ReleaseImageImmediately2 {#TrustedFlatland.ReleaseImageImmediately2}
 
-<p>Releases an Image immediately, without waiting for the next present. This is a trusted
-memory-eviction path.</p>
-<p>The Image is forcibly unbound from any Layers that currently reference it. Those Layers
-behave as if their image was simply never set (they are invisible, but retain their image
-properties) until their next <code>SetLayerImage()</code>.</p>
-<p>Any pending release fences for the evicted Image's bindings will signal at the earliest
-safe point.</p>
-<p>This method is only available if Flatland2 is enabled and the session is trusted.</p>
+<p>Releases an <code>Image</code> immediately, bypassing <a class='link' href='#Flatland.Present'>Flatland.Present</a> and frame-retirement
+gating. This is a privileged memory-eviction path for trusted clients.</p>
+<h2>Preconditions</h2>
+<p>Violating any precondition closes the channel with <a class='link' href='#FlatlandError.BAD_OPERATION'>FlatlandError.BAD_OPERATION</a>:</p>
+<ul>
+<li>The session must have been created via <a class='link' href='#TrustedFlatlandFactory'>TrustedFlatlandFactory</a> with
+<a class='link' href='#TrustedFlatlandConfig.use_flatland2_api'>TrustedFlatlandConfig.use_flatland2_api</a> set to <code>true</code>.</li>
+<li><code>image_id</code> must refer to a valid, unreleased <code>Image</code> created via
+<a class='link' href='#Flatland2.CreateImage2'>Flatland2.CreateImage2</a> (not <code>0</code>, unknown, or already passed to
+<a class='link' href='#Flatland2.ReleaseImage2'>Flatland2.ReleaseImage2</a> or <code>ReleaseImageImmediately2</code>).</li>
+</ul>
+<p>On success, <code>image_id</code> is freed for reuse immediately.</p>
+<h2>Immediate resource teardown and client safety requirements</h2>
+<p>Unlike <a class='link' href='#Flatland2.ReleaseImage2'>Flatland2.ReleaseImage2</a>, <code>ReleaseImageImmediately2</code> does not wait for a
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> or vsync retirement: Scenic immediately marks the image released,
+drops its import token, and tears down its display-coordinator
+(<code>fuchsia.hardware.display/Coordinator.ReleaseImage</code>) and Vulkan resources on Scenic's main
+thread (once any in-flight asynchronous import finishes), even if a previously presented
+scene still referenced the image.</p>
+<p>Scenic does &#42;&#42;not&#42;&#42; verify that the image is off-screen before releasing it:</p>
+<ul>
+<li>Calling <code>ReleaseImageImmediately2</code> while the image is actively displayed on a powered-on
+display immediately retires the image from the display coordinator's active hardware
+configuration and drops its layer(s) from any subsequent Scenic frame without waiting for
+a replacement frame from this session, causing visible flicker or missing content.</li>
+<li><code>ReleaseImageImmediately2</code> <strong>does not wait</strong> for in-flight GPU composition or display
+scanout to finish reading the underlying Sysmem buffer.</li>
+</ul>
+<p>Before calling <code>ReleaseImageImmediately2</code> (and before reclaiming, unpinning, or overwriting
+the backing Sysmem buffer), the client <strong>must</strong> ensure the image is not actively displayed
+or being read by an in-flight render or scanout, specifically either:</p>
+<ol>
+<li>The image was never presented in a visible layer stack, or</li>
+<li>The client has already presented a scene that no longer displays the image (for example,
+removing its layer(s) from the active <code>LayerStack</code> via <a class='link' href='#Flatland2.SetStackLayers'>Flatland2.SetStackLayers</a>,
+switching <code>composition_mode</code> away from <a class='link' href='#CompositionMode.IMAGE'>CompositionMode.IMAGE</a>, or presenting a blank
+scene before powering off the display) <strong>and</strong> waited for that replacement or blanking
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> to take effect (or powered off the display after blanking).</li>
+</ol>
+<h2>Layer unbinding and fence semantics</h2>
+<ul>
+<li>Every <code>Layer</code> in this session currently bound to <code>image_id</code> has its image binding
+forcibly ended (equivalent to <a class='link' href='#Flatland2.ResetLayerImage'>Flatland2.ResetLayerImage</a>): all stored
+<a class='link' href='#LayerProperties'>LayerProperties</a> (including <code>composition_mode</code>) remain intact, so a layer in
+<a class='link' href='#CompositionMode.IMAGE'>CompositionMode.IMAGE</a> mode contributes nothing until its next
+<a class='link' href='#Flatland2.SetLayerImage'>Flatland2.SetLayerImage</a>, and any un-waited <code>acquire_fence</code> on those bindings is
+dropped so a subsequent <a class='link' href='#Flatland.Present'>Flatland.Present</a> will not block on it.</li>
+<li>Each ended binding's <code>release_fence</code> is &#42;&#42;not&#42;&#42; signaled synchronously by
+<code>ReleaseImageImmediately2</code>; it is staged to signal on the first frame retire after &#42;&#42;this
+session's next <a class='link' href='#Flatland.Present'>Flatland.Present</a>&#42;&#42; (matching <a class='link' href='#Flatland2.ResetLayerImage'>Flatland2.ResetLayerImage</a>). Clients
+must not block waiting on an evicted binding's <code>release_fence</code> before issuing their next
+<a class='link' href='#Flatland.Present'>Flatland.Present</a> (for example, while the display is off).</li>
+</ul>
 
 
 
@@ -3626,7 +3677,7 @@ is invalid or if the system is unable to create a new Flatland session.</p>
 ### Flatland2NotifyExpectedPresentRequest  {#Flatland2NotifyExpectedPresentRequest data-text="Flatland2NotifyExpectedPresentRequest"}
 
 
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=522)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=521)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
