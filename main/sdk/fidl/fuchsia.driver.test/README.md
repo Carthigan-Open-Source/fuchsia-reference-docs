@@ -141,7 +141,7 @@ test package.</p>
 </table>
 
 ## ManifestProvider {#ManifestProvider}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=217)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=220)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -176,7 +176,7 @@ test package.</p>
 </table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=199)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=202)*
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
@@ -379,7 +379,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### ManifestProvider_GetManifest_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManifestProvider_GetManifest_Response data-text="ManifestProvider_GetManifest_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=218)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=221)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -418,7 +418,7 @@ the DriverTestRealm.</p>
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=207)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=210)*
 
 &lt;EMPTY&gt;
 
@@ -448,15 +448,11 @@ the DriverTestRealm.</p>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="SoftwareDevice.device_id">
-            <td><code>device_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
+            <td><p>Name of the platform device to create under the platform bus. The
+platform bus also gives the device a <code>fuchsia.COMPATIBLE</code> property of
+"fuchsia,&lt;device_name&gt;", which is what the device's driver must match
+in its bind rules. Must not be empty.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -495,7 +491,7 @@ Type: <code>uint32</code>
 ### GetManifestRequest  {#GetManifestRequest data-text="GetManifestRequest"}
 
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=211)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=214)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -513,7 +509,7 @@ Type: <code>uint32</code>
 ### RealmArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmArgs data-text="RealmArgs"}
 
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=59)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=62)*
 <p>A list of arguments that can be used to configure DriverTestRealm.</p>
 
 <table>
@@ -887,7 +883,7 @@ Default: empty</p>
 </table>
 
 ### ManifestProvider_GetManifest_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ManifestProvider_GetManifest_Result data-text="ManifestProvider_GetManifest_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=218)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=221)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ManifestProvider_GetManifest_Result.response">
@@ -909,7 +905,7 @@ Default: empty</p>
 </table>
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=207)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=210)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Realm_Start_Result.response">
