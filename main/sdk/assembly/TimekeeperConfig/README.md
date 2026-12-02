@@ -73,8 +73,7 @@ expected to have it turned on.</td>
             <td><code>serve_fuchsia_time_alarms</code></td>
             <td><code>bool</code></td>
             <td>If set, Timekeeper will serve `fuchsia.time.alarms` and will connect
-to the appropriate hardware device (and `ActivityGovernor` for wake
-leases on sub-resolution timers and overdue-alarm flushes) to do so.</td>
+to the appropriate hardware device to do so.</td>
             <td></td>
         </tr>
         <tr id="rtc_allow_setting_past_utc">
@@ -87,10 +86,7 @@ to the current boot clock.</td>
         <tr id="power_topology_integration_enabled">
             <td><code>power_topology_integration_enabled</code></td>
             <td><code>bool</code></td>
-            <td>If set, timekeeper will register a suspend blocker with the System
-Activity Governor to take part in suspend/resume transitions. Wake
-alarms (`serve_fuchsia_time_alarms`) connect to `ActivityGovernor`
-independently for wake leases.</td>
+            <td>If set, timekeeper will use the capabilities related to power management.</td>
             <td></td>
         </tr>
         <tr id="periodic_rtc_update">
