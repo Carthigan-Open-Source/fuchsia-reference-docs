@@ -6746,7 +6746,7 @@ __Options__ | &nbsp;
 | <nobr>-H, --headless</nobr> | run the emulator without a GUI. The guest system may still initialize graphics drivers, but no graphics interface will be presented to the user.
 | <nobr>--hidpi-scaling</nobr> | enable pixel scaling on HiDPI devices. Defaults to true for MacOS, false otherwise.
 | <nobr>--internet</nobr> | enable external internet access (via SLiRP IPv4) when using tap networking mode.
-| <nobr>--guestfwd</nobr> | specify a SLiRP guestfwd rule when --internet is enabled. May be repeated for multiple rules.
+| <nobr>--guestfwd</nobr> | specify a SLiRP guestfwd rule when --internet is enabled. May be repeated for multiple rules. The SLiRP network is 198.18.0.0/23, and the emulator fails to start if a rule's guest address is outside it, e.g. use tcp:198.18.1.100:443-cmd:<command>.
 | <nobr>--netdev-socket</nobr> | specify a host TCP address (host:port) for a socket netdev attached to hubid=0 when --internet is enabled.
 | <nobr>-c, --kernel-args</nobr> | passes the given string to the emulator executable, appended after all other arguments (since duplicated values favor the later value). This means command-line values will override configuration-provided values for any of these kernel arguments. Can be repeated arbitrarily many times for multiple additional kernel arguments.
 | <nobr>-l, --log</nobr> | store the emulator log at the provided filesystem path. By default, all output goes to a log file in the emulator working directory. The path to this file is printed onscreen during start-up. Note that the virtual serial port logs are automatically written to an accompanying file at the same path with a `.serial` suffix (e.g., `<path>.serial`).
