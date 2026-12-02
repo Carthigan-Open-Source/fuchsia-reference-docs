@@ -6,9 +6,9 @@
 <p>Communication between USB driver components and the USB policy manager
 In this context, the USB policy manager is the client and the
 USB driver components - such as the dwc3 driver - are the servers.</p>
-<p>The first supported driver component is for the USB controller hardware,
-whether used as USB Host or a USB Device. Any data which does not apply
-to the current mode of the controller should be left undefined.</p>
+<p>Supported driver components include USB controller drivers (such as dwc3, serving <code>Controller</code>
+via <code>Service</code>) and USB PHY or role-reporting drivers (serving <code>RoleWatcher</code> via <code>RoleService</code>).
+Any data which does not apply to the current mode of the hardware should be left undefined.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -76,6 +76,51 @@ Returns a table containing the updated device state.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#DeviceStateWatcher_WatchDeviceState_Result'>DeviceStateWatcher_WatchDeviceState_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## RoleWatcher {#RoleWatcher}
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=23)*
+<p>Interface for watching the active USB data role applied by a USB driver (such as a PHY).</p>
+<p>Unlike <code>fuchsia.hardware.usb.connector/Connector</code>, which delivers requested connector state
+with suspend wake leases to downstream drivers, this protocol is passive telemetry reporting
+the role the PHY/controller stack has actually reconciled.</p>
+
+
+### WatchRole {#RoleWatcher.WatchRole}
+
+<p>Hanging get for the active USB data role.</p>
+<p>The first call on a connection returns immediately with the driver's
+current active role (<code>NONE</code> if disconnected, tearing down during a role
+switch, or not yet reconciled). Subsequent calls hang until the active
+role changes since the last returned value. Unlike
+<code>fuchsia.hardware.usb.connector/Connector</code>, intermediate transitions
+occurring while no <code>WatchRole</code> call is pending may be coalesced to the
+latest active role.</p>
+<p>Returns:</p>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code>: A <code>WatchRole</code> call is already pending on this
+channel; the existing pending call remains intact.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: Role reporting is not supported on this
+driver instance.</li>
+</ul>
+
+
+
+#### Request {#RoleWatcher.WatchRole_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#RoleWatcher.WatchRole_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RoleWatcher_WatchRole_Result'>RoleWatcher_WatchRole_Result</a></code>
             </td>
         </tr>
 </table>
@@ -162,6 +207,26 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### RoleUpdate  {#RoleUpdate data-text="RoleUpdate"}
+
+
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=10)*
+<p>A snapshot of the active USB data role applied by a USB driver (such as a PHY).</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RoleUpdate.data_role">
+<td><h3 id="RoleUpdate.data_role" class="add-link hide-from-toc">1</h3></td>
+            <td><code>data_role</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.usb.connector/'>fuchsia.hardware.usb.connector</a>/<a class='link' href='../fuchsia.hardware.usb.connector/#DataRole'>DataRole</a></code>
+            </td>
+            <td><p>The active USB data role applied by the hardware driver.</p>
+<p>Always set by the server.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
@@ -195,11 +260,54 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### RoleWatcher_WatchRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RoleWatcher_WatchRole_Result data-text="RoleWatcher_WatchRole_Result"}
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=39)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RoleWatcher_WatchRole_Result.response">
+<td><h3 id="RoleWatcher_WatchRole_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RoleUpdate'>RoleUpdate</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleWatcher_WatchRole_Result.err">
+<td><h3 id="RoleWatcher_WatchRole_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RoleWatcher_WatchRole_Result.framework_err">
+<td><h3 id="RoleWatcher_WatchRole_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 
 ## **SERVICES**
 
+### RoleService {#RoleService data-text="RoleService"}
+
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=48)*
+<table>
+    <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
+        <tr id="watcher">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=50">watcher</a></td>
+            <td>
+                <code>fuchsia.hardware.usb.policy/RoleWatcher</code>
+            </td>
+            <td>Channel</td>
+        </tr>
+</table>
 ### Service {#Service data-text="Service"}
 
 *Defined in [fuchsia.hardware.usb.policy/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/controller.fidl;l=48)*
