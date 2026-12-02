@@ -84,6 +84,33 @@ does not support the requested power mode.</li>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 
+### GetLastVsync {#VsyncSource.GetLastVsync}
+
+<p>Returns the most recently known VSync timestamp and estimated VSync
+period, regardless of whether <code>OnVsync</code> notifications are currently
+enabled.</p>
+<p>Returns <code>ZX_ERR_UNAVAILABLE</code> if no display is attached or no VSync has
+been observed yet.</p>
+
+
+
+#### Request {#VsyncSource.GetLastVsync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#VsyncSource.GetLastVsync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#VsyncSource_GetLastVsync_Result'>VsyncSource_GetLastVsync_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### OnVsync {#VsyncSource.OnVsync}
 
 <p>Notifies the client that a vsync event has occurred.</p>
@@ -187,6 +214,35 @@ display after idle periods or cadence transitions.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
             </td>
             <td><p>Maps to <a class='link' href='../fuchsia.hardware.display.types/'>fuchsia.hardware.display.types</a>/<a class='link' href='../fuchsia.hardware.display.types/#NotifyExpectedPresentConfig.timeout'>NotifyExpectedPresentConfig.timeout</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VsyncSource_GetLastVsync_Response  {#VsyncSource_GetLastVsync_Response data-text="VsyncSource_GetLastVsync_Response"}
+*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=36)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VsyncSource_GetLastVsync_Response.timestamp">
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantMono'>InstantMono</a></code>
+            </td>
+            <td><p>The monotonic time when the most recent VSync occurred.</p>
+<p>Guaranteed to be non-negative (<code>&gt;= 0</code>).</p>
+</td>
+            <td>No default</td>
+        </tr>
+        <tr id="VsyncSource_GetLastVsync_Response.vsync_period">
+            <td><code>vsync_period</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#DurationMono'>DurationMono</a></code>
+            </td>
+            <td><p>The display's current estimated VSync period, initialized from the
+display's configured refresh rate and smoothed over a sliding
+window of recent observed VSync intervals.</p>
+<p>Guaranteed to be strictly positive (<code>&gt; 0</code>).</p>
 </td>
             <td>No default</td>
         </tr>
@@ -397,6 +453,28 @@ surfaced on <a class='link' href='#Metrics.vsync_period'>Metrics.vsync_period</a
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### VsyncSource_GetLastVsync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VsyncSource_GetLastVsync_Result data-text="VsyncSource_GetLastVsync_Result"}
+*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=36)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="VsyncSource_GetLastVsync_Result.response">
+<td><h3 id="VsyncSource_GetLastVsync_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#VsyncSource_GetLastVsync_Response'>VsyncSource_GetLastVsync_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="VsyncSource_GetLastVsync_Result.err">
+<td><h3 id="VsyncSource_GetLastVsync_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
             </td>
             <td></td>
         </tr>
