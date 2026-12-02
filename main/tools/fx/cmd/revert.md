@@ -1,6 +1,6 @@
 # fx revert
 
-Generate a pure revert for a submitted Gerrit CL
+Generate a stack of pure reverts for a submitted Gerrit CL
 
 ~~~~none
 usage: fx revert [--help]
