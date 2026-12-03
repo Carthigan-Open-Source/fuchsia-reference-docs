@@ -17286,7 +17286,7 @@ Serve a package archive to a target device
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx repository serve-archive [-r <repository>] [--address <address>] [--alias <alias...>] [--tunnel-addr <tunnel-addr>] [--no-device] archive
+Usage:  ffx repository serve-archive [-r <repository>] [--address <address>] [--alias <alias...>] [--tunnel-addr <tunnel-addr>] [--no-device] [--delivery-blob-type <delivery-blob-type>] archive
 
 ```
 
@@ -17298,6 +17298,7 @@ __Options__ | &nbsp;
 | <nobr>--alias</nobr> | set up a rewrite rule mapping each `alias` host to the repository identified by `name`.
 | <nobr>--tunnel-addr</nobr> | the address used to listen on target-side when tunneling is used.
 | <nobr>--no-device</nobr> | if true, will not register repositories to device. Default is `false`.
+| <nobr>--delivery-blob-type</nobr> | the type of delivery blob to generate.
 
 
 __Positional Arguments__ | &nbsp;
