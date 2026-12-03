@@ -178,6 +178,8 @@ events, and allow subsequent <code>ConnectToEndpoint</code> calls to succeed.</p
 <li><code>ZX_ERR_ALREADY_BOUND</code> if the endpoint is already connected to another active
 channel.</li>
 <li><code>ZX_ERR_BAD_STATE</code> if called before <code>SetInterface</code>.</li>
+<li><code>ZX_ERR_CANCELED</code> if canceled by a concurrent <code>DisconnectEndpoint</code> or driver teardown
+while waiting for hardware idle.</li>
 </ul>
 </li>
 </ul>
@@ -255,6 +257,54 @@ with <code>ZX_ERR_CANCELED</code>.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#UsbDci_DisableEndpoint_Result'>UsbDci_DisableEndpoint_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DisconnectEndpoint {#UsbDci.DisconnectEndpoint}
+
+<p>Disconnect any active <a class='link' href='../fuchsia.hardware.usb.endpoint/'>fuchsia.hardware.usb.endpoint</a>/<a class='link' href='../fuchsia.hardware.usb.endpoint/#Endpoint'>Endpoint</a> channel bound to
+<code>ep_address</code>, cancel and drain in-flight DMA transfers, and unpin deferred VMOs
+once the endpoint is idle.</p>
+<p>Any active <code>Endpoint</code> channel is closed with a <code>ZX_ERR_CANCELED</code> epitaph without
+guaranteeing delivery of final <code>OnCompletion</code> events for canceled in-flight transfers.
+Clients must treat channel closure as canceling all outstanding requests.</p>
+<p>Returns <code>ZX_OK</code> if no endpoint channel is currently bound (idempotent), once any
+in-flight transfer cancellation has drained. If hardware fails to halt or DMA quiescence
+is uncertain, <code>DisconnectEndpoint</code> still closes the channel and returns <code>ZX_OK</code> while
+keeping deferred VMOs pinned until the next controller reset or power-down.</p>
+<ul>
+<li>error:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if <code>ep_address</code> is not a valid user endpoint address.</li>
+<li><code>ZX_ERR_CANCELED</code> if the driver stops while waiting for hardware idle.</li>
+</ul>
+</li>
+</ul>
+
+
+
+#### Request {#UsbDci.DisconnectEndpoint_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>ep_address</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#UsbDci.DisconnectEndpoint_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#UsbDci_DisconnectEndpoint_Result'>UsbDci_DisconnectEndpoint_Result</a></code>
             </td>
         </tr>
 </table>
@@ -555,7 +605,7 @@ deasserted) and endpoints are disabled in hardware.</p>
 </table>
 
 ## UsbDciInterface {#UsbDciInterface}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=320)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=342)*
 <p>Interface for parent (typically DCI driver) to call into its child (currently <code>usb-peripheral</code>
 driver). Use <a class='link' href='#UsbDci.SetInterface'>UsbDci.SetInterface</a> to bind the client end in the parent driver.</p>
 
@@ -707,7 +757,7 @@ driver typically logs these errors but takes no further action.</li>
 ## **STRUCTS**
 
 ### UsbDciInterface_Control_Response  {#UsbDciInterface_Control_Response data-text="UsbDciInterface_Control_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=345)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=367)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -722,17 +772,17 @@ driver typically logs these errors but takes no further action.</li>
 </table>
 
 ### UsbDciInterface_SetConnected_Response  {#UsbDciInterface_SetConnected_Response data-text="UsbDciInterface_SetConnected_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=362)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=384)*
 
 &lt;EMPTY&gt;
 
 ### UsbDciInterface_SetSpeed_Response  {#UsbDciInterface_SetSpeed_Response data-text="UsbDciInterface_SetSpeed_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=377)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=399)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_AllocEndpoint_Response  {#UsbDci_AllocEndpoint_Response data-text="UsbDci_AllocEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=296)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=318)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -747,42 +797,47 @@ driver typically logs these errors but takes no further action.</li>
 </table>
 
 ### UsbDci_CancelAll_Response  {#UsbDci_CancelAll_Response data-text="UsbDci_CancelAll_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=260)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=282)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_ConfigureEndpoint_Response  {#UsbDci_ConfigureEndpoint_Response data-text="UsbDci_ConfigureEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=191)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=213)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_ConnectToEndpoint_Response  {#UsbDci_ConnectToEndpoint_Response data-text="UsbDci_ConnectToEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=107)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=109)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_DisableEndpoint_Response  {#UsbDci_DisableEndpoint_Response data-text="UsbDci_DisableEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=207)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=229)*
+
+&lt;EMPTY&gt;
+
+### UsbDci_DisconnectEndpoint_Response  {#UsbDci_DisconnectEndpoint_Response data-text="UsbDci_DisconnectEndpoint_Response"}
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=129)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_EndpointClearStall_Response  {#UsbDci_EndpointClearStall_Response data-text="UsbDci_EndpointClearStall_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=245)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=267)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_EndpointSetStall_Response  {#UsbDci_EndpointSetStall_Response data-text="UsbDci_EndpointSetStall_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=226)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=248)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_FreeEndpoint_Response  {#UsbDci_FreeEndpoint_Response data-text="UsbDci_FreeEndpoint_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=312)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=334)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_GetHardwareInfo_Response  {#UsbDci_GetHardwareInfo_Response data-text="UsbDci_GetHardwareInfo_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=273)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=295)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -797,17 +852,17 @@ driver typically logs these errors but takes no further action.</li>
 </table>
 
 ### UsbDci_SetInterface_Response  {#UsbDci_SetInterface_Response data-text="UsbDci_SetInterface_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=152)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_StartController_Response  {#UsbDci_StartController_Response data-text="UsbDci_StartController_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=151)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=173)*
 
 &lt;EMPTY&gt;
 
 ### UsbDci_StopController_Response  {#UsbDci_StopController_Response data-text="UsbDci_StopController_Response"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=167)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=189)*
 
 &lt;EMPTY&gt;
 
@@ -963,7 +1018,7 @@ type-specific hardware limits.</p>
 ## **UNIONS**
 
 ### UsbDciInterface_Control_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_Control_Result data-text="UsbDciInterface_Control_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=345)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=367)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_Control_Result.response">
@@ -993,7 +1048,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDciInterface_SetConnected_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetConnected_Result data-text="UsbDciInterface_SetConnected_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=362)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=384)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetConnected_Result.response">
@@ -1023,7 +1078,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDciInterface_SetSpeed_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDciInterface_SetSpeed_Result data-text="UsbDciInterface_SetSpeed_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=377)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=399)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDciInterface_SetSpeed_Result.response">
@@ -1053,7 +1108,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_AllocEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_AllocEndpoint_Result data-text="UsbDci_AllocEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=296)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=318)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_AllocEndpoint_Result.response">
@@ -1083,7 +1138,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_CancelAll_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_CancelAll_Result data-text="UsbDci_CancelAll_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=260)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=282)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_CancelAll_Result.response">
@@ -1113,7 +1168,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_ConfigureEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_ConfigureEndpoint_Result data-text="UsbDci_ConfigureEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=191)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=213)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_ConfigureEndpoint_Result.response">
@@ -1143,7 +1198,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_ConnectToEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_ConnectToEndpoint_Result data-text="UsbDci_ConnectToEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=107)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_ConnectToEndpoint_Result.response">
@@ -1173,7 +1228,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_DisableEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_DisableEndpoint_Result data-text="UsbDci_DisableEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=207)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=229)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_DisableEndpoint_Result.response">
@@ -1202,8 +1257,38 @@ type-specific hardware limits.</p>
         </tr>
 </table>
 
+### UsbDci_DisconnectEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_DisconnectEndpoint_Result data-text="UsbDci_DisconnectEndpoint_Result"}
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=129)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="UsbDci_DisconnectEndpoint_Result.response">
+<td><h3 id="UsbDci_DisconnectEndpoint_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#UsbDci_DisconnectEndpoint_Response'>UsbDci_DisconnectEndpoint_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="UsbDci_DisconnectEndpoint_Result.err">
+<td><h3 id="UsbDci_DisconnectEndpoint_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="UsbDci_DisconnectEndpoint_Result.framework_err">
+<td><h3 id="UsbDci_DisconnectEndpoint_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### UsbDci_EndpointClearStall_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_EndpointClearStall_Result data-text="UsbDci_EndpointClearStall_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=245)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=267)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_EndpointClearStall_Result.response">
@@ -1233,7 +1318,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_EndpointSetStall_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_EndpointSetStall_Result data-text="UsbDci_EndpointSetStall_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=226)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=248)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_EndpointSetStall_Result.response">
@@ -1263,7 +1348,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_FreeEndpoint_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_FreeEndpoint_Result data-text="UsbDci_FreeEndpoint_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=312)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=334)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_FreeEndpoint_Result.response">
@@ -1293,7 +1378,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_GetHardwareInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_GetHardwareInfo_Result data-text="UsbDci_GetHardwareInfo_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=273)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=295)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_GetHardwareInfo_Result.response">
@@ -1323,7 +1408,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_SetInterface_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_SetInterface_Result data-text="UsbDci_SetInterface_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=130)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=152)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_SetInterface_Result.response">
@@ -1353,7 +1438,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_StartController_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_StartController_Result data-text="UsbDci_StartController_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=151)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=173)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_StartController_Result.response">
@@ -1383,7 +1468,7 @@ type-specific hardware limits.</p>
 </table>
 
 ### UsbDci_StopController_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsbDci_StopController_Result data-text="UsbDci_StopController_Result"}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=167)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=189)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UsbDci_StopController_Result.response">
@@ -1419,7 +1504,7 @@ type-specific hardware limits.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_CONTROL_REQUEST_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=316">MAX_CONTROL_REQUEST_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=338">MAX_CONTROL_REQUEST_LEN</a></td>
                 <td>
                     <code>65508</code>
                 </td>
@@ -1448,11 +1533,11 @@ type-specific hardware limits.</p>
 
 ### UsbDciService {#UsbDciService data-text="UsbDciService"}
 
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=381)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=403)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=382">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.dci/usb-dci.fidl;l=404">device</a></td>
             <td>
                 <code>fuchsia.hardware.usb.dci/UsbDci</code>
             </td>
