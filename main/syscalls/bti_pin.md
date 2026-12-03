@@ -125,6 +125,17 @@ or *size* is not page-aligned.
 
 `ZX_ERR_OUT_OF_RANGE` `offset + size` is out of the bounds of *vmo*.
 
+`ZX_ERR_BAD_STATE`  The BTI is in its fault/quarantine state.
+
+`ZX_ERR_NOT_FOUND`  For `ZX_IOMMU_TYPE_ARM_SMMU` in enforced mode, the
+BTI's device address space has no free range large enough for the pin.
+
+`ZX_ERR_NOT_SUPPORTED`  For `ZX_IOMMU_TYPE_ARM_SMMU` in enforced mode,
+execute-only permissions (neither `ZX_BTI_PERM_READ` nor
+`ZX_BTI_PERM_WRITE`) were requested on an SMMUv3 that cannot force
+unprivileged access, or a pinned physical page address exceeds the 48-bit
+stage-1 output address limit.
+
 `ZX_ERR_UNAVAILABLE` (Temporary) At least one page in the requested range
 could not be pinned at this time.
 
