@@ -17259,7 +17259,7 @@ __Options__ | &nbsp;
 | <nobr>--clean</nobr> | clean the repository so only new publications remain
 | <nobr>--depfile</nobr> | produce a depfile file
 | <nobr>--copy-mode</nobr> | mode used to copy blobs to repository. Either 'copy', 'copy-overwrite', or 'hard-link' (default 'copy').
-| <nobr>--delivery-blob-type</nobr> | the type of delivery blob to generate (default: type 1)
+| <nobr>--delivery-blob-type</nobr> | the type of delivery blob to generate
 | <nobr>--delivery-blob-config</nobr> | path to a JSON file specifying the delivery blob type to generate (overrides --delivery-blob-type)
 | <nobr>--watch</nobr> | republish packages on file change
 | <nobr>--ignore-missing-packages</nobr> | ignore if package paths do not exist
