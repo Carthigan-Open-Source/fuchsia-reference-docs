@@ -4,6 +4,17 @@ Platform configuration options for the starnix area.
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="vendor_driver_services">
+            <td><code>vendor_driver_services</code></td>
+            <td><code>vector</code></td>
+            <td>Optional list of FIDL service capability names exposed by board/product drivers (from
+`#boot-drivers`, `#base-drivers`, and `#full-drivers` on eng builds) to merge into the
+`starnix-vendor-driver-services` dictionary and route to Starnix kernels.
+
+Custom `starnix_kernel` manifests can then `use` these services via
+`from: "parent/starnix-vendor-driver-services"` without modifying public `.cml` manifests.</td>
+            <td></td>
+        </tr>
         <tr id="socket_mark">
             <td><code>socket_mark</code></td>
             <td><code><a class='link' href="../SocketMarkTreatment">SocketMarkTreatment</code></td>
