@@ -362,7 +362,7 @@ mode more restrictive than the one requested.</li>
 </table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=125)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=129)*
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -929,7 +929,7 @@ lease.</p>
 </table>
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=73)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=74)*
 <p>Provides a way to receive updates on port status changes.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -944,7 +944,9 @@ the last one that was returned through this <code>StatusWatcher</code>.</p>
 <code>WatchStatus</code> may return a queued status change, depending on how many
 status changed happened since the last call to <code>WatchStatus</code>.</p>
 <ul>
-<li>response <code>device_status</code> the most recent port status.</li>
+<li>response <code>port_status</code> the most recent port status.</li>
+<li>response <code>wake_lease</code> an optional wake lease to prevent system
+suspension while the status change is processed.</li>
 </ul>
 
 
@@ -962,6 +964,12 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
             <td><code>port_status</code></td>
             <td>
                 <code><a class='link' href='#PortStatus'>PortStatus</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>wake_lease</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#LeaseToken'>LeaseToken</a></code>
             </td>
         </tr>
 </table>
@@ -1076,7 +1084,7 @@ allowed.</p>
 </table>
 
 ### PortId  {#PortId data-text="PortId"}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=25)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=26)*
 <p>A device port identifier.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1177,7 +1185,7 @@ any multicast frames.</p>
 ### PortClass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PortClass data-text="PortClass"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=41)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=42)*
 <p>Network port class.</p>
 <p><em>Note</em>: Device implementers are encouraged to propose additions to this
 enumeration to avoid using ill-fitting variants if there's not a good match
@@ -1465,7 +1473,7 @@ needed to be able to store frame metadata.</p>
 ### PortBaseInfo  {#PortBaseInfo data-text="PortBaseInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=92)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=96)*
 <p>Port base info.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1513,7 +1521,7 @@ not any "raw" Ethernet frame.</p>
 ### PortGetCountersResponse  {#PortGetCountersResponse data-text="PortGetCountersResponse"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=173)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=177)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1558,7 +1566,7 @@ not any "raw" Ethernet frame.</p>
 ### PortInfo  {#PortInfo data-text="PortInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=116)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=120)*
 <p>Logical port information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1586,7 +1594,7 @@ not any "raw" Ethernet frame.</p>
 ### PortStatus  {#PortStatus data-text="PortStatus"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=61)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=62)*
 <p>Dynamic port information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1957,7 +1965,7 @@ receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
 ### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusFlags data-text="StatusFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=53)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=54)*
 <p>Port status bits, reported in <a class='link' href='#PortStatus.flags'>PortStatus.flags</a>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -2085,7 +2093,7 @@ define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSu
 </td>
         </tr>
         <tr id="MAX_PORTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=16">MAX_PORTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=17">MAX_PORTS</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -2105,7 +2113,7 @@ define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSu
 </td>
         </tr>
         <tr id="MAX_STATUS_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=12">MAX_STATUS_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=13">MAX_STATUS_BUFFER</a></td>
                 <td>
                     <code>50</code>
                 </td>
@@ -2122,7 +2130,7 @@ define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSu
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="BasePortId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=21">BasePortId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=22">BasePortId</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>The base identifier of a port within a device. Always less than
