@@ -30,6 +30,18 @@ https://fxbug.dev/515805843</td>
             <td></td>
             <td></td>
         </tr>
+        <tr id="kernel_url">
+            <td><code>kernel_url</code></td>
+            <td><code>\[string]</code></td>
+            <td>Optional absolute `fuchsia-pkg://` component URL of the `starnix_kernel` component
+launched by `starnix_runner`.
+
+When omitted, `starnix_runner` launches its default subpackaged kernel
+(`"starnix_kernel#meta/starnix_kernel.cm"`). Products can override this with a
+product-provided `fuchsia-pkg://` component URL (for example, a vendor-specific
+`starnix_kernel` package) without replacing `starnix_runner`.</td>
+            <td></td>
+        </tr>
         <tr id="enabled">
             <td><code>enabled</code></td>
             <td><code>bool</code></td>
