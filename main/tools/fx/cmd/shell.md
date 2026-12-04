@@ -3,16 +3,16 @@
 start a remote interactive shell in the target device
 
 ~~~~none
-usage: fx shell [-h|--help] [--check | [<ssh flags>] <command>]
+usage: fx shell [-h|--help] [--check | [<command>...]]
 
-Creates an SSH connection with a device and executes a command.
+Opens a developer shell on the target device or executes a command via
+`ffx target shell`.
 
 Arguments:
   -h|--help    Print out this message.
   --check      Diagnose SSH keys and show relevant information about SSH keys
                and the target device and exit.
-  <ssh flags>  Flags and command are passed to SSH as is. Consult SSH help
-               for a list of available flags.
+  <command>    Command and arguments to pass to the target shell.
 
 ~~~~
 
