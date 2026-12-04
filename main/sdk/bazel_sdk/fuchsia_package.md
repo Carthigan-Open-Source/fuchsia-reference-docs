@@ -44,6 +44,7 @@ fuchsia_package(
 | resources | A list of additional resources to add to this package. These<br>resources will not have debug symbols stripped. | `[]` |
 | tools | Additional tools that should be added to this package. | `[]` |
 | subpackages | Additional subpackages that should be added to this package. | `[]` |
+| renamed_subpackages | Map of subpackage name to subpackage target to add to this package. | `{}` |
 | tags | Standard meaning. | `[]` |
 | testonly | Standard meaning. | `None` |
 | visibility | Standard meaning. | `None` |

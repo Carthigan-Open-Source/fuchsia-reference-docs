@@ -19,6 +19,7 @@ Defines test variants of fuchsia_package.
 | test_components | A list of components to add to this package. | `[]` |
 | resources | A list of additional resources to add to this package. | `[]` |
 | subpackages | Additional subpackages that should be added to this package. | `[]` |
+| renamed_subpackages | Map of subpackage name to subpackage target to add to this package. | `{}` |
 | test_realm | An optional name for the test realm. | `None` |
 | tags | Standard meaning. | `[]` |
 | visibility | Standard meaning. | `None` |
