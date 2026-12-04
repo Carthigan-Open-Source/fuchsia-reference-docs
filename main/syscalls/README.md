@@ -268,6 +268,8 @@
 * [interrupt_trigger](interrupt_trigger.md) - Triggers a virtual interrupt object.
 * [interrupt_wait](interrupt_wait.md) - Wait for an interrupt.
 * [iommu_create](iommu_create.md) - Create a new IOMMU object in the kernel.
+* [iommu_resume](iommu_resume.md) - Re-initialize an IOMMU instance after power-on and resume kernel access to
+* [iommu_suspend](iommu_suspend.md) - Prepare an IOMMU instance for power-off and suspend kernel access to its
 * [ioports_release](ioports_release.md) - TODO(https://fxbug.dev/42108078)
 * [ioports_request](ioports_request.md) - TODO(https://fxbug.dev/42108078)
 * [pmt_unpin](pmt_unpin.md) - Unpin pages and revoke device access to them.

@@ -47,7 +47,7 @@ Upon success a handle for the new BTI is returned.  This handle will have rights
 
 ## Rights
 
-*iommu* must be of type `ZX_OBJ_TYPE_IOMMU` and have `ZX_RIGHT_NONE`.
+*iommu* must be of type `ZX_OBJ_TYPE_IOMMU` and have `ZX_RIGHT_OP_CHILDREN`.
 
 ## Return value
 
