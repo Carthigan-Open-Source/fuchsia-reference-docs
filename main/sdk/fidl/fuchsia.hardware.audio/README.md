@@ -961,7 +961,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 </table>
 
 ## PacketStreamControl {#PacketStreamControl}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=145)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=148)*
 <p>Control protocol for establishing and managing the packet stream.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -1192,7 +1192,15 @@ and/or registered (if <code>CLIENT_OWNED</code> was specified). This is not appl
 
 #### Request {#PacketStreamControl.Start_Request}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamControlStartRequest'>PacketStreamControlStartRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 #### Response {#PacketStreamControl.Start_Response}
@@ -1233,7 +1241,15 @@ arrive at the client after <code>Stop</code> has returned.</li>
 
 #### Request {#PacketStreamControl.Stop_Request}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamControlStopRequest'>PacketStreamControlStopRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 #### Response {#PacketStreamControl.Stop_Response}
@@ -1275,7 +1291,7 @@ not stopped.</p>
 </table>
 
 ## PacketStreamSink {#PacketStreamSink}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=277)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=309)*
 <p>The protocol for streaming packet-based audio data.
 This protocol functions as a data sink. The "server" of this protocol consumes packets,
 and the "client" produces packets.</p>
@@ -1289,10 +1305,59 @@ calls <code>PutPacket</code>.</li>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
+### Drain {#PacketStreamSink.Drain}
+
+<p>Waits until all packets submitted via <code>PutPacket</code> before this call have been decoded
+and exited this <code>PACKET_STREAM</code> element (end of stream).</p>
+<p>Only used for output streams, where the driver serves <code>PacketStreamSink</code>. For input
+streams the client serves it; the driver doesn't call this method, and the client
+replies <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+<p>The reply is sent once the last of those packets has been decoded and exited this
+<code>PACKET_STREAM</code> element (this does not assert that audio has passed through downstream
+signalprocessing elements or been acoustically emitted to a listener), or right away
+if none are left. Packets submitted after <code>Drain</code> are processed normally and are not
+waited on, and the stream stays started after the reply.</p>
+<p><code>PacketStreamControl.Stop</code> doesn't cancel a pending <code>Drain</code>. Like pending <code>PutPacket</code>
+requests, it waits for <code>Start</code> and completes once those packets have exited the element.
+Behavior when called before <code>PacketStreamControl.Start</code>, while stopped, or concurrently
+with another in-flight <code>Drain</code> is unspecified; clients should not rely on it.</p>
+<p>Returns <code>ZX_ERR_CANCELED</code> if <code>FlushPackets</code> is called before all of those packets have
+exited this element.
+Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the server does not support draining.</p>
+
+
+
+#### Request {#PacketStreamSink.Drain_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamSinkDrainRequest'>PacketStreamSinkDrainRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#PacketStreamSink.Drain_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamSink_Drain_Result'>PacketStreamSink_Drain_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### FlushPackets {#PacketStreamSink.FlushPackets}
 
 <p>Flushes all packets currently pending without processing them.
-This call waits until all pending packets are completed or canceled.</p>
+This call resets any internal state for decoders, waits until all pending
+packets are completed or canceled, and cancels any in-flight <code>Drain</code>
+call with <code>ZX_ERR_CANCELED</code>.</p>
 <p>Note: A packet may be partially processed (e.g. if it contains multiple
 audio frames, or if the data does not align with encoded frame boundaries)
 before it is canceled.</p>
@@ -1301,7 +1366,15 @@ before it is canceled.</p>
 
 #### Request {#PacketStreamSink.FlushPackets_Request}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamSinkFlushPacketsRequest'>PacketStreamSinkFlushPacketsRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 #### Response {#PacketStreamSink.FlushPackets_Response}
@@ -1316,6 +1389,37 @@ before it is canceled.</p>
         </tr>
 </table>
 
+### GetPosition {#PacketStreamSink.GetPosition}
+
+<p>Retrieves the current outgoing-edge position of the stream.</p>
+<p>Only used for output streams, where the driver serves <code>PacketStreamSink</code>. For input
+streams the client serves it; the driver doesn't call this method, and the client
+replies <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+<p>See <code>PacketStreamPosition</code> for the meaning of <code>frame_position</code>, <code>timestamp</code>, and
+<code>frame_rate</code>.</p>
+<p>Behavior when called before <code>PacketStreamControl.Start</code> or while stopped is
+unspecified; clients should not rely on it.</p>
+<p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the server cannot report a position.</p>
+
+
+
+#### Request {#PacketStreamSink.GetPosition_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#PacketStreamSink.GetPosition_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamSink_GetPosition_Result'>PacketStreamSink_GetPosition_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### PutPacket {#PacketStreamSink.PutPacket}
 
 <p>Submits a packet to be processed by the server.</p>
@@ -1323,7 +1427,9 @@ before it is canceled.</p>
 Packets are processed in the order they were submitted. This call
 blocks until the payload is processed. When this call returns, the
 buffer region is guaranteed to be available for reuse.</p>
-<p>Returns <code>ZX_ERR_BAD_STATE</code> if the stream is not started or configured.
+<p>Returns <code>ZX_ERR_BAD_STATE</code> if the stream is not configured. Behavior when called
+before <code>PacketStreamControl.Start</code> is currently unspecified and may return
+<code>ZX_ERR_BAD_STATE</code>; clients should not rely on it.
 Returns <code>ZX_ERR_CANCELED</code> if <code>FlushPackets</code> was called.
 Returns <code>ZX_ERR_INVALID_ARGS</code> if the packet is invalid. This includes:</p>
 <ul>
@@ -2220,7 +2326,7 @@ For more detailed information see
 </table>
 
 ### PacketStreamControl_AllocateVmos_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamControl_AllocateVmos_Response data-text="PacketStreamControl_AllocateVmos_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=163)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=166)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2235,12 +2341,12 @@ For more detailed information see
 </table>
 
 ### PacketStreamControl_DeallocateVmos_Response  {#PacketStreamControl_DeallocateVmos_Response data-text="PacketStreamControl_DeallocateVmos_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=172)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=175)*
 
 &lt;EMPTY&gt;
 
 ### PacketStreamControl_GetProperties_Response  {#PacketStreamControl_GetProperties_Response data-text="PacketStreamControl_GetProperties_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=147)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=150)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -2255,32 +2361,17 @@ For more detailed information see
 </table>
 
 ### PacketStreamControl_RegisterVmos_Response  {#PacketStreamControl_RegisterVmos_Response data-text="PacketStreamControl_RegisterVmos_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=186)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=189)*
 
 &lt;EMPTY&gt;
 
 ### PacketStreamControl_SetPacketStreamSink_Response  {#PacketStreamControl_SetPacketStreamSink_Response data-text="PacketStreamControl_SetPacketStreamSink_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=234)*
-
-&lt;EMPTY&gt;
-
-### PacketStreamControl_Start_Response  {#PacketStreamControl_Start_Response data-text="PacketStreamControl_Start_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=243)*
-
-&lt;EMPTY&gt;
-
-### PacketStreamControl_Stop_Response  {#PacketStreamControl_Stop_Response data-text="PacketStreamControl_Stop_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=264)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=237)*
 
 &lt;EMPTY&gt;
 
 ### PacketStreamControl_UnregisterVmos_Response  {#PacketStreamControl_UnregisterVmos_Response data-text="PacketStreamControl_UnregisterVmos_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=193)*
-
-&lt;EMPTY&gt;
-
-### PacketStreamSink_FlushPackets_Response  {#PacketStreamSink_FlushPackets_Response data-text="PacketStreamSink_FlushPackets_Response"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=318)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=196)*
 
 &lt;EMPTY&gt;
 
@@ -2626,6 +2717,12 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td></td>
         </tr>
+        <tr id="EncodingType.MP3">
+<td><h3 id="EncodingType.MP3" class="add-link hide-from-toc">MP3</h3></td>
+            <td><code>3</code></td>
+            <td><p>MPEG-1/2 Audio Layer III.</p>
+</td>
+        </tr>
 </table>
 
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
@@ -2740,7 +2837,7 @@ A UniqueId for these devices consists of the enum value followed by (UNIQUE_ID_S
 ### AllocateVmosConfig  {#AllocateVmosConfig data-text="AllocateVmosConfig"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=61)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=64)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -3149,7 +3246,7 @@ buffering needed to copy data in and out of the ring buffer, which is contained 
 ### Encoding  {#Encoding data-text="Encoding"}
 
 
-*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=73)*
+*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=75)*
 <p>Format specification for an encoded audio stream.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -3281,7 +3378,7 @@ hardware via a GPIO or control over the power subsystem.</p>
 ### PacketStreamControlSetPacketStreamSinkRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamControlSetPacketStreamSinkRequest data-text="PacketStreamControlSetPacketStreamSinkRequest"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=232)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=235)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3295,10 +3392,28 @@ hardware via a GPIO or control over the power subsystem.</p>
         </tr>
 </table>
 
+### PacketStreamControlStartRequest  {#PacketStreamControlStartRequest data-text="PacketStreamControlStartRequest"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=247)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### PacketStreamControlStopRequest  {#PacketStreamControlStopRequest data-text="PacketStreamControlStopRequest"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=269)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
 ### PacketStreamControl_GetPacketStreamSink_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamControl_GetPacketStreamSink_Response data-text="PacketStreamControl_GetPacketStreamSink_Response"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=211)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=214)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3309,6 +3424,71 @@ hardware via a GPIO or control over the power subsystem.</p>
                 <code>client_end:<a class='link' href='#PacketStreamSink'>PacketStreamSink</a></code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### PacketStreamControl_Start_Response  {#PacketStreamControl_Start_Response data-text="PacketStreamControl_Start_Response"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=247)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### PacketStreamControl_Stop_Response  {#PacketStreamControl_Stop_Response data-text="PacketStreamControl_Stop_Response"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=269)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### PacketStreamPosition  {#PacketStreamPosition data-text="PacketStreamPosition"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=274)*
+<p>The outgoing-edge position of a packet-stream, returned by <code>PacketStreamSink.GetPosition</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PacketStreamPosition.frame_position">
+<td><h3 id="PacketStreamPosition.frame_position" class="add-link hide-from-toc">1</h3></td>
+            <td><code>frame_position</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The frame position at the PacketStream's outgoing edge, counted at <code>frame_rate</code>.
+This reflects frames decoded and exiting this <code>PACKET_STREAM</code> element and makes no
+assertion about downstream signalprocessing delays or when the audio is acoustically
+emitted to a listener. This position never decreases.</p>
+<p>Required.</p>
+</td>
+        </tr>
+        <tr id="PacketStreamPosition.timestamp">
+<td><h3 id="PacketStreamPosition.timestamp" class="add-link hide-from-toc">2</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Time'>Time</a></code>
+            </td>
+            <td><p>The monotonic time at which the sample represented by <code>frame_position</code> was at the
+outgoing edge of this PacketStream element.</p>
+<p>Required.</p>
+</td>
+        </tr>
+        <tr id="PacketStreamPosition.frame_rate">
+<td><h3 id="PacketStreamPosition.frame_rate" class="add-link hide-from-toc">3</h3></td>
+            <td><code>frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The frame rate, in frames per second, at which <code>frame_position</code> is counted. This is
+the decoded rate of the stream, which can differ from <code>Encoding.decoded_frame_rate</code>
+since that field is only a hint.</p>
+<p>Required.</p>
+</td>
         </tr>
 </table>
 
@@ -3347,10 +3527,28 @@ Synchronization (e.g., fences) is still required to order reads and writes.</p>
         </tr>
 </table>
 
+### PacketStreamSinkDrainRequest  {#PacketStreamSinkDrainRequest data-text="PacketStreamSinkDrainRequest"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=396)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### PacketStreamSinkFlushPacketsRequest  {#PacketStreamSinkFlushPacketsRequest data-text="PacketStreamSinkFlushPacketsRequest"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=355)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
 ### PacketStreamSinkPutPacketRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamSinkPutPacketRequest data-text="PacketStreamSinkPutPacketRequest"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=297)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=331)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3366,10 +3564,28 @@ Synchronization (e.g., fences) is still required to order reads and writes.</p>
         </tr>
 </table>
 
+### PacketStreamSink_Drain_Response  {#PacketStreamSink_Drain_Response data-text="PacketStreamSink_Drain_Response"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=396)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### PacketStreamSink_FlushPackets_Response  {#PacketStreamSink_FlushPackets_Response data-text="PacketStreamSink_FlushPackets_Response"}
+
+
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=355)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
 ### PacketStreamSink_PutPacket_Response  {#PacketStreamSink_PutPacket_Response data-text="PacketStreamSink_PutPacket_Response"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=305)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=339)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3489,7 +3705,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 ### RegisterVmosConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterVmosConfig data-text="RegisterVmosConfig"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=77)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
@@ -3716,7 +3932,7 @@ notification updates to recover the hardware's clock.</p>
 ### SupportedEncodings  {#SupportedEncodings data-text="SupportedEncodings"}
 
 
-*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=32)*
+*Defined in [fuchsia.hardware.audio/encoding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/encoding.fidl;l=34)*
 <p>Supported formats for encoded audio.</p>
 <p>This table defines a valid set of configurations. All fields are independent, which
 implies a cross-product: any listed <code>channel_set</code> is supported at any listed
@@ -3812,7 +4028,7 @@ Must contain at least one value. Values in this vector must be unique.</p>
 ### VmoInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoInfo data-text="VmoInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=84)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=87)*
 <p>VMO information for registering VMOs. Used in <code>RegisterVmos</code> and <code>AllocateVmos</code> to pair
 a VMO handle with a unique ID.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -3844,7 +4060,7 @@ a VMO handle with a unique ID.</p>
 ### VmoTransfer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoTransfer data-text="VmoTransfer"}
 
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=125)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=128)*
 <p>This describes a VMO section containing audio data.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -4232,7 +4448,7 @@ This is relative to the start of that VMO.</p>
 </table>
 
 ### DataTransfer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataTransfer data-text="DataTransfer"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=112)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=115)*
 <p>Data to be transferred. There are two supported ways data may be conveyed, corresponding to the
 two members of the DataTransfer union:</p>
 <ol>
@@ -4300,7 +4516,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_AllocateVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamControl_AllocateVmos_Result data-text="PacketStreamControl_AllocateVmos_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=163)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=166)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_AllocateVmos_Result.response">
@@ -4330,7 +4546,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_DeallocateVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_DeallocateVmos_Result data-text="PacketStreamControl_DeallocateVmos_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=172)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=175)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_DeallocateVmos_Result.response">
@@ -4360,7 +4576,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_GetPacketStreamSink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketStreamControl_GetPacketStreamSink_Result data-text="PacketStreamControl_GetPacketStreamSink_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=211)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=214)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_GetPacketStreamSink_Result.response">
@@ -4390,7 +4606,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_GetProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_GetProperties_Result data-text="PacketStreamControl_GetProperties_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=147)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=150)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_GetProperties_Result.response">
@@ -4412,7 +4628,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_RegisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_RegisterVmos_Result data-text="PacketStreamControl_RegisterVmos_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=186)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=189)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_RegisterVmos_Result.response">
@@ -4442,7 +4658,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_SetPacketStreamSink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_SetPacketStreamSink_Result data-text="PacketStreamControl_SetPacketStreamSink_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=234)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=237)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_SetPacketStreamSink_Result.response">
@@ -4472,7 +4688,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_Start_Result data-text="PacketStreamControl_Start_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=243)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_Start_Result.response">
@@ -4502,7 +4718,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_Stop_Result data-text="PacketStreamControl_Stop_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=264)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=269)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_Stop_Result.response">
@@ -4532,7 +4748,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 </table>
 
 ### PacketStreamControl_UnregisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamControl_UnregisterVmos_Result data-text="PacketStreamControl_UnregisterVmos_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=193)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=196)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamControl_UnregisterVmos_Result.response">
@@ -4561,8 +4777,38 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
         </tr>
 </table>
 
+### PacketStreamSink_Drain_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamSink_Drain_Result data-text="PacketStreamSink_Drain_Result"}
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=396)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PacketStreamSink_Drain_Result.response">
+<td><h3 id="PacketStreamSink_Drain_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamSink_Drain_Response'>PacketStreamSink_Drain_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PacketStreamSink_Drain_Result.err">
+<td><h3 id="PacketStreamSink_Drain_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PacketStreamSink_Drain_Result.framework_err">
+<td><h3 id="PacketStreamSink_Drain_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PacketStreamSink_FlushPackets_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamSink_FlushPackets_Result data-text="PacketStreamSink_FlushPackets_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=318)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=355)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamSink_FlushPackets_Result.response">
@@ -4591,8 +4837,38 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
         </tr>
 </table>
 
+### PacketStreamSink_GetPosition_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamSink_GetPosition_Result data-text="PacketStreamSink_GetPosition_Result"}
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=372)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PacketStreamSink_GetPosition_Result.response">
+<td><h3 id="PacketStreamSink_GetPosition_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PacketStreamPosition'>PacketStreamPosition</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PacketStreamSink_GetPosition_Result.err">
+<td><h3 id="PacketStreamSink_GetPosition_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="PacketStreamSink_GetPosition_Result.framework_err">
+<td><h3 id="PacketStreamSink_GetPosition_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### PacketStreamSink_PutPacket_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PacketStreamSink_PutPacket_Result data-text="PacketStreamSink_PutPacket_Result"}
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=305)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=339)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PacketStreamSink_PutPacket_Result.response">
@@ -4719,7 +4995,7 @@ Requires <code>PacketStreamProperties.supported_buffer_types</code> to include <
 ### BufferType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferType data-text="BufferType"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=47)*
+*Defined in [fuchsia.hardware.audio/packet_stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=50)*
 <p>Types of buffer ownership/transfer supported by the stream.
 Multiple values can be supported by the driver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -5003,7 +5279,7 @@ values can span the entire uint8 range (0-255).</p>
 </td>
         </tr>
         <tr id="VmoInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=97">VmoInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/packet_stream.fidl;l=100">VmoInfos</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#VMO_VECTOR_MAX'>VMO_VECTOR_MAX</a></code>]</td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
