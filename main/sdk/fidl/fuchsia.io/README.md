@@ -1143,7 +1143,7 @@ the event isn't referencing a particular entry (e.g. for the
 
 
 ## ExtendedAttributeIterator {#ExtendedAttributeIterator}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=609)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=612)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2284,7 +2284,7 @@ successful write of zero bytes.</li>
 </table>
 
 ## Linkable {#Linkable}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=639)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=642)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 18</span></div>
 
 
@@ -2386,7 +2386,7 @@ because <code>LinkInto</code> will not prevent the source from being renamed or 
 </table>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=289)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=333)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 
@@ -3772,7 +3772,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### DirectoryObject  {#DirectoryObject data-text="DirectoryObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=364)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=408)*
 
 &lt;EMPTY&gt;
 
@@ -3800,7 +3800,7 @@ new struct types.</p>
 &lt;EMPTY&gt;
 
 ### ExtendedAttributeIterator_GetNext_Response  {#ExtendedAttributeIterator_GetNext_Response data-text="ExtendedAttributeIterator_GetNext_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=614)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=617)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3823,7 +3823,7 @@ new struct types.</p>
 </table>
 
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=348)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=392)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3928,7 +3928,8 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=409)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=288)*
+<p>Information describing a filesystem and/or volume.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4067,12 +4068,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Linkable_DeprecatedLinkInto_Response  {#Linkable_DeprecatedLinkInto_Response data-text="Linkable_DeprecatedLinkInto_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=674)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=677)*
 
 &lt;EMPTY&gt;
 
 ### Linkable_LinkInto_Response  {#Linkable_LinkInto_Response data-text="Linkable_LinkInto_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=704)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=707)*
 
 &lt;EMPTY&gt;
 
@@ -4100,7 +4101,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_GetFlags_Response  {#Node_GetFlags_Response data-text="Node_GetFlags_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=384)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=428)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4115,7 +4116,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetToken_Response data-text="Node_GetToken_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=492)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=495)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4130,27 +4131,27 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Response  {#Node_RemoveExtendedAttribute_Response data-text="Node_RemoveExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=605)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=608)*
 
 &lt;EMPTY&gt;
 
 ### Node_SetExtendedAttribute_Response  {#Node_SetExtendedAttribute_Response data-text="Node_SetExtendedAttribute_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=594)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=597)*
 
 &lt;EMPTY&gt;
 
 ### Node_SetFlags_Response  {#Node_SetFlags_Response data-text="Node_SetFlags_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=401)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=445)*
 
 &lt;EMPTY&gt;
 
 ### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=538)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=541)*
 
 &lt;EMPTY&gt;
 
 ### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=526)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=529)*
 
 &lt;EMPTY&gt;
 
@@ -4170,12 +4171,12 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Service  {#Service data-text="Service"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=345)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=389)*
 
 &lt;EMPTY&gt;
 
 ### SymlinkObject  {#SymlinkObject data-text="SymlinkObject"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=368)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=412)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4340,7 +4341,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### SetExtendedAttributeMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SetExtendedAttributeMode data-text="SetExtendedAttributeMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=582)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=585)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -4645,7 +4646,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### LinkIntoOptions  {#LinkIntoOptions data-text="LinkIntoOptions"}
 
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=633)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=636)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 
 <table>
@@ -5002,7 +5003,7 @@ target however it chooses.</p>
 </table>
 
 ### ExtendedAttributeIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ExtendedAttributeIterator_GetNext_Result data-text="ExtendedAttributeIterator_GetNext_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=614)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=617)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ExtendedAttributeIterator_GetNext_Result.response">
@@ -5220,7 +5221,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Linkable_DeprecatedLinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_DeprecatedLinkInto_Result data-text="Linkable_DeprecatedLinkInto_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=674)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=677)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Linkable_DeprecatedLinkInto_Result.response">
@@ -5242,7 +5243,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Linkable_LinkInto_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Linkable_LinkInto_Result data-text="Linkable_LinkInto_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=704)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=707)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Linkable_LinkInto_Result.response">
@@ -5272,7 +5273,7 @@ into a vmo buffer.</p>
 </table>
 
 ### NodeInfoDeprecated [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeInfoDeprecated data-text="NodeInfoDeprecated"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=343)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=387)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="NodeInfoDeprecated.service">
@@ -5315,7 +5316,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetAttributes_Result data-text="Node_GetAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=515)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=518)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetAttributes_Result.response">
@@ -5337,7 +5338,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetExtendedAttribute_Result data-text="Node_GetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=564)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=567)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetExtendedAttribute_Result.response">
@@ -5359,7 +5360,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetFlags_Result data-text="Node_GetFlags_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=384)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=428)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetFlags_Result.response">
@@ -5389,7 +5390,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetToken_Result data-text="Node_GetToken_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=492)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=495)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetToken_Result.response">
@@ -5419,7 +5420,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_RemoveExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_RemoveExtendedAttribute_Result data-text="Node_RemoveExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=605)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=608)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_RemoveExtendedAttribute_Result.response">
@@ -5441,7 +5442,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_SetExtendedAttribute_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetExtendedAttribute_Result data-text="Node_SetExtendedAttribute_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=594)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=597)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_SetExtendedAttribute_Result.response">
@@ -5463,7 +5464,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_SetFlags_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_SetFlags_Result data-text="Node_SetFlags_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=401)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=445)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_SetFlags_Result.response">
@@ -5493,7 +5494,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=538)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=541)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_Sync_Result.response">
@@ -5515,7 +5516,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Node_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_UpdateAttributes_Result data-text="Node_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=526)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=529)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_UpdateAttributes_Result.response">
@@ -5559,7 +5560,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=460)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=463)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.node">
@@ -5963,7 +5964,7 @@ block number (<code>FSCRYPT_POLICY_FLAG_IV_INO_LBLK_32</code>).</p>
 ### LinkIntoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LinkIntoFlags data-text="LinkIntoFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=623)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=626)*
 <p>Servers should return <code>ZX_ERR_INVALID_ARGS</code> for unknown flags. If a flag is known but not
 supported by the server, it should return <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
