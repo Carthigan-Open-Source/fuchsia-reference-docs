@@ -61,6 +61,7 @@ __OPTIONS:__
   -o, --output <OUTPUT>              Output file. The compiler emits a C header file
   -d, --depfile <DEPFILE>            Specify a path for the compiler to generate a depfile. A depfile contain, in Makefile format, the files that this invocation of the compiler depends on including all bind libraries and the bind rules input itself. An output file must be provided to generate a depfile
   -a, --disable-autobind             Disable automatically binding the driver so that the driver must be bound on a user's request
+      --check-nontrivial-for-test    Reject trivial bind rules (without `if`/`else` or `!=`) when a test specification is attached in the build rule
   -h, --help                         Print help
 
 ```
@@ -144,7 +145,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: bindc test [OPTIONS] --test-spec <TEST_SPEC> [INPUT]
+Usage: bindc test [OPTIONS] [INPUT]
 
 Arguments:
   [INPUT]  The bind rules input file. This should be in the format described in //tools/bindc/README.md. This is required unless disable_autobind is true, in which case the driver while bind unconditionally (but only on the user's request.)
@@ -160,7 +161,9 @@ __OPTIONS:__
   -i, --include <INCLUDE>...         The bind library input files. These may be included by the bind rules. They should be in the format described in //tools/bindc/README.md
   -f, --include-file <INCLUDE_FILE>  Specifiy the bind library input files as a file. The file must contain a list of filenames that are bind library input files that may be included by the bind rules. Those files should be in the format described in //tools/bindc/README.md
   -l, --lint                         Check inputs for style guide violations
-  -t, --test-spec <TEST_SPEC>        A file containing the test specification
+  -t, --test-spec <TEST_SPEC>        A file containing the test specification. Required unless `--lint-only` is set
+      --lint-only                    Only validate bind test lint checks without executing test cases
+      --stamp <STAMP>                Optional stamp file written when `--lint-only` succeeds
   -h, --help                         Print help
 
 ```
