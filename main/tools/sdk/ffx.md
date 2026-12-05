@@ -21948,6 +21948,7 @@ __Options__ | &nbsp;
 
 __Subcommands__ | &nbsp;
 ----------- | ------
+| [dump](#ffx_trace_dump) | Inspect a trace file on the host.
 | [list-categories](#ffx_trace_list-categories) | List the target's known trace categories.
 | [list-category-groups](#ffx_trace_list-category-groups) | List the builtin and custom category groups.
 | [list-providers](#ffx_trace_list-providers) | List the target's trace providers.
@@ -21981,6 +21982,181 @@ tracing information from both userspace processes and the Zircon kernel on a Fuc
 
 For a full tutorial, visit https://fuchsia.dev/fuchsia-src/development/sdk/ffx/record-traces.
 </pre>
+
+
+
+
+### dump {#ffx_trace_dump}
+
+Inspect a trace file on the host.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace dump [subcommand...]
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Subcommands__ | &nbsp;
+----------- | ------
+| [category-stats](#ffx_trace_dump_category-stats) | Print information about the count and total size of each category
+| [check](#ffx_trace_dump_check) | Report trace data that is lost or that trace_processor can't see
+| [data](#ffx_trace_dump_data) | Dump a human readable view of the trace
+| [fidl](#ffx_trace_dump_fidl) | Print information about the FIDL messages in the trace
+
+
+
+
+__Notes__
+
+* <pre>These commands read a trace file on the host and don't need a target.</pre>
+
+
+
+
+#### category-stats {#ffx_trace_dump_category-stats}
+
+Print information about the count and total size of each category
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace dump category-stats [--detailed] [--limit <limit>] input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--detailed</nobr> | if set, include a breakdown of the stats by name as well.
+| <nobr>--limit</nobr> | if set, only include the top `limit` entries.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | trace file to inspect.
+
+
+
+
+__Examples__
+
+
+<pre>ffx trace dump category-stats trace.fxt</pre>
+
+
+
+
+
+
+
+#### check {#ffx_trace_dump_check}
+
+Report trace data that is lost or that trace_processor can't see
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace dump check [--expect-providers <expect-providers>] trace
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--expect-providers</nobr> | comma-separated provider names that must be present.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>trace</nobr> | trace file to check, or - to read stdin.
+
+
+
+
+__Examples__
+
+
+<pre>ffx trace dump check trace.fxt.zst --expect-providers starnix_kernel.cm</pre>
+
+
+
+__Notes__
+
+* <pre>The trace may be a .fxt file, a zstd- or gzip-compressed one, or - for stdin. Put - after `--` (`ffx trace dump check -- -`), since a bare - reads as an option.</pre>
+
+
+__Errors__ | &nbsp;
+----------- | ------
+| 0 | the trace is CLEAN
+| 1 | the trace is TRUNCATED or UNUSABLE (including when it can't be read)
+
+
+#### data {#ffx_trace_dump_data}
+
+Dump a human readable view of the trace
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace dump data [--strict] input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>--strict</nobr> | if set, report the first invalid record as an error instead of a warning.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | trace file to dump.
+
+
+
+
+__Examples__
+
+
+<pre>ffx trace dump data trace.fxt --strict</pre>
+
+
+
+
+
+
+
+#### fidl {#ffx_trace_dump_fidl}
+
+Print information about the FIDL messages in the trace
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx trace dump fidl input
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>input</nobr> | trace file to inspect.
+
+
+
+
+__Examples__
+
+
+<pre>ffx trace dump fidl trace.fxt</pre>
+
+
+
 
 
 
