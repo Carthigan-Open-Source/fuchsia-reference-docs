@@ -318,6 +318,10 @@ with ZX_ERR_ALREADY_BOUND and an error will be returned.
 The ConnectionReceiver will get calls for connections to the channels included in the
 <code>protocol_descriptor</code> or <code>alternative_protocol_descriptors</code> in the services advertised.
 The receiver will be closed if there are any errors advertising.</p>
+<p>PSMs that have been pre-registered with <a class='link' href='../fuchsia.bluetooth.bredr/'>fuchsia.bluetooth.bredr</a>/<a class='link' href='../fuchsia.bluetooth.bredr/#Profile.ClaimSharedPsm'>Profile.ClaimSharedPsm</a>
+may be referenced by multiple advertisements for the <code>Profile</code> instance. Inbound
+connections on those PSMs are handled with the options and receiver registered there
+instead.</p>
 <p>The <code>ConnectionReceiver::OnRevoke</code> event can be used to synchronize revoking the
 advertisement, if necessary. Closing the <code>ConnectionReceiver</code> protocol will also stop
 advertising these services.</p>
@@ -351,6 +355,53 @@ PSM and include this value in the returned services.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#Profile_Advertise_Result'>Profile_Advertise_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ClaimSharedPsm {#Profile.ClaimSharedPsm}
+
+<p>Claim exclusive L2CAP ownership of a fixed PSM (such as <code>PSM_RFCOMM</code>) without registering
+an SDP record.</p>
+<p>While claimed, <code>Advertise</code> calls on this same <code>Profile</code> connection may reference <code>psm</code> in
+their SDP records without colliding; inbound connections on <code>psm</code> route to <code>receiver</code> using
+<code>parameters</code> rather than <code>Advertise.parameters</code>. Other <code>Profile</code> connections advertising
+<code>psm</code> still fail with <code>ALREADY_BOUND</code>.</p>
+<p>Closing <code>receiver</code>, closing <code>Profile</code>, or sending <code>ConnectionReceiver2.OnRevoke</code> releases
+the claim without closing open channels or blocking re-claim from this connection's SDP
+records. On error, <code>receiver</code> is closed and one of the following statuses is returned:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: Missing <code>psm</code>/<code>receiver</code>, invalid or dynamic-range <code>psm</code>
+(<code>0x1001..=0xFEFF</code> or <code>PSM_DYNAMIC</code>), or invalid <code>parameters</code>.</li>
+<li><code>ZX_ERR_ALREADY_BOUND</code>: <code>psm</code> is reserved (e.g. <code>PSM_SDP</code>), already claimed, or bound by
+an active <code>Advertise</code>.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: Not supported by this server.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#Profile.ClaimSharedPsm_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ProfileClaimSharedPsmRequest'>ProfileClaimSharedPsmRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Profile.ClaimSharedPsm_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#Profile_ClaimSharedPsm_Result'>Profile_ClaimSharedPsm_Result</a></code>
             </td>
         </tr>
 </table>
@@ -644,8 +695,13 @@ dropped if results are received while too many results are unacknowledged.</p>
         </tr>
 </table>
 
+### Profile_ClaimSharedPsm_Response  {#Profile_ClaimSharedPsm_Response data-text="Profile_ClaimSharedPsm_Response"}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=407)*
+
+&lt;EMPTY&gt;
+
 ### Profile_Connect_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Response data-text="Profile_Connect_Response"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=347)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=352)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1586,7 +1642,7 @@ Must be present.</p>
 ### ProfileAdvertiseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileAdvertiseRequest data-text="ProfileAdvertiseRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=297)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=302)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1634,10 +1690,47 @@ Either <code>receiver</code> or <code>connection_receiver</code> is required.</p
         </tr>
 </table>
 
+### ProfileClaimSharedPsmRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileClaimSharedPsmRequest data-text="ProfileClaimSharedPsmRequest"}
+
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=399)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ProfileClaimSharedPsmRequest.psm">
+<td><h3 id="ProfileClaimSharedPsmRequest.psm" class="add-link hide-from-toc">1</h3></td>
+            <td><code>psm</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Required. Fixed L2CAP PSM to claim (see defined PSMs in <code>service.fidl</code>).</p>
+</td>
+        </tr>
+        <tr id="ProfileClaimSharedPsmRequest.receiver">
+<td><h3 id="ProfileClaimSharedPsmRequest.receiver" class="add-link hide-from-toc">2</h3></td>
+            <td><code>receiver</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#ConnectionReceiver2'>ConnectionReceiver2</a></code>
+            </td>
+            <td><p>Required. Receives inbound L2CAP connections on <code>psm</code>.</p>
+</td>
+        </tr>
+        <tr id="ProfileClaimSharedPsmRequest.parameters">
+<td><h3 id="ProfileClaimSharedPsmRequest.parameters" class="add-link hide-from-toc">3</h3></td>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
+            </td>
+            <td><p>Optional. Default parameters used to configure inbound L2CAP connections on <code>psm</code>.
+See <code>ChannelParameters</code> for defaults.</p>
+</td>
+        </tr>
+</table>
+
 ### ProfileConnectScoRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileConnectScoRequest data-text="ProfileConnectScoRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=366)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=371)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1720,7 +1813,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 ### ProfileSearchRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProfileSearchRequest data-text="ProfileSearchRequest"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=327)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=332)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1766,7 +1859,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 ### Profile_Advertise_Response  {#Profile_Advertise_Response data-text="Profile_Advertise_Response"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=312)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=317)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2373,7 +2466,7 @@ expresssed in DataElements.</p>
 </table>
 
 ### Profile_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Profile_Advertise_Result data-text="Profile_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=312)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=317)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Profile_Advertise_Result.response">
@@ -2402,8 +2495,38 @@ expresssed in DataElements.</p>
         </tr>
 </table>
 
+### Profile_ClaimSharedPsm_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Profile_ClaimSharedPsm_Result data-text="Profile_ClaimSharedPsm_Result"}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=407)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Profile_ClaimSharedPsm_Result.response">
+<td><h3 id="Profile_ClaimSharedPsm_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Profile_ClaimSharedPsm_Response'>Profile_ClaimSharedPsm_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Profile_ClaimSharedPsm_Result.err">
+<td><h3 id="Profile_ClaimSharedPsm_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Profile_ClaimSharedPsm_Result.framework_err">
+<td><h3 id="Profile_ClaimSharedPsm_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Profile_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Result data-text="Profile_Connect_Result"}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=347)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=352)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Profile_Connect_Result.response">
