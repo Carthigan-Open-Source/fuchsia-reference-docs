@@ -67,6 +67,8 @@ from |iterator|.</p>
 |size|: The size of the read (default: 128 bytes). The max size for a
 read is |READBAR_MAX_SIZE|.</p>
 <p>Errors:
+|ZX_ERR_ACCESS_DENIED|: The requested range overlaps a host page holding
+the MSI-X vector table or pending bit array.
 |ZX_ERR_NOT_FOUND|: |device| was not found, or |bar_id| did not exist in |device|.
 |ZX_ERR_INVALID_ARGS|: |bar_id| is invalid,  or offset / size combined
 are invalid for the given BAR's size.
@@ -721,7 +723,7 @@ ranges of |offset| for writes are [0x40, 0xFF] if PCI, or [0x40,
 </table>
 
 ## DeviceIterator {#DeviceIterator}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=67)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=69)*
 <p>Iterates over the devices on a bus. The server closes the channel after
 replying with an empty vector.</p>
 
@@ -861,7 +863,7 @@ For an I/O BAR, this is the same port address as |IoBar.address|.</p>
 </table>
 
 ### Debug_ReadBar_Response  {#Debug_ReadBar_Response data-text="Debug_ReadBar_Response"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=60)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=62)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1839,7 +1841,7 @@ a legacy interrupt even if their InterruptStatus bit is not set.</p>
 </table>
 
 ### Debug_ReadBar_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Debug_ReadBar_Result data-text="Debug_ReadBar_Result"}
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=60)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=62)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Debug_ReadBar_Result.response">
@@ -2356,11 +2358,11 @@ Type: <code>uint16</code>
 
 ### DebugService {#DebugService data-text="DebugService"}
 
-*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=76)*
+*Defined in [fuchsia.hardware.pci/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=78)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="debug">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=77">debug</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/debug.fidl;l=79">debug</a></td>
             <td>
                 <code>fuchsia.hardware.pci/Debug</code>
             </td>
