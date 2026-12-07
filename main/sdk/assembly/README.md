@@ -19,18 +19,6 @@ Configuration options for Bluetooth audio streaming (bt-a2dp).</td>
 no description</td>
 </tr>
 <tr>
-    <td><a href="/reference/assembly/A2dpSinkAndSource">A2dpSinkAndSource</a></td>
-    <td>no description</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/A2dpSinkAndSourceDefaultEnabled">A2dpSinkAndSourceDefaultEnabled</a></td>
-    <td>no description</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/A2dpSinkOnly">A2dpSinkOnly</a></td>
-    <td>no description</td>
-</tr>
-<tr>
     <td><a href="/reference/assembly/A2dpSinkType">A2dpSinkType</a></td>
     <td>The method to play audio when sink is enabled.</td>
 </tr>
@@ -39,10 +27,6 @@ no description</td>
     <td>Failed to generate docs for complex A2dpSourceFlushTimeout enum: b/332348955 or b/436293725
 
 Configuration for the automatic flush timeout on A2DP source L2CAP media transport channels.</td>
-</tr>
-<tr>
-    <td><a href="/reference/assembly/A2dpSourceOnly">A2dpSourceOnly</a></td>
-    <td>no description</td>
 </tr>
 <tr>
     <td><a href="/reference/assembly/A2dpSourceType">A2dpSourceType</a></td>
