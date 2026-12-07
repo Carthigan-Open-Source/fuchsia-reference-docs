@@ -178,7 +178,7 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: assembly_config generate board-input-bundle --name <name> --include-in <include-in> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--bootfs-or-base-packages <bootfs-or-base-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--battery-manager-config <battery-manager-config>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--triage-detect-configs <triage-detect-configs...>] [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
+Usage: assembly_config generate board-input-bundle --name <name> --include-in <include-in> --output <output> [--drivers <drivers>] [--base-packages <base-packages...>] [--bootfs-packages <bootfs-packages...>] [--bootfs-or-base-packages <bootfs-or-base-packages...>] [--cpu-manager-config <cpu-manager-config>] [--energy-model-config <energy-model-config>] [--kernel-boot-args <kernel-boot-args...>] [--battery-manager-config <battery-manager-config>] [--power-manager-config <power-manager-config>] [--power-metrics-recorder-config <power-metrics-recorder-config>] [--system-power-mode-config <system-power-mode-config>] [--thermal-config <thermal-config>] [--thread-roles <thread-roles...>] [--sysmem-format-costs-config <sysmem-format-costs-config...>] [--triage-detect-configs <triage-detect-configs...>] [--tee-realm-url <tee-realm-url>] [--version <version>] [--version-file <version-file>] [--repo <repo>] [--repo-file <repo-file>] [--depfile <depfile>]
 
 Arguments to generate a board input bundle.
 
@@ -232,6 +232,8 @@ __OPTIONS:__
                     there's no json schema for FIDL types.
   --triage-detect-configs
                     triage-detect configs for board-specific drivers.
+  --tee-realm-url   absolute component URL of the board-provided proprietary TEE
+                    realm.
   --version         release version that this BIB corresponds to.
   --version-file    path to a file containing the release version that this BIB
                     matches.
