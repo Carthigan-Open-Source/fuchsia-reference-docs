@@ -1063,9 +1063,9 @@ below for more usage details.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#LeaseDependency'>LeaseDependency</a>&gt;:128</code>
             </td>
-            <td><p>List of dependencies for this lease. Must not be empty or absent; a
-lease with no dependencies is rejected with
-<code>LeaseError::INVALID_ARGUMENT</code>.</p>
+            <td><p>List of dependencies for this lease. Must not be empty or absent, and
+each entry must target a distinct element; otherwise, the lease is
+rejected with <code>LeaseError::INVALID_ARGUMENT</code>.</p>
 </td>
         </tr>
         <tr id="LeaseSchema.should_return_pending_lease">
