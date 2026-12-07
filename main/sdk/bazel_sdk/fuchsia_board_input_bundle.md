@@ -26,6 +26,7 @@ Generates a board input bundle.
 | thread_roles | Path to thread role configuration files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | triage_detect_configs | Paths to triage-detect configuration files for board-specific drivers | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 | sysmem_format_costs_config | Path to sysmem format costs files | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| tee_realm_url | Absolute component URL of the board-provided proprietary TEE realm. | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `""` |
 | include_in | Which build types to include this BIB | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"all"` |
 | version | Release version string | <a href="https://bazel.build/rules/lib/toplevel/attr#string">String</a> | optional | `"__unset"` |
 | version_file | Path to a file containing the current release version. | <a href="https://bazel.build/rules/lib/toplevel/attr#label">Label</a> | optional | `None` |
