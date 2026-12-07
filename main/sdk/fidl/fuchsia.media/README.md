@@ -2281,7 +2281,8 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-<p><b>DEPRECATED </b>- Use SetUsage2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioRenderer.SetUsage_Request}
