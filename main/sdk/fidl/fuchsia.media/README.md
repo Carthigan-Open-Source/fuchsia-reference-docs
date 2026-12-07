@@ -644,7 +644,8 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 <p>Sets the usage of the capture stream. This may be changed on the fly, but packets in flight
 may be affected. By default, Capturers are created with the FOREGROUND usage.</p>
-<p><b>DEPRECATED </b>- use SetUsage2 and AudioCaptureUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCapturer.SetUsage_Request}
@@ -7329,7 +7330,8 @@ input device.</p>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
             </td>
-            <td><p><b>DEPRECATED </b>- Use usage2 and AudioCaptureUsage2</p></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+</td>
         </tr>
         <tr id="InputAudioCapturerConfiguration.usage2">
 <td><h3 id="InputAudioCapturerConfiguration.usage2" class="add-link hide-from-toc">2</h3></td>
