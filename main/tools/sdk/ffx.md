@@ -22013,7 +22013,7 @@ __Subcommands__ | &nbsp;
 
 __Notes__
 
-* <pre>These commands read a trace file on the host and don't need a target.</pre>
+* <pre>These commands read a trace file on the host and don't need a target. With `ffx --machine json`, they write JSON instead of text: one object per line for each record with `data`, an object with the results and any parse warnings with `category-stats` and `fidl`, and the report with `check`. With `json-pretty`, the `data` objects aren't separated by newlines.</pre>
 
 
 
@@ -22082,10 +22082,13 @@ __Examples__
 <pre>ffx trace dump check trace.fxt.zst --expect-providers starnix_kernel.cm</pre>
 
 
+<pre>ffx --machine json trace dump check trace.fxt.zst --expect-providers starnix_kernel.cm</pre>
+
+
 
 __Notes__
 
-* <pre>The trace may be a .fxt file, a zstd- or gzip-compressed one, or - for stdin. Put - after `--` (`ffx trace dump check -- -`), since a bare - reads as an option.</pre>
+* <pre>The trace may be a .fxt file, a zstd- or gzip-compressed one, or - for stdin. Put - after `--` (`ffx trace dump check -- -`), since a bare - reads as an option. The report is Markdown, or JSON with `ffx --machine json`.</pre>
 
 
 __Errors__ | &nbsp;
