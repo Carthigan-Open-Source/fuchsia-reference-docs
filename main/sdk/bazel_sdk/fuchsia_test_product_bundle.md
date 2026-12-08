@@ -20,6 +20,7 @@ fuchsia_product_configuration rules into a single macro.
 | product_config_json | A dictionary for the product configuration. | - |
 | cache_packages | A list of fuchsia_package targets to cache. | `[]` |
 | virtual_devices | The fuchsia_virtual_device()s to include for running on emulators. | `[]` |
+| kwargs | Common Bazel rule attributes (e.g. `tags`, `testonly`,<br>`visibility`), applied to all of the macro's targets. | - |
 
 
 
