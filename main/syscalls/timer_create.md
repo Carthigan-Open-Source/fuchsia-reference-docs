@@ -65,7 +65,7 @@ of failure, a negative error value is returned.
 
 `ZX_ERR_INVALID_ARGS`  *out* is an invalid pointer or NULL or
 *options* is not one of the `ZX_TIMER_SLACK` values or *clock_id* is
-any value other than `ZX_CLOCK_MONOTONIC`.
+any value other than `ZX_CLOCK_MONOTONIC` or `ZX_CLOCK_BOOT`.
 
 `ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.

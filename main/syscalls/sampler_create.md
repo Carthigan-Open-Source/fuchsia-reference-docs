@@ -52,17 +52,8 @@ typedef struct {
     // `ZX_INFO_IOB_REGIONS` on the returned handle to determine the
     // actual size of each region.
     size_t buffer_size;
-
-    // The requested discipline of the returned iobuffer. See below for
-    // valid disciplines.
-    uint64_t iobuffer_discipline;
 } zx_sampler_config_t;
 ```
-
-The caller may request the samples be written to the returned IOBuffer
-using an agreed upon iobuffer discipline. Currently, there is a single
-supported discipline `ZX_IOB_DISCIPLINE_NONE (0)` which works as
-follows:
 
 After threads are attached and sampling is started, each cpu will write
 samples to the dedicated region. Samples will continue to be written to
