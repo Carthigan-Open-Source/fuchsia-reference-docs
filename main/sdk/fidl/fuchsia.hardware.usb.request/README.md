@@ -11,21 +11,22 @@
 
 ## **TABLES**
 
-### BufferRegion [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferRegion data-text="BufferRegion"}
+### BufferRegion  {#BufferRegion data-text="BufferRegion"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=34)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=12)*
 <p>Buffer region containing data.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="BufferRegion.buffer">
-<td><h3 id="BufferRegion.buffer" class="add-link hide-from-toc">1</h3></td>
-            <td><code>buffer</code></td>
+        <tr id="BufferRegion.vmo_id">
+<td><h3 id="BufferRegion.vmo_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vmo_id</code></td>
             <td>
-                <code><a class='link' href='#Buffer'>Buffer</a></code>
+                <code><a class='link' href='#VmoId'>VmoId</a></code>
             </td>
-            <td><p>Buffer for data</p>
+            <td><p>The ID of a VMO that was previously registered via RegisterVmos.</p>
+<p>Required for non-empty regions.</p>
 </td>
         </tr>
         <tr id="BufferRegion.offset">
@@ -34,8 +35,8 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Offset into the VMO to start reading or writing. This is relative to the offset passed to
-RegisterVmos if using vmo_id.</p>
+            <td><p>Offset in bytes from the start of the registered VMO to start reading or writing.</p>
+<p>Interpreted as 0 if absent.</p>
 </td>
         </tr>
         <tr id="BufferRegion.size">
@@ -44,7 +45,7 @@ RegisterVmos if using vmo_id.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Number of bytes to read/write from/to this buffer region.</p>
+            <td><p>Number of bytes to read or write in this buffer region.</p>
 </td>
         </tr>
 </table>
@@ -52,7 +53,7 @@ RegisterVmos if using vmo_id.</p>
 ### BulkRequestInfo  {#BulkRequestInfo data-text="BulkRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=51)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=32)*
 <p>Bulk Request Information</p>
 
 <table>
@@ -62,7 +63,7 @@ RegisterVmos if using vmo_id.</p>
 ### ControlRequestInfo  {#ControlRequestInfo data-text="ControlRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=45)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=26)*
 <p>Control Request Information</p>
 
 <table>
@@ -81,7 +82,7 @@ RegisterVmos if using vmo_id.</p>
 ### InterruptRequestInfo  {#InterruptRequestInfo data-text="InterruptRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=60)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=41)*
 <p>Interrupt Request Information</p>
 
 <table>
@@ -91,7 +92,7 @@ RegisterVmos if using vmo_id.</p>
 ### IsochronousRequestInfo  {#IsochronousRequestInfo data-text="IsochronousRequestInfo"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=54)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=35)*
 <p>Isochronous Request Information.</p>
 
 <table>
@@ -107,10 +108,10 @@ RegisterVmos if using vmo_id.</p>
         </tr>
 </table>
 
-### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
+### Request  {#Request data-text="Request"}
 
 
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=76)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=57)*
 <p>Requests passed over fuchsia.hardware.usb.endpoint.Endpoint.
 See fuchsia.hardware.usb.endpoint.Endpoint::QueueRequests for more details.</p>
 
@@ -134,6 +135,7 @@ physically non-contiguous regions of a large buffer.</p>
             </td>
             <td><p>Indicates not to complete this Request when done unless it failed.
 All Requests up to the next defer_completion == false are responded to as one unit.</p>
+<p>Interpreted as false if absent.</p>
 </td>
         </tr>
         <tr id="Request.information">
@@ -162,45 +164,8 @@ packet.</p>
 
 ## **UNIONS**
 
-### Buffer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Buffer data-text="Buffer"}
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=26)*
-<p>Data buffer. There are two supported ways data may be conveyed, corresponding to the two
-members of the Buffer union:</p>
-<ol>
-<li>vmo_id: Pre-registered VMO. A driver may preregister VMOs using the
-fuchsia.hardware.usb.endpoint.Endpoint::RegisterVmos method. These VMOs are saved by
-the underlying USB driver in correspondence to the given vmo_id. Future Requests may
-refer to this by the unique vmo_id.
-Because VMOs are reused across Requests and saved by the underlying driver, each VMO
-only needs to be pinned/unpinned once.</li>
-<li>data: A data buffer for data that is not associated with a VMO. The underlying USB driver
-should allocate its own VMO, copy the data from the buffer, and pin the VMO. This
-should not be used often and not for large amounts of data.</li>
-</ol>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Buffer.vmo_id">
-<td><h3 id="Buffer.vmo_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vmo_id</code></td>
-            <td>
-                <code><a class='link' href='#VmoId'>VmoId</a></code>
-            </td>
-            <td><p>The ID of a VMO that was previously registered.</p>
-</td>
-        </tr>
-        <tr id="Buffer.data">
-<td><h3 id="Buffer.data" class="add-link hide-from-toc">2</h3></td>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;:1024</code>
-            </td>
-            <td><p>Embedded data buffer to copy data to/from.</p>
-</td>
-        </tr>
-</table>
-
 ### RequestInfo [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RequestInfo data-text="RequestInfo"}
-*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=63)*
+*Defined in [fuchsia.hardware.usb.request/request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=44)*
 <p>Extra information needed for different types of Requests.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -244,21 +209,6 @@ should not be used often and not for large amounts of data.</li>
 
 
 
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.request/request.fidl;l=13">MAX_TRANSFER_SIZE</a></td>
-                <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Limit on the max transfer size of Requests by embedding data (see Buffer::data).
-Set to 1024 to accommodate typical SuperSpeed USB packet payloads.</p>
-</td>
-        </tr>
-</table>
 
 ## **ALIASES**
 
