@@ -3976,6 +3976,7 @@ __Subcommands__ | &nbsp;
 | [connect](#ffx_debug_connect) | start the debugger and connect to the target
 | [core](#ffx_debug_core) | start the debugger and open a minidump
 | [crash](#ffx_debug_crash) | catch a crashing process on the target
+| [dump](#ffx_debug_dump) | save a Zircon core dump of a live process or job
 | [fidl](#ffx_debug_fidl) | monitor FIDL traffic on the target
 | [limbo](#ffx_debug_limbo) | control the process limbo on the target
 | [symbol-index](#ffx_debug_symbol-index) | manage symbol sources used by other debug commands
@@ -4069,6 +4070,50 @@ __Options__ | &nbsp;
 
 
 
+
+
+
+
+### dump {#ffx_debug_dump}
+
+save a Zircon core dump of a live process or job
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage:  ffx debug dump [-o <output>] target
+
+```
+
+__Options__ | &nbsp;
+----------- | ------
+| <nobr>--help</nobr> | display usage information
+| <nobr>-o, --output</nobr> | output file. Defaults to core.<koid>.zst or core.<component>.zst in the current directory.
+
+
+__Positional Arguments__ | &nbsp;
+------------------------ | ------
+| <nobr>target</nobr> | what to dump: a process or job koid (decimal or 0x-hex), a component moniker (e.g. /core/ffx-laboratory:foo) or a component URL. A component target dumps the component's job.
+
+
+
+
+__Examples__
+
+
+<pre>To dump a process or job by koid:
+
+    $ ffx debug dump 12345
+
+To dump every process of a component (a job archive):
+
+    $ ffx debug dump /core/ffx-laboratory:my_app -o my_app.a.zst</pre>
+
+
+
+__Notes__
+
+* <pre>The target keeps running. Its processes are suspended while their state is
+collected. Open the result with `zxdb --core <file>`.</pre>
 
 
 
