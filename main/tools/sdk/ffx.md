@@ -7513,7 +7513,7 @@ Start a Fuchsia GCE virtual machine instance.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx gce start [--name <name>] [--project <project>] [--zone <zone>] [--machine-type <machine-type>] [--bucket <bucket>] [--serial] [--reuse-image] [--vbmeta-key <vbmeta-key>] [--vbmeta-metadata <vbmeta-metadata>] [product_bundle]
+Usage:  ffx gce start [--name <name>] [--project <project>] [--zone <zone>] [--machine-type <machine-type>] [--bucket <bucket>] [--serial] [--reuse-image] [--vbmeta-key <vbmeta-key>] [--vbmeta-metadata <vbmeta-metadata>] [--network <network>] [--subnetwork <subnetwork>] [--skip-firewall-check] [--label <label...>] [--max-run-duration-seconds <max-run-duration-seconds>] [product_bundle]
 
 ```
 
@@ -7529,6 +7529,11 @@ __Options__ | &nbsp;
 | <nobr>--reuse-image</nobr> | reuse an existing GCE custom image if one with the matching bundle hash already exists.
 | <nobr>--vbmeta-key</nobr> | optional path to VBMeta signing key (.pem).
 | <nobr>--vbmeta-metadata</nobr> | optional path to VBMeta key metadata (.bin).
+| <nobr>--network</nobr> | GCE VPC network name or resource path. Defaults to `gce.network` or "default".
+| <nobr>--subnetwork</nobr> | GCE VPC subnetwork name or resource path. Defaults to `gce.subnetwork` if configured.
+| <nobr>--skip-firewall-check</nobr> | skip checking or creating the SSH ingress firewall rule before starting the instance.
+| <nobr>--label</nobr> | instance label in `key=value` format (may be repeated). Merged with `gce.instance_labels`.
+| <nobr>--max-run-duration-seconds</nobr> | maximum instance run duration in seconds; GCE deletes the instance when elapsed (0 disables). Defaults to `gce.max_run_duration_seconds` if configured.
 
 
 __Positional Arguments__ | &nbsp;
