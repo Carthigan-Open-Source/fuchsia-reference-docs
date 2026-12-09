@@ -17,7 +17,8 @@ is not required or is handled elsewhere.</p>
 
 ### Disable {#Domain.Disable}
 
-<p>Disable the power domain.</p>
+<p>Withdraws this connection's vote. Succeeds (no-op) if no vote is held.
+The resource is disabled only when no connection or system hold votes for it.</p>
 
 
 
@@ -40,7 +41,11 @@ is not required or is handled elsewhere.</p>
 
 ### Enable {#Domain.Enable}
 
-<p>Enable the power domain.</p>
+<p>Votes for this resource to be enabled on behalf of this connection.
+Idempotent: repeated calls on one connection do not stack.
+If this connection closes, the vote is retained until the owning node's
+driver is rebound and has started, at which point any vote the new
+driver did not re-assert is released.</p>
 
 
 
@@ -63,7 +68,7 @@ is not required or is handled elsewhere.</p>
 
 ### IsEnabled {#Domain.IsEnabled}
 
-<p>Returns <code>true</code> if the power domain is enabled.</p>
+<p>Returns the aggregate hardware state, not this connection's vote.</p>
 
 
 
@@ -88,17 +93,17 @@ is not required or is handled elsewhere.</p>
 ## **STRUCTS**
 
 ### Domain_Disable_Response  {#Domain_Disable_Response data-text="Domain_Disable_Response"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=17)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=22)*
 
 &lt;EMPTY&gt;
 
 ### Domain_Enable_Response  {#Domain_Enable_Response data-text="Domain_Enable_Response"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=14)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=18)*
 
 &lt;EMPTY&gt;
 
 ### Domain_IsEnabled_Response  {#Domain_IsEnabled_Response data-text="Domain_IsEnabled_Response"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=20)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=25)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -176,7 +181,7 @@ is not required or is handled elsewhere.</p>
 ## **UNIONS**
 
 ### Domain_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Domain_Disable_Result data-text="Domain_Disable_Result"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=17)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=22)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Domain_Disable_Result.response">
@@ -206,7 +211,7 @@ is not required or is handled elsewhere.</p>
 </table>
 
 ### Domain_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Domain_Enable_Result data-text="Domain_Enable_Result"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=14)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=18)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Domain_Enable_Result.response">
@@ -236,7 +241,7 @@ is not required or is handled elsewhere.</p>
 </table>
 
 ### Domain_IsEnabled_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Domain_IsEnabled_Result data-text="Domain_IsEnabled_Result"}
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=20)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Domain_IsEnabled_Result.response">
@@ -272,11 +277,11 @@ is not required or is handled elsewhere.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=25)*
+*Defined in [fuchsia.hardware.powerdomain/powerdomain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=30)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=26">domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.powerdomain/powerdomain.fidl;l=31">domain</a></td>
             <td>
                 <code>fuchsia.hardware.powerdomain/Domain</code>
             </td>
