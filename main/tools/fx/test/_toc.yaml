@@ -15,6 +15,8 @@ toc:
   path: /reference/tools/fx/cmd/exec-host-tests.md
 - title: "run-e2e-tests"
   path: /reference/tools/fx/cmd/run-e2e-tests.md
+- title: "smoke-test"
+  path: /reference/tools/fx/cmd/smoke-test.md
 - title: "test-stats"
   path: /reference/tools/fx/cmd/test-stats.md
 - title: "test-stats.py"

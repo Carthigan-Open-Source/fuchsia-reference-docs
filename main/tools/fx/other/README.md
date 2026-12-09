@@ -23,7 +23,6 @@ Command | Description
 [vendor](../cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [arm-esr](../cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](../cmd/bisect-rustc.md) | 
-[clippy](../cmd/clippy.md) | Runs a Rust helper script inside the fx environment
 [download-baseline](../cmd/download-baseline.md) | Finds the most recent successful sample build for a given builder and downloads its metrics.
 [download-metrics](../cmd/download-metrics.md) | Downloads metrics artifacts from CAS.
 [enable-ffx-usb](../cmd/enable-ffx-usb.md) | DEPRECATED! Enable support for ffx's USB protocol
@@ -33,7 +32,6 @@ Command | Description
 [fidltags](../cmd/fidltags.md) | generate tags for .fidl files
 [find-owner](../cmd/find-owner.md) | 
 [flash-kola](../cmd/flash-kola.md) | Flash Fuchsia onto a Kola board that has an unmodified bootloader.
-[gen-cargo](../cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
 [gum](../cmd/gum.md) | gum is a utility for adding interactivity to scripts
 [iquery](../cmd/iquery.md) | 
 [make-fuchsia-vol](../cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
@@ -41,13 +39,10 @@ Command | Description
 [refresh-bazel-compdb](../cmd/refresh-bazel-compdb.md) | 
 [roll-compiler](../cmd/roll-compiler.md) | 
 [run-boot-test.py](../cmd/run-boot-test.py.md) | 
-[rust-3p-outdated](../cmd/rust-3p-outdated.md) | Runs a Rust helper script inside the fx environment
-[rustdoc-link](../cmd/rustdoc-link.md) | Runs a Rust helper script inside the fx environment
 [set-relay](../cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](../cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](../cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
 [size-check](../cmd/size-check.md) | Convenience wrapper for running the product size checker.
-[smoke-test](../cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](../cmd/sniff.py.md) | 
 [zbi_json_to_d3js.py](../cmd/zbi_json_to_d3js.py.md) | 
 [zedmon](../cmd/zedmon.md) | run zedmon client

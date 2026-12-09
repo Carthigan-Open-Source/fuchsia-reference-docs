@@ -150,7 +150,7 @@ Command | Category | Description
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation/README.md) | analyze the license state of a given package or directory
 [cl](cmd/cl.md) | [Code submission and review](code_submission_and_review/README.md) | Print the gerrit review URL and attempts to open it in the user's default browser.
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree/README.md) | runs clang-tidy on specified files
-[clippy](cmd/clippy.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
+[clippy](cmd/clippy.md) | [Diagnostic](diagnostic/README.md) | 
 [compdb](cmd/compdb.md) | [Build](build/README.md) | DEPRECATED
 [core-tests](cmd/core-tests.md) | [Test](test/README.md) | run zircon core-tests
 [coverage](cmd/coverage.md) | [Test](test/README.md) | Runs test and exports coverage data.
@@ -178,7 +178,7 @@ Command | Category | Description
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery/README.md) | DEPRECATED! deprecated alias for fx ota
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | DEPRECATED! run a fuzz test on target a device
 [gc](cmd/gc.md) | [Software delivery](software_delivery/README.md) | garbage collect packages on the target (reboots!)
-[gen-cargo](cmd/gen-cargo.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
+[gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree/README.md) | generate symlinks to Rust Cargo.toml output files
 [gen-watchman-config](cmd/gen-watchman-config.md) | [Developer tools](developer_tools/README.md) |  generates a .watchmanconfig file for use with jj
 [gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review/README.md) | Submits chains of CLs to Gerrit
@@ -210,8 +210,8 @@ Command | Category | Description
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Remotely build a ZBI test, fetch and run it
-[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
-[rustdoc-link](cmd/rustdoc-link.md) | [Other](other/README.md) | Runs a Rust helper script inside the fx environment
+[rust-3p-outdated](cmd/rust-3p-outdated.md) | [Diagnostic](diagnostic/README.md) | 
+[rustdoc-link](cmd/rustdoc-link.md) | [Documentation](documentation/README.md) | Link generated documentation for Rust code. Replaces `fx rustdoc`
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree/README.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other/README.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | [Other](other/README.md) | Set up the checkout for Go development.
@@ -220,7 +220,7 @@ Command | Category | Description
 [show-package](cmd/show-package.md) | [Software delivery](software_delivery/README.md) | lists package contents
 [shush](cmd/shush.md) | [Source tree](source_tree/README.md) | silence rust lints with allows or compiler suggested fixes
 [size-check](cmd/size-check.md) | [Other](other/README.md) | Convenience wrapper for running the product size checker.
-[smoke-test](cmd/smoke-test.md) | [Other](other/README.md) | Runs a Python helper script inside the fx environment
+[smoke-test](cmd/smoke-test.md) | [Test](test/README.md) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug/README.md) | Fuchsia packet capture and display tool
 [sniff.py](cmd/sniff.py.md) | [Other](other/README.md) | 

@@ -41,8 +41,6 @@ toc:
   path: /reference/tools/fx/cmd/arm-esr.md
 - title: "bisect-rustc"
   path: /reference/tools/fx/cmd/bisect-rustc.md
-- title: "clippy"
-  path: /reference/tools/fx/cmd/clippy.md
 - title: "download-baseline"
   path: /reference/tools/fx/cmd/download-baseline.md
 - title: "download-metrics"
@@ -61,8 +59,6 @@ toc:
   path: /reference/tools/fx/cmd/find-owner.md
 - title: "flash-kola"
   path: /reference/tools/fx/cmd/flash-kola.md
-- title: "gen-cargo"
-  path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "gum"
   path: /reference/tools/fx/cmd/gum.md
 - title: "iquery"
@@ -77,10 +73,6 @@ toc:
   path: /reference/tools/fx/cmd/roll-compiler.md
 - title: "run-boot-test.py"
   path: /reference/tools/fx/cmd/run-boot-test.py.md
-- title: "rust-3p-outdated"
-  path: /reference/tools/fx/cmd/rust-3p-outdated.md
-- title: "rustdoc-link"
-  path: /reference/tools/fx/cmd/rustdoc-link.md
 - title: "set-relay"
   path: /reference/tools/fx/cmd/set-relay.md
 - title: "setup-go"
@@ -89,8 +81,6 @@ toc:
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
 - title: "size-check"
   path: /reference/tools/fx/cmd/size-check.md
-- title: "smoke-test"
-  path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"
   path: /reference/tools/fx/cmd/sniff.py.md
 - title: "zbi_json_to_d3js.py"
