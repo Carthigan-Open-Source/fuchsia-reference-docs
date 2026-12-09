@@ -115,9 +115,15 @@ Optional: If this is not provided then an empty node will appear in devfs.</p>
             <td>
                 <code>string:255</code>
             </td>
-            <td><p>This is the class name for installing this node in devfs.
-The node will be placed within /dev/class/{class_name}.
-If <code>class_name</code> does not exist under /dev/class/ it will be created.
+            <td><p>Deprecated: Prefer exposing FIDL service capabilities instead of publishing to devfs.</p>
+<p>Mirrors <code>fuchsia.driver.framework/DevfsAddArgs.class_name</code>. The owning driver component
+must be permitted to use <code>class_name</code> via <code>program.devfs_class_names</code> (or
+<code>capabilities[].devfs_class</code> in <code>.dml</code>; omitting it currently falls back to a transition
+allowlist for unmigrated drivers), or adding the node fails with
+<code>fuchsia.driver.framework/NodeError.UNSUPPORTED_ARGS</code>. When permitted and recognized in
+<code>src/devices/bin/driver_manager/devfs/class_names.h</code>, the node is placed within
+<code>/dev/class/{class_name}</code>; if permitted (for example via the transition allowlist or raw
+<code>.cml</code>) but not recognized, only the topological path is added.
 Optional: If this is not provided then the node will only be added via topological path.</p>
 </td>
         </tr>
