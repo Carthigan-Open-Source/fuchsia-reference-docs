@@ -345,7 +345,7 @@ crashing.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=360)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=368)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 
@@ -594,7 +594,7 @@ pattern will result in a NO_PATTERN error.</p>
 </table>
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=368)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=376)*
 
 &lt;EMPTY&gt;
 
@@ -973,7 +973,21 @@ false. See ThreadDetailsInterest for descriptions of possible data.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Whether the launched DebugAgent should bind to the root job's debugger
+exception channel. Defaults to true when omitted.</p>
+</td>
+        </tr>
+        <tr id="LaunchOptions.catch_root_job_exceptions">
+<td><h3 id="LaunchOptions.catch_root_job_exceptions" class="add-link hide-from-toc">2</h3></td>
+            <td><code>catch_root_job_exceptions</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the launched DebugAgent should also catch architectural and
+policy exceptions on the root job's debugger exception channel during an
+active debug_ipc session when |monitor_root_job| is true. Defaults to
+false when omitted.</p>
+</td>
         </tr>
 </table>
 
@@ -1228,7 +1242,7 @@ the matched realm; if more than one task matches, |Dump| fails with
 </table>
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
-*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=368)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=376)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Launcher_Launch_Result.response">
