@@ -727,7 +727,7 @@ Type: <code>uint32</code>
 ### Annotations  {#Annotations data-text="Annotations"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=75)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=80)*
 <p>Annotations about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
@@ -1093,6 +1093,17 @@ of being set in the |archive| field in the |Snapshot| response. This is typicall
 the client is on the host and does not support VMOs.</p>
 </td>
         </tr>
+        <tr id="GetSnapshotParameters.include_starnix_zxdump">
+<td><h3 id="GetSnapshotParameters.include_starnix_zxdump" class="add-link hide-from-toc">3</h3></td>
+            <td><code>include_starnix_zxdump</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true and supported by the product, includes a bounded stack-only Starnix
+zxdump in the snapshot archive. Defaults to false.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### LastReboot  {#LastReboot data-text="LastReboot"}
@@ -1270,7 +1281,7 @@ excluding any time spent in suspend-to-idle.</p>
 ### Snapshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Snapshot data-text="Snapshot"}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=85)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=90)*
 <p>Snapshot about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
