@@ -61,6 +61,9 @@ If *options* & `ZX_VM_PERM_WRITE`, *handle* must be of type `ZX_OBJ_TYPE_VMAR` a
 
 If *options* & `ZX_VM_PERM_EXECUTE`, *handle* must be of type `ZX_OBJ_TYPE_VMAR` and have `ZX_RIGHT_EXECUTE`.
 
+If *options* includes both `ZX_VM_PERM_WRITE` and `ZX_VM_PERM_EXECUTE`, caller job policy
+must allow `ZX_POL_VMAR_WX`.
+
 ## Return value
 
 `zx_vmar_protect()` returns `ZX_OK` on success.
@@ -80,9 +83,9 @@ occupied by a subregion and *handle* did not have `ZX_RIGHT_OP_CHILDREN`.
 
 `ZX_ERR_ACCESS_DENIED`  *handle* does not have the proper rights for the
 requested change, the original VMO handle used to create the mapping did not
-have the rights for the requested change, or the VMAR itself does not allow
-the requested change, or there is a mapping in a sub-region that would have
-its mapping permissions increased.
+have the rights for the requested change, the VMAR itself does not allow
+the requested change, there is a mapping in a sub-region that would have
+its mapping permissions increased, or caller job policy denies `ZX_POL_VMAR_WX`.
 
 `ZX_ERR_NO_MEMORY`  Failure due to lack of memory.
 There is no good way for userspace to handle this (unlikely) error.

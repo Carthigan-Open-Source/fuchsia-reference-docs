@@ -109,6 +109,9 @@ base address + *vmo_offset* are not aligned to the requested value.
 
 *vmo* must be of type `ZX_OBJ_TYPE_VMO`.
 
+If *options* includes both `ZX_VM_PERM_WRITE` and `ZX_VM_PERM_EXECUTE`, caller job policy
+must allow `ZX_POL_VMAR_WX`.
+
 ## Return value
 
 `zx_vmar_map()` returns `ZX_OK` and the absolute base address of the
@@ -140,7 +143,8 @@ and non-zero.  In the event of failure, a negative error value is returned.
 
 `ZX_ERR_NO_RESOURCES` If a spot could not be found in the VMAR to create the mapping.
 
-`ZX_ERR_ACCESS_DENIED`  Insufficient privileges to make the requested mapping.
+`ZX_ERR_ACCESS_DENIED`  Insufficient privileges to make the requested mapping, or caller job
+policy denies `ZX_POL_VMAR_WX`.
 
 `ZX_ERR_NOT_SUPPORTED` If the vmo is resizable, discardable, or backed by a pager but
 `ZX_VM_ALLOW_FAULTS` is not set.

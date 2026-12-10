@@ -24,7 +24,7 @@ is not supported.
 zx_status_t zx_vmar_map_iob(zx_handle_t handle,
                              zx_vm_option_t options,
                              size_t vmar_offset,
-                             zx_handle_t iob_ep,
+                             zx_handle_t ep,
                              uint32_t region_index,
                              size_t region_len,
                              zx_vaddr_t* addr_out);
@@ -37,7 +37,9 @@ address region. Mapping a region retains a reference to the mapped
 region, which means closing the endpoint that mapped the region does not
 remove the mapping added by this function.
 
- *options* is equivalent to the *options* parameter of `zx_vmar_map`
+ *options* is equivalent to the *options* parameter of `zx_vmar_map`, limited to the options
+ the [IOBuffer documentation](/docs/reference/kernel_objects/io_buffer.md#mapping-via-vmar)
+ lists.
 
  *vmar_offset* is equivalent to the *vmar_offset* parameter of `zx_vmar_map`.
 
@@ -51,6 +53,19 @@ remove the mapping added by this function.
  *region_len* is equivalent to the *len* parameter of `zx_vmar_map`. It
  must by non-zero and page-aligned
 
+## Rights
+
+*handle* must be of type `ZX_OBJ_TYPE_VMAR`.
+
+*ep* must be of type `ZX_OBJ_TYPE_IOB` and have `ZX_RIGHT_MAP`, and the region's access
+must allow *ep* to map it.
+
+*handle*, *ep* and the region must allow the permissions requested in *options*. IOBuffer
+regions do not allow `ZX_VM_PERM_EXECUTE`.
+
+If *options* includes both `ZX_VM_PERM_WRITE` and `ZX_VM_PERM_EXECUTE`, caller job policy
+must allow `ZX_POL_VMAR_WX`.
+
 ## Return value
 
 `zx_vmar_map_iob()` returns `ZX_OK` and the absolute base address of the
@@ -59,9 +74,9 @@ and non-zero.  In the event of failure, a negative error value is returned.
 
 ## Errors
 
-`ZX_ERR_BAD_HANDLE`  *handle* or *iob_ep* is not a valid handle.
+`ZX_ERR_BAD_HANDLE`  *handle* or *ep* is not a valid handle.
 
-`ZX_ERR_WRONG_TYPE`  *handle* or *iob_ep* is not a VMAR or IOB handle, respectively.
+`ZX_ERR_WRONG_TYPE`  *handle* or *ep* is not a VMAR or IOB handle, respectively.
 
 `ZX_ERR_BAD_STATE`  *handle* refers to a destroyed VMAR.
 
@@ -83,7 +98,8 @@ and non-zero.  In the event of failure, a negative error value is returned.
 
 `ZX_ERR_NO_RESOURCES` If a spot could not be found in the VMAR to create the mapping.
 
-`ZX_ERR_ACCESS_DENIED`  Insufficient privileges to make the requested mapping.
+`ZX_ERR_ACCESS_DENIED`  Insufficient privileges to make the requested mapping, or caller job
+policy denies `ZX_POL_VMAR_WX`.
 
 `ZX_ERR_NOT_SUPPORTED` If the region is resizable, discardable, or backed by a pager but
 `ZX_VM_ALLOW_FAULTS` is not set.
