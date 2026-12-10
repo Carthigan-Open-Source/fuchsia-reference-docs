@@ -2854,7 +2854,7 @@ as is the case for ffx tools.</p>
 </table>
 
 ## TrustedFlatland {#TrustedFlatland}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=83)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=95)*
 <p>A privileged protocol for trusted Flatland sessions that require special capabilities.</p>
 <p>This protocol is composed into the [Flatland] protocol. Methods in this protocol
 are only available if the Flatland session was created via [TrustedFlatlandFactory].</p>
@@ -2933,7 +2933,7 @@ must not block waiting on an evicted binding's <code>release_fence</code> before
 
 
 ## TrustedFlatlandFactory {#TrustedFlatlandFactory}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=63)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=75)*
 <p>A privileged factory for creating Flatland sessions with special configurations.</p>
 <p>This protocol is intended for trusted clients that require fine-grained control over
 Flatland's behavior for performance-critical applications. It is not intended for
@@ -3202,7 +3202,7 @@ clearing; where clearing is possible, it is expressed by omitting an optional fi
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Response  {#TrustedFlatlandFactory_CreateFlatland_Response data-text="TrustedFlatlandFactory_CreateFlatland_Response"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=75)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=87)*
 
 &lt;EMPTY&gt;
 
@@ -3656,7 +3656,7 @@ Type: <code>uint8</code>
 ### TrustedFlatlandFactoryError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TrustedFlatlandFactoryError data-text="TrustedFlatlandFactoryError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=50)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=62)*
 <p>An error that can occur when using the [TrustedFlatlandFactory].</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -4432,8 +4432,8 @@ waiting for them on CPU. This can improve performance by reducing CPU overhead.<
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, the client will not utilize Flatland's built in frame-scheduling mechanism and
-will ignore present credits, instead relying on their own flow control system.</p>
+            <td><p>If true, Scenic skips present-credit checking for <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>
+calls, allowing the client to rely on its own flow control system.</p>
 <p>If absent, <code>skips_present_credits</code> is false.</p>
 </td>
         </tr>
@@ -4458,6 +4458,22 @@ composed into the "classic" <a class='link' href='../fuchsia.ui.composition/'>fu
 <p>Note: some "classic" Flatland methods are disabled when Flatland2 is enabled; see the
 <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland2'>Flatland2</a> documentation for details.</p>
 <p>If absent, <code>use_flatland2_api</code> is false.</p>
+</td>
+        </tr>
+        <tr id="TrustedFlatlandConfig.skips_on_next_frame_begin">
+<td><h3 id="TrustedFlatlandConfig.skips_on_next_frame_begin" class="add-link hide-from-toc">6</h3></td>
+            <td><code>skips_on_next_frame_begin</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the client will not receive <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.OnNextFrameBegin'>Flatland.OnNextFrameBegin</a>
+events.</p>
+<p>Must only be true when <code>skips_present_credits</code> is also true; otherwise
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatlandFactory.CreateFlatland'>TrustedFlatlandFactory.CreateFlatland</a> returns
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#TrustedFlatlandFactoryError.BAD_OPERATION'>TrustedFlatlandFactoryError.BAD_OPERATION</a>.</p>
+<p>During soft transition, if absent, <code>skips_on_next_frame_begin</code> temporarily defaults to the
+value of <code>skips_present_credits</code>, while setting <code>skips_on_next_frame_begin</code> explicitly to
+false still delivers <code>OnNextFrameBegin</code>.</p>
 </td>
         </tr>
 </table>
@@ -4745,7 +4761,7 @@ using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransform
 </table>
 
 ### TrustedFlatlandFactory_CreateFlatland_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TrustedFlatlandFactory_CreateFlatland_Result data-text="TrustedFlatlandFactory_CreateFlatland_Result"}
-*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=75)*
+*Defined in [fuchsia.ui.composition/trusted_flatland_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/trusted_flatland_factory.fidl;l=87)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="TrustedFlatlandFactory_CreateFlatland_Result.response">
