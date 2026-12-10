@@ -31,7 +31,7 @@ Platform default will be used if unspecified.</td>
             <td>Whether to enable multi-VMO data path for network device sessions in
 Netstack3.
 
-Defaults to `false` if unspecified.</td>
+Defaults to `true` if unspecified.</td>
             <td></td>
         </tr>
         <tr id="netcfg_config_path">
