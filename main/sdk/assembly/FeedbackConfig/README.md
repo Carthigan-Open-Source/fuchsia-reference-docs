@@ -28,6 +28,12 @@ reboot reason.</td>
             <td>Configuration options for excluding items from snapshots.</td>
             <td></td>
         </tr>
+        <tr id="persisted_logs">
+            <td><code>persisted_logs</code></td>
+            <td><code><a class='link' href="../PersistedLogsConfig">PersistedLogsConfig</code></td>
+            <td>Configuration options for persisted system logs across reboots.</td>
+            <td></td>
+        </tr>
         <tr id="include_kernel_logs_in_last_reboot_info">
             <td><code>include_kernel_logs_in_last_reboot_info</code></td>
             <td><code>bool</code></td>

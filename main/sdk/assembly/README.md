@@ -531,6 +531,10 @@ aggressive power usage. As a result, the resolution of this value is 1 minute, a
 recommended that the value is set to 10 minutes or more if a custom setting is needed.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/PersistedLogsConfig">PersistedLogsConfig</a></td>
+    <td>Configuration options for persisted system logs across reboots.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/PersistenceConfig">PersistenceConfig</a></td>
     <td>Configuration options for the Persistence component.</td>
 </tr>
