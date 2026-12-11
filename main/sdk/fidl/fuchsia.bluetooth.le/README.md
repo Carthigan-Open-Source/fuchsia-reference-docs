@@ -5112,7 +5112,7 @@ and not supported.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>An ISO data packet can be no larger than the maximum 12-bit unsigned integer.
-See Bluetooth Core Spec Version 6.0 | Vol 4, Part E, Section 5.4.5</p>
+See Core Spec v6.0, Vol 4, Part E, Section 5.4.5</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 27</span></div>
 </td>
         </tr>

@@ -485,8 +485,8 @@ matching the specified UUID will be returned with the additional attributes in <
 If both <code>service_uuid</code> and <code>full_uuid</code> are present, then <code>ZX_ERR_INVALID_ARGS</code> will be
 returned.
 If <code>attr_ids</code> is empty or omitted, all attributes will be requested. The additional
-attribute BLUETOOTH_PROTOCOL_DESCRIPTOR_LIST is always requested. See the Bluetooth
-Spec v5.2, Vol 3, Part B, Section 5) and relevant profile specification documents.</p>
+attribute BLUETOOTH_PROTOCOL_DESCRIPTOR_LIST is always requested. See Core Spec v5.2,
+Vol 3, Part B, Section 5 and relevant profile specification documents.</p>
 
 
 
@@ -1567,7 +1567,7 @@ If present, closing this and <code>socket</code> will close the channel.</p>
 
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=196)*
 <p>Human-readable information about a service. Strings are encoded in UTF-8.
-See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</p>
+See Core Spec v5.2, Vol 3, Part B, Sections 5.1.15 through 5.1.17</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1777,7 +1777,7 @@ See <code>ChannelParameters</code> for defaults.</p>
 
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=179)*
 <p>A description of a profile that this service conforms to.
-See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
+See Core Spec v5.2, Vol 3, Part B, Section 5.1.11</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2086,7 +2086,7 @@ requesting a connection.</p>
 ### ServiceDefinition  {#ServiceDefinition data-text="ServiceDefinition"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=240)*
+*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=239)*
 <p>Definition for a service that is to be advertised as available via Bluetooth BR/EDR.</p>
 
 <table>
@@ -2730,7 +2730,7 @@ expresssed in DataElements.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>Universal attribute IDs.
-From the Bluetooth Specification v5.2, Vol 3, Part B</p>
+From Core Spec v5.2, Vol 3, Part B</p>
 </td>
         </tr>
         <tr id="ATTR_SERVICE_RECORD_STATE">
@@ -2742,14 +2742,13 @@ From the Bluetooth Specification v5.2, Vol 3, Part B</p>
             <td></td>
         </tr>
         <tr id="MAX_ADDITIONAL_ATTRIBUTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=237">MAX_ADDITIONAL_ATTRIBUTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=236">MAX_ADDITIONAL_ATTRIBUTES</a></td>
                 <td>
                     <code>65023</code>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>Maximum additional attributes as defined by the spec. All attributes
-must be above 0x0200 per the Bluetooth Specfication, Ver 5.2 Vol 3, Part B,
-Section 5</p>
+must be above 0x0200 per Core Spec v5.2, Vol 3, Part B, Section 5</p>
 </td>
         </tr>
         <tr id="MAX_ATTRIBUTES">

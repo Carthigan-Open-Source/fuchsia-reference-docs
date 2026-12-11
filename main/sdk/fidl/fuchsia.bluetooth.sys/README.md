@@ -11,7 +11,7 @@
 ## Access {#Access}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=48)*
 <p>Protocol that abstracts the operational modes and procedures defined in the Bluetooth Generic
-Access Profile (see Core Specification v5.1, Vol 3, Part C).</p>
+Access Profile (see Core Spec v5.1, Vol 3, Part C).</p>
 <p>The procedures under this protocol apply to the system as a whole. The Bluetooth controller that
 plays an active role in these procedures can be managed using the HostWatcher protocol.</p>
 <p>The procedures initiated by an Access protocol instance are terminated when the underlying
@@ -1320,7 +1320,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=21)*
 <p>Whether or not the device should form a bluetooth bond during the pairing prodecure.
-As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
+As described in Core Spec v5.2, Vol 3, Part C, Section 4.3</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1364,7 +1364,7 @@ Type: <code>uint32</code>
 <p>The BR/EDR Security Mode of a BT device determines the possible security properties of the
 device. The security mode does not make specific guarantees about the current security
 properties of a device's connections; it sets restrictions on the allowable security
-properties. See Core Spec v5.4 Vol. 3, Part C 5.2.2 for more details.</p>
+properties. See Core Spec v5.4, Vol 3, Part C, Section 5.2.2 for more details.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>
 
 <table>
@@ -1447,7 +1447,7 @@ Type: <code>uint32</code>
 <p>Input Capabilities for pairing exchanges.
 These should be set based on the ability of the local system to enter
 responses to pairing requests.
-See Volume 3, Part C, Table 5.3 for more information.</p>
+See Core Spec v7.0, Vol 3, Part C, Section 5.2.2.4 (Table 5.3) for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1482,7 +1482,7 @@ Type: <code>uint32</code>
 <p>The LE Security Mode of a BLE device determines the possible security properties of the device.
 The security mode does not make specific guarantees about the current security properties of a
 device's connections; it sets restrictions on the allowable security properties. See Core Spec
-v5.2 Vol. 3, Part C 10.2 for more details.</p>
+v5.2, Vol 3, Part C, Section 10.2 for more details.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1533,7 +1533,7 @@ Type: <code>uint32</code>
 <p>Output Capabilities for pairing excanges.
 These should be set based on the ability of the local system to display
 information to the user initiating or accepting a Bluetooth pairing.
-See Volume 3, Part C, Table 5.4 for more information.</p>
+See Core Spec v7.0, Vol 3, Part C, Section 5.2.2.4 (Table 5.4) for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1634,7 +1634,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=9)*
 <p>The security level required for this pairing - corresponds to the security
-levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
+levels defined in the Security Manager Protocol in Core Spec v7.0, Vol 3, Part H, Section 2.3.1</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2330,7 +2330,7 @@ mode and accept connections.</p>
                 <code><a class='link' href='#LeSecurityMode'>LeSecurityMode</a></code>
             </td>
             <td><p>If present then sets the LE Security mode of the Host Subsystem, if not present leaves the
-current value unchanged. See BT Core Spec v5.2 Vol. 3 Part C 10.2 for more details. If
+current value unchanged. See Core Spec v5.2, Vol 3, Part C, Section 10.2 for more details. If
 present and set to Secure Connections Only mode, any active connections not meeting the
 requirements of Secure Connections Only mode are disconnected.</p>
 </td>
@@ -2342,7 +2342,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
                 <code><a class='link' href='#BrEdrSecurityMode'>BrEdrSecurityMode</a></code>
             </td>
             <td><p>If present then sets the BR/EDR Security mode of the Host Subsystem, if not present leaves
-the current value unchanged. See BT Core Spec v5.2 Vol. 3 Part C 5.2.2 for more details. If
+the current value unchanged. See Core Spec v5.2, Vol 3, Part C, Section 5.2.2 for more details. If
 present and set to Secure Connections Only mode, any active connections not meeting the
 requirements of Secure Connections Only mode are disconnected.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 14</span></div>

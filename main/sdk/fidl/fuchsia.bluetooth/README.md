@@ -701,7 +701,7 @@ modes.  If the peer rejects a non-BASIC mode, the Bluetooth system will
 attempt to open the channel in BASIC mode instead.</p>
 <p>For LE, this is used to specify the exact channel mode to use, if the
 peer rejects the requested mode, the channel will fail to be established.</p>
-<p>For a description of each mode, see Bluetooth Spec v5.4, Vol 3, Part A, Sec 2.4.</p>
+<p>For a description of each mode, see Core Spec v5.4, Vol 3, Part A, Section 2.4.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 23</span></div>
 
 <table>
@@ -1076,7 +1076,7 @@ authentication is not required.</p>
             <td><p>If present and true, the physical link must be encrypted with a Secure
 Connections key to access this service if the host is capable.
 Advertisement will fail if the host does not support Secure Connections.
-See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8.</p>
+See Core Spec v5.2, Vol 3, Part C, Section 5.2.2.8.</p>
 </td>
         </tr>
 </table>
@@ -1318,7 +1318,7 @@ Required.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The maximum length of a device name. This value was selected based on the HCI and GAP
-specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
+specifications (Core Spec v5.2, Vol 4, Part E, Section 7.3.11 and Vol 3, Part C, Section 12.1).</p>
 </td>
         </tr>
         <tr id="UUID_STRING_REPRESENTATION_LENGTH">

@@ -227,8 +227,8 @@ closed.</p>
 <li>request <code>confirmation</code> When all peers that will be updated have confirmed the indication,
 <code>confirmation</code> is signalled with ZX_EVENTPAIR_SIGNALLED. <code>confirmation</code> will be closed if
 indicating any peer fails, such as if the peer hasn't configured indications, is not
-connected, or does not confirm within the ATT transaction timeout of 30 seconds (Bluetooth
-5.3 Vol. 3 Part F 3.3.3). To track indication confirmation on a per-peer basis, the
+connected, or does not confirm within the ATT transaction timeout of 30 seconds (Core Spec
+v5.3, Vol 3, Part F, Section 3.3.3). To track indication confirmation on a per-peer basis, the
 implementation can send this event with a single ID in <code>update.peer_ids</code>.</li>
 </ul>
 
@@ -1025,7 +1025,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=19)*
 <p>Errors that are returned by bluetooth.gatt2.&#42; methods.</p>
-<p>The values correspond with those in Bluetooth 5.2 Vol. 3 Part G Table 3.4,
+<p>The values correspond with those in Core Spec v5.2, Vol 3, Part G, Table 3.4,
 and Supplement to the Bluetooth Core Specification v9 Part B Table 1.1,
 but this is for ease of reference only.  Clients should <em>not</em> rely on these
 values remaining constant.  Omitted values from the spec are handled
@@ -1365,7 +1365,7 @@ is meant to be empty, the vector should be empty, but present.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=166)*
-<p>The kind ("type") of a GATT Service as outlined in Bluetooth Core Spec v5.3 Vol. 1 Part A 6.5.1.</p>
+<p>The kind ("type") of a GATT Service as outlined in Core Spec v5.3, Vol 1, Part A, Section 6.5.1.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

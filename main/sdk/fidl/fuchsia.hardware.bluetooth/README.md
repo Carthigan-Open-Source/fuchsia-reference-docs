@@ -1412,7 +1412,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=18)*
 <p>Defines the list of HCI protocol error codes that a Bluetooth controller can report. These
-values are taken from Bluetooth Core Specification v5.4, Vol 2, Part D, Section 1.3</p>
+values are taken from Core Spec v5.4, Vol 1, Part F, Section 1.3</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1782,7 +1782,7 @@ values are taken from Bluetooth Core Specification v5.4, Vol 2, Part D, Section 
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=215)*
-<p>LE legacy advertising types from Bluetooth Core Specification v5.4, Vol 4, Part E, 7.8.5.</p>
+<p>LE legacy advertising types from Core Spec v5.4, Vol 4, Part E, Section 7.8.5.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -3488,7 +3488,7 @@ Update when adding new commands that might require a larger buffer.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Advertising data MTUs for legacy (4.x) and extended (5.x) advertising PDU types
-(see Core Specification v5.4, Vol 4, Part E, Sections 7.3.11 &amp; 7.8.54).</p>
+(see Core Spec v5.4, Vol 4, Part E, Sections 7.3.11 and 7.8.54).</p>
 </td>
         </tr>
         <tr id="MAX_LOCAL_NAME_LENGTH">
@@ -3498,7 +3498,7 @@ Update when adding new commands that might require a larger buffer.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The maximum size (in bytes) of a local name assigned using the HCI_Write_Local_Name command
-(see Core Specification v5.4, Vol 4, Part E, 7.3.11).</p>
+(see Core Spec v5.4, Vol 4, Part E, Section 7.3.11).</p>
 </td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
