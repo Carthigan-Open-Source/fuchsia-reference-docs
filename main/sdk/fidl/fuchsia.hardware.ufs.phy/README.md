@@ -121,13 +121,16 @@ The caller must transition to <code>ACTIVE</code> first.</li>
 </ul>
 <h2>Error Semantics</h2>
 <ul>
-<li><strong>Transitions to <code>ACTIVE</code>, <code>LINK_IDLE</code>, or <code>HIBERNATE_SLEEP</code></strong>: On failure, the PHY rolls
-back partial changes (best-effort) and remains in its previous state. If the rollback
-also fails, the PHY records the lower-power state of the two (previous and requested)
-as its current state, never <code>ACTIVE</code>, so the next <code>ACTIVE</code> request restores every
-resource instead of returning as a same-state no-op. The error does not say which case
-happened, so after any failed transition the caller must not access UFSHCI registers
-until a later <code>SetPowerState(ACTIVE)</code> call succeeds.</li>
+<li><strong>Transitions to <code>ACTIVE</code>, <code>LINK_IDLE</code>, or <code>HIBERNATE_SLEEP</code></strong>: On failure, the PHY state
+is unspecified, except that resources held by the lower-power of the previous and
+requested states remain undisturbed (in particular, a failure when neither state is
+<code>POWER_DOWN</code> does not enter <code>POWER_DOWN</code> or require <code>Init</code> after recovery). The caller
+must not access UFSHCI registers until a later <code>SetPowerState(ACTIVE)</code> call succeeds.
+That call restores every resource <code>ACTIVE</code> requires without disrupting unaffected
+resources, even if the PHY was in <code>ACTIVE</code> before the failed call. Similarly, once the
+host controller is stopped (<code>HCE = 0</code>), a later <code>SetPowerState(POWER_DOWN)</code> call powers
+down every resource that may be on, even if the PHY was in <code>POWER_DOWN</code> before the failed
+call.</li>
 <li><strong>Unsupported state</strong>: A PHY that does not implement <code>LINK_IDLE</code> or <code>HIBERNATE_SLEEP</code>
 returns <code>ZX_ERR_NOT_SUPPORTED</code> before it changes any hardware and stays in its previous
 state. This is not a failed transition.</li>
@@ -271,7 +274,7 @@ For invalid mib_attribute or gen_selector_index values, a ZX_ERR_INTERNAL error 
 &lt;EMPTY&gt;
 
 ### UfsPhy_SetPowerState_Response  {#UfsPhy_SetPowerState_Response data-text="UfsPhy_SetPowerState_Response"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=151)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=154)*
 
 &lt;EMPTY&gt;
 
@@ -463,7 +466,7 @@ unset or false the controller driver only uses link hibernation for system suspe
 </table>
 
 ### UfsPhy_SetPowerState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UfsPhy_SetPowerState_Result data-text="UfsPhy_SetPowerState_Result"}
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=151)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=154)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="UfsPhy_SetPowerState_Result.response">
@@ -559,18 +562,18 @@ unset or false the controller driver only uses link hibernation for system suspe
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=154)*
+*Defined in [fuchsia.hardware.ufs.phy/ufs_phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=157)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="phy">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=155">phy</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=158">phy</a></td>
             <td>
                 <code>fuchsia.hardware.ufs.phy/UfsPhy</code>
             </td>
             <td>Channel</td>
         </tr>
         <tr id="inline_crypto">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=156">inline_crypto</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ufs.phy/ufs_phy.fidl;l=159">inline_crypto</a></td>
             <td>
                 <code>fuchsia.hardware.inlineencryption/Controller</code>
             </td>
