@@ -12,7 +12,7 @@ hardware driver implementations.</p>
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=107)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=207)*
 <p>Protocol for querying and dynamically reconfiguring USB peripheral functions.</p>
 <p>Enables policy managers and system command-line tools to inspect active USB peripheral
 configurations and reconfigure the peripheral device function stack at runtime.</p>
@@ -176,7 +176,7 @@ simultaneously.</li>
 </table>
 
 ## Health {#Health}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=91)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=191)*
 <p>Protocol for retrieving diagnostic and health information from the USB system.</p>
 
 
@@ -204,7 +204,7 @@ simultaneously.</li>
 </table>
 
 ## PolicyProvider {#PolicyProvider}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=98)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=198)*
 <p>An interface to monitor dynamic changes to the USB device state.</p>
 
 
@@ -239,17 +239,17 @@ Returns a table containing the updated device state.</p>
 ## **STRUCTS**
 
 ### Configuration_ConnectCable_Response  {#Configuration_ConnectCable_Response data-text="Configuration_ConnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=269)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_DisconnectCable_Response  {#Configuration_DisconnectCable_Response data-text="Configuration_DisconnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=164)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=264)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_GetConfiguration_Response  {#Configuration_GetConfiguration_Response data-text="Configuration_GetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=114)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=214)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -272,7 +272,7 @@ Returns a table containing the updated device state.</p>
 </table>
 
 ### Configuration_SetConfiguration_Response  {#Configuration_SetConfiguration_Response data-text="Configuration_SetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=137)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=237)*
 
 &lt;EMPTY&gt;
 
@@ -282,7 +282,7 @@ Returns a table containing the updated device state.</p>
 ### CableStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CableStatus data-text="CableStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=13)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=27)*
 <p>Status of the physical USB cable connection.</p>
 
 <table>
@@ -302,7 +302,7 @@ Type: <code>uint32</code>
 ### FunctionStatus [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FunctionStatus data-text="FunctionStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=19)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=33)*
 <p>Health status of a USB function driver or connection.</p>
 
 <table>
@@ -335,7 +335,7 @@ Type: <code>uint32</code>
 ### AdbHealth  {#AdbHealth data-text="AdbHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=28)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=42)*
 <p>Health information for the USB ADB function subsystem.</p>
 
 <table>
@@ -385,7 +385,7 @@ ADB transport is active.</p>
 ### CdcEthernetHealth  {#CdcEthernetHealth data-text="CdcEthernetHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=44)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=58)*
 <p>Health information for the USB CDC Ethernet function subsystem.</p>
 
 <table>
@@ -421,43 +421,134 @@ interface is configured on the bus), <code>online</code> indicates that the link
         </tr>
 </table>
 
-### HealthReport  {#HealthReport data-text="HealthReport"}
+### ControllerHealth  {#ControllerHealth data-text="ControllerHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=74)*
-<p>A snapshot of the USB controller's current status and health.</p>
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
+<p>Health and runtime state for a single USB controller (peripheral or host).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="HealthReport.state">
-<td><h3 id="HealthReport.state" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ControllerHealth.id">
+<td><h3 id="ControllerHealth.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Stable identifier for the controller (for example, a driver moniker).
+Omitted when no controller identifier is available.</p>
+</td>
+        </tr>
+        <tr id="ControllerHealth.details">
+<td><h3 id="ControllerHealth.details" class="add-link hide-from-toc">2</h3></td>
+            <td><code>details</code></td>
+            <td>
+                <code><a class='link' href='#ControllerDetails'>ControllerDetails</a></code>
+            </td>
+            <td><p>Controller-specific health details ([ControllerDetails]).</p>
+</td>
+        </tr>
+</table>
+
+### HealthReport  {#HealthReport data-text="HealthReport"}
+
+
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=178)*
+<p>A snapshot of the USB subsystem's current ports and controllers.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="HealthReport.ports">
+<td><h3 id="HealthReport.ports" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortHealth'>PortHealth</a>&gt;:32</code>
+            </td>
+            <td><p>Physical USB ports with cable attachment and/or data-role telemetry.
+Omitted or empty on systems without port or cable telemetry (such as host-only boards
+without a role provider).</p>
+</td>
+        </tr>
+        <tr id="HealthReport.controllers">
+<td><h3 id="HealthReport.controllers" class="add-link hide-from-toc">2</h3></td>
+            <td><code>controllers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ControllerHealth'>ControllerHealth</a>&gt;:32</code>
+            </td>
+            <td><p>Active USB controllers (zero, one, or multiple peripheral and/or host controllers).
+Omitted or empty when no controller is active (for example, when disconnected in <code>NONE</code>
+data role).</p>
+</td>
+        </tr>
+</table>
+
+### HostDeviceInfo  {#HostDeviceInfo data-text="HostDeviceInfo"}
+
+
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=122)*
+<p>Summary of a USB device enumerated by an xHCI host controller.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="HostDeviceInfo.slot_id">
+<td><h3 id="HostDeviceInfo.slot_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>slot_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The xHCI device slot identifier assigned to the device (1-based).</p>
+</td>
+        </tr>
+        <tr id="HostDeviceInfo.vendor_id">
+<td><h3 id="HostDeviceInfo.vendor_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>vendor_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The USB vendor identifier (<code>idVendor</code>) from the device descriptor.</p>
+</td>
+        </tr>
+        <tr id="HostDeviceInfo.product_id">
+<td><h3 id="HostDeviceInfo.product_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>product_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The USB product identifier (<code>idProduct</code>) from the device descriptor.</p>
+</td>
+        </tr>
+</table>
+
+### PeripheralHealth  {#PeripheralHealth data-text="PeripheralHealth"}
+
+
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=106)*
+<p>Health and runtime state for a USB peripheral controller and its function drivers.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PeripheralHealth.state">
+<td><h3 id="PeripheralHealth.state" class="add-link hide-from-toc">1</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.usb.policy/'>fuchsia.hardware.usb.policy</a>/<a class='link' href='../fuchsia.hardware.usb.policy/#DeviceState'>DeviceState</a></code>
             </td>
-            <td><p>Describes the current state of the device as defined by the USB 2.0 spec.</p>
+            <td><p>Describes the current state of the device as defined by the USB 2.0 spec.
+Omitted when no peripheral policy controller is bound.</p>
 </td>
         </tr>
-        <tr id="HealthReport.address">
-<td><h3 id="HealthReport.address" class="add-link hide-from-toc">2</h3></td>
+        <tr id="PeripheralHealth.address">
+<td><h3 id="PeripheralHealth.address" class="add-link hide-from-toc">2</h3></td>
             <td><code>address</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>The address assigned to the USB device.</p>
+            <td><p>The address assigned to the USB device.
+Omitted when no peripheral policy controller is bound.</p>
 </td>
         </tr>
-        <tr id="HealthReport.cable_status">
-<td><h3 id="HealthReport.cable_status" class="add-link hide-from-toc">3</h3></td>
-            <td><code>cable_status</code></td>
-            <td>
-                <code><a class='link' href='#CableStatus'>CableStatus</a></code>
-            </td>
-            <td><p>Indicates whether the USB physical cable / <code>VBUS</code> is attached ([CableStatus]).</p>
-</td>
-        </tr>
-        <tr id="HealthReport.adb">
-<td><h3 id="HealthReport.adb" class="add-link hide-from-toc">4</h3></td>
+        <tr id="PeripheralHealth.adb">
+<td><h3 id="PeripheralHealth.adb" class="add-link hide-from-toc">3</h3></td>
             <td><code>adb</code></td>
             <td>
                 <code><a class='link' href='#AdbHealth'>AdbHealth</a></code>
@@ -465,8 +556,8 @@ interface is configured on the bus), <code>online</code> indicates that the link
             <td><p>Describes the health status of the ADB function subsystem ([AdbHealth]).</p>
 </td>
         </tr>
-        <tr id="HealthReport.cdc_ethernet">
-<td><h3 id="HealthReport.cdc_ethernet" class="add-link hide-from-toc">5</h3></td>
+        <tr id="PeripheralHealth.cdc_ethernet">
+<td><h3 id="PeripheralHealth.cdc_ethernet" class="add-link hide-from-toc">4</h3></td>
             <td><code>cdc_ethernet</code></td>
             <td>
                 <code><a class='link' href='#CdcEthernetHealth'>CdcEthernetHealth</a></code>
@@ -474,8 +565,8 @@ interface is configured on the bus), <code>online</code> indicates that the link
             <td><p>Describes the health status of the CDC Ethernet function subsystem ([CdcEthernetHealth]).</p>
 </td>
         </tr>
-        <tr id="HealthReport.vsock">
-<td><h3 id="HealthReport.vsock" class="add-link hide-from-toc">6</h3></td>
+        <tr id="PeripheralHealth.vsock">
+<td><h3 id="PeripheralHealth.vsock" class="add-link hide-from-toc">5</h3></td>
             <td><code>vsock</code></td>
             <td>
                 <code><a class='link' href='#VsockHealth'>VsockHealth</a></code>
@@ -485,10 +576,62 @@ interface is configured on the bus), <code>online</code> indicates that the link
         </tr>
 </table>
 
+### PortHealth  {#PortHealth data-text="PortHealth"}
+
+
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=88)*
+<p>Health and runtime state for a physical USB port (such as a Type-C connector or PHY).</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PortHealth.id">
+<td><h3 id="PortHealth.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Stable identifier for the port (for example, a board port name or driver moniker).
+Omitted when no port identifier is available.</p>
+</td>
+        </tr>
+        <tr id="PortHealth.cable_status">
+<td><h3 id="PortHealth.cable_status" class="add-link hide-from-toc">2</h3></td>
+            <td><code>cable_status</code></td>
+            <td>
+                <code><a class='link' href='#CableStatus'>CableStatus</a></code>
+            </td>
+            <td><p>Indicates whether the physical USB connection is attached ([CableStatus]).
+Reports <code>CONNECTED</code> when <code>data_role</code> is <code>HOST</code> or when a peripheral controller is attached,
+<code>DISCONNECTED</code> when unplugged or when <code>data_role</code> is <code>NONE</code> without an attached peripheral
+controller (including data-less chargers), or omitted when attachment state is unknown.</p>
+</td>
+        </tr>
+        <tr id="PortHealth.data_role">
+<td><h3 id="PortHealth.data_role" class="add-link hide-from-toc">3</h3></td>
+            <td><code>data_role</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.usb.connector/'>fuchsia.hardware.usb.connector</a>/<a class='link' href='../fuchsia.hardware.usb.connector/#DataRole'>DataRole</a></code>
+            </td>
+            <td><p>Current USB data role reported by <a class='link' href='../fuchsia.hardware.usb.policy/'>fuchsia.hardware.usb.policy</a>/<a class='link' href='../fuchsia.hardware.usb.policy/#RoleWatcher'>RoleWatcher</a>.
+Omitted when no role provider is connected or before the first update is received.</p>
+</td>
+        </tr>
+        <tr id="PortHealth.active_controller_id">
+<td><h3 id="PortHealth.active_controller_id" class="add-link hide-from-toc">4</h3></td>
+            <td><code>active_controller_id</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Identifier of the active controller currently bound to this port, matching
+<a class='link' href='#ControllerHealth.id'>ControllerHealth.id</a>, when known.</p>
+</td>
+        </tr>
+</table>
+
 ### VsockHealth  {#VsockHealth data-text="VsockHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=56)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=70)*
 <p>Health information for the USB VSOCK function subsystem.</p>
 
 <table>
@@ -544,11 +687,130 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
         </tr>
 </table>
 
+### XhciHealth  {#XhciHealth data-text="XhciHealth"}
+
+
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=132)*
+<p>Health and runtime statistics for an active xHCI host controller.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="XhciHealth.status">
+<td><h3 id="XhciHealth.status" class="add-link hide-from-toc">1</h3></td>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#FunctionStatus'>FunctionStatus</a></code>
+            </td>
+            <td><p>High-level availability status of the xHCI host controller. <code>CONNECTED</code> indicates the xHCI
+driver is bound and initialized, regardless of whether any USB devices are attached.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.hci_version">
+<td><h3 id="XhciHealth.hci_version" class="add-link hide-from-toc">2</h3></td>
+            <td><code>hci_version</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Binary-coded decimal xHCI interface version (for example, <code>0x0110</code> for xHCI 1.10).</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.max_ports">
+<td><h3 id="XhciHealth.max_ports" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_ports</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum number of root hub ports reported by <code>HCSPARAMS1</code>.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.max_device_slots">
+<td><h3 id="XhciHealth.max_device_slots" class="add-link hide-from-toc">4</h3></td>
+            <td><code>max_device_slots</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum number of device slots reported by <code>HCSPARAMS1</code>.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.max_interrupters">
+<td><h3 id="XhciHealth.max_interrupters" class="add-link hide-from-toc">5</h3></td>
+            <td><code>max_interrupters</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum number of interrupters reported by <code>HCSPARAMS1</code>.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.has_64_bit_addressing">
+<td><h3 id="XhciHealth.has_64_bit_addressing" class="add-link hide-from-toc">6</h3></td>
+            <td><code>has_64_bit_addressing</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the controller supports 64-bit addressing (<code>HCCPARAMS1.AC64</code>).</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.context_size_bytes">
+<td><h3 id="XhciHealth.context_size_bytes" class="add-link hide-from-toc">7</h3></td>
+            <td><code>context_size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Device context size in bytes (32 or 64, from <code>HCCPARAMS1.CSZ</code>).</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.total_irqs">
+<td><h3 id="XhciHealth.total_irqs" class="add-link hide-from-toc">8</h3></td>
+            <td><code>total_irqs</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Sum of interrupt requests serviced across all active interrupters.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.total_event_trbs">
+<td><h3 id="XhciHealth.total_event_trbs" class="add-link hide-from-toc">9</h3></td>
+            <td><code>total_event_trbs</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Sum of event TRBs processed across all active interrupters.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.port_status_change_events">
+<td><h3 id="XhciHealth.port_status_change_events" class="add-link hide-from-toc">10</h3></td>
+            <td><code>port_status_change_events</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Sum of port status change events observed across all active interrupters.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.host_controller_events">
+<td><h3 id="XhciHealth.host_controller_events" class="add-link hide-from-toc">11</h3></td>
+            <td><code>host_controller_events</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Sum of host controller error or status events observed across all active interrupters.</p>
+</td>
+        </tr>
+        <tr id="XhciHealth.devices">
+<td><h3 id="XhciHealth.devices" class="add-link hide-from-toc">12</h3></td>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HostDeviceInfo'>HostDeviceInfo</a>&gt;:255</code>
+            </td>
+            <td><p>USB devices currently enumerated by the xHCI controller, ordered by <code>slot_id</code>.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
 ### Configuration_ConnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_ConnectCable_Result data-text="Configuration_ConnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=269)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_ConnectCable_Result.response">
@@ -578,7 +840,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 </table>
 
 ### Configuration_DisconnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_DisconnectCable_Result data-text="Configuration_DisconnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=164)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=264)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_DisconnectCable_Result.response">
@@ -608,7 +870,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 </table>
 
 ### Configuration_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_GetConfiguration_Result data-text="Configuration_GetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=114)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=214)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_GetConfiguration_Result.response">
@@ -638,7 +900,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 </table>
 
 ### Configuration_SetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_SetConfiguration_Result data-text="Configuration_SetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=137)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=237)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_SetConfiguration_Result.response">
@@ -667,8 +929,33 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
         </tr>
 </table>
 
+### ControllerDetails [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControllerDetails data-text="ControllerDetails"}
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=161)*
+<p>Controller-specific health details for a single USB controller.</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerDetails.peripheral">
+<td><h3 id="ControllerDetails.peripheral" class="add-link hide-from-toc">1</h3></td>
+            <td><code>peripheral</code></td>
+            <td>
+                <code><a class='link' href='#PeripheralHealth'>PeripheralHealth</a></code>
+            </td>
+            <td><p>Health and runtime state for a USB peripheral controller and its function drivers.</p>
+</td>
+        </tr>
+        <tr id="ControllerDetails.xhci">
+<td><h3 id="ControllerDetails.xhci" class="add-link hide-from-toc">2</h3></td>
+            <td><code>xhci</code></td>
+            <td>
+                <code><a class='link' href='#XhciHealth'>XhciHealth</a></code>
+            </td>
+            <td><p>Health and runtime statistics for an xHCI host controller.</p>
+</td>
+        </tr>
+</table>
+
 ### Health_GetReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Health_GetReport_Result data-text="Health_GetReport_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=93)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=193)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Health_GetReport_Result.response">
@@ -703,12 +990,49 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_CONTROLLERS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=20">MAX_CONTROLLERS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of USB controllers reported in a single health snapshot.</p>
+</td>
+        </tr>
         <tr id="MAX_DETAILS_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=10">MAX_DETAILS_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=11">MAX_DETAILS_LENGTH</a></td>
                 <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_HOST_DEVICES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=24">MAX_HOST_DEVICES</a></td>
+                <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of attached USB host devices reported per xHCI controller.
+Matches the xHCI architectural limit of 255 device slots (1..=255).</p>
+</td>
+        </tr>
+        <tr id="MAX_ID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=14">MAX_ID_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum byte length of a port or controller identifier string (such as a driver moniker).</p>
+</td>
+        </tr>
+        <tr id="MAX_PORTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=17">MAX_PORTS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of physical USB ports reported in a single health snapshot.</p>
+</td>
         </tr>
 </table>
