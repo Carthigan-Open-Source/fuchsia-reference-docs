@@ -28,7 +28,7 @@ See "Config for Fuchsia Visual Debugging": go/config-fuchsia-visual-debugging</t
             <td><code>bool</code></td>
             <td>Only use a dedicated input loop/dispatcher/thread if configured to do so.
 Otherwise, use the same dispatcher for rendering and input.</td>
-            <td>true</td>
+            <td></td>
         </tr>
         <tr id="use_flatland2_uberstruct_schema">
             <td><code>use_flatland2_uberstruct_schema</code></td>
@@ -73,7 +73,7 @@ input handlers. Default to an empty set.</td>
             <td><code>bool</code></td>
             <td>Scenic shifts focus from view to view as the user interacts with the UI.
 Set to false for Smart displays, as they use a different programmatic focus change scheme.</td>
-            <td>true</td>
+            <td></td>
         </tr>
         <tr id="image_import">
             <td><code>image_import</code></td>
@@ -155,6 +155,6 @@ GPU/Vulkan composition as the fallback. If false, GPU/Vulkan composition is alwa
             <td><code>attach_a11y_view</code></td>
             <td><code>bool</code></td>
             <td>Attaches a11y view in SceneManager</td>
-            <td>true</td>
+            <td></td>
         </tr>
 </table>

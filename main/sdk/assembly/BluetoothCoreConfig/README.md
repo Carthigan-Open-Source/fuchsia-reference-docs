@@ -14,7 +14,7 @@ Platform configuration for Bluetooth core features.
             <td><code>start_connectable</code></td>
             <td><code>bool</code></td>
             <td>Whether the device is BR/EDR connectable by default on boot.</td>
-            <td>true</td>
+            <td></td>
         </tr>
         <tr id="slow_advertising">
             <td><code>slow_advertising</code></td>
@@ -26,7 +26,7 @@ Platform configuration for Bluetooth core features.
             <td><code>sco_offload_path_index</code></td>
             <td><code>uint8</code></td>
             <td>Which index should be used when we ask SCO traffic to be offloaded.</td>
-            <td>6</td>
+            <td></td>
         </tr>
         <tr id="scan">
             <td><code>scan</code></td>
@@ -50,7 +50,7 @@ Platform configuration for Bluetooth core features.
             <td><code>hci_command_timeout</code></td>
             <td><code>uint16</code></td>
             <td>HCI command timeout in seconds.</td>
-            <td>10</td>
+            <td></td>
         </tr>
         <tr id="fast_advertising">
             <td><code>fast_advertising</code></td>

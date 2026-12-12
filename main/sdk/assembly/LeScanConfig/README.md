@@ -23,7 +23,7 @@ using the feature. This flag only enables the feature if the firmware also suppo
             <td><code>batch_max_read_delay_seconds</code></td>
             <td><code>uint8</code></td>
             <td>Maximum read delay in seconds for batched scanning.</td>
-            <td>3</td>
+            <td></td>
         </tr>
         <tr id="active_window">
             <td><code>active_window</code></td>

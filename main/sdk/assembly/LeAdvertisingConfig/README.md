@@ -8,7 +8,7 @@ Platform configuration for Bluetooth Low Energy advertising.
             <td><code>max_tx_power</code></td>
             <td><code>int8</code></td>
             <td>advertising interval max tx power</td>
-            <td>127</td>
+            <td></td>
         </tr>
         <tr id="interval_min">
             <td><code>interval_min</code></td>

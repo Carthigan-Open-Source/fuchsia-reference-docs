@@ -24,6 +24,6 @@ software assembly uses the product configuration instead.</td>
 Otherwise, assembly configuration is skipped, and we assume that
 the configuration is done some other way.
 Prod configurations will want to set this to false.</td>
-            <td>true</td>
+            <td></td>
         </tr>
 </table>

@@ -9,30 +9,30 @@ FuchsiaPolicy implementation is configured with.
             <td><code>startup_delay_seconds</code></td>
             <td><code>uint16</code></td>
             <td></td>
-            <td>60</td>
+            <td></td>
         </tr>
         <tr id="retry_delay_seconds">
             <td><code>retry_delay_seconds</code></td>
             <td><code>uint16</code></td>
             <td></td>
-            <td>300</td>
+            <td></td>
         </tr>
         <tr id="periodic_interval_minutes">
             <td><code>periodic_interval_minutes</code></td>
             <td><code>uint16</code></td>
             <td></td>
-            <td>60</td>
+            <td></td>
         </tr>
         <tr id="fuzz_percentage_range">
             <td><code>fuzz_percentage_range</code></td>
             <td><code>uint8</code></td>
             <td></td>
-            <td>25</td>
+            <td></td>
         </tr>
         <tr id="allow_reboot_when_idle">
             <td><code>allow_reboot_when_idle</code></td>
             <td><code>bool</code></td>
             <td></td>
-            <td>true</td>
+            <td></td>
         </tr>
 </table>

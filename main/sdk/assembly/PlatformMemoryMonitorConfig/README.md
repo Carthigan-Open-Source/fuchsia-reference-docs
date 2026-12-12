@@ -8,6 +8,6 @@ Platform configuration options for the memory monitor area.
             <td><code>memory_monitor_versions</code></td>
             <td><code>vector</code></td>
             <td></td>
-            <td>\[default]</td>
+            <td></td>
         </tr>
 </table>
