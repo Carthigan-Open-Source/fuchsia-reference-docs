@@ -924,7 +924,8 @@ and thereafter with respect to the previously-reported status value.</p>
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-<p><b>DEPRECATED </b>- Use BindUsageVolumeControl2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.BindUsageVolumeControl_Request}
@@ -1059,7 +1060,8 @@ can be created.</p>
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-<p><b>DEPRECATED </b>- Use GetDbFromVolume2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.GetDbFromVolume_Request}
@@ -1136,7 +1138,8 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
-<p><b>DEPRECATED </b>- Use GetVolumeFromDb2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.GetVolumeFromDb_Request}
@@ -1236,7 +1239,8 @@ audio_core. The default behavior is 'NONE'.</p>
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
 <p>Sets gain for this capture usage. By default, all capture usages are set to Unity (0 db).</p>
-<p><b>DEPRECATED </b>- Use SetCaptureUsageGain2 and AudioCaptureUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.SetCaptureUsageGain_Request}
@@ -1288,7 +1292,8 @@ audio_core. The default behavior is 'NONE'.</p>
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously. If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-<p><b>DEPRECATED </b>- Use SetInteraction2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.SetInteraction_Request}
@@ -1352,7 +1357,8 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 ### SetRenderUsageGain {#AudioCore.SetRenderUsageGain}
 
 <p>Sets the gain for this render usage. By default, all render usages are set to Unity (0 db).</p>
-<p><b>DEPRECATED </b>- Use SetRenderUsageGain2 and AudioRenderUsage2</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 
 
 #### Request {#AudioCore.SetRenderUsageGain_Request}
@@ -4741,7 +4747,7 @@ events will eventually be disconnected.</p>
 &lt;EMPTY&gt;
 
 ### AudioCore_GetDbFromVolume2_Response  {#AudioCore_GetDbFromVolume2_Response data-text="AudioCore_GetDbFromVolume2_Response"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=268)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=266)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4756,7 +4762,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioCore_GetVolumeFromDb2_Response  {#AudioCore_GetVolumeFromDb2_Response data-text="AudioCore_GetVolumeFromDb2_Response"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=248)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=247)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6088,8 +6094,9 @@ legacy <a class='link' href='#AudioChannelId.RS'>AudioChannelId.RS</a>).</p>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy data-text="AudioOutputRoutingPolicy"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=304)*
-<p><b>DEPRECATED </b></p>
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=300)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="AudioOutputRoutingPolicy.ALL_PLUGGED_OUTPUTS">
@@ -9065,7 +9072,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCore_GetDbFromVolume2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetDbFromVolume2_Result data-text="AudioCore_GetDbFromVolume2_Result"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=268)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=266)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioCore_GetDbFromVolume2_Result.response">
@@ -9087,7 +9094,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioCore_GetVolumeFromDb2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCore_GetVolumeFromDb2_Result data-text="AudioCore_GetVolumeFromDb2_Result"}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=248)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AudioCore_GetVolumeFromDb2_Result.response">
