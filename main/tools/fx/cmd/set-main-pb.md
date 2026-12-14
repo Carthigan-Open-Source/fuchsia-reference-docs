@@ -3,7 +3,13 @@
 set which product bundle to build in a multi-product environment
 
 ~~~~none
-usage: fx set-main-pb <product-bundle-name>
+usage: fx set-main-pb [--dry-run] <product-bundle-name>
+
+Sets the main product bundle in `args.gn` and runs `fx gen`.
+
+Options:
+  --dry-run   Print planned changes without modifying args.gn or running fx gen.
+  -h, --help  Print this help message.
 
 fx set-main-pb with `ffx.ui.mode = tui` set will prompt you to choose a product bundle.
 ffx.ui.mode can be set using `ffx config set ffx.ui.mode tui`
