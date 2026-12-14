@@ -288,7 +288,7 @@ When a thread is stopped inside a blocking syscall, or stopped in an exception,
 the value returned in `state` is one of the following:
 
 *   `ZX_THREAD_STATE_BLOCKED_EXCEPTION`: The thread is stopped in an
-    exception.
+    exception (including when also suspended via [`zx_task_suspend()`]).
 *   `ZX_THREAD_STATE_BLOCKED_SLEEPING`: The thread is stopped in
     [`zx_nanosleep()`].
 *   `ZX_THREAD_STATE_BLOCKED_FUTEX`: The thread is stopped in
