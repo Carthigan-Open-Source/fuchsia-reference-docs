@@ -103,6 +103,8 @@ toc:
     path: /reference/syscalls/job_set_critical.md
   - title: "zx_job_set_policy"
     path: /reference/syscalls/job_set_policy.md
+  - title: "zx_job_suspend"
+    path: /reference/syscalls/job_suspend.md
 - title: "Tasks (Thread, Process, or Job)"
   section:
   - title: "zx_task_create_exception_channel"

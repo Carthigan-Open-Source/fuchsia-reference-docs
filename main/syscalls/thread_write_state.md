@@ -32,6 +32,16 @@ zx_status_t zx_thread_write_state(zx_handle_t handle,
 state may only be written when the thread is halted for an exception or the
 thread is suspended.
 
+When the target thread is suspended via [`zx_job_suspend()`] and reports
+`ZX_THREAD_STATE_SUSPENDED`, `zx_thread_write_state()` may block until
+the target's register state can be accessed. The wait has no deadline,
+ends once the target thread runs without depending on progress by any
+other userspace task, and is interrupted if the calling thread is
+killed. Accessing state may interrupt a blocked wait on the target
+thread, which then restarts transparently on resume. If all covering
+suspend tokens close or the target thread terminates while waiting,
+`zx_thread_write_state()` returns `ZX_ERR_BAD_STATE`.
+
 The thread state is highly processor specific. See the structures in
 zircon/syscalls/debug.h for the contents of the structures on each platform.
 
@@ -99,8 +109,8 @@ There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
 `ZX_ERR_BAD_STATE`  The thread is not stopped at a point where state
-is available. The thread state may only be read when the thread is stopped due
-to an exception.
+is available, or all covering suspend tokens closed or the thread
+terminated while waiting to access state.
 
 `ZX_ERR_NOT_SUPPORTED`  *kind* is not supported.
 This can happen, for example, when trying to read a register set that
@@ -119,6 +129,8 @@ has a non-monotonic `ffr` mask (its bits must form a contiguous sequence of
 
 ## See also
 
+ - [`zx_job_suspend()`]
  - [`zx_thread_read_state()`]
 
+[`zx_job_suspend()`]: job_suspend.md
 [`zx_thread_read_state()`]: thread_read_state.md

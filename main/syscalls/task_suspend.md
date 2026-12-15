@@ -110,9 +110,11 @@ In the event of failure, a negative error value is returned.
 
 ## LIMITATIONS
 
-Currently only thread and process handles are supported.
+Only thread and process handles are supported. To suspend a job and its
+subtree, see [`zx_job_suspend()`].
 
 [`zx_handle_close()`]: handle_close.md
+[`zx_job_suspend()`]: job_suspend.md
 [`zx_process_start()`]: process_start.md
 [`zx_task_kill()`]: task_kill.md
 [`zx_thread_start()`]: thread_start.md

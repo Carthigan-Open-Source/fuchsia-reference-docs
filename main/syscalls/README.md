@@ -63,6 +63,7 @@
 * [job_create](job_create.md) - Create a new job.
 * [job_set_critical](job_set_critical.md) - Set a process as critical to a job.
 * [job_set_policy](job_set_policy.md) - Set job security and resource policies.
+* [job_suspend](job_suspend.md) - Suspend a job and all tasks in its subtree.
 
 ## Tasks (Thread, Process, or Job)
 
