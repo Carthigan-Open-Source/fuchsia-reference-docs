@@ -16,11 +16,4 @@ Details of Android recovery if it is selected.
             <td>Enable touch screen input in recovery UI.</td>
             <td></td>
         </tr>
-        <tr id="top_margin">
-            <td><code>top_margin</code></td>
-            <td><code>uint16</code></td>
-            <td>Deprecated alias for `vertical_margin`, retained while out-of-tree product configs migrate
-from `top_margin`.</td>
-            <td></td>
-        </tr>
 </table>
