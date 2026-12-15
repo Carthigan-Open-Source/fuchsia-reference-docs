@@ -788,6 +788,75 @@ will be closed.</p>
         </tr>
 </table>
 
+## LightWatcher {#LightWatcher}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=127)*
+<p>Read-only access to light group state on the device.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### WatchLightGroup {#LightWatcher.WatchLightGroup}
+
+<p>Fetches information on an individual light group on the device with the
+given name. Returns immediately on first call; subsequent calls return
+when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed. If the failure is due to an invalid light group name,
+the channel will be closed with a NOT_FOUND epitaph.</p>
+
+
+
+#### Request {#LightWatcher.WatchLightGroup_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string:32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#LightWatcher.WatchLightGroup_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LightWatcher_WatchLightGroup_Result'>LightWatcher_WatchLightGroup_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchLightGroups {#LightWatcher.WatchLightGroups}
+
+<p>Fetches information on the controllable light groups on the device.
+Returns immediately on first call; subsequent calls return when the
+value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+
+
+#### Request {#LightWatcher.WatchLightGroups_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#LightWatcher.WatchLightGroups_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#LightWatcher_WatchLightGroups_Result'>LightWatcher_WatchLightGroups_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## NightMode {#NightMode}
 *Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=17)*
 <p>Modify or watch Night Mode setting. Night mode puts the device in a
@@ -1089,6 +1158,36 @@ generated per second.</p>
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=29)*
 
 &lt;EMPTY&gt;
+
+### LightWatcher_WatchLightGroup_Response  {#LightWatcher_WatchLightGroup_Response data-text="LightWatcher_WatchLightGroup_Response"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=147)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="LightWatcher_WatchLightGroup_Response.group">
+            <td><code>group</code></td>
+            <td>
+                <code><a class='link' href='#LightGroup'>LightGroup</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LightWatcher_WatchLightGroups_Response  {#LightWatcher_WatchLightGroups_Response data-text="LightWatcher_WatchLightGroups_Response"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=134)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="LightWatcher_WatchLightGroups_Response.groups">
+            <td><code>groups</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LightGroup'>LightGroup</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Light_SetLightGroupValues_Response  {#Light_SetLightGroupValues_Response data-text="Light_SetLightGroupValues_Response"}
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=121)*
@@ -2621,6 +2720,50 @@ fail with INVALID_VALUE.</p>
 Values outside this range will cause SetLightGroup to fail with
 INVALID_VALUE.</p>
 </td>
+        </tr>
+</table>
+
+### LightWatcher_WatchLightGroup_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LightWatcher_WatchLightGroup_Result data-text="LightWatcher_WatchLightGroup_Result"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=147)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="LightWatcher_WatchLightGroup_Result.response">
+<td><h3 id="LightWatcher_WatchLightGroup_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LightWatcher_WatchLightGroup_Response'>LightWatcher_WatchLightGroup_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LightWatcher_WatchLightGroup_Result.framework_err">
+<td><h3 id="LightWatcher_WatchLightGroup_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### LightWatcher_WatchLightGroups_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LightWatcher_WatchLightGroups_Result data-text="LightWatcher_WatchLightGroups_Result"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=134)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="LightWatcher_WatchLightGroups_Result.response">
+<td><h3 id="LightWatcher_WatchLightGroups_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LightWatcher_WatchLightGroups_Response'>LightWatcher_WatchLightGroups_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="LightWatcher_WatchLightGroups_Result.framework_err">
+<td><h3 id="LightWatcher_WatchLightGroups_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
