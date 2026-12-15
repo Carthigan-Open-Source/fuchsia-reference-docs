@@ -54,7 +54,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.gatt/index">fuchsia.bluetooth.gatt</a></td>
-    <td></td>
+    <td>Bluetooth GATT client and server protocols.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.gatt2/index">fuchsia.bluetooth.gatt2</a></td>

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## BondingDelegate {#BondingDelegate}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=46)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=50)*
 
 
 ### RestoreBonds {#BondingDelegate.RestoreBonds}
@@ -74,7 +74,7 @@ restored.</p>
 </table>
 
 ## DiscoverySession {#DiscoverySession}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=42)*
 <p>A token protocol representing discovery being enabled.</p>
 
 
@@ -93,7 +93,7 @@ instead.</p>
 
 
 ## Host {#Host}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=86)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=90)*
 <p>Interface for interacting with a Bluetooth host device (bt-host)</p>
 
 
@@ -111,10 +111,10 @@ asynchronously.</p>
 <li>
 <p>If the peer is known to support the LE transport then a logical link over that
 transport will be established to the device. If the connection attempt is successful,
-GATT services in the local database (populated via RequestGattServer()) will become
-available to the peer. Similarly, remote GATT services that are discovered on the
-peer will become available to holders of a gatt.Client capability and to device drivers
-that can bind to the bt-gatt-svc class of devices.</p>
+GATT services in the local database (populated via a gatt2.Server from
+RequestProtocol()) will become available to the peer. Similarly, remote GATT services
+that are discovered on the peer will become available to holders of a gatt2.Client
+capability and to device drivers that can bind to the bt-gatt-svc class of devices.</p>
 </li>
 </ul>
 <p>The result of the procedure will be communicated via <code>status</code>. If the remote device
@@ -673,7 +673,7 @@ by a higher layer.</p>
 </table>
 
 ## PeerWatcher {#PeerWatcher}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=72)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=76)*
 
 
 ### GetNext {#PeerWatcher.GetNext}
@@ -727,7 +727,7 @@ by a higher layer.</p>
 ## **STRUCTS**
 
 ### BondingDelegate_RestoreBonds_Response  {#BondingDelegate_RestoreBonds_Response data-text="BondingDelegate_RestoreBonds_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=59)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -742,47 +742,47 @@ by a higher layer.</p>
 </table>
 
 ### Host_Connect_Response  {#Host_Connect_Response data-text="Host_Connect_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=186)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=190)*
 
 &lt;EMPTY&gt;
 
 ### Host_Disconnect_Response  {#Host_Disconnect_Response data-text="Host_Disconnect_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=196)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=200)*
 
 &lt;EMPTY&gt;
 
 ### Host_Forget_Response  {#Host_Forget_Response data-text="Host_Forget_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=222)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=226)*
 
 &lt;EMPTY&gt;
 
 ### Host_Pair_Response  {#Host_Pair_Response data-text="Host_Pair_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=211)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=215)*
 
 &lt;EMPTY&gt;
 
 ### Host_SetConnectable_Response  {#Host_SetConnectable_Response data-text="Host_SetConnectable_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=163)*
 
 &lt;EMPTY&gt;
 
 ### Host_SetDeviceClass_Response  {#Host_SetDeviceClass_Response data-text="Host_SetDeviceClass_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=137)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=141)*
 
 &lt;EMPTY&gt;
 
 ### Host_SetDiscoverable_Response  {#Host_SetDiscoverable_Response data-text="Host_SetDiscoverable_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=164)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=168)*
 
 &lt;EMPTY&gt;
 
 ### Host_SetLocalName_Response  {#Host_SetLocalName_Response data-text="Host_SetLocalName_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=136)*
 
 &lt;EMPTY&gt;
 
 ### Host_WatchState_Response  {#Host_WatchState_Response data-text="Host_WatchState_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=115)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=119)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -803,7 +803,7 @@ by a higher layer.</p>
 ### HostStartDiscoveryRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HostStartDiscoveryRequest data-text="HostStartDiscoveryRequest"}
 
 
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=151)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=155)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -822,7 +822,7 @@ by a higher layer.</p>
 ## **UNIONS**
 
 ### BondingDelegate_RestoreBonds_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BondingDelegate_RestoreBonds_Result data-text="BondingDelegate_RestoreBonds_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=59)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=63)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BondingDelegate_RestoreBonds_Result.response">
@@ -844,7 +844,7 @@ by a higher layer.</p>
 </table>
 
 ### BondingDelegate_WatchBonds_Response [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BondingDelegate_WatchBonds_Response data-text="BondingDelegate_WatchBonds_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=64)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BondingDelegate_WatchBonds_Response.updated">
@@ -868,7 +868,7 @@ by a higher layer.</p>
 </table>
 
 ### BondingDelegate_WatchBonds_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BondingDelegate_WatchBonds_Result data-text="BondingDelegate_WatchBonds_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=64)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=68)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BondingDelegate_WatchBonds_Result.response">
@@ -890,7 +890,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_Connect_Result data-text="Host_Connect_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=186)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_Connect_Result.response">
@@ -920,7 +920,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_Disconnect_Result data-text="Host_Disconnect_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=196)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=200)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_Disconnect_Result.response">
@@ -950,7 +950,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Forget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_Forget_Result data-text="Host_Forget_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=222)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=226)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_Forget_Result.response">
@@ -980,7 +980,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Pair_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_Pair_Result data-text="Host_Pair_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=211)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=215)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_Pair_Result.response">
@@ -1010,7 +1010,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_SetConnectable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_SetConnectable_Result data-text="Host_SetConnectable_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=163)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_SetConnectable_Result.response">
@@ -1040,7 +1040,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_SetDeviceClass_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_SetDeviceClass_Result data-text="Host_SetDeviceClass_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=137)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=141)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_SetDeviceClass_Result.response">
@@ -1070,7 +1070,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_SetDiscoverable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_SetDiscoverable_Result data-text="Host_SetDiscoverable_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=164)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=168)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_SetDiscoverable_Result.response">
@@ -1100,7 +1100,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_SetLocalName_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_SetLocalName_Result data-text="Host_SetLocalName_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=136)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_SetLocalName_Result.response">
@@ -1130,7 +1130,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_WatchState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host_WatchState_Result data-text="Host_WatchState_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=115)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=119)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Host_WatchState_Result.response">
@@ -1152,7 +1152,7 @@ by a higher layer.</p>
 </table>
 
 ### PeerWatcher_GetNext_Response [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeerWatcher_GetNext_Response data-text="PeerWatcher_GetNext_Response"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=74)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PeerWatcher_GetNext_Response.updated">
@@ -1179,7 +1179,7 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
 </table>
 
 ### PeerWatcher_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeerWatcher_GetNext_Result data-text="PeerWatcher_GetNext_Result"}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=74)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.host/host.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PeerWatcher_GetNext_Result.response">
@@ -1226,7 +1226,10 @@ b. bt-host has not seen the peer recently and the peer is not bonded or connecte
             <td>
                 <code>server_end:<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Server'>Server</a></code>
             </td>
-            <td></td>
+            <td><h1>Deprecation</h1>
+<p>Use <code>gatt2_server</code> (<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Server'>Server</a>) instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+</td>
         </tr>
         <tr id="ProtocolRequest.gatt2_server">
 <td><h3 id="ProtocolRequest.gatt2_server" class="add-link hide-from-toc">4</h3></td>

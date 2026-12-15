@@ -3,7 +3,10 @@
 [TOC]
 # fuchsia.bluetooth.gatt
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p>Bluetooth GATT client and server protocols.</p>
+<h1>Deprecation</h1>
+<p>Use <a class='link' href='#fuchsia.bluetooth.gatt2'>fuchsia.bluetooth.gatt2</a> instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span>  <span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ## **PROTOCOLS**

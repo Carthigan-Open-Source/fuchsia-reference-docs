@@ -145,7 +145,12 @@ Returns the status of the operation in <code>status</code>.</p>
 <p>On success, <code>gatt_client</code> will be bound and can be used for GATT client
 role procedures. On failure, <code>gatt_client</code> will be closed and <code>status</code> will
 indicate an error.</p>
-<p><b>DEPRECATED </b>- Use Connect instead</p>
+<h1>Deprecation</h1>
+<p>Use <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> instead, and request a
+<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a> via
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection.RequestGattClient'>Connection.RequestGattClient</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+
 
 
 #### Request {#Central.ConnectPeripheral_Request}
@@ -225,7 +230,12 @@ id allocated by the host.</p>
 ### DisconnectPeripheral {#Central.DisconnectPeripheral}
 
 <p>Disconnects this Central's connection to the peripheral with the given identifier.</p>
-<p><b>DEPRECATED </b></p>
+<h1>Deprecation</h1>
+<p>Only applies to connections created with <code>ConnectPeripheral</code>. Use
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> and close the
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> handle to disconnect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+
 
 
 #### Request {#Central.DisconnectPeripheral_Request}
@@ -383,7 +393,12 @@ available.</p>
 ### OnPeripheralDisconnected {#Central.OnPeripheralDisconnected}
 
 <p>Called when this Central's connection to a peripheral with the given identifier is terminated.</p>
-<p><b>DEPRECATED </b></p>
+<h1>Deprecation</h1>
+<p>Only sent for connections created with <code>ConnectPeripheral</code>. Use
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> and watch for the
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> handle to close instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+
 
 
 
@@ -1428,7 +1443,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 </table>
 
 ## PrivilegedCentral {#PrivilegedCentral}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=299)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=317)*
 <p>Privileged version of the Central protocol, providing advanced features
 like socket offload. This protocol should only be routed to trusted and
 system components due to sensitive information and capabilities it composes.</p>
@@ -1506,7 +1521,12 @@ Returns the status of the operation in <code>status</code>.</p>
 <p>On success, <code>gatt_client</code> will be bound and can be used for GATT client
 role procedures. On failure, <code>gatt_client</code> will be closed and <code>status</code> will
 indicate an error.</p>
-<p><b>DEPRECATED </b>- Use Connect instead</p>
+<h1>Deprecation</h1>
+<p>Use <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> instead, and request a
+<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a> via
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection.RequestGattClient'>Connection.RequestGattClient</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+
 
 
 #### Request {#PrivilegedCentral.ConnectPeripheral_Request}
@@ -1586,7 +1606,12 @@ id allocated by the host.</p>
 ### DisconnectPeripheral {#PrivilegedCentral.DisconnectPeripheral}
 
 <p>Disconnects this Central's connection to the peripheral with the given identifier.</p>
-<p><b>DEPRECATED </b></p>
+<h1>Deprecation</h1>
+<p>Only applies to connections created with <code>ConnectPeripheral</code>. Use
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> and close the
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> handle to disconnect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: NEXT</span></div>
+
 
 
 #### Request {#PrivilegedCentral.DisconnectPeripheral_Request}
@@ -1744,7 +1769,12 @@ available.</p>
 ### OnPeripheralDisconnected {#PrivilegedCentral.OnPeripheralDisconnected}
 
 <p>Called when this Central's connection to a peripheral with the given identifier is terminated.</p>
-<p><b>DEPRECATED </b></p>
+<h1>Deprecation</h1>
+<p>Only sent for connections created with <code>ConnectPeripheral</code>. Use
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Central.Connect'>Central.Connect</a> and watch for the
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> handle to close instead.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+
 
 
 
