@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## AdvertisedPeripheral {#AdvertisedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=136)*
 <p>Protocol that is valid for the duration of advertising. The caller can close
 the protocol to stop advertising. If the system internally stops advertising
 for any reason, the protocol will be closed to communicate this to the
@@ -64,7 +64,7 @@ connection and resume advertising (for flow control).</li>
 &lt;EMPTY&gt;
 
 ## AdvertisingHandle {#AdvertisingHandle}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=126)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=130)*
 <p>Capability that is valid for the duration of advertising. The caller can close the handle to
 stop advertising. If the system internally stops advertising for any reason, the handle will be
 closed to communicate this to the client.</p>
@@ -1245,7 +1245,7 @@ Only one call may be pending at a time.</p>
 </table>
 
 ## Peripheral {#Peripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=157)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=161)*
 
 
 ### Advertise {#Peripheral.Advertise}
@@ -1935,7 +1935,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## PrivilegedPeripheral {#PrivilegedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=247)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=251)*
 <p>Privileged version of the Peripheral protocol.
 This protocol should only be routed to trusted and system components. Using this protocol will
 enable the client to break normal privacy restrictions which could leak information about the
@@ -2370,12 +2370,12 @@ These are full URIs (they are encoded/decoded automatically)</p>
 &lt;EMPTY&gt;
 
 ### Peripheral_Advertise_Response  {#Peripheral_Advertise_Response data-text="Peripheral_Advertise_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=192)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=196)*
 
 &lt;EMPTY&gt;
 
 ### Peripheral_StartAdvertising_Response  {#Peripheral_StartAdvertising_Response data-text="Peripheral_StartAdvertising_Response"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=218)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=222)*
 
 &lt;EMPTY&gt;
 
@@ -3110,7 +3110,10 @@ Defaults to <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le
             <td><p>If present and true then the controller will broadcast connectable advertisements which
 allows remote LE centrals to initiate a connection to the Peripheral. If false or otherwise
 not present then the advertisements will be non-connectable.</p>
-<p><b>DEPRECATED </b>- Prefer to use the connection_options field for new code.</p></td>
+<h1>Deprecation</h1>
+<p>Prefer to use <code>connection_options</code> for new code.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
+</td>
         </tr>
         <tr id="AdvertisingParameters.connection_options">
 <td><h3 id="AdvertisingParameters.connection_options" class="add-link hide-from-toc">5</h3></td>
@@ -5054,7 +5057,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=192)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=196)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_Advertise_Result.response">
@@ -5076,7 +5079,7 @@ and not supported.</p>
 </table>
 
 ### Peripheral_StartAdvertising_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_StartAdvertising_Result data-text="Peripheral_StartAdvertising_Result"}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=218)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=222)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Peripheral_StartAdvertising_Result.response">
