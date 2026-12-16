@@ -12,7 +12,7 @@ hardware driver implementations.</p>
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=207)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=209)*
 <p>Protocol for querying and dynamically reconfiguring USB peripheral functions.</p>
 <p>Enables policy managers and system command-line tools to inspect active USB peripheral
 configurations and reconfigure the peripheral device function stack at runtime.</p>
@@ -185,7 +185,7 @@ simultaneously.</li>
 </table>
 
 ## Health {#Health}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=191)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=193)*
 <p>Protocol for retrieving diagnostic and health information from the USB system.</p>
 
 
@@ -213,7 +213,7 @@ simultaneously.</li>
 </table>
 
 ## PolicyProvider {#PolicyProvider}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=198)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=200)*
 <p>An interface to monitor dynamic changes to the USB device state.</p>
 
 
@@ -248,17 +248,17 @@ Returns a table containing the updated device state.</p>
 ## **STRUCTS**
 
 ### Configuration_ConnectCable_Response  {#Configuration_ConnectCable_Response data-text="Configuration_ConnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=279)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=281)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_DisconnectCable_Response  {#Configuration_DisconnectCable_Response data-text="Configuration_DisconnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=274)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=276)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_GetConfiguration_Response  {#Configuration_GetConfiguration_Response data-text="Configuration_GetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=220)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=222)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -281,7 +281,7 @@ Returns a table containing the updated device state.</p>
 </table>
 
 ### Configuration_SetConfiguration_Response  {#Configuration_SetConfiguration_Response data-text="Configuration_SetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=247)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=249)*
 
 &lt;EMPTY&gt;
 
@@ -433,7 +433,7 @@ interface is configured on the bus), <code>online</code> indicates that the link
 ### ControllerHealth  {#ControllerHealth data-text="ControllerHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=169)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=171)*
 <p>Health and runtime state for a single USB controller (peripheral or host).</p>
 
 <table>
@@ -462,7 +462,7 @@ Omitted when no controller identifier is available.</p>
 ### HealthReport  {#HealthReport data-text="HealthReport"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=178)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=180)*
 <p>A snapshot of the USB subsystem's current ports and controllers.</p>
 
 <table>
@@ -494,7 +494,7 @@ data role).</p>
 ### HostDeviceInfo  {#HostDeviceInfo data-text="HostDeviceInfo"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=122)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=124)*
 <p>Summary of a USB device enumerated by an xHCI host controller.</p>
 
 <table>
@@ -531,7 +531,7 @@ data role).</p>
 ### PeripheralHealth  {#PeripheralHealth data-text="PeripheralHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=106)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=108)*
 <p>Health and runtime state for a USB peripheral controller and its function drivers.</p>
 
 <table>
@@ -610,9 +610,11 @@ Omitted when no port identifier is available.</p>
                 <code><a class='link' href='#CableStatus'>CableStatus</a></code>
             </td>
             <td><p>Indicates whether the physical USB connection is attached ([CableStatus]).
-Reports <code>CONNECTED</code> when <code>data_role</code> is <code>HOST</code> or when a peripheral controller is attached,
-<code>DISCONNECTED</code> when unplugged or when <code>data_role</code> is <code>NONE</code> without an attached peripheral
-controller (including data-less chargers), or omitted when attachment state is unknown.</p>
+Reports <code>CONNECTED</code> when <code>data_role</code> is <code>HOST</code> on a cable-detected port or when a
+peripheral controller is attached, <code>DISCONNECTED</code> when unplugged or when <code>data_role</code> is
+<code>NONE</code> without an attached peripheral controller (including data-less chargers), or
+omitted when attachment state is unknown (such as on fixed host-only ports without
+physical cable-attach detection).</p>
 </td>
         </tr>
         <tr id="PortHealth.data_role">
@@ -699,7 +701,7 @@ In contrast to <code>status == CONNECTED</code> (which indicates the USB functio
 ### XhciHealth  {#XhciHealth data-text="XhciHealth"}
 
 
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=132)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=134)*
 <p>Health and runtime statistics for an active xHCI host controller.</p>
 
 <table>
@@ -819,7 +821,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 ## **UNIONS**
 
 ### Configuration_ConnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_ConnectCable_Result data-text="Configuration_ConnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=279)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=281)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_ConnectCable_Result.response">
@@ -849,7 +851,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_DisconnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_DisconnectCable_Result data-text="Configuration_DisconnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=274)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=276)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_DisconnectCable_Result.response">
@@ -879,7 +881,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_GetConfiguration_Result data-text="Configuration_GetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=220)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=222)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_GetConfiguration_Result.response">
@@ -909,7 +911,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_SetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_SetConfiguration_Result data-text="Configuration_SetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=247)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=249)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_SetConfiguration_Result.response">
@@ -939,7 +941,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### ControllerDetails [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControllerDetails data-text="ControllerDetails"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=161)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=163)*
 <p>Controller-specific health details for a single USB controller.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -964,7 +966,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Health_GetReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Health_GetReport_Result data-text="Health_GetReport_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=193)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=195)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Health_GetReport_Result.response">

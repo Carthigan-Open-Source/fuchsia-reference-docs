@@ -81,7 +81,7 @@ Returns a table containing the updated device state.</p>
 </table>
 
 ## RoleWatcher {#RoleWatcher}
-*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=23)*
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=39)*
 <p>Interface for watching the active USB data role applied by a USB driver (such as a PHY).</p>
 <p>Unlike <code>fuchsia.hardware.usb.connector/Connector</code>, which delivers requested connector state
 with suspend wake leases to downstream drivers, this protocol is passive telemetry reporting
@@ -210,7 +210,7 @@ Type: <code>uint32</code>
 ### RoleUpdate  {#RoleUpdate data-text="RoleUpdate"}
 
 
-*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=10)*
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=13)*
 <p>A snapshot of the active USB data role applied by a USB driver (such as a PHY).</p>
 
 <table>
@@ -223,6 +223,31 @@ Type: <code>uint32</code>
             </td>
             <td><p>The active USB data role applied by the hardware driver.</p>
 <p>Always set by the server.</p>
+</td>
+        </tr>
+        <tr id="RoleUpdate.port_id">
+<td><h3 id="RoleUpdate.port_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>port_id</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Optional stable identifier for the physical or logical USB port reported by this
+watcher (for example, <code>"usb-c"</code> or <code>"usb-a"</code>).</p>
+<p>Omitted by single-port drivers that do not distinguish multiple ports. When set, the
+identifier should remain constant for the lifetime of the <code>RoleWatcher</code> connection.</p>
+</td>
+        </tr>
+        <tr id="RoleUpdate.fixed_role">
+<td><h3 id="RoleUpdate.fixed_role" class="add-link hide-from-toc">3</h3></td>
+            <td><code>fixed_role</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether this port's data role is statically configured (for example, a fixed USB Type-A
+host-only port with no physical cable-attach detection).</p>
+<p>Defaults to <code>false</code> when omitted, meaning <code>data_role</code> reflects detected physical cable
+attachment (such as Type-C CC pins or an OTG ID pin). When <code>true</code>, consumers must not
+infer physical cable presence from <code>data_role</code> alone.</p>
 </td>
         </tr>
 </table>
@@ -261,7 +286,7 @@ Type: <code>uint32</code>
 </table>
 
 ### RoleWatcher_WatchRole_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RoleWatcher_WatchRole_Result data-text="RoleWatcher_WatchRole_Result"}
-*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=39)*
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=55)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RoleWatcher_WatchRole_Result.response">
@@ -292,16 +317,30 @@ Type: <code>uint32</code>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_PORT_ID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=10">MAX_PORT_ID_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum byte length of a port identifier string.</p>
+</td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
 ### RoleService {#RoleService data-text="RoleService"}
 
-*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=48)*
+*Defined in [fuchsia.hardware.usb.policy/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=64)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="watcher">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=50">watcher</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.policy/role.fidl;l=66">watcher</a></td>
             <td>
                 <code>fuchsia.hardware.usb.policy/RoleWatcher</code>
             </td>
