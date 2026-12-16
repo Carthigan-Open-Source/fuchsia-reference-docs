@@ -3,8 +3,10 @@
 Provides a shortcut to the prebuilt LLVM binutils tools
 
 ~~~~none
-usage: fx binutils [--help]
+usage: fx binutils [tool name]
+
+   -h|--help     Shows this help and lists all available llvm tools
 
 ~~~~
 
-[binutils source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/host_tools/binutils/BUILD.bazel)
+[binutils source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/binutils)
