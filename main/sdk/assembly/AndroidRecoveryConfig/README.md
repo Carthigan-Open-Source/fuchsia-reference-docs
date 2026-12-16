@@ -16,4 +16,10 @@ Details of Android recovery if it is selected.
             <td>Enable touch screen input in recovery UI.</td>
             <td></td>
         </tr>
+        <tr id="localized_text_images">
+            <td><code>localized_text_images</code></td>
+            <td><code><a class='link' href="../LocalizedTextImages">LocalizedTextImages</code></td>
+            <td>Pre-rendered localized grayscale PNG text strips for Android recovery UI.</td>
+            <td></td>
+        </tr>
 </table>

@@ -420,6 +420,16 @@ upgrade whenever they increase.</td>
     <td>Platform configuration for Bluetooth Low Energy scanning.</td>
 </tr>
 <tr>
+    <td><a href="/reference/assembly/LocalizedTextImages">LocalizedTextImages</a></td>
+    <td>Pre-rendered AOSP recovery text-image PNG strips for Android recovery UI.
+
+Each field accepts an 8-bit grayscale, non-interlaced PNG strip produced by
+AOSP's `RecoveryImageGenerator`, containing vertically stacked locale blocks
+with inline pixel-row headers. Omitted, missing, or unmatched status strips
+fall back to built-in English text at runtime; localized menus fall back to
+English as a whole if any strip is missing, overflows, or mixes languages.</td>
+</tr>
+<tr>
     <td><a href="/reference/assembly/LocationConfig">LocationConfig</a></td>
     <td>Platform configuration options for the location services</td>
 </tr>
