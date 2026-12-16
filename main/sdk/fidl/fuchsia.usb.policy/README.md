@@ -102,6 +102,11 @@ cable connection state.</li>
 ### GetConfiguration {#Configuration.GetConfiguration}
 
 <p>Retrieves the current USB device descriptor and active configuration descriptors.</p>
+<p>When no peripheral functions are currently configured (for example, after
+clearing all functions via an empty <code>SetConfiguration</code> call), returns an
+empty <code>config_descriptors</code> vector with <code>b_num_configurations == 0</code>,
+<code>id_product == 0</code>, and an empty product string. The vendor ID and the
+manufacturer and serial strings are kept.</p>
 <h1>Errors</h1>
 <ul>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: Peripheral function querying is not supported on the target
@@ -131,8 +136,12 @@ hardware.</li>
 
 <p>Sets and activates a new USB peripheral function configuration.</p>
 <p>Teardown of the previous peripheral function stack occurs before initializing
-and binding the newly specified functions. The call completes once the peripheral
-controller and underlying function drivers are registered and ready.</p>
+and binding the newly specified functions. Passing an empty <code>config_descriptors</code>
+vector tears down all active peripheral functions and leaves the peripheral
+controller stopped with no functions bound; <code>device_desc</code> is ignored in that case.
+Otherwise, <code>b_num_configurations</code> is set to the length of <code>config_descriptors</code>, and
+the call completes once the peripheral controller and underlying function drivers
+are registered and ready.</p>
 <h1>Errors</h1>
 <ul>
 <li><code>ZX_ERR_INVALID_ARGS</code>: Configuration parameters are invalid.</li>
@@ -239,17 +248,17 @@ Returns a table containing the updated device state.</p>
 ## **STRUCTS**
 
 ### Configuration_ConnectCable_Response  {#Configuration_ConnectCable_Response data-text="Configuration_ConnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=269)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=279)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_DisconnectCable_Response  {#Configuration_DisconnectCable_Response data-text="Configuration_DisconnectCable_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=264)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=274)*
 
 &lt;EMPTY&gt;
 
 ### Configuration_GetConfiguration_Response  {#Configuration_GetConfiguration_Response data-text="Configuration_GetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=214)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=220)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -272,7 +281,7 @@ Returns a table containing the updated device state.</p>
 </table>
 
 ### Configuration_SetConfiguration_Response  {#Configuration_SetConfiguration_Response data-text="Configuration_SetConfiguration_Response"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=237)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=247)*
 
 &lt;EMPTY&gt;
 
@@ -810,7 +819,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 ## **UNIONS**
 
 ### Configuration_ConnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_ConnectCable_Result data-text="Configuration_ConnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=269)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=279)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_ConnectCable_Result.response">
@@ -840,7 +849,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_DisconnectCable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_DisconnectCable_Result data-text="Configuration_DisconnectCable_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=264)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=274)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_DisconnectCable_Result.response">
@@ -870,7 +879,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_GetConfiguration_Result data-text="Configuration_GetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=214)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=220)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_GetConfiguration_Result.response">
@@ -900,7 +909,7 @@ driver is bound and initialized, regardless of whether any USB devices are attac
 </table>
 
 ### Configuration_SetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Configuration_SetConfiguration_Result data-text="Configuration_SetConfiguration_Result"}
-*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=237)*
+*Defined in [fuchsia.usb.policy/policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.usb.policy/policy.fidl;l=247)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Configuration_SetConfiguration_Result.response">

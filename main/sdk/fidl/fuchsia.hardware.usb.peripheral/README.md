@@ -15,8 +15,11 @@
 ### ClearFunctions {#Device.ClearFunctions}
 
 <p>Tells the device to remove the child devices for the configuration's interfaces
-and reset the list of functions to empty.
-The caller should wait for the <code>FunctionsCleared</code> event.</p>
+and reset the list of functions to empty. The device identity (vendor ID,
+manufacturer and serial strings) is kept until the next <code>SetConfiguration</code>;
+the product ID and product string, which describe the functions, are reset.
+Returns once all functions have been cleared, after the <code>FunctionsCleared</code>
+event is sent to the state change listener.</p>
 
 
 
@@ -41,14 +44,13 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
 
 <p>Retrieves the current device descriptor and active configuration descriptors.</p>
 <p>Returns the active USB device descriptor and all associated configuration
-descriptors registered with the peripheral device manager.</p>
-<ul>
-<li>error:
-<ul>
-<li><code>ZX_ERR_BAD_STATE</code>: The peripheral device has not been configured.</li>
-</ul>
-</li>
-</ul>
+descriptors registered with the peripheral device manager. When no
+configuration is active (before the first configuration is set, or after
+<code>ClearFunctions</code>), returns the current device identity (the vendor ID,
+manufacturer and serial strings, and other base fields from the boot
+configuration or the last <code>SetConfiguration</code>) with <code>id_product</code> set to 0,
+an empty product string, <code>b_num_configurations</code> set to 0, and an empty
+<code>config_descriptors</code>.</p>
 
 
 
@@ -278,12 +280,12 @@ except for the string fields.</p>
 </table>
 
 ### Device_ClearFunctions_Response  {#Device_ClearFunctions_Response data-text="Device_ClearFunctions_Response"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=75)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=81)*
 
 &lt;EMPTY&gt;
 
 ### Device_GetConfiguration_Response  {#Device_GetConfiguration_Response data-text="Device_GetConfiguration_Response"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=59)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=62)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -306,7 +308,7 @@ except for the string fields.</p>
 </table>
 
 ### Device_SetConfiguration_Response  {#Device_SetConfiguration_Response data-text="Device_SetConfiguration_Response"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=70)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=73)*
 
 &lt;EMPTY&gt;
 
@@ -352,7 +354,7 @@ except for the string fields.</p>
 ## **UNIONS**
 
 ### Device_ClearFunctions_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_ClearFunctions_Result data-text="Device_ClearFunctions_Result"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=75)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=81)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_ClearFunctions_Result.response">
@@ -374,7 +376,7 @@ except for the string fields.</p>
 </table>
 
 ### Device_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetConfiguration_Result data-text="Device_GetConfiguration_Result"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=59)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=62)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetConfiguration_Result.response">
@@ -404,7 +406,7 @@ except for the string fields.</p>
 </table>
 
 ### Device_SetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_SetConfiguration_Result data-text="Device_SetConfiguration_Result"}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=70)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=73)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_SetConfiguration_Result.response">
@@ -511,11 +513,11 @@ except for the string fields.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=84)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=90)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=85">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=91">device</a></td>
             <td>
                 <code>fuchsia.hardware.usb.peripheral/Device</code>
             </td>
