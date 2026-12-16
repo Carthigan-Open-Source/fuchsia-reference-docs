@@ -828,6 +828,35 @@ compatible with overnet.</p>
         </tr>
 </table>
 
+## RouteReportIterator {#RouteReportIterator}
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=210)*
+<p>An iterator over route reports.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+### Next {#RouteReportIterator.Next}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RouteReportIterator.Next_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#RouteReportIterator.Next_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>reports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RouteReport'>RouteReport</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## RouteValidator {#RouteValidator}
 *Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=132)*
 
@@ -883,6 +912,54 @@ is not a namespace capability.</li>
         </tr>
 </table>
 
+### RouteCapabilities {#RouteValidator.RouteCapabilities}
+
+<p>Routes a component's used or exposed capabilities, and returns
+information about them.</p>
+<p>If <code>targets</code> is empty, returns results for all the component's used and
+exposed capabilities. Otherwise, returns only results for capabilities
+specified in <code>targets</code>.</p>
+<p>Errors:</p>
+<ul>
+<li>INVALID_ARGUMENTS: The given moniker is not valid.</li>
+<li>INSTANCE_NOT_FOUND: No instance was found matching the given moniker.</li>
+<li>INSTANCE_NOT_RESOLVED: The component instance could not be resolved.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RouteValidator.RouteCapabilities_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>targets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RouteTarget'>RouteTarget</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RouteValidator.RouteCapabilities_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RouteValidator_RouteCapabilities_Result'>RouteValidator_RouteCapabilities_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Validate {#RouteValidator.Validate}
 
 <p>Routes all incoming and exposed capabilities of a component identified by the given
@@ -917,6 +994,46 @@ This function may cause components to be resolved.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#RouteValidator_Validate_Result'>RouteValidator_Validate_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ValidateRoutes {#RouteValidator.ValidateRoutes}
+
+<p>Routes all incoming and exposed capabilities of a component identified by the given
+moniker. If the routing failed, an error is returned in the response.
+This function may cause components to be resolved.</p>
+<p>Errors:</p>
+<ul>
+<li>INVALID_ARGUMENTS: The given moniker is not valid.</li>
+<li>INSTANCE_NOT_FOUND: No instance was found matching the given moniker.</li>
+<li>INSTANCE_CANNOT_RESOLVE: The component instance could not be resolved.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
+
+
+
+#### Request {#RouteValidator.ValidateRoutes_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string:4096</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#RouteValidator.ValidateRoutes_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RouteValidator_ValidateRoutes_Result'>RouteValidator_ValidateRoutes_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1142,8 +1259,23 @@ from it.</p>
         </tr>
 </table>
 
+### RouteValidator_RouteCapabilities_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteValidator_RouteCapabilities_Response data-text="RouteValidator_RouteCapabilities_Response"}
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=203)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="RouteValidator_RouteCapabilities_Response.iterator">
+            <td><code>iterator</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#RouteReportIterator'>RouteReportIterator</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RouteValidator_Route_Response  {#RouteValidator_Route_Response data-text="RouteValidator_Route_Response"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=167)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=182)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1151,6 +1283,21 @@ from it.</p>
             <td><code>reports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RouteReport'>RouteReport</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RouteValidator_ValidateRoutes_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteValidator_ValidateRoutes_Response data-text="RouteValidator_ValidateRoutes_Response"}
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=157)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="RouteValidator_ValidateRoutes_Response.iterator">
+            <td><code>iterator</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#RouteReportIterator'>RouteReportIterator</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2656,8 +2803,30 @@ including the collection name if the component is a child.</p>
         </tr>
 </table>
 
+### RouteValidator_RouteCapabilities_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteValidator_RouteCapabilities_Result data-text="RouteValidator_RouteCapabilities_Result"}
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=203)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RouteValidator_RouteCapabilities_Result.response">
+<td><h3 id="RouteValidator_RouteCapabilities_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RouteValidator_RouteCapabilities_Response'>RouteValidator_RouteCapabilities_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RouteValidator_RouteCapabilities_Result.err">
+<td><h3 id="RouteValidator_RouteCapabilities_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RouteValidatorError'>RouteValidatorError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### RouteValidator_Route_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RouteValidator_Route_Result data-text="RouteValidator_Route_Result"}
-*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=167)*
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=182)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RouteValidator_Route_Result.response">
@@ -2673,6 +2842,28 @@ including the collection name if the component is a child.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RouteValidatorError'>RouteValidatorError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RouteValidator_ValidateRoutes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RouteValidator_ValidateRoutes_Result data-text="RouteValidator_ValidateRoutes_Result"}
+*Defined in [fuchsia.sys2/route_validator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/route_validator.fidl;l=157)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RouteValidator_ValidateRoutes_Result.response">
+<td><h3 id="RouteValidator_ValidateRoutes_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RouteValidator_ValidateRoutes_Response'>RouteValidator_ValidateRoutes_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RouteValidator_ValidateRoutes_Result.err">
+<td><h3 id="RouteValidator_ValidateRoutes_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr>
