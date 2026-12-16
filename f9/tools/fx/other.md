@@ -1,0 +1,47 @@
+# Other fx subcommands
+
+Command | Description
+------- | -----------
+[build-metrics](cmd/build-metrics.md) | manage build metrics configuration
+[emu-remote](cmd/emu-remote.md) | Remotely run emulator
+[exec](cmd/exec.md) | read the current build config, then exec
+[flash-remote](cmd/flash-remote.md) | Remotely build, fetch and flash
+[jq](cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
+[list-usb-disks](cmd/list-usb-disks.md) | list attached usb disks
+[merge-package-config](cmd/merge-package-config.md) | 
+[metrics](cmd/metrics.md) | manage collection of metrics in fx tools
+[multi](cmd/multi.md) | Run an `fx` command across multiple build directories.
+[netboot-remote](cmd/netboot-remote.md) | Remotely build, fetch and netboot
+[pave-remote](cmd/pave-remote.md) | Remotely build, fetch and pave
+[pave-zedboot-remote](cmd/pave-zedboot-remote.md) | Remotely build, fetch and pave zedboot
+[serve-remote](cmd/serve-remote.md) | serve from a remote workstation
+[setup-macos](cmd/setup-macos.md) | register host tools at MacOS Application Firewall
+[setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
+[status](cmd/status.md) | print relevant information about the developer setup
+[vdl](cmd/vdl.md) | entry point to start/stop the Fuchsia emulator via fuchsia virtual device launcher
+[vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
+[arm-esr](cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
+[bisect-rustc](cmd/bisect-rustc.md) | 
+[clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment
+[extract-zbi](cmd/extract-zbi.md) | 
+[ffx](cmd/ffx.md) | execute ffx - future fx
+[fidltags](cmd/fidltags.md) | generate tags for .fidl files
+[gce](cmd/gce.md) | Google Compute Engine commands
+[gen-cargo](cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
+[init-partition-tables](cmd/init-partition-tables.md) | run bootserver for initializing partition tables
+[iquery](cmd/iquery.md) | 
+[make-fuchsia-vol](cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
+[qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
+[roll-compiler](cmd/roll-compiler.md) | 
+[run-zbi-test.py](cmd/run-zbi-test.py.md) | 
+[rustdoc](cmd/rustdoc.md) | Runs a Rust helper script inside the fx environment
+[rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
+[set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
+[setup-go](cmd/setup-go.md) | Set up the checkout for Go development.
+[setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
+[size-check](cmd/size-check.md) | Convenience wrapper for running the product size checker.
+[smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
+[sniff.py](cmd/sniff.py.md) | 
+[wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
+[zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | 
+[zedmon](cmd/zedmon.md) | run zedmon client

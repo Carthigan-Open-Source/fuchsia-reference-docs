@@ -1,0 +1,479 @@
+toc:
+- title: Index
+  path: /reference/assembly/README.md
+- title: ProductConfig
+  section:
+  - title: Overview
+    path: /reference/assembly/ProductConfig
+  - title: platform
+    section:
+    - title: Overview
+      path: /reference/assembly/PlatformSettings
+    - title: battery
+      path: /reference/assembly/BatteryConfig
+    - title: bluetooth
+      path: /reference/assembly/BluetoothConfig
+    - title: build_type
+      path: /reference/assembly/BuildType
+    - title: connectivity
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformConnectivityConfig
+      - title: location
+        path: /reference/assembly/LocationConfig
+      - title: mdns
+        path: /reference/assembly/MdnsConfig
+      - title: netpol
+        path: /reference/assembly/NetpolConfig
+      - title: network
+        section:
+        - title: Overview
+          path: /reference/assembly/PlatformNetworkConfig
+        - title: netstack_thread_count
+          path: /reference/assembly/NetstackThreadCount
+        - title: networking
+          path: /reference/assembly/NetworkingConfig
+      - title: thread
+        path: /reference/assembly/ThreadConfig
+      - title: weave
+        path: /reference/assembly/WeaveConfig
+      - title: wlan
+        section:
+        - title: Overview
+          path: /reference/assembly/PlatformWlanConfig
+        - title: policy_layer
+          path: /reference/assembly/WlanPolicyLayer
+        - title: recovery_profile
+          path: /reference/assembly/WlanRecoveryProfile
+        - title: roaming_policy
+          path: /reference/assembly/WlanRoamingPolicy
+    - title: development_support
+      section:
+      - title: Overview
+        path: /reference/assembly/DevelopmentSupportConfig
+      - title: heapdump
+        path: /reference/assembly/HeapdumpConfig
+      - title: tools
+        section:
+        - title: Overview
+          path: /reference/assembly/ToolsConfig
+        - title: audio
+          section:
+          - title: Overview
+            path: /reference/assembly/AudioToolsConfig
+          - title: virtual_audio
+            path: /reference/assembly/VirtualAudioConfig
+        - title: connectivity
+          path: /reference/assembly/ConnectivityToolsConfig
+        - title: display
+          path: /reference/assembly/DisplayToolsConfig
+        - title: storage
+          path: /reference/assembly/StorageToolsConfig
+      - title: tracing
+        path: /reference/assembly/TracingConfig
+    - title: diagnostics
+      section:
+      - title: Overview
+        path: /reference/assembly/DiagnosticsConfig
+      - title: archivist
+        path: /reference/assembly/ArchivistConfig
+      - title: memory_monitor
+        section:
+        - title: Overview
+          path: /reference/assembly/MemoryMonitorConfig
+        - title: capture_periodically
+          path: /reference/assembly/PeriodicCaptureConfig
+      - title: persistence
+        path: /reference/assembly/PersistenceConfig
+      - title: sampler
+        section:
+        - title: Overview
+          path: /reference/assembly/SamplerConfig
+        - title: fire
+          path: /reference/assembly/FireConfig
+    - title: driver_framework
+      section:
+      - title: Overview
+        path: /reference/assembly/DriverFrameworkConfig
+      - title: test_fuzzing_config
+        path: /reference/assembly/TestFuzzingConfig
+    - title: example_config
+      path: /reference/assembly/ExampleConfig
+    - title: factory_store_providers
+      path: /reference/assembly/FactoryStoreProvidersConfig
+    - title: feature_set_level
+      path: /reference/assembly/FeatureSetLevel
+    - title: fonts
+      path: /reference/assembly/FontsConfig
+    - title: forensics
+      section:
+      - title: Overview
+        path: /reference/assembly/ForensicsConfig
+      - title: cobalt
+        path: /reference/assembly/CobaltConfig
+      - title: feedback
+        section:
+        - title: Overview
+          path: /reference/assembly/FeedbackConfig
+        - title: component_url_for_remote_feedback_id
+          path: /reference/assembly/FeedbackIdComponentUrl
+        - title: disk_size
+          path: /reference/assembly/DiskSize
+        - title: persisted_logs
+          path: /reference/assembly/PersistedLogsConfig
+        - title: snapshot_exclusion
+          path: /reference/assembly/SnapshotExclusionConfig
+        - title: spontaneous_reboot_reason
+          path: /reference/assembly/SpontaneousRebootReason
+    - title: graphics
+      section:
+      - title: Overview
+        path: /reference/assembly/GraphicsConfig
+      - title: fake_display
+        path: /reference/assembly/FakeDisplayConfig
+      - title: virtual_console
+        section:
+        - title: Overview
+          path: /reference/assembly/VirtconConfig
+        - title: color_scheme
+          path: /reference/assembly/VirtconColorScheme
+      - title: vulkan_icd
+        path: /reference/assembly/VulkanIcd
+    - title: health_check
+      path: /reference/assembly/HealthCheckConfig
+    - title: icu
+      section:
+      - title: Overview
+        path: /reference/assembly/ICUConfig
+      - title: revision
+        path: /reference/assembly/Revision
+    - title: intl
+      section:
+      - title: Overview
+        path: /reference/assembly/IntlConfig
+      - title: config_type
+        path: /reference/assembly/Type
+    - title: kernel
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformKernelConfig
+      - title: cprng
+        path: /reference/assembly/CprngConfig
+      - title: heap
+        path: /reference/assembly/HeapConfig
+      - title: ktrace
+        path: /reference/assembly/KtraceConfig
+      - title: memory_reclamation_strategy
+        path: /reference/assembly/MemoryReclamationStrategy
+      - title: oom
+        section:
+        - title: Overview
+          path: /reference/assembly/OomConfig
+        - title: behavior
+          path: /reference/assembly/OOMBehavior
+      - title: page_scanner
+        section:
+        - title: Overview
+          path: /reference/assembly/PageScannerConfig
+        - title: page_table_eviction_policy
+          path: /reference/assembly/PagetableEvictionPolicy
+        - title: zero_page_scans_per_second
+          path: /reference/assembly/ZeroPageScanCount
+      - title: serial
+        path: /reference/assembly/KernelSerialConfig
+    - title: keymint
+      path: /reference/assembly/KeymintConfig
+    - title: media
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformMediaConfig
+      - title: audio
+        path: /reference/assembly/AudioConfig
+      - title: camera
+        path: /reference/assembly/CameraConfig
+      - title: multizone_leader
+        path: /reference/assembly/MultizoneConfig
+    - title: memory_allocator
+      path: /reference/assembly/MemoryAllocatorConfig
+    - title: memory_monitor
+      path: /reference/assembly/PlatformMemoryMonitorConfig
+    - title: paravirtualization
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformParavirtualizationConfig
+      - title: enabled
+        path: /reference/assembly/FeatureControl
+    - title: power
+      path: /reference/assembly/PowerConfig
+    - title: recovery
+      section:
+      - title: Overview
+        path: /reference/assembly/RecoveryConfig
+      - title: system_recovery
+        path: /reference/assembly/SystemRecovery
+    - title: session
+      path: /reference/assembly/PlatformSessionConfig
+    - title: setui
+      section:
+      - title: Overview
+        path: /reference/assembly/SetUiConfig
+      - title: use_icu
+        path: /reference/assembly/ICUType
+    - title: software_delivery
+      section:
+      - title: Overview
+        path: /reference/assembly/software_delivery
+      - title: on_verification_failure
+        path: /reference/assembly/VerificationFailureAction
+      - title: policy
+        path: /reference/assembly/PolicyLabels
+      - title: trust_store
+        path: /reference/assembly/SwdTrustStore
+      - title: update_checker
+        path: /reference/assembly/UpdateChecker
+    - title: starnix
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformStarnixConfig
+      - title: network_manager
+        path: /reference/assembly/NetworkManagerTreatment
+      - title: socket_mark
+        path: /reference/assembly/SocketMarkTreatment
+    - title: storage
+      section:
+      - title: Overview
+        path: /reference/assembly/StorageConfig
+      - title: component_id_index
+        path: /reference/assembly/ComponentIdIndexConfig
+      - title: factory_data
+        path: /reference/assembly/FactoryDataConfig
+      - title: filesystems
+        section:
+        - title: Overview
+          path: /reference/assembly/ProductFilesystemConfig
+        - title: format_data_on_corruption
+          path: /reference/assembly/FormatDataOnCorruption
+        - title: image_mode
+          path: /reference/assembly/FilesystemImageMode
+        - title: image_name
+          path: /reference/assembly/ImageName
+        - title: volume
+          path: /reference/assembly/VolumeConfig
+      - title: starnix_volume
+        path: /reference/assembly/StarnixVolumeConfig
+    - title: sysmem
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformSysmemConfig
+      - title: contiguous_memory_size
+        path: /reference/assembly/MemorySize
+      - title: protected_memory_size
+        path: /reference/assembly/MemorySize
+    - title: system_sounds
+      section:
+      - title: Overview
+        path: /reference/assembly/SystemSoundsConfig
+      - title: earcons
+        path: /reference/assembly/Earcons
+    - title: timekeeper
+      section:
+      - title: Overview
+        path: /reference/assembly/TimekeeperConfig
+      - title: periodic_rtc_update
+        path: /reference/assembly/PeriodicRtcUpdate
+      - title: rtc_allow_setting_past_utc
+        path: /reference/assembly/RtcInitializationPolicy
+    - title: ui
+      section:
+      - title: Overview
+        path: /reference/assembly/PlatformUiConfig
+      - title: brightness_manager
+        path: /reference/assembly/BrightnessManager
+      - title: display_mode
+        section:
+        - title: Overview
+          path: /reference/assembly/DisplayModeConfig
+        - title: horizontal_resolution_px_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
+        - title: refresh_rate_millihertz_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
+        - title: vertical_resolution_px_range
+          path: /reference/assembly/UnsignedIntegerRangeInclusive
+      - title: image_import
+        section:
+        - title: Overview
+          path: /reference/assembly/ImageImportConfig
+        - title: kinds
+          path: /reference/assembly/ImageImportKinds
+        - title: never_shown
+          path: /reference/assembly/ImageImportNeverShown
+        - title: off_screen
+          path: /reference/assembly/ImageImportOffScreenOrder
+      - title: renderer
+        path: /reference/assembly/RendererType
+      - title: viewing_distance
+        path: /reference/assembly/ViewingDistance
+      - title: visual_debugging_level
+        path: /reference/assembly/VisualDebuggingLevel
+    - title: usb
+      section:
+      - title: Overview
+        path: /reference/assembly/UsbConfig
+      - title: peripheral
+        path: /reference/assembly/UsbPeripheralConfig
+    - title: virtualization
+      path: /reference/assembly/PlatformVirtualizationConfig
+  - title: product
+    section:
+    - title: Overview
+      path: /reference/assembly/ProductSettings
+    - title: build_info
+      path: /reference/assembly/BuildInfoConfig
+    - title: component_policy
+      path: /reference/assembly/ComponentPolicyConfig
+    - title: info
+      path: /reference/assembly/ProductInfoConfig
+    - title: packages
+      path: /reference/assembly/ProductPackagesConfig
+    - title: release_info
+      section:
+      - title: Overview
+        path: /reference/assembly/ProductReleaseInfo
+      - title: info
+        path: /reference/assembly/ReleaseInfo
+    - title: session
+      section:
+      - title: Overview
+        path: /reference/assembly/ProductSessionConfig
+      - title: initial_element
+        path: /reference/assembly/InitialElement
+    - title: tee
+      path: /reference/assembly/Tee
+- title: StarnixContainerConfig
+  path: /reference/assembly/StarnixContainerConfig
+- title: A2dpSourceFlushTimeout
+  path: /reference/assembly/A2dpSourceFlushTimeout
+- title: ProductConfigData
+  path: /reference/assembly/ProductConfigData
+- title: StarnixFileOperation
+  path: /reference/assembly/StarnixFileOperation
+- title: TeeClientFeatures
+  path: /reference/assembly/TeeClientFeatures
+- title: InputDeviceType
+  path: /reference/assembly/InputDeviceType
+- title: VerifyComponent
+  path: /reference/assembly/VerifyComponent
+- title: TypedPathBuf
+  path: /reference/assembly/TypedPathBuf
+- title: AudioDeviceRegistryConfig
+  path: /reference/assembly/AudioDeviceRegistryConfig
+- title: GlobalPlatformTee
+  path: /reference/assembly/GlobalPlatformTee
+- title: AudioCoreConfig
+  path: /reference/assembly/AudioCoreConfig
+- title: AndroidRecoveryConfig
+  path: /reference/assembly/AndroidRecoveryConfig
+- title: OOMRebootTimeout
+  path: /reference/assembly/OOMRebootTimeout
+- title: OtaConfigs
+  path: /reference/assembly/OtaConfigs
+- title: AudioGatewayConfig
+  path: /reference/assembly/AudioGatewayConfig
+- title: RfcommEnabledConfig
+  path: /reference/assembly/RfcommEnabledConfig
+- title: StarnixFileOverride
+  path: /reference/assembly/StarnixFileOverride
+- title: BlobFvmVolumeConfig
+  path: /reference/assembly/BlobFvmVolumeConfig
+- title: LeScanConfig
+  path: /reference/assembly/LeScanConfig
+- title: CupPublicKey
+  path: /reference/assembly/CupPublicKey
+- title: TrustedAppType
+  path: /reference/assembly/TrustedAppType
+- title: PeriodicCaptureEnabledConfig
+  path: /reference/assembly/PeriodicCaptureEnabledConfig
+- title: ProductPackageDetails
+  path: /reference/assembly/ProductPackageDetails
+- title: StarnixImagesOrPackage
+  path: /reference/assembly/StarnixImagesOrPackage
+- title: ArchivistPipeline
+  path: /reference/assembly/ArchivistPipeline
+- title: AvrcpConfig
+  path: /reference/assembly/AvrcpConfig
+- title: DeviceIdConfig
+  path: /reference/assembly/DeviceIdConfig
+- title: Severity
+  path: /reference/assembly/Severity
+- title: ComponentInitialInterest
+  path: /reference/assembly/ComponentInitialInterest
+- title: BootfsRecoveryConfig
+  path: /reference/assembly/BootfsRecoveryConfig
+- title: DataFvmVolumeConfig
+  path: /reference/assembly/DataFvmVolumeConfig
+- title: TrustedApp
+  path: /reference/assembly/TrustedApp
+- title: FvmConfig
+  path: /reference/assembly/FvmConfig
+- title: GlobalPlatformTeeClient
+  path: /reference/assembly/GlobalPlatformTeeClient
+- title: A2dpConfigEnabled
+  path: /reference/assembly/A2dpConfigEnabled
+- title: ControllerCodecs
+  path: /reference/assembly/ControllerCodecs
+- title: FakeDisplayValues
+  path: /reference/assembly/FakeDisplayValues
+- title: Snoop
+  path: /reference/assembly/Snoop
+- title: BluetoothCoreConfig
+  path: /reference/assembly/BluetoothCoreConfig
+- title: TeeClientConfigData
+  path: /reference/assembly/TeeClientConfigData
+- title: StarnixImages
+  path: /reference/assembly/StarnixImages
+- title: AudioGatewayEnabledConfig
+  path: /reference/assembly/AudioGatewayEnabledConfig
+- title: DriverDetails
+  path: /reference/assembly/DriverDetails
+- title: HfpCodecId
+  path: /reference/assembly/HfpCodecId
+- title: HfpConfig
+  path: /reference/assembly/HfpConfig
+- title: DataFilesystemFormat
+  path: /reference/assembly/DataFilesystemFormat
+- title: PipelineType
+  path: /reference/assembly/PipelineType
+- title: MemoryMonitorVersion
+  path: /reference/assembly/MemoryMonitorVersion
+- title: LeAdvertisingConfig
+  path: /reference/assembly/LeAdvertisingConfig
+- title: MapConfig
+  path: /reference/assembly/MapConfig
+- title: ReservedFvmVolumeConfig
+  path: /reference/assembly/ReservedFvmVolumeConfig
+- title: RfcommConfig
+  path: /reference/assembly/RfcommConfig
+- title: BluetoothProfilesConfig
+  path: /reference/assembly/BluetoothProfilesConfig
+- title: WlanRoamingMode
+  path: /reference/assembly/WlanRoamingMode
+- title: HandsFreeConfig
+  path: /reference/assembly/HandsFreeConfig
+- title: HandsFreeEnabledConfig
+  path: /reference/assembly/HandsFreeEnabledConfig
+- title: A2dpSourceType
+  path: /reference/assembly/A2dpSourceType
+- title: PolicyConfig
+  path: /reference/assembly/PolicyConfig
+- title: UrlOrMoniker
+  path: /reference/assembly/UrlOrMoniker
+- title: UsbPeripheralFunction
+  path: /reference/assembly/UsbPeripheralFunction
+- title: WlanRoamingProfile
+  path: /reference/assembly/WlanRoamingProfile
+- title: A2dpConfig
+  path: /reference/assembly/A2dpConfig
+- title: A2dpSinkType
+  path: /reference/assembly/A2dpSinkType
+- title: BlobfsLayout
+  path: /reference/assembly/BlobfsLayout

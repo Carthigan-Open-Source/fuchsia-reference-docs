@@ -1,0 +1,51 @@
+
+
+
+# logger library
+
+
+
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+
+
+
+
+
+## Properties
+
+##### [log](../package-fuchsia_logger_logger/log.md) &#8596; Logger
+
+
+
+The logger instance in which logs will be written.  
+_read / write_
+
+
+
+
+## Functions
+
+##### [setupLogger](../package-fuchsia_logger_logger/setupLogger.md)({String? name, Level? level, List&lt;String>? globalTags, bool? forceShowCodeLocation}) void
+
+
+
+Sets up the default logger for the current Dart application.  
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+# Software delivery fx subcommands
+
+Command | Description
+------- | -----------
+[add-update-source](../cmd/add-update-source.md) | register a repository package server as a device's update source
+[is-package-server-running](../cmd/is-package-server-running.md) | check if the package server is running
+[mkzedboot](../cmd/mkzedboot.md) | make a zedboot USB key
+[mkzedboot-remote](../cmd/mkzedboot-remote.md) | make a zedboot USB key
+[ota](../cmd/ota.md) | perform a system OTA on a connected device
+[serve](../cmd/serve.md) | start the update server and attach to a running fuchsia device
+[update](../cmd/update.md) | DEPRECATED! deprecated alias for fx ota
+[update-if-in-base](../cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
+[force-ota-from-devhost](../cmd/force-ota-from-devhost.md) | DEPRECATED! deprecated alias for fx ota
+[gc](../cmd/gc.md) | garbage collect packages on the target (reboots!)
+[mkinstaller](../cmd/mkinstaller.md) | make a Fuchsia installer image
+[mkinstaller-remote](../cmd/mkinstaller-remote.md) | make a Fuchsia installer image from a remote build host
+[publish](../cmd/publish.md) | publish a set of packages
+[remove-update-source](../cmd/remove-update-source.md) | unregister a repository package server as a device's update source
+[show-package](../cmd/show-package.md) | lists package contents

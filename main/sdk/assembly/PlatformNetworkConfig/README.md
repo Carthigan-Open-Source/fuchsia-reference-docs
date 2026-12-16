@@ -1,0 +1,78 @@
+# PlatformNetworkConfig
+
+Platform configuration options for the network area.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="networking">
+            <td><code>networking</code></td>
+            <td><code><a class='link' href="../NetworkingConfig">NetworkingConfig</code></td>
+            <td>Only used to enable networking on `utility` `user` builds; all other
+build types and feature set levels determine networking automatically.</td>
+            <td></td>
+        </tr>
+        <tr id="netstack_thread_count">
+            <td><code>netstack_thread_count</code></td>
+            <td><code><a class='link' href="../NetstackThreadCount">NetstackThreadCount</code></td>
+            <td>Number of threads used by Netstack3.
+
+Platform default will be used if unspecified.</td>
+            <td></td>
+        </tr>
+        <tr id="netstack_tcp_gro_enabled">
+            <td><code>netstack_tcp_gro_enabled</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to enable TCP Generic Receive Offload (GRO) in Netstack3.</td>
+            <td></td>
+        </tr>
+        <tr id="netstack_multi_vmo">
+            <td><code>netstack_multi_vmo</code></td>
+            <td><code>\[bool]</code></td>
+            <td>Whether to enable multi-VMO data path for network device sessions in
+Netstack3.
+
+Defaults to `true` if unspecified.</td>
+            <td></td>
+        </tr>
+        <tr id="netcfg_config_path">
+            <td><code>netcfg_config_path</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="max_rolling_capture_buffer_size">
+            <td><code>max_rolling_capture_buffer_size</code></td>
+            <td><code>uint32</code></td>
+            <td>Maximum size of the rolling packet capture buffer in bytes.
+
+Platform default (16MB) will be used if unspecified.</td>
+            <td></td>
+        </tr>
+        <tr id="include_tun">
+            <td><code>include_tun</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include network-tun.</td>
+            <td></td>
+        </tr>
+        <tr id="http_client_tcp_receive_buffer_size">
+            <td><code>http_client_tcp_receive_buffer_size</code></td>
+            <td><code>uint64</code></td>
+            <td>Controls the TCP receive buffer size (SO_RCVBUF) in bytes for HTTP client sockets.</td>
+            <td></td>
+        </tr>
+        <tr id="http_client_stop_on_idle_timeout_millis">
+            <td><code>http_client_stop_on_idle_timeout_millis</code></td>
+            <td><code>int64</code></td>
+            <td>Controls how long the http client will wait when it is idle before it
+escrows its FIDL connections back to the component framework and exits.
+If the value is negative or left out, then the http client will not
+stop after it idles.</td>
+            <td></td>
+        </tr>
+        <tr id="google_maps_api_key_path">
+            <td><code>google_maps_api_key_path</code></td>
+            <td><code>Option<Utf8PathBuf></code></td>
+            <td></td>
+            <td></td>
+        </tr>
+</table>

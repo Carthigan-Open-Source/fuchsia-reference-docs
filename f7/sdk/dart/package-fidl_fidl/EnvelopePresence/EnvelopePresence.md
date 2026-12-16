@@ -1,0 +1,24 @@
+
+
+
+# EnvelopePresence constructor
+
+
+
+
+
+
+const
+EnvelopePresence()
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,34 @@
+
+
+
+# TableType&lt;T extends Table> constructor
+
+
+
+
+
+
+const
+TableType&lt;T extends Table>({int inlineSize, dynamic members, dynamic ctor, dynamic resource})
+
+
+
+
+
+## Implementation
+
+```dart
+const TableType({
+  required int inlineSize,
+  required this.members,
+  required this.ctor,
+  required this.resource,
+}) : super(inlineSize: inlineSize);
+```
+
+
+
+
+
+
+

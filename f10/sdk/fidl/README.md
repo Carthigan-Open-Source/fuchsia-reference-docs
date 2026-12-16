@@ -1,0 +1,643 @@
+<link rel="stylesheet" href="style.css" />
+
+[TOC]
+<div>
+<devsite-filter>
+<input type="text" placeholder="Type a keyword here to find a FIDL">
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody class="list">
+<tr>
+    <td><a href="fuchsia.accessibility.gesture/index">fuchsia.accessibility.gesture</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.accessibility.semantics/index">fuchsia.accessibility.semantics</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.accessibility.virtualkeyboard/index">fuchsia.accessibility.virtualkeyboard</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.audio.effects/index">fuchsia.audio.effects</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.auth.oldtokens/index">fuchsia.auth.oldtokens</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth/index">fuchsia.bluetooth</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.a2dp/index">fuchsia.bluetooth.a2dp</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.fastpair/index">fuchsia.bluetooth.fastpair</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.gatt/index">fuchsia.bluetooth.gatt</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.gatt2/index">fuchsia.bluetooth.gatt2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.hfp/index">fuchsia.bluetooth.hfp</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.le/index">fuchsia.bluetooth.le</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.sys/index">fuchsia.bluetooth.sys</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.buildinfo/index">fuchsia.buildinfo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.buildinfo.test/index">fuchsia.buildinfo.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.camera/index">fuchsia.camera</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.camera2/index">fuchsia.camera2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.camera2.hal/index">fuchsia.camera2.hal</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.camera3/index">fuchsia.camera3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castauth/index">fuchsia.castauth</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castconfig/index">fuchsia.castconfig</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castremotecontrol/index">fuchsia.castremotecontrol</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castsetup/index">fuchsia.castsetup</a></td>
+    <td> For internal Google use only.
+ This API is not to be used within the Fuchsia tree.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castsysteminfo/index">fuchsia.castsysteminfo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.castwindow/index">fuchsia.castwindow</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component/index">fuchsia.component</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.config/index">fuchsia.component.config</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.decl/index">fuchsia.component.decl</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.resolution/index">fuchsia.component.resolution</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.runner/index">fuchsia.component.runner</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.test/index">fuchsia.component.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component.types/index">fuchsia.component.types</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.data/index">fuchsia.data</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.developer.tiles/index">fuchsia.developer.tiles</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.diagnostics/index">fuchsia.diagnostics</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.diagnostics.types/index">fuchsia.diagnostics.types</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.driver.test/index">fuchsia.driver.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.element/index">fuchsia.element</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.factory/index">fuchsia.factory</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.factory.wlan/index">fuchsia.factory.wlan</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.feedback/index">fuchsia.feedback</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.fonts/index">fuchsia.fonts</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
+    <td> AGIS - Android GPU Inspector Service
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
+    <td> Magma is the driver model for GPUs/NPUs on Fuchsia.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.audio.signalprocessing/index">fuchsia.hardware.audio.signalprocessing</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.network/index">fuchsia.hardware.network</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.radar/index">fuchsia.hardware.radar</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hwinfo/index">fuchsia.hwinfo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.images/index">fuchsia.images</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.input/index">fuchsia.input</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.input.virtualkeyboard/index">fuchsia.input.virtualkeyboard</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.inspect/index">fuchsia.inspect</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.intl/index">fuchsia.intl</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.io/index">fuchsia.io</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.kernel/index">fuchsia.kernel</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ldsvc/index">fuchsia.ldsvc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.legacymetrics/index">fuchsia.legacymetrics</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lightsensor/index">fuchsia.lightsensor</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location/index">fuchsia.location</a></td>
+    <td> Types which are useful across multiple location libraries.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.namedplace/index">fuchsia.location.namedplace</a></td>
+    <td> Protocols and types related to named places. Named places include cities,
+ countries, regions, etc. This specifically excludes protocols and types
+ related to latitude and longitude.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.position/index">fuchsia.location.position</a></td>
+    <td> Protocols and types related to positions.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.sensor/index">fuchsia.location.sensor</a></td>
+    <td> Protocols and types related to sensors.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.logger/index">fuchsia.logger</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan/index">fuchsia.lowpan</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan.bootstrap/index">fuchsia.lowpan.bootstrap</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan.device/index">fuchsia.lowpan.device</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan.thread/index">fuchsia.lowpan.thread</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.math/index">fuchsia.math</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media/index">fuchsia.media</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.audio/index">fuchsia.media.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.drm/index">fuchsia.media.drm</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.playback/index">fuchsia.media.playback</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.sessions2/index">fuchsia.media.sessions2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.sounds/index">fuchsia.media.sounds</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.target/index">fuchsia.media.target</a></td>
+    <td> A library of protocols for routing media between devices.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.mediastreams/index">fuchsia.mediastreams</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.mem/index">fuchsia.mem</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.memorypressure/index">fuchsia.memorypressure</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.metrics/index">fuchsia.metrics</a></td>
+    <td> This file contains interfaces that allow clients to log events that are
+ associated with metrics. These events are collected and later analyzed.
+ Metrics are organized under a Project, which are associated with a Customer.
+ Each of these objects has an integer ID and those IDs are used as parameters
+ in the methods in this file. Metrics can also have one or more dimensions
+ associated with them, which are then passed as a vector of event codes when
+ logging the event.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net/index">fuchsia.net</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.http/index">fuchsia.net.http</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.interfaces/index">fuchsia.net.interfaces</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.mdns/index">fuchsia.net.mdns</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.reachability/index">fuchsia.net.reachability</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.clientlevel/index">fuchsia.power.clientlevel</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.systemmode/index">fuchsia.power.systemmode</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.process/index">fuchsia.process</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.process.lifecycle/index">fuchsia.process.lifecycle</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.recovery/index">fuchsia.recovery</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
+    <td> This library defines the interfaces for communicating with Recovery UI components
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.session/index">fuchsia.session</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.settings/index">fuchsia.settings</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.settings.policy/index">fuchsia.settings.policy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.sys.test/index">fuchsia.sys.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.sysinfo/index">fuchsia.sysinfo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.sysmem/index">fuchsia.sysmem</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.thermal/index">fuchsia.thermal</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.tracing.perfetto/index">fuchsia.tracing.perfetto</a></td>
+    <td> Library providing methods for connecting Perfetto clients to a system
+ tracing service.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.tracing.provider/index">fuchsia.tracing.provider</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.activity/index">fuchsia.ui.activity</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.activity.control/index">fuchsia.ui.activity.control</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.app/index">fuchsia.ui.app</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.brightness/index">fuchsia.ui.brightness</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.composition/index">fuchsia.ui.composition</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.gfx/index">fuchsia.ui.gfx</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.input/index">fuchsia.ui.input</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
+    <td> # Physical keyboard events</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.observation.geometry/index">fuchsia.ui.observation.geometry</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.pointer.augment/index">fuchsia.ui.pointer.augment</a></td>
+    <td> These augmentation protocols represent powerful introspection capabilities
+ into the view hierarchy, and must be individually routed to specific target
+ components. Most clients should not have access to these protocols. Some
+ commonalities:
+ - Theory of operation. These augmentation protocols accept a standard
+   protocol endpoint and return an augmented protocol endpoint. In case of
+   error, the original endpoint is returned.
+ - View hierarchy scope. The reach of the augmented protocols are inherently
+   bound to the original protocols they augment. That is, if the original
+   protocol has power over only one view, the augmented protocol gives access
+   to only that view.
+ - Security warning. These protocols enable a form of clickjacking! While the
+   view hierarchy prevents clickjacking of arbitrary views, care must be
+   taken to route these augmentation protocols to the intended view's
+   component.
+ - Security guarantees. These protocols offer Confidentiality, Integrity, and
+   Availability of the augmented data to authorized components. That is,
+   non-authorized components cannot snoop on this data, modify its contents,
+   or prevent its dispatch to authorized components.
+ - Append semantics. Each augmentation provides augmentation-specific data to
+   the protocol's regular event, but otherwise is not intended to modify the
+   original protocol's basic functionality.
+ - Synchronicity. The augmentation-specific data is synchronous with the
+   original protocol's data.
+ - API evolution. Server-side can introduce new methods to these protocols,
+   and new fields to these tables, without breaking existing clients of the
+   original or augmented protocol. For example, [`MouseEventWithGlobalMouse`]
+   can be extended without consequences for
+   [`fuchsia.ui.pointer.MouseEvent`].
+ - API evolution. When clients require substantially different augmentation,
+   new augmentation protocols representing those capabilities can (and
+   should) be introduced. For example, if one client of [`GlobalMouse`]
+   requires additional fields that are really about view-local hit data, it
+   would be reasonable to mint a new augmentation.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.pointerinjector/index">fuchsia.ui.pointerinjector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.policy/index">fuchsia.ui.policy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.scenic/index">fuchsia.ui.scenic</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.test.input/index">fuchsia.ui.test.input</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.test.scene/index">fuchsia.ui.test.scene</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.types/index">fuchsia.ui.types</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.views/index">fuchsia.ui.views</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.unknown/index">fuchsia.unknown</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.update/index">fuchsia.update</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.update.channel/index">fuchsia.update.channel</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.update.channelcontrol/index">fuchsia.update.channelcontrol</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.update.config/index">fuchsia.update.config</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.url/index">fuchsia.url</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.version/index">fuchsia.version</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.weave/index">fuchsia.weave</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.web/index">fuchsia.web</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.common/index">fuchsia.wlan.common</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.ieee80211/index">fuchsia.wlan.ieee80211</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.policy/index">fuchsia.wlan.policy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.product.deprecatedclient/index">fuchsia.wlan.product.deprecatedclient</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.product.deprecatedconfiguration/index">fuchsia.wlan.product.deprecatedconfiguration</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="zx/index">zx</a></td>
+    <td></td>
+</tr>
+</tbody>
+</table>
+
+</devsite-filter>
+</div>

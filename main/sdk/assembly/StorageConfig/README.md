@@ -1,0 +1,55 @@
+# StorageConfig
+
+Platform configuration options for storage support.
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="starnix_volume">
+            <td><code>starnix_volume</code></td>
+            <td><code><a class='link' href="../StarnixVolumeConfig">StarnixVolumeConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="provision_fxfs">
+            <td><code>provision_fxfs</code></td>
+            <td><code>bool</code></td>
+            <td>Enable provisioning of the fxfs partition.</td>
+            <td></td>
+        </tr>
+        <tr id="mutable_storage_garbage_collection">
+            <td><code>mutable_storage_garbage_collection</code></td>
+            <td><code>bool</code></td>
+            <td>Enable the automatic garbage collection of mutable storage.</td>
+            <td></td>
+        </tr>
+        <tr id="filesystems">
+            <td><code>filesystems</code></td>
+            <td><code><a class='link' href="../ProductFilesystemConfig">ProductFilesystemConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="factory_data">
+            <td><code>factory_data</code></td>
+            <td><code><a class='link' href="../FactoryDataConfig">FactoryDataConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="disable_automount">
+            <td><code>disable_automount</code></td>
+            <td><code>bool</code></td>
+            <td>Prevents fshost from binding to detected block devices.</td>
+            <td></td>
+        </tr>
+        <tr id="component_id_index">
+            <td><code>component_id_index</code></td>
+            <td><code><a class='link' href="../ComponentIdIndexConfig">ComponentIdIndexConfig</code></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr id="auto_slot_committer">
+            <td><code>auto_slot_committer</code></td>
+            <td><code>bool</code></td>
+            <td>If set, include the auto-slot-committer component.</td>
+            <td></td>
+        </tr>
+</table>

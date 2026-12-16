@@ -1,0 +1,7 @@
+toc:
+- title: "agents"
+  path: /reference/tools/fx/cmd/agents.md
+- title: "gen-watchman-config"
+  path: /reference/tools/fx/cmd/gen-watchman-config.md
+- title: "setup-jj"
+  path: /reference/tools/fx/cmd/setup-jj.md

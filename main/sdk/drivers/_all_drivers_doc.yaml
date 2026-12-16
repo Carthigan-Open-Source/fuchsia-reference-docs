@@ -1,0 +1,3892 @@
+drivers_areas:
+- ACPI
+- ADC
+- Audio
+- Block
+- Bluetooth
+- Board
+- Bus
+- Camera
+- Connectivity
+- Clock
+- Display
+- DriverFramework
+- Ethernet
+- Firmware
+- GPIO
+- Graphics
+- I2C
+- Input
+- Light
+- Kernel
+- Media
+- Misc
+- ML
+- NAND
+- Networking
+- Openthread
+- PCI
+- Platform
+- Power
+- PWM
+- RTC
+- SPI
+- Storage
+- Telephony
+- Test
+- Thermal
+- UART
+- USB
+- Wlan
+drivers_documentation:
+- areas:
+  - Camera
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  name: aml_mipicsi
+  path: //src/camera/drivers/bus/aml_mipicsi
+  short_description: AMLogic camera MIPI CSI driver
+  supported_system_configurations: []
+- areas:
+  - Camera
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  name: sherlock-camera-controller_driver_component
+  path: //src/camera/drivers/controller/sherlock
+  short_description: AMLogic camera controller for Sherlock
+  supported_system_configurations: []
+- areas:
+  - Camera
+  families: []
+  manufacturer: ARM
+  models: []
+  name: gdc
+  path: //src/camera/drivers/hw_accel/gdc
+  short_description: ARM Mali IV010 GDC driver
+  supported_system_configurations: []
+- areas:
+  - Camera
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  name: ge2d
+  path: //src/camera/drivers/hw_accel/ge2d
+  short_description: AMLogic GE2D driver
+  supported_system_configurations: []
+- areas:
+  - Camera
+  families: []
+  manufacturer: Sony
+  models:
+  - IMX227
+  name: imx227
+  path: //src/camera/drivers/sensors/imx227
+  short_description: Sony IMX227 image sensor driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Camera
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb_video
+  path: //src/camera/drivers/usb_video
+  short_description: USB UVC driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-passthrough
+  path: //src/connectivity/bluetooth/hci/passthrough
+  short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-transport-uart
+  path: //src/connectivity/bluetooth/hci/transport/uart/cpp
+  short_description: Bluetooth HCI UART driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-transport-usb
+  path: //src/connectivity/bluetooth/hci/transport/usb
+  short_description: Bluetooth HCI USB driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Broadcom
+  models: []
+  name: bt-hci-broadcom
+  path: //src/connectivity/bluetooth/hci/vendor/broadcom
+  short_description: Broadcom Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Intel
+  models: []
+  name: bt-hci-intel
+  path: //src/connectivity/bluetooth/hci/vendor/intel
+  short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S912
+  - A311D
+  - A5
+  name: aml-ethernet
+  path: //src/connectivity/ethernet/drivers/aml-ethernet
+  short_description: AMLogic ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: ASIX
+  models:
+  - AX88179
+  name: asix-88179
+  path: //src/connectivity/ethernet/drivers/asix-88179
+  short_description: USB ASIX AX88179 ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Test
+  families: []
+  manufacturer: ASIX
+  models:
+  - AX88179
+  name: fake-asix-88179
+  path: //src/connectivity/ethernet/drivers/asix-88179
+  short_description: USB ASIX AX88179 ethernet test driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: ASIX
+  models:
+  - 88772b
+  name: asix-88772b
+  path: //src/connectivity/ethernet/drivers/asix-88772b
+  short_description: USB ASIX 88772b ethernet adapter driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: Designware
+  models: []
+  name: dwmac
+  path: //src/connectivity/ethernet/drivers/dwmac
+  short_description: Designware ethernet MAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: netdevice-migration
+  path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
+  short_description: Shim driver for migration from core ethernet to core network
+  supported_system_configurations: []
+- areas:
+  - Ethernet
+  - Networking
+  - PCI
+  families: []
+  manufacturer: Google
+  models: []
+  name: gvnic
+  path: //src/connectivity/ethernet/drivers/gvnic
+  short_description: Driver for the gvnic virtual network card.
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: Realtek
+  models:
+  - 8211f
+  name: realtek-8211f
+  path: //src/connectivity/ethernet/drivers/realtek-8211f
+  short_description: Realtek 8211f ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: rndis-function
+  path: //src/connectivity/ethernet/drivers/rndis-function
+  short_description: USB RNDIS ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: rndis-host
+  path: //src/connectivity/ethernet/drivers/rndis-host
+  short_description: USB RNDIS miscellaneous ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-ecm
+  path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
+  short_description: USB CDC ECM ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-function
+  path: //src/connectivity/ethernet/drivers/usb-cdc-function
+  short_description: USB CDC function ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: virtio_netdevice
+  path: //src/connectivity/ethernet/drivers/virtio
+  short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: Realtek
+  models:
+  - RTL8111
+  name: realtek-8111
+  path: //src/connectivity/ethernet/drivers/realtek-8111
+  short_description: PCI Realtek RTL8111 ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: network-device
+  path: //src/connectivity/network/drivers/network-device
+  short_description: Core network device driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52840
+  name: ot-radio-luis
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Luis OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52840
+  name: ot-radio-luis-mfg
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Luis factory OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52811
+  name: ot-radio-nelson
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Nelson OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52811
+  name: ot-radio-nelson-mfg
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Nelson factory OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52840
+  name: ot-radio-sherlock
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Sherlock OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52840
+  name: ot-radio-sherlock-mfg
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Sherlock factory OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-ot-radio
+  path: //src/connectivity/openthread/tests/fake-drivers/fake-ot-radio
+  short_description: Fake OpenThread radio
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  - Test
+  families: []
+  manufacturer: Qualcomm
+  models: []
+  name: qmi-fake-transport
+  path: //src/connectivity/telephony/drivers/qmi-fake-transport
+  short_description: Qualcomm QMI telephony fake driver
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  - Test
+  families: []
+  manufacturer: Sierra Wireless
+  models: []
+  name: at-fake-transport
+  path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
+  short_description: Sierra Wireless fake telephony driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - brcmfmac
+  manufacturer: Broadcom
+  models:
+  - BCM4329
+  name: brcmfmac
+  path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
+  short_description: Broadcom BCM43xx FullMAC WLAN driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlan-virtio-hwsim
+  path: //src/connectivity/wlan/drivers/wlan-virtio-hwsim
+  short_description: WLAN Virtio Hwsim Driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlanif
+  path: //src/connectivity/wlan/drivers/wlanif
+  short_description: WLAN FullMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlansoftmac
+  path: //src/connectivity/wlan/drivers/wlansoftmac
+  short_description: WLAN SoftMAC platform driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlantap
+  path: //src/connectivity/wlan/testing/wlantap-driver
+  short_description: WLAN TAP testing driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: testcontroller_driver
+  path: //src/connectivity/wlan/tests/helpers/testcontroller-driver
+  short_description: TestController for WLAN integration tests
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  families: []
+  manufacturer: Intel
+  models:
+  - I225-LM
+  name: igc
+  path: //src/connectivity/ethernet/drivers/third_party/igc
+  short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-adb-function
+  path: //src/developer/adb/drivers/usb-adb-function
+  short_description: USB ADB function driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-vsock-service
+  path: //src/developer/remote-control/usb/usb-vsock-service
+  short_description: Provides a vsock implementation over a USB device
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: vsock-usb
+  path: //src/developer/remote-control/usb/vsock-usb
+  short_description: USB function device for host communication
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-battery
+  path: //src/devices/acpi/drivers/acpi-battery
+  short_description: ACPI battery driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-thermal
+  path: //src/devices/acpi/drivers/intel-thermal
+  short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
+- areas:
+  - ADC
+  families: []
+  manufacturer: ''
+  models: []
+  name: adc
+  path: //src/devices/adc/drivers/adc
+  short_description: Generic ADC Driver
+  supported_system_configurations: []
+- areas:
+  - ADC
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-saradc
+  path: //src/devices/adc/drivers/aml-saradc
+  short_description: AMLogic SarAdc
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-bind-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-bind2-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-fallback-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test fallback driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ahci
+  path: //src/devices/block/drivers/ahci
+  short_description: PCI AHCI controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-sdmmc
+  path: //src/devices/block/drivers/aml-sdmmc
+  short_description: AMLogic SDMMC block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: cqhci
+  path: //src/devices/block/drivers/cqhci
+  short_description: CQHCI driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ftl
+  path: //src/devices/block/drivers/ftl
+  short_description: Flash Translation Layer for NAND devices driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: nvme
+  path: //src/devices/block/drivers/nvme
+  short_description: NVMe controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pci-sdhci
+  path: //src/devices/block/drivers/pci-sdhci
+  short_description: PCI SDHCI driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ramdisk
+  path: //src/devices/block/drivers/ramdisk
+  short_description: RAM disk driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: sdhci
+  path: //src/devices/block/drivers/sdhci
+  short_description: SDHCI driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: sdmmc
+  path: //src/devices/block/drivers/sdmmc
+  short_description: SDMMC driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-pci
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-pdev
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-rust-pci
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: Unknown
+  models:
+  - generic
+  name: ufs-rust-pdev
+  path: //src/devices/block/drivers/ufs
+  short_description: UFS host controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ums-function
+  path: //src/devices/block/drivers/ums-function
+  short_description: USB Mass Storage function driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-mass-storage
+  path: //src/devices/block/drivers/usb-mass-storage
+  short_description: USB mass storage driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_block
+  path: //src/devices/block/drivers/virtio
+  short_description: Virtio emulation block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_scsi
+  path: //src/devices/block/drivers/virtio
+  short_description: Virtio emulation SCSI block driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: astro
+  path: //src/devices/board/drivers/astro
+  short_description: Astro board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: astro-post-init
+  path: //src/devices/board/drivers/astro/post-init
+  short_description: Astro board driver, post-init
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: crosvm
+  path: //src/devices/board/drivers/crosvm
+  short_description: Crosvm ARM64 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: integration-test
+  path: //src/devices/board/drivers/integration-test
+  short_description: Integration test board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: nelson-module
+  path: //src/devices/board/drivers/nelson
+  short_description: Nelson board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: nelson-post-init
+  path: //src/devices/board/drivers/nelson/post-init
+  short_description: Nelson board driver, post-init
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: sherlock-component
+  path: //src/devices/board/drivers/sherlock
+  short_description: Sherlock board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: sherlock-post-init
+  path: //src/devices/board/drivers/sherlock/post-init
+  short_description: Sherlock board driver, post-init
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: sherlock-factory-component
+  path: //src/devices/board/drivers/sherlock
+  short_description: Sherlock factory board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: Khadas
+  models:
+  - Vim3
+  name: vim3-dml
+  path: //src/devices/board/drivers/vim3-dml
+  short_description: Vim3 DML board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus-x86
+  path: //src/devices/board/drivers/x86
+  short_description: x86-64 platform bus board driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-board
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-bti
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-bti-board
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-child-1
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-child-2
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-child-3
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-composite-node-spec
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-gpio
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-interrupt-controller
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-parent
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-power
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-spi
+  path: //src/devices/bus/drivers/platform/test
+  short_description: Platform bus test driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-power-child
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Test Power Child Driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: Google
+  models: []
+  name: test-power-integration-board
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Fake Power Board Driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-power-parent
+  path: //src/devices/bus/drivers/platform/test/power-integration-test
+  short_description: Fake Power Parent Driver
+  supported_system_configurations: []
+- areas:
+  - Clock
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: clock
+  path: //src/devices/clock/drivers/clock
+  short_description: Core clock driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  - A1
+  name: aml-cpu
+  path: //src/devices/cpu/drivers/aml-cpu
+  short_description: AMLogic cpu frequency scaling driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  name: aml-cpu-legacy
+  path: //src/devices/cpu/drivers/aml-cpu-legacy
+  short_description: AMLogic cpu frequency scaling driver for Sherlock
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_proxy
+  path: //src/devices/driver-lab
+  short_description: Engineering-only proxy for audited host-driven hardware access
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_root
+  path: //src/devices/driver-lab/testing
+  short_description: Test root driver providing a fake platform device for driver-lab
+    realm tests
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: lab_sample_driver
+  path: //src/devices/driver-lab/testing
+  short_description: Reference synthetic platform driver with embedded driver_lab_rust
+  supported_system_configurations: []
+- areas:
+  - GPIO
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: gpio
+  path: //src/devices/gpio/drivers/gpio
+  short_description: Core GPIO driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - TCA6408a
+  name: ti-tca6408a
+  path: //src/devices/gpio/drivers/ti-tca6408a
+  short_description: Texas Instruments TCA6408a GPIO expander driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-hrtimer
+  path: //src/devices/hrtimer/drivers/aml-hrtimer
+  short_description: AMlogic High Resolution Timers Driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: i2c
+  path: //src/devices/i2c/drivers/i2c
+  short_description: Core I2C driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-i2c
+  path: //src/devices/i2c/drivers/intel-i2c
+  short_description: Intel I2C driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-i2c-dfv2
+  path: //src/devices/i2c/drivers/intel-i2c
+  short_description: Intel I2C driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: interconnect
+  path: //src/devices/interconnect/drivers/interconnect
+  short_description: Core interconnect driver
+  supported_system_configurations: []
+- areas:
+  - Platform
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: fake_interconnect
+  path: //src/devices/interconnect/drivers/interconnect
+  short_description: Core interconnect driver
+  supported_system_configurations: []
+- areas:
+  - Light
+  families: []
+  manufacturer: AMS
+  models:
+  - TCS3400
+  name: ams-light
+  path: //src/devices/light-sensor/drivers/ams-light
+  short_description: AMS TCS3400 ambient light sensor driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: Khadas
+  models: []
+  name: vim3-mcu
+  path: //src/devices/mcu/drivers/vim3-mcu
+  short_description: Khadas VIM3 MCU driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: compat_v1_create_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: compat_v1_device_add_null_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: compat_v1_missing_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: compat_v1_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: packaged_driver
+  path: //src/devices/misc/drivers/packaged
+  short_description: Driver Framework example of a packaged driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test
+  path: //src/devices/misc/drivers/test
+  short_description: Driver Framework test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-parent-sys
+  path: //src/devices/misc/drivers/test-parent
+  short_description: Driver Framework test driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_pmem
+  path: //src/devices/misc/drivers/virtio-pmem
+  short_description: Virtio persistent memory driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_rng
+  path: //src/devices/misc/drivers/virtio-rng
+  short_description: Virtio emulation entropy driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_socket
+  path: //src/devices/misc/drivers/virtio-socket
+  short_description: Virtio emulation socket driver
+  supported_system_configurations: []
+- areas:
+  - ML
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  name: aml-nna
+  path: //src/devices/ml/drivers/aml-nna
+  short_description: AMLogic NNA driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-rawnand
+  path: //src/devices/nand/drivers/aml-rawnand
+  short_description: AMLogic raw NAND device driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-spinand
+  path: //src/devices/nand/drivers/aml-spinand
+  short_description: AMLogic SPI NAND device driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-spi-flash
+  path: //src/devices/nand/drivers/intel-spi-flash
+  short_description: PCI Intel SPI flash driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: nand
+  path: //src/devices/nand/drivers/nand
+  short_description: NAND core driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: nandpart
+  path: //src/devices/nand/drivers/nandpart
+  short_description: NAND low-level partitioning driver
+  supported_system_configurations: []
+- areas:
+  - Storage
+  - Test
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ram-nand
+  path: //src/devices/nand/drivers/ram-nand
+  short_description: RAM based testing raw NAND driver
+  supported_system_configurations: []
+- areas:
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: skip-block
+  path: //src/devices/nand/drivers/skip-block
+  short_description: NAND skip bad blocks driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bus-pci
+  path: //src/devices/pci/drivers/pci
+  short_description: PCI bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-bus-pci
+  path: //src/devices/pci/drivers/pci/test
+  short_description: PCI fake test driver
+  supported_system_configurations: []
+- areas:
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pciroot-banjo-adapter
+  path: //src/devices/pci/drivers/pciroot-banjo-adapter
+  short_description: PCI root Banjo adapter driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A311D
+  - S905D2
+  - T931
+  - A5
+  name: aml-meson-power
+  path: //src/devices/power/drivers/aml-meson-power
+  short_description: AMLogic power driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-pwm-regulator
+  path: //src/devices/power/drivers/aml-pwm-regulator
+  short_description: AMLogic PWM regulator driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  - USB
+  families: []
+  manufacturer: ON Semiconductor
+  models:
+  - FUSB302
+  name: fusb302
+  path: //src/devices/power/drivers/fusb302
+  short_description: ON Semiconductor FUSB302 USB connector driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: nelson-brownout-protection
+  path: //src/devices/power/drivers/nelson-brownout-protection
+  short_description: Nelson brownout protection driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: power
+  path: //src/devices/power/drivers/power
+  short_description: Core power driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - INA231
+  name: ti-ina231
+  path: //src/devices/power/drivers/ti-ina231
+  short_description: Texas Instruments INA231 power sensor driver
+  supported_system_configurations: []
+- areas:
+  - PWM
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  - A1
+  name: aml-pwm
+  path: //src/devices/pwm/drivers/aml-pwm
+  short_description: AMLogic PWM driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  - PWM
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
+  - A5
+  name: aml-pwm-init
+  path: //src/devices/pwm/drivers/aml-pwm-init
+  short_description: AMLogic PWM initialization driver
+  supported_system_configurations: []
+- areas:
+  - PWM
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pwm
+  path: //src/devices/pwm/drivers/pwm
+  short_description: PWM core driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
+  - A5
+  name: aml-ram
+  path: //src/devices/ram/drivers/aml-ram
+  short_description: AMLogic RAM performance counters driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: registers
+  path: //src/devices/registers/drivers/registers
+  short_description: Core registers driver
+  supported_system_configurations: []
+- areas:
+  - RTC
+  families:
+  - Goldfish
+  manufacturer: Google
+  models:
+  - goldfish-rtc
+  name: goldfish-rtc
+  path: //src/devices/rtc/drivers/goldfish-rtc
+  short_description: Google Goldfish Real Time Clock driver
+  supported_system_configurations: []
+- areas:
+  - RTC
+  families: []
+  manufacturer: ''
+  models:
+  - PL031
+  name: pl031-rtc
+  path: //src/devices/rtc/drivers/pl031-rtc
+  short_description: ARM PrimeCell Real Time Clock PL031 driver
+  supported_system_configurations: []
+- areas:
+  - RTC
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-rtc
+  path: //src/devices/rtc/drivers/intel-rtc
+  short_description: Intel RTC driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models:
+  - S950D2
+  - T931
+  name: aml-securemem
+  path: //src/devices/securemem/drivers/aml-securemem
+  short_description: AMLogic secure memory driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-uart
+  path: //src/devices/serial/drivers/aml-uart
+  short_description: AMLogic serial driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: ftdi
+  path: //src/devices/serial/drivers/ftdi
+  short_description: FTDI driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ftdi-fake-usb
+  path: //src/devices/serial/drivers/ftdi
+  short_description: Fake USB FTDI driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: serial
+  path: //src/devices/serial/drivers/serial
+  short_description: Serial core driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families: []
+  manufacturer: ''
+  models:
+  - '16550'
+  name: uart16550
+  path: //src/devices/serial/drivers/uart16550
+  short_description: UART 16550 driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-acm
+  path: //src/devices/serial/drivers/usb-cdc-acm
+  short_description: USB Serial CDC-ACM driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-usb-cdc-acm
+  path: //src/devices/serial/drivers/usb-cdc-acm
+  short_description: Fake USB Serial CDC-ACM driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_console
+  path: //src/devices/serial/drivers/virtio-console
+  short_description: Virtio emulation console driver
+  supported_system_configurations: []
+- areas:
+  - SPI
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
+  - A5
+  name: aml-spi
+  path: //src/devices/spi/drivers/aml-spi
+  short_description: AMLogic SPI driver
+  supported_system_configurations: []
+- areas:
+  - SPI
+  families: []
+  manufacturer: Synopsys
+  models: []
+  name: dw-spi
+  path: //src/devices/spi/drivers/dw-spi
+  short_description: Synopsys DesignWare SPI driver
+  supported_system_configurations: []
+- areas:
+  - SPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: spi
+  path: //src/devices/spi/drivers/spi
+  short_description: Core SPI driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families: []
+  manufacturer: ''
+  models: []
+  name: generic-suspend
+  path: //src/devices/suspend/drivers/generic-suspend
+  short_description: Manage suspend for Generic SoCs
+  supported_system_configurations: []
+- areas:
+  - Power
+  families: []
+  manufacturer: ''
+  models: []
+  name: generic-suspend-with-fake-syscall
+  path: //src/devices/suspend/drivers/generic-suspend
+  short_description: Manage suspend for Generic SoCs
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: optee
+  path: //src/devices/tee/drivers/optee
+  short_description: Optee driver
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
+  manufacturer: Amlogic
+  models: []
+  name: aml-trip
+  path: //src/devices/temperature/drivers/aml-trip
+  short_description: Manage Temperature Sensor and Trip Point interfaces
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
+  manufacturer: Sensirion
+  models: []
+  name: shtv3
+  path: //src/devices/temperature/drivers/shtv3
+  short_description: Sensirion SHTV3 digital humidity and temperature sensor driver
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - TMP112
+  name: tmp112
+  path: //src/devices/temperature/drivers/tmp112
+  short_description: Texas Instruments TMP112 digital temperature sensor driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-autobind
+  path: //src/devices/tests/autobind
+  short_description: Driver Framework autobind test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bind-fail-test-driver
+  path: //src/devices/tests/bind-fail-test
+  short_description: Driver Framework bind test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bindlib-codegen-child
+  path: //src/devices/tests/bindlib-codegen-test
+  short_description: Driver Framework bind test child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bindlib-codegen-parent
+  path: //src/devices/tests/bindlib-codegen-test
+  short_description: Driver Framework bind test parent driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: composite-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: basic-driver
+  path: //src/devices/tests/ctf/basic_driver
+  short_description: Driver Framework CTF basic driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-fallback-test
+  path: //src/devices/tests/ddk-fallback-test
+  short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-not-fallback-test
+  path: //src/devices/tests/ddk-fallback-test
+  short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-fallback-test-driver
+  path: //src/devices/tests/ddk-fallback-test-v2
+  short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fidl-async-wire-driver
+  path: //src/devices/tests/ddk-fidl-test
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fidl-wire-driver
+  path: //src/devices/tests/ddk-fidl-test
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-firmware-test-driver
+  path: //src/devices/tests/ddk-firmware-test
+  short_description: Driver Framework firmware test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-lifecycle-test
+  path: //src/devices/tests/ddk-lifecycle
+  short_description: Driver Framework lifecycle test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: ddk-topology-test-driver
+  path: //src/devices/tests/ddk-topology-test
+  short_description: Driver Framework topology test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: inspect-test
+  path: //src/devices/tests/driver-inspect-test
+  short_description: Driver Framework inspect test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent_device
+  path: //src/devices/tests/driver-multiname-test
+  short_description: Test driver for DriverTestRealm
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/driver-runtime
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/driver-runtime
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: debug_fidl
+  path: //src/devices/tests/eval/debug_fidl_connection
+  short_description: Driver to serve FIDL for debugging test
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Fuchsia
+  models:
+  - test
+  name: dt-eval-driver
+  path: //src/devices/tests/eval/devicetree/dt-eval-driver
+  short_description: Devicetree evaluation test driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Fuchsia
+  models:
+  - test
+  name: fake-board
+  path: //src/devices/tests/eval/devicetree/fake-board
+  short_description: Fake board driver for devicetree evaluation
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - test
+  manufacturer: Google
+  models:
+  - probe-gpio
+  name: probe_gpio_driver
+  path: //src/devices/tests/eval/probe_gpio_driver
+  short_description: Probe GPIO Driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: eval_driver_serve_fidl
+  path: //src/devices/tests/eval/serve-fidl/cpp
+  short_description: Driver to serve FIDL for testing
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: eval_driver_serve_fidl
+  path: //src/devices/tests/eval/serve-fidl/rust
+  short_description: Driver to serve FIDL for testing
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/fidl-service
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/fidl-service
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: generic-board
+  path: //src/devices/tests/generic-board
+  short_description: Generic Board Driver
+  supported_system_configurations: []
+- areas:
+  - Clock
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-clock
+  path: //src/devices/tests/generic-board/fake-clock
+  short_description: Fake Clock Driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-device
+  path: //src/devices/tests/generic-board/fake-device
+  short_description: Fake Device Driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: hang-on-stop
+  path: //src/devices/tests/hang-on-stop
+  short_description: Test driver that hangs on stop
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: isolateddevmgr-test-driver
+  path: //src/devices/tests/isolateddevmgr
+  short_description: Driver Framework isolated device manager test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/multibind-composite-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: spec-composite-1-driver
+  path: //src/devices/tests/multibind-composite-test/drivers
+  short_description: Driver Framework multibind legacy composite driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: spec-composite-2
+  path: //src/devices/tests/multibind-composite-test/drivers
+  short_description: Driver Framework multibind legacy composite driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-nonbindable
+  path: //src/devices/tests/nonbindable
+  short_description: Driver Framework nonbindable test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: composite
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/runtime-composite-test/drivers
+  short_description: Driver Framework runtime composite test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: sysdev
+  path: //src/devices/tests/sysdev
+  short_description: Driver Framework sysdev test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/compat/leaf
+  short_description: Leaf driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/compat-globals/leaf
+  short_description: Leaf driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-globals/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: node_group
+  path: //src/devices/tests/v2/compat-node-group/node-group
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-node-group/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-runtime
+  short_description: Driver Framework compat runtime integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/v2/compat-runtime
+  short_description: Driver Framework compat runtime integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/compat-runtime-v1/leaf
+  short_description: Leaf driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-runtime-v1/root
+  short_description: Root driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: init-test
+  path: //src/devices/tests/v2/ddk-init-test
+  short_description: Driver to test init
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/devfs-export-service
+  short_description: Driver Framework services integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/devfs_exporter
+  short_description: Driver Framework devfs exporter integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: devicetree-config
+  path: //src/devices/tests/v2/devicetree-config
+  short_description: Devicetree Config Test Board Driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child_driver
+  path: //src/devices/tests/v2/devicetree-config
+  short_description: Devicetree Config Test Child Driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/v2/dictionary-offers
+  short_description: Driver Framework dictionary integration test child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/dictionary-offers
+  short_description: Driver Framework dictionary integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: init-child-first
+  path: //src/devices/tests/v2/init-child-first
+  short_description: Driver to test child init
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/inspect
+  short_description: Root driver for inspect test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/node_group
+  short_description: Driver Framework nodegroup integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/node_group
+  short_description: Driver Framework nodegroup integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/node_manager
+  short_description: Driver Framework node-manager integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/node_manager
+  short_description: Driver Framework node-manager integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: rebind_child
+  path: //src/devices/tests/v2/rebind
+  short_description: Driver used for testing rebinding DFv2 nodes
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: rebind_parent
+  path: //src/devices/tests/v2/rebind
+  short_description: Driver used for testing rebinding DFv2 nodes
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: composite
+  path: //src/devices/tests/v2/reload-driver/composite
+  short_description: Driver Framework reload driver integration test composite driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/reload-driver/leaf
+  short_description: Driver Framework reload driver integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: left_parent
+  path: //src/devices/tests/v2/reload-driver/left-parent
+  short_description: Driver Framework reload driver integration test left_parent driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: right_parent
+  path: //src/devices/tests/v2/reload-driver/right-parent
+  short_description: Driver Framework reload driver integration test right_parent
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/reload-driver/root
+  short_description: Driver Framework reload driver integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_1
+  path: //src/devices/tests/v2/reload-driver/target-1
+  short_description: Driver Framework reload driver integration test target_1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_2
+  path: //src/devices/tests/v2/reload-driver/target-2
+  short_description: Driver Framework reload driver integration test target_2 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/reload-driver-cross-colocated/drivers/leaf
+  short_description: Driver Framework reload driver cross-colocated test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: left_parent
+  path: //src/devices/tests/v2/reload-driver-cross-colocated/drivers/left-parent
+  short_description: Driver Framework reload driver cross-colocated test left parent
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: right_parent
+  path: //src/devices/tests/v2/reload-driver-cross-colocated/drivers/right-parent
+  short_description: Driver Framework reload driver cross-colocated test right parent
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/reload-driver-cross-colocated/drivers/root
+  short_description: Driver Framework reload driver cross-colocated test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target
+  path: //src/devices/tests/v2/reload-driver-cross-colocated/drivers/target
+  short_description: Driver Framework reload driver cross-colocated test target driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: reload_test_nested_composite_a
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: reload_test_nested_composite_b
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: reload_test_nested_top_b
+  path: //src/devices/tests/v2/reload-driver-nested-composite/drivers
+  short_description: Driver Framework reload driver integration test drivers
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_1_no_colocate
+  path: //src/devices/tests/v2/replace-driver
+  short_description: Driver Framework reload driver integration test target_1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: composite_replacement
+  path: //src/devices/tests/v2/replace-driver/composite-replacement
+  short_description: Driver Framework reload driver integration test composite driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_1_replacement
+  path: //src/devices/tests/v2/replace-driver/target-1-replacement
+  short_description: Driver Framework reload driver integration test target_1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: target_2_replacement
+  path: //src/devices/tests/v2/replace-driver/target-2-replacement
+  short_description: Driver Framework reload driver integration test target_2 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fail-to-start
+  path: //src/devices/tests/v2/replace-failed-driver
+  short_description: Driver Framework fail-to-start driver integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fail-to-start-replacement
+  path: //src/devices/tests/v2/replace-failed-driver
+  short_description: Driver Framework fail-to-start driver integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/resource_bound_composite
+  short_description: Driver Framework resource-bound-composite integration test leaf
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/resource_bound_composite
+  short_description: Driver Framework resource-bound-composite integration test root
+    driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: crasher
+  path: //src/devices/tests/v2/restart-on-crash/driver
+  short_description: Driver Framework restart on crash integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/runtime-dispatcher
+  short_description: Driver Framework runtime dispatcher integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/runtime-dispatcher
+  short_description: Driver Framework runtime dispatcher integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/runtime-protocol
+  short_description: Driver Framework runtime protocol test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/runtime-protocol
+  short_description: Driver Framework runtime protocol test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/services
+  short_description: Driver Framework services integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1_driver
+  path: //src/devices/tests/v2/services
+  short_description: Driver to test init
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A311D
+  - S905D2G
+  - T931
+  - A5
+  - A1
+  name: aml-thermal
+  path: //src/devices/thermal/drivers/aml-thermal
+  short_description: AMLogic thermal driver
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
+  name: aml-thermal-s905d2g-legacy
+  path: //src/devices/thermal/drivers/aml-thermal-s905d2g-legacy
+  short_description: AMLogic T931 and S905D3 legacy thermal driver
+  supported_system_configurations: []
+- areas:
+  - Thermal
+  families:
+  - g12
+  manufacturer: AMLogic
+  models: []
+  name: aml-thermistor
+  path: //src/devices/thermal/drivers/aml-thermistor
+  short_description: AMLogic thermistor driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: Google
+  models:
+  - cr50
+  name: cr50-spi-driver
+  path: //src/devices/tpm/drivers/cr50-spi
+  short_description: cr50 security chip driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: tpm-driver
+  path: //src/devices/tpm/drivers/tpm
+  short_description: TPM core driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: tpm-lpc
+  path: //src/devices/tpm/drivers/tpm-lpc
+  short_description: TPM LPC Driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
+  manufacturer: Designware
+  models: []
+  name: dwc3
+  path: //src/devices/usb/drivers/dwc3
+  short_description: Designware USB3.1 DCI driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-bus
+  path: //src/devices/usb/drivers/usb-bus
+  short_description: USB bus core driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-composite
+  path: //src/devices/usb/drivers/usb-composite
+  short_description: USB composite core driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-hub
+  path: //src/devices/usb/drivers/usb-hub
+  short_description: USB hub driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: driver
+  path: //src/devices/usb/drivers/usb-peripheral
+  short_description: USB peripheral driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-virtual-bus
+  path: //src/devices/usb/drivers/usb-virtual-bus
+  short_description: USB virtual bus driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-bus-tester
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests/virtual-bus-tester
+  short_description: USB virtual test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-bus-tester-function
+  path: //src/devices/usb/drivers/usb-virtual-bus/tests/virtual-bus-tester-function
+  short_description: USB virtual test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-zero-function
+  path: //src/devices/usb/drivers/usb-zero-function
+  short_description: USB Zero Function driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: xhci
+  path: //src/devices/usb/drivers/xhci
+  short_description: USB XHCI driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: fake-usb-peripheral
+  path: //src/devices/usb/testing/usb-function-fidl-test/fake-usb-peripheral
+  short_description: Fake USB Peripheral driver for function FIDL tests
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: usb-hci-test-driver
+  path: //src/devices/usb/tests/usb-hci-test
+  short_description: USB HCI test driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: log-test-driver
+  path: //src/diagnostics/validator/logs/ddk/log-test-driver
+  short_description: Logging test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-fastboot-function
+  path: //src/firmware/drivers/usb-fastboot-function
+  short_description: USB Fastboot
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-canvas
+  path: //src/graphics/display/drivers/aml-canvas
+  short_description: AMLogic display canvas driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
+  - S905D2
+  - A311D
+  name: amlogic-display
+  path: //src/graphics/display/drivers/amlogic-display
+  short_description: AMLogic display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: coordinator
+  path: //src/graphics/display/drivers/coordinator
+  short_description: Multiplexes between display engine drivers and the system compositor
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: AMD
+  models: []
+  name: framebuffer-amd-display
+  path: //src/graphics/display/drivers/framebuffer-amd-display
+  short_description: PCI AMD framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
+  name: framebuffer-bochs-display
+  path: //src/graphics/display/drivers/framebuffer-bochs-display
+  short_description: PCI Bochs framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Intel
+  models: []
+  name: framebuffer-intel-display
+  path: //src/graphics/display/drivers/framebuffer-intel-display
+  short_description: PCI Intel framebuffer display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish-display
+  path: //src/graphics/display/drivers/goldfish-display
+  short_description: Goldfish emulation display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families:
+  - Sky Lake
+  - Kaby Lake
+  - Tiger Lake
+  manufacturer: Intel
+  models: []
+  name: intel-display
+  path: //src/graphics/display/drivers/intel-display
+  short_description: PCI Intel display and GPU core driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio-gpu-display
+  path: //src/graphics/display/drivers/virtio-gpu-display
+  short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio-gpu-display
+  path: //src/graphics/display/drivers/virtio-gpu-display
+  short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: AMLogic
+  models:
+  - S912
+  - S905D2
+  - S905D3
+  - T931
+  - A311D
+  name: aml-gpu
+  path: //src/graphics/drivers/aml-gpu
+  short_description: AMLogic Mali driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish
+  path: //src/graphics/drivers/misc/goldfish
+  short_description: ACPI Goldfish emulator pipe driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_address_space
+  path: //src/graphics/drivers/misc/goldfish_address_space
+  short_description: PCI Goldfish emulator address space driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_control
+  path: //src/graphics/drivers/misc/goldfish_control
+  short_description: Goldfish emulator control driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_sync
+  path: //src/graphics/drivers/misc/goldfish_sync
+  short_description: ACPI Goldfish emulator control driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ARM
+  models:
+  - generic
+  name: msd_arm
+  path: //src/graphics/drivers/msd-arm-mali
+  short_description: Magma Service Driver for ARM Mali
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  - Test
+  families: []
+  manufacturer: ARM
+  models:
+  - generic
+  name: msd_arm_test
+  path: //src/graphics/drivers/msd-arm-mali
+  short_description: Test Magma Service Driver for ARM Mali
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ARM
+  models:
+  - generic
+  name: component
+  path: //src/graphics/drivers/msd-arm-mali-csf
+  short_description: Magma System for ARM Mali CSF
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
+  name: libmsd_intel
+  path: //src/graphics/drivers/msd-intel-gen
+  short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  - Test
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
+  name: libmsd_intel_test
+  path: //src/graphics/drivers/msd-intel-gen
+  short_description: Test Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families:
+  - N/A
+  manufacturer: Google
+  models:
+  - generic
+  name: msd_virtio
+  path: //src/graphics/drivers/msd-virtio-gpu
+  short_description: Magma Service Driver for Virtio GPU
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  - ML
+  families: []
+  manufacturer: Verisilicon
+  models: []
+  name: msd_vsi
+  path: //src/graphics/drivers/msd-vsi-vip
+  short_description: Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  - ML
+  - Test
+  families: []
+  manufacturer: Verisilicon
+  models: []
+  name: libmsd_vsi_test
+  path: //src/graphics/drivers/msd-vsi-vip
+  short_description: Test Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_forwarder_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-forwarder-test-driver
+  short_description: Test driver that forwards metadata using the //src/lib/ddktl
+    library
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_retriever_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-retriever-test-driver
+  short_description: Test driver that retrieves metadata using the //src/lib/ddktl
+    library
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: metadata_sender_test_driver
+  path: //src/lib/ddktl/tests/metadata-server-test/metadata-sender-test-driver
+  short_description: Test driver that sends metadata using the //src/lib/ddktl library
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: logger_driver
+  path: //src/lib/diagnostics/log/rust/tests
+  short_description: Driver Framework logging test driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Realtek
+  models:
+  - Alc5514
+  name: alc5514
+  path: //src/media/audio/drivers/codecs/alc5514
+  short_description: Realtek Alc5514 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Realtek
+  models:
+  - Alc5663
+  name: alc5663
+  path: //src/media/audio/drivers/codecs/alc5663
+  short_description: Realtek Alc5663 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Dialog
+  models:
+  - da7219
+  name: da7219-dfv2
+  path: //src/media/audio/drivers/codecs/da7219
+  short_description: Dialog DA7219 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Dialog
+  models:
+  - da7219
+  name: da7219
+  path: //src/media/audio/drivers/codecs/da7219
+  short_description: Dialog DA7219 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Maxim
+  models:
+  - Max98373
+  name: max98373
+  path: //src/media/audio/drivers/codecs/max98373
+  short_description: Maxim 98373 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Maxim
+  models:
+  - Max98927
+  name: max98927
+  path: //src/media/audio/drivers/codecs/max98927
+  short_description: Maxim 98927 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - Tas27xx
+  manufacturer: Texas Instruments
+  models:
+  - Tas2770
+  name: tas27xx
+  path: //src/media/audio/drivers/codecs/tas27xx
+  short_description: Texas Instruments 27xx audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - Tas5707
+  name: tas5707
+  path: //src/media/audio/drivers/codecs/tas5707
+  short_description: Texas Instruments 5707 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - Tas5720
+  name: tas5720
+  path: //src/media/audio/drivers/codecs/tas5720
+  short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - tas58xx
+  manufacturer: Texas Instruments
+  models:
+  - tas5805m
+  - tas5825m
+  name: tas58xx
+  path: //src/media/audio/drivers/codecs/tas58xx
+  short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Intel
+  models:
+  - generic
+  name: hdmi-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/hdmi
+  short_description: Intel HDMI HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: ''
+  models: []
+  name: qemu-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/qemu
+  short_description: QEMU HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Realtek
+  models: []
+  name: realtek-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/realtek
+  short_description: Realtek HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Intel
+  models:
+  - generic
+  name: intel-hda
+  path: //src/media/audio/drivers/intel-hda/controller
+  short_description: Intel HDA controller driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: audio-test-root
+  path: //src/media/audio/drivers/testing/realm
+  short_description: Test root driver for audio integration tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-codec
+  path: //src/media/audio/drivers/testing/realm
+  short_description: Test driver with good Codec behavior for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-codec2
+  path: //src/media/audio/drivers/testing/realm
+  short_description: Test driver with bad Codec bahavior for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-dai
+  path: //src/media/audio/drivers/testing/realm
+  short_description: Test driver with DAI support for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-audio
+  path: //src/media/audio/drivers/usb-audio
+  short_description: USB audio driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-audio-driver
+  path: //src/media/audio/drivers/virtual-audio
+  short_description: Driver that can create virtual audio composite devices
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual-audio-legacy-driver
+  path: //src/media/audio/drivers/virtual-audio-legacy
+  short_description: Driver that can create legacy virtual audio codec, DAI, and stream
+    devices
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-temperature
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-temperature2
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake-cpu-ctrl
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: nelson-fake-driver
+  path: //src/power/power-manager/testing/fake_driver
+  short_description: Test drivers for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/power/power-manager/testing/fake_root
+  short_description: Test root driver for power manager integration tests
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake_battery
+  path: //src/power/testing/fake-battery
+  short_description: Fake battery driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fake_trippoint
+  path: //src/power/testing/fake-trippoint
+  short_description: Test driver for fuchsia.hardware.trippoint
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: dispatcher-power-test-driver
+  path: //src/power/testing/system-integration/dispatcher-power/test-driver
+  short_description: Test driver for power managed dispatchers integration test.
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: power-system-integration-example-test-driver
+  path: //src/power/testing/system-integration/example/test-driver
+  short_description: Test driver for power framework system integration test example.
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: receiver_component
+  path: //src/sys/component_manager/tests/structured_config/client_integration/cpp_driver
+  short_description: Structured config integration test receiver driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - TiLp8556
+  name: ti-lp8556
+  path: //src/ui/backlight/drivers/ti-lp8556
+  short_description: Texas Instruments TiLp8556 backlight driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: buttons
+  path: //src/ui/input/drivers/buttons
+  short_description: Generic buttons driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft3x27
+  - Ft5336
+  - Ft6336
+  name: focaltech
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft3x27
+  - Ft5336
+  - Ft6336
+  name: focaltech
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft5726
+  name: focaltech-sherlock
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver for Sherlock
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft5726
+  name: focaltech-sherlock
+  path: //src/ui/input/drivers/focaltech
+  short_description: Focaltech Ft touch controller driver for Sherlock
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: Goodix
+  models:
+  - Gt6853
+  name: goodix-gt6853
+  path: //src/ui/input/drivers/goodix-gt6853
+  short_description: Goodix Gt6853 touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: Goodix
+  models:
+  - Gt6853
+  name: goodix-gt6853
+  path: //src/ui/input/drivers/goodix-gt6853
+  short_description: Goodix Gt6853 touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Gt92xx
+  manufacturer: Goodix
+  models: []
+  name: goodix-gt92xx
+  path: //src/ui/input/drivers/goodix-gt92xx
+  short_description: Goodix Gt92xx touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - Gt92xx
+  manufacturer: Goodix
+  models: []
+  name: goodix-gt92xx
+  path: //src/ui/input/drivers/goodix-gt92xx
+  short_description: Goodix Gt92xx touch controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid
+  path: //src/ui/input/drivers/hid
+  short_description: HID core driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid-input-report
+  path: //src/ui/input/drivers/hid-input-report
+  short_description: HID input report driver
+  supported_system_configurations: []
+- areas:
+  - Test
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hidctl
+  path: //src/ui/input/drivers/hidctl
+  short_description: HID Control test driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-hid
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  - Test
+  - USB
+  families: []
+  manufacturer: ''
+  models: []
+  name: usb-one-endpoint-hid-fake-usb
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID fake driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  - Test
+  - USB
+  families: []
+  manufacturer: ''
+  models: []
+  name: usb-two-endpoint-hid-fake-usb
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID fake driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_input
+  path: //src/ui/input/drivers/virtio
+  short_description: Virtio input driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: ''
+  models:
+  - i8042
+  name: pc-ps2
+  path: //src/ui/input/drivers/pc-ps2
+  short_description: ACPI i8042 keyboard controller
+  supported_system_configurations: []
+- areas:
+  - Light
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-light
+  path: //src/ui/light/drivers/aml-light
+  short_description: AMLogic GPIO light driver
+  supported_system_configurations: []

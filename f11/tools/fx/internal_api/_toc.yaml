@@ -1,0 +1,5 @@
+toc:
+- title: "DEPRECATED! get-build-artifacts"
+  path: /reference/tools/fx/cmd/get-build-artifacts.md
+- title: "list-build-artifacts"
+  path: /reference/tools/fx/cmd/list-build-artifacts.md

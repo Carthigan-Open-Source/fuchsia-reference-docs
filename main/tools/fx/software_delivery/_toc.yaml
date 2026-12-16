@@ -1,0 +1,31 @@
+toc:
+- title: "add-update-source"
+  path: /reference/tools/fx/cmd/add-update-source.md
+- title: "is-package-server-running"
+  path: /reference/tools/fx/cmd/is-package-server-running.md
+- title: "mkzedboot"
+  path: /reference/tools/fx/cmd/mkzedboot.md
+- title: "mkzedboot-remote"
+  path: /reference/tools/fx/cmd/mkzedboot-remote.md
+- title: "ota"
+  path: /reference/tools/fx/cmd/ota.md
+- title: "serve"
+  path: /reference/tools/fx/cmd/serve.md
+- title: "DEPRECATED! update"
+  path: /reference/tools/fx/cmd/update.md
+- title: "update-if-in-base"
+  path: /reference/tools/fx/cmd/update-if-in-base.md
+- title: "DEPRECATED! force-ota-from-devhost"
+  path: /reference/tools/fx/cmd/force-ota-from-devhost.md
+- title: "gc"
+  path: /reference/tools/fx/cmd/gc.md
+- title: "mkinstaller"
+  path: /reference/tools/fx/cmd/mkinstaller.md
+- title: "mkinstaller-remote"
+  path: /reference/tools/fx/cmd/mkinstaller-remote.md
+- title: "publish"
+  path: /reference/tools/fx/cmd/publish.md
+- title: "remove-update-source"
+  path: /reference/tools/fx/cmd/remove-update-source.md
+- title: "show-package"
+  path: /reference/tools/fx/cmd/show-package.md
