@@ -43,6 +43,15 @@ tracing to be available.</td>
 Follows the same resolution as `enabled` if absent.</td>
             <td></td>
         </tr>
+        <tr id="include_gce_netboot_fetcher">
+            <td><code>include_gce_netboot_fetcher</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to include the GCE netboot fetcher, which fetches and paves
+target boot artifacts configured via GCE instance metadata.
+
+Off by default; only allowed on `utility` `eng` builds.</td>
+            <td></td>
+        </tr>
         <tr id="include_devscreen">
             <td><code>include_devscreen</code></td>
             <td><code>bool</code></td>
