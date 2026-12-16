@@ -22,6 +22,7 @@ Arguments:
                              - qemu
                              - rust
                              - rust-bindgen
+                             - crubit
   <package>:<target>       Download `<package>` from a specific build or
                            builder. `<target>` can be:
                              - A LUCI / Milo build URL (e.g.
@@ -37,7 +38,7 @@ Arguments:
 
 Examples:
   fx download-cas-packages rust
-  fx download-cas-packages clang gcc llvm qemu rust rust-bindgen
+  fx download-cas-packages clang gcc llvm qemu rust rust-bindgen crubit
   fx download-cas-packages \
     clang:https://ci.chromium.org/ui/p/fuchsia/builders/toolchain.ci/clang-linux-x64/b8666747240201415809/overview \
     qemu:https://ci.chromium.org/ui/p/fuchsia/builders/ci/qemu-linux-x64/b8666747240201415809/overview \
