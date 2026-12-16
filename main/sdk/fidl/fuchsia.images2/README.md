@@ -13,7 +13,7 @@
 ### ColorSpace [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=378)*
+*Defined in [fuchsia.images2/image_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images2/image_format.fidl;l=387)*
 <p>Expresses the color space used to interpret video pixel values.</p>
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -324,6 +324,16 @@ plane has 16 bit Cb first, then 16 bit Cr, interleaved Cb Cr Cb Cr etc.</p>
             <td><code>118</code></td>
             <td><p>24bpp RGB, 1 plane. RGB only, 8 bits per each of R/G/B sample</p>
 <p>Compatible with VK_FORMAT_R8G8B8_UNORM.</p>
+</td>
+        </tr>
+        <tr id="PixelFormat.R16">
+<td><h3 id="PixelFormat.R16" class="add-link hide-from-toc">R16</h3></td>
+            <td><code>121</code></td>
+            <td><p>16bpp, 1 plane, single 16-bit unsigned little-endian channel.</p>
+<p>When interpreted as RGB, this is Red-only (Green and Blue are
+interpreted as 0), matching <code>R8</code> (as distinct from <code>L8</code>).</p>
+<p>Compatible with VK_FORMAT_R16_UNORM / DRM_FORMAT_R16.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
         <tr id="PixelFormat.DO_NOT_CARE">
