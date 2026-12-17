@@ -73,6 +73,12 @@ Type: <code>uint32</code>
             <td><code>10</code></td>
             <td></td>
         </tr>
+        <tr id="GpioButtonId.LID">
+<td><h3 id="GpioButtonId.LID" class="add-link hide-from-toc">LID</h3></td>
+            <td><code>11</code></td>
+            <td><p>A lid switch (for example, a hall-effect sensor). Pressed while closed.</p>
+</td>
+        </tr>
 </table>
 
 
@@ -184,7 +190,7 @@ of a gpio.</p>
 ### GpioButtonConfig  {#GpioButtonConfig data-text="GpioButtonConfig"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=75)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=77)*
 <p>Configuration information of a button that uses gpios to function.</p>
 
 <table>
@@ -229,7 +235,7 @@ of a gpio.</p>
 ### GpioButtonsMetadata  {#GpioButtonsMetadata data-text="GpioButtonsMetadata"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=98)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=100)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -256,7 +262,7 @@ of a gpio.</p>
 ### GpioConfig  {#GpioConfig data-text="GpioConfig"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=89)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=91)*
 <p>Configuration information of a gpio used by a button.</p>
 
 <table>
@@ -284,7 +290,7 @@ of a gpio.</p>
 ### InterruptGpio  {#InterruptGpio data-text="InterruptGpio"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=45)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=47)*
 <p>Gpio pin will trigger an interrupt when its value has changed.</p>
 
 <table>
@@ -315,7 +321,7 @@ the time). During matrix scans columns are floated and rows are read.</p>
 ### MatrixOutputGpio  {#MatrixOutputGpio data-text="MatrixOutputGpio"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=49)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=51)*
 <p>Gpio pin's value continuously cycles through a row or column of a matrix of values that usually
 represent a matrix of the states of buttons/components.</p>
 
@@ -336,7 +342,7 @@ output-high.</p>
 ### PollGpio  {#PollGpio data-text="PollGpio"}
 
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=56)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=58)*
 <p>Gpio pin is constantly polled for its value.</p>
 
 <table>
@@ -394,7 +400,7 @@ output-high.</p>
 </table>
 
 ### GpioType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GpioType data-text="GpioType"}
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=62)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=64)*
 <p>The type of gpio.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -430,7 +436,7 @@ output-high.</p>
 ### GpioFlag [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GpioFlag data-text="GpioFlag"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=69)*
+*Defined in [fuchsia.buttons/gpio_buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=71)*
 <p>Flags for configuriung gpio pin.</p>
 
 <table>
@@ -451,7 +457,7 @@ Type: <code>uint32</code>
         <tr id="MAX_GPIO_BUTTON_ID_ORD">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/gpio_buttons.fidl;l=27">MAX_GPIO_BUTTON_ID_ORD</a></td>
                 <td>
-                    <code>11</code>
+                    <code>12</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum ordinal that GpioButtonId can be.</p>
