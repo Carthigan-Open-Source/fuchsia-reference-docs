@@ -83,12 +83,10 @@ may not be changed, or *handle* lacks the `ZX_RIGHT_MAP` right.
 `ZX_ERR_INVALID_ARGS` *cache_policy* contains flags outside of the ones listed
 above, or *cache_policy* contains an invalid mix of cache policy flags.
 
-`ZX_ERR_NOT_SUPPORTED` The VMO *handle* corresponds to is not one holding
-physical memory.
-
-`ZX_ERR_BAD_STATE` Cache policy cannot be changed because the VMO is presently
-mapped, has children, is a child itself (including a slice or reference, even after
-its parent is closed), or has pinned pages.
+`ZX_ERR_BAD_STATE` Cache policy cannot be changed because of the VMO's current state (for
+example, it is presently mapped, has children, is a child (including a slice or reference),
+has pinned pages, or is a pager-backed or discardable VMO and *cache_policy* is not
+`ZX_CACHE_POLICY_CACHED`).
 
 ## See also
 
