@@ -51,6 +51,7 @@ This flag is not supported on:
  - VMOs created with or descended from [`zx_vmo_create_physical()`] or
    [`zx_vmo_create_contiguous()`]
  - VMOs backed by a user pager.
+ - VMOs with a non-cached mapping policy.
 For information on VMO syscall interactions with children, see [Notes](#notes).
 
 - `ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE` -  Create a child that behaves with at least copy on
@@ -58,14 +59,15 @@ write semantics. Any write operation on the child brings in a copy of the page f
 after which its contents may diverge from the parent. Until a page is written to, and copied, reads
 are permitted, although not guaranteed, to return changing values if the parent performs writes.
 This flag may not be used for VMOs created with [`zx_vmo_create_physical()`],
-[`zx_vmo_create_contiguous()`] or descendants of such VMOs.
+[`zx_vmo_create_contiguous()`] or descendants of such VMOs, or VMOs with a non-cached
+mapping policy.
 For information on VMO syscall interactions with children, see [Notes](#notes).
 
 - `ZX_VMO_CHILD_SNAPSHOT_MODIFIED` - Create a child that behaves as though an eager copy was
 performed on any pages in the parent not backed by a pager, i.e. pages that have been modified by a
 child of a pager-backed VMO. Pager-backed pages will have at least copy-on-write semantics. This
 flag may not be used for VMOs created with [`zx_vmo_create_physical()`], [`zx_vmo_create_contiguous()`],
-VMOs containing pinned pages, or descendants of such VMOs. This flag is also not supported for any
+descendants of such VMOs, VMOs containing pinned pages, or VMOs with a non-cached mapping policy. This flag is also not supported for any
 VMOs created with `SNAPSHOT_AT_LEAST_ON_WRITE` that have non-slice children or are not the child of
 a pager-backed VMO.
 For information on VMO syscall interactions with children, see [Notes](#notes).
@@ -77,13 +79,17 @@ behave as if they were done on the parent. A reference always spans the entirety
 track of outstanding references to a VMO, by using the `ZX_VMO_ZERO_CHILDREN` signal. Refer to
 [Notes](#notes) for more details on this signal.
 This flag may NOT be used for VMOs created with [`zx_vmo_create_physical()`],
-[`zx_vmo_create_contiguous()`] or descendants of such VMOs.
+[`zx_vmo_create_contiguous()`] or descendants of such VMOs, or VMOs with a non-cached
+mapping policy.
 
 - `ZX_VMO_CHILD_SLICE` - Create a slice that has direct read/write access into
 a section of the parent. A slice differs from a reference by allowing access to only a subrange
 of the parent VMO and is supported with different parent VMO types: `ZX_VMO_CHILD_SLICE` may be
-used with VMOs created with [`zx_vmo_create_physical()`] or [`zx_vmo_create_contiguous()`] and their
-descendants. This flag may NOT be used with VMOs created with the `ZX_VMO_RESIZABLE` option.
+used with any non-resizable, non-discardable VMO, including VMOs created with
+[`zx_vmo_create_physical()`] or [`zx_vmo_create_contiguous()`] and their descendants, as well as
+VMOs with any cache policy. The slice inherits the parent's cache policy, which cannot be
+changed on the parent while the slice exists or on the slice at any time. This flag may NOT be
+used with VMOs created with the `ZX_VMO_RESIZABLE` option.
 
 In addition, *options* can contain zero or more of the following flags to
 further specify the child's behavior:
@@ -169,7 +175,9 @@ There is no good way for userspace to handle this (unlikely) error.
 In a future build this error will no longer occur.
 
 `ZX_ERR_BAD_STATE`  A COW child could not be created because the vmo has some
-pinned pages.
+pinned pages, or a `ZX_VMO_CHILD_SNAPSHOT*` child (from any non-contiguous paged VMO)
+or `ZX_VMO_CHILD_REFERENCE` child (from a non-slice, non-contiguous paged VMO) could
+not be created because the VMO has a non-cached mapping policy.
 
 `ZX_ERR_NOT_SUPPORTED`  Input handle is a discardable VMO, or input handle is
 a resizable VMO and *options* contains `ZX_VMO_CHILD_SLICE`.

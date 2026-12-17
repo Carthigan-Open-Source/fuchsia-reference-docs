@@ -34,7 +34,8 @@ regular memory backed VMO with similar limitations and uses.
 
 A handle must have the `ZX_RIGHT_MAP` right for this call to be
 permitted. Additionally, the VMO must not presently be mapped by any process,
-have any children, be a child itself, or have any pinned pages. Having committed
+have any children, be a child itself (including a slice or reference, even after
+its parent is closed), or have any pinned pages. Having committed
 pages is only allowed if transitioning from a cached state, and the pages will be
 cleaned and invalidated.
 
@@ -86,7 +87,8 @@ above, or *cache_policy* contains an invalid mix of cache policy flags.
 physical memory.
 
 `ZX_ERR_BAD_STATE` Cache policy cannot be changed because the VMO is presently
-mapped, has children, is a child itself or has pinned pages.
+mapped, has children, is a child itself (including a slice or reference, even after
+its parent is closed), or has pinned pages.
 
 ## See also
 
