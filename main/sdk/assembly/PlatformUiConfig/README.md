@@ -100,6 +100,13 @@ Unfortunately this means minimum possible latency is increased by the same amoun
             <td>Whether UI should be enabled on the product.</td>
             <td></td>
         </tr>
+        <tr id="enable_multi_display">
+            <td><code>enable_multi_display</code></td>
+            <td><code>bool</code></td>
+            <td>Enables multi-display discovery, composition, and DisplayRegistry in Scenic and
+multi-display mode in foldable display drivers.</td>
+            <td></td>
+        </tr>
         <tr id="enable_merge_touch_events">
             <td><code>enable_merge_touch_events</code></td>
             <td><code>bool</code></td>
