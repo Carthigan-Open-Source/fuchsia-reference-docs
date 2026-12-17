@@ -409,7 +409,7 @@ is left untouched.</p>
 </table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=71)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=79)*
 <p>Gives clients of <code>GraphicalPresenter</code> control over an individual view
 presented through <code>PresentView()</code>.</p>
 
@@ -746,6 +746,19 @@ to <code>PresentView()</code>.</p>
             <td><p>The viewport creation token for the presented Flatland view. Must be
 unset for Gfx views. One of <code>view_holder_token</code> or <code>viewport_creation_token</code>
 must be set.</p>
+</td>
+        </tr>
+        <tr id="ViewSpec.display_id">
+<td><h3 id="ViewSpec.display_id" class="add-link hide-from-toc">5</h3></td>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Optional target hardware display ID. When omitted, the presenter
+attaches the view to the primary display.</p>
+<p>TODO(https://fxbug.dev/597974347): Wrap in a <code>DisplayId</code> resource table
+(or move to an internal protocol) before graduating out of <code>HEAD</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>

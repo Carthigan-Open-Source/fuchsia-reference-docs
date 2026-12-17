@@ -278,6 +278,14 @@ the host's configuration.</p>
             <td><p>This button represents a power button.</p>
 </td>
         </tr>
+        <tr id="ConsumerControlButton.LID">
+<td><h3 id="ConsumerControlButton.LID" class="add-link hide-from-toc">LID</h3></td>
+            <td><code>10</code></td>
+            <td><p>This button represents a lid switch, such as a hall-effect sensor that
+detects when a device lid is closed. It is pressed while the lid is closed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
+        </tr>
 </table>
 
 ### Key [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}

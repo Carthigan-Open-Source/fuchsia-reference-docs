@@ -78,4 +78,15 @@ this number of seconds (excluding waiting for reboot).</td>
 Defaults to 1.</td>
             <td></td>
         </tr>
+        <tr id="blob_fetch_concurrency_limit">
+            <td><code>blob_fetch_concurrency_limit</code></td>
+            <td><code>uint16</code></td>
+            <td>The maximum number of blobs that `pkg-cache` can fetch concurrently
+during package resolution and OTAs (`system-updater` is configured with
+additional headroom above this limit to keep `pkg-cache`'s queue fed).
+
+Only supported on `Standard` and `Utility` feature set levels. If unset,
+`pkg-cache` and `system-updater` choose their own defaults.</td>
+            <td></td>
+        </tr>
 </table>
