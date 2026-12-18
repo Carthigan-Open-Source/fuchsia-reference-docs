@@ -1982,6 +1982,13 @@ will occur. The seek offset is specific to each file connection.</p>
 <li>response <code>offset_from_start</code> the adjusted seek offset, from the start
 of the file.</li>
 </ul>
+<p>The resulting seek offset may extend beyond the end of the file without
+changing the file size. Servers must accept non-negative resulting
+offsets up to at least <code>INT64_MAX</code>, and may accept offsets up to
+<code>UINT64_MAX</code> (matching <code>zx_stream_seek</code>).</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the resulting offset would be negative
+or exceed the server's maximum allowed offset. On error, the seek offset
+is left unchanged.</p>
 <p>This method does not require any rights.</p>
 
 
@@ -2944,7 +2951,7 @@ epitaph sent on the <code>object</code> channel.</p>
 
 
 ## Readable {#Readable}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=225)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=234)*
 
 
 ### Read {#Readable.Read}
@@ -3666,7 +3673,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Writable {#Writable}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=252)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=261)*
 
 
 ### Write {#Writable.Write}
@@ -3853,17 +3860,17 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_Allocate_Response  {#File_Allocate_Response data-text="File_Allocate_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=205)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=214)*
 
 &lt;EMPTY&gt;
 
 ### File_EnableVerity_Response  {#File_EnableVerity_Response data-text="File_EnableVerity_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=222)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=231)*
 
 &lt;EMPTY&gt;
 
 ### File_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Response data-text="File_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=194)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=203)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3878,7 +3885,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_ReadAt_Response  {#File_ReadAt_Response data-text="File_ReadAt_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=125)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=134)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3893,12 +3900,12 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_Resize_Response  {#File_Resize_Response data-text="File_Resize_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=169)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=178)*
 
 &lt;EMPTY&gt;
 
 ### File_Seek_Response  {#File_Seek_Response data-text="File_Seek_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=100)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=109)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -3913,7 +3920,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### File_WriteAt_Response  {#File_WriteAt_Response data-text="File_WriteAt_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=154)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=163)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4128,7 +4135,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 &lt;EMPTY&gt;
 
 ### Readable_Read_Response  {#Readable_Read_Response data-text="Readable_Read_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=247)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=256)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4163,7 +4170,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Writable_Write_Response  {#Writable_Write_Response data-text="Writable_Write_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=279)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=288)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4305,7 +4312,7 @@ fsverity-enabled files.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=288)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=297)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -5091,7 +5098,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_Allocate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Allocate_Result data-text="File_Allocate_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=205)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=214)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_Allocate_Result.response">
@@ -5121,7 +5128,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_EnableVerity_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_EnableVerity_Result data-text="File_EnableVerity_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=222)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=231)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_EnableVerity_Result.response">
@@ -5151,7 +5158,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Result data-text="File_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=194)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=203)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_GetBackingMemory_Result.response">
@@ -5173,7 +5180,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_ReadAt_Result data-text="File_ReadAt_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=125)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=134)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_ReadAt_Result.response">
@@ -5195,7 +5202,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Resize_Result data-text="File_Resize_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=169)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=178)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_Resize_Result.response">
@@ -5217,7 +5224,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Seek_Result data-text="File_Seek_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=100)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=109)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_Seek_Result.response">
@@ -5239,7 +5246,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_WriteAt_Result data-text="File_WriteAt_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=154)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=163)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_WriteAt_Result.response">
@@ -5578,7 +5585,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Readable_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Readable_Read_Result data-text="Readable_Read_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=247)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=256)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Readable_Read_Result.response">
@@ -5688,7 +5695,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Writable_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Writable_Write_Result data-text="Writable_Write_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=279)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=288)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Writable_Write_Result.response">
@@ -5715,7 +5722,7 @@ into a vmo buffer.</p>
 ### AllocateMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllocateMode data-text="AllocateMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=362)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=371)*
 <p>If an empty bits is passed for mode, the default behavior is used. Otherwise the
 behavior is modified as described for each mode bit. If the backing filesystem doesn't
 support a particular provided mode bit, or combination of mode bits, an error is
@@ -5759,7 +5766,7 @@ returned.</p>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal data-text="FileSignal"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=304)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=313)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6499,7 +6506,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags data-text="VmoFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=314)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=323)*
 <p>Flags indicating the desired mode of access for <a class='link' href='#File.GetBackingMemory'>File.GetBackingMemory</a>.</p>
 
 <table>
