@@ -730,7 +730,7 @@ that may be used by the client if explicit synchronization is needed.</p>
 
 
 ## AudioConsumer {#AudioConsumer}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=45)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=44)*
 <p>Interface for playing and controlling audio.</p>
 
 
@@ -4303,7 +4303,7 @@ via <code>OnPacketProduced</code>.</p>
 
 
 ## Usage2AudioConsumerFactory {#Usage2AudioConsumerFactory}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=35)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=34)*
 <p>Interface for creating audio consumers for local rendering.</p>
 
 
@@ -4334,7 +4334,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
 
 
 ## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=26)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=25)*
 <p>Interface for creating audio consumers for local rendering.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
@@ -5613,7 +5613,7 @@ displayed.</p>
 </table>
 
 ### Void  {#Void data-text="Void"}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=161)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=160)*
 
 &lt;EMPTY&gt;
 
@@ -6753,7 +6753,7 @@ for setting up the decoder would be embedded as Codec_Specific_Configuration
 ### AudioConsumerStatus  {#AudioConsumerStatus data-text="AudioConsumerStatus"}
 
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=135)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=134)*
 <p>Represents the status of the consumer. In the initial status, <code>error</code> and
 <code>presentation_timeline</code> are absent. The lead time fields are always present.</p>
 
@@ -9059,7 +9059,7 @@ mute the volume of all streams with this usage.</p>
 </table>
 
 ### AudioConsumerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioConsumerError data-text="AudioConsumerError"}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=165)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=164)*
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -9516,7 +9516,7 @@ permit fairly fast random access to image data.</p>
 ### AudioConsumerStartFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioConsumerStartFlags data-text="AudioConsumerStartFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=122)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=121)*
 <p>Flags passed to <code>AudioConsumer.Start</code>.</p>
 
 <table>

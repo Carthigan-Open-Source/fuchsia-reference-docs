@@ -46,7 +46,7 @@ and an AddPolicy call.</p>
 ### Transform [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Transform data-text="Transform"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=86)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=85)*
 <p>Possible transforms for a policy target.</p>
 <p>A transform is an operation that is applied to a policy property when the
 fuchsia.settings.Audio API is used. Multiple transforms of the same time can
@@ -98,7 +98,7 @@ documentation of the MAX volume transform for more information.</p>
 ### Policy  {#Policy data-text="Policy"}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=124)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=123)*
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
@@ -168,7 +168,7 @@ transforms applied to it.</p>
 ### Volume  {#Volume data-text="Volume"}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=150)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=149)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Removed: 31</span> <span class="fidl-attribute fidl-version">Deprecated: 26</span></div>
 
 <table>
@@ -188,7 +188,7 @@ transforms applied to it.</p>
 ## **UNIONS**
 
 ### PolicyParameters [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PolicyParameters data-text="PolicyParameters"}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=139)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=138)*
 <p>Specifies the type of policy transform and its arguments.</p>
 <p>The chosen union field implies the type of transform that the arguments
 apply to.</p>

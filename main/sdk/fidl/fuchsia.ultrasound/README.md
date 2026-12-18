@@ -23,8 +23,8 @@ device is configured for. The <code>fuchsia.media.AudioSampleFormat</code> will 
 <code>fuchsia.media.AudioCapturer</code>, with the following differences:</p>
 <ul>
 <li>
-<p><code>SetUsage</code> is disallowed. Ultrasound capturers do not have an associated
-<code>fuchsia.media.AudioCaptureUsage</code>.</p>
+<p><code>SetUsage2</code> is disallowed. Ultrasound capturers do not have an associated
+<code>fuchsia.media.AudioCaptureUsage2</code>.</p>
 </li>
 <li>
 <p><code>BindGainControl</code> is disallowed. Ultrasound capturers will always have unity gain.</p>
@@ -83,7 +83,7 @@ device is configured for. The <code>fuchsia.media.AudioSampleFormat</code> will 
 <code>fuchsia.media.AudioRenderer</code>, with the following differences:</p>
 <ul>
 <li>
-<p><code>SetUsage</code> is disallowed. Ultrasound renderers do not have an associated
+<p><code>SetUsage2</code> is disallowed. Ultrasound renderers do not have an associated
 <code>fuchsia.media.AudioRenderUsage2</code>.</p>
 </li>
 <li>

@@ -350,8 +350,8 @@ should contain a sine wave with amplitude -5.0dB.</p>
             <td>
                 <code>vector&lt;uint32&gt;:8</code>
             </td>
-            <td><p>All fuchsia.media.AudioRenderUsages that contribute to each input
-stream. This is a bitmask of (1 &lt;&lt; r), for each AudioRenderUsage that
+            <td><p>All fuchsia.media.AudioRenderUsage2 values that contribute to each input
+stream. This is a bitmask of (1 &lt;&lt; r), for each AudioRenderUsage2 that
 contributes. For example, if an input stream contains BACKGROUND (== 0)
 and INTERRUPTION (== 2), the bitmask is ((1&lt;&lt;0)|(1&lt;&lt;2)) = 0x5.</p>
 <p>Note: this field may be removed once we have transitions to the new
