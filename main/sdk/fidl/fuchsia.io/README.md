@@ -1388,8 +1388,19 @@ the file. Forces a flush prior to building the merkle tree to ensure cached data
 captured. Future reads will be verified against the computed merkle tree and writes will be
 rejected. This method can take some time to complete as it depends on the size of the file.
 This method can be aborted by closing the connection that this method was issued on.</p>
+<p>Enabling verification may replace the file's backing VMO. The calling connection switches
+to the new verified VMO and may obtain a new <code>zx.stream</code> via <code>Describe</code>, though any
+<code>zx.stream</code> previously obtained from <code>Describe</code> or <code>OnRepresentation</code> may remain attached to
+the old detached VMO (causing reads to fail with <code>ZX_ERR_BAD_STATE</code> or read already-cached
+unverified pages). Other pre-existing <code>File</code> connections to the same file (and their clones)
+may remain bound to the old detached state, causing subsequent reads, <code>GetBackingMemory</code>, or
+<code>LinkInto</code> calls to fail with <code>ZX_ERR_BAD_STATE</code> (or read already-cached unverified pages),
+and should be reopened.</p>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.
 Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the filesystem does not support verity.
+Returns <code>ZX_ERR_UNAVAILABLE</code> if the file cannot currently transition to verified mode (for
+example, while <code>GetBackingMemory</code> VMOs or mappings are active, or while another
+<code>EnableVerity</code> call is already in progress).
 Returns <code>ZX_ERR_ALREADY_EXISTS</code> if the file was already fsverity-enabled.
 Also returns any error that might arise from reading the file, or from flushing the file,
 such as <code>ZX_ERR_IO</code>.</p>
@@ -2953,7 +2964,7 @@ epitaph sent on the <code>object</code> channel.</p>
 
 
 ## Readable {#Readable}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=236)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=248)*
 
 
 ### Read {#Readable.Read}
@@ -3675,7 +3686,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Writable {#Writable}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=263)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=275)*
 
 
 ### Write {#Writable.Write}
@@ -3867,7 +3878,7 @@ connection that does not have the capability to read.</p>
 &lt;EMPTY&gt;
 
 ### File_EnableVerity_Response  {#File_EnableVerity_Response data-text="File_EnableVerity_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=233)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=245)*
 
 &lt;EMPTY&gt;
 
@@ -4137,7 +4148,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 &lt;EMPTY&gt;
 
 ### Readable_Read_Response  {#Readable_Read_Response data-text="Readable_Read_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=258)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=270)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4172,7 +4183,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Writable_Write_Response  {#Writable_Write_Response data-text="Writable_Write_Response"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=290)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=302)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4314,7 +4325,7 @@ fsverity-enabled files.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=299)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=311)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -5130,7 +5141,7 @@ into a vmo buffer.</p>
 </table>
 
 ### File_EnableVerity_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_EnableVerity_Result data-text="File_EnableVerity_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=233)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=245)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File_EnableVerity_Result.response">
@@ -5587,7 +5598,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Readable_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Readable_Read_Result data-text="Readable_Read_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=258)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=270)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Readable_Read_Result.response">
@@ -5697,7 +5708,7 @@ into a vmo buffer.</p>
 </table>
 
 ### Writable_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Writable_Write_Result data-text="Writable_Write_Result"}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=290)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=302)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Writable_Write_Result.response">
@@ -5724,7 +5735,7 @@ into a vmo buffer.</p>
 ### AllocateMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllocateMode data-text="AllocateMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=373)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=385)*
 <p>If an empty bits is passed for mode, the default behavior is used. Otherwise the
 behavior is modified as described for each mode bit. If the backing filesystem doesn't
 support a particular provided mode bit, or combination of mode bits, an error is
@@ -5768,7 +5779,7 @@ returned.</p>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal data-text="FileSignal"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=315)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=327)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6508,7 +6519,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags data-text="VmoFlags"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=325)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=337)*
 <p>Flags indicating the desired mode of access for <a class='link' href='#File.GetBackingMemory'>File.GetBackingMemory</a>.</p>
 
 <table>
