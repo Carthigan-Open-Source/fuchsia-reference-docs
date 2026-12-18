@@ -154,7 +154,7 @@ teardown (unlike peer closure).</p>
 ### AmlogicPhyType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AmlogicPhyType data-text="AmlogicPhyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=90)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=100)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -224,7 +224,7 @@ Type: <code>uint32</code>
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=96)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=106)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -250,7 +250,7 @@ Type: <code>uint32</code>
 ### UsbPhyMode  {#UsbPhyMode data-text="UsbPhyMode"}
 
 
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=84)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=88)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -277,6 +277,19 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td></td>
+        </tr>
+        <tr id="UsbPhyMode.port_id">
+<td><h3 id="UsbPhyMode.port_id" class="add-link hide-from-toc">4</h3></td>
+            <td><code>port_id</code></td>
+            <td>
+                <code>string:256</code>
+            </td>
+            <td><p>Optional stable identifier for the physical or logical USB port backed by this PHY
+(for example, <code>"usb-c"</code> or <code>"usb-a"</code>), reported in
+<code>fuchsia.hardware.usb.policy/RoleUpdate.port_id</code>. Multiple PHYs sharing one logical port
+(such as USB 2.0 and USB 3.0 lanes of the same host controller) may specify the same
+<code>port_id</code>.</p>
+</td>
         </tr>
 </table>
 
@@ -345,6 +358,21 @@ Type: <code>uint32</code>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_PORT_ID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.phy/usb-phy.fidl;l=86">MAX_PORT_ID_LENGTH</a></td>
+                <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum byte length of a physical or logical USB port identifier.
+Matches <code>fuchsia.hardware.usb.policy.MAX_PORT_ID_LENGTH</code>.</p>
+</td>
+        </tr>
+</table>
 
 ## **SERVICES**
 
