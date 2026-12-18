@@ -9,18 +9,41 @@
 ## **PROTOCOLS**
 
 ## ClockImpl {#ClockImpl}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=49)*
-<p>Each method in this protocol has a corresponding method in clock.fidl
-with an additional ID parameter.
-The ID parameter in each method below designates the clock in the system
-that the call is intended to target.
-Conversely, each instance of ZX_PROTOCOL_CLOCK pertains to only one clock
-in the system.
-See clock.fidl for documentation for each method.</p>
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=55)*
+<p>Low-level provider interface for clock drivers.</p>
+<p>Each per-clock method mirrors <a class='link' href='../fuchsia.hardware.clock/'>fuchsia.hardware.clock</a>/<a class='link' href='../fuchsia.hardware.clock/#Clock'>Clock</a> with an added
+<code>id</code> parameter selecting the target clock. Idempotent per-connection voting
+and retaining votes across closed connections belong to <code>Clock</code>, not
+<code>ClockImpl</code>. See <code>Clock</code> for methods other than <code>Enable</code>, <code>Disable</code>, and
+<code>IsEnabled</code>.</p>
+<p>Providers may track a per-clock enable count shared across connections.
+Callers must pair every successful <code>Enable</code> with a <code>Disable</code>, including
+<a class='link' href='../fuchsia.hardware.clockimpl/'>fuchsia.hardware.clockimpl</a>/<a class='link' href='../fuchsia.hardware.clockimpl/#InitMetadata'>InitMetadata</a> steps and recovery <code>Enable</code>
+calls after a failed <code>Disable</code>. Calls returning an error status must leave
+any enable count unchanged.</p>
 
 
 ### Disable {#ClockImpl.Disable}
 
+<p>Disables (gates) the clock identified by <code>id</code>.</p>
+<p>Providers with an enable count decrement a positive count and gate
+hardware only at zero. The count must not underflow, and calling
+<code>Disable</code> at zero must not panic; behavior is otherwise
+implementation-defined (note <a class='link' href='../fuchsia.hardware.clockimpl/'>fuchsia.hardware.clockimpl</a>/<a class='link' href='../fuchsia.hardware.clockimpl/#InitMetadata'>InitMetadata</a>
+may call <code>Disable</code> at zero). Providers without one gate hardware
+immediately and must succeed if already disabled.</p>
+<p>A provider-returned error (such as a downstream hardware or firmware
+timeout or lost reply) may gate hardware while leaving any enable count
+unchanged. Callers may retry <code>Disable</code> or call <code>Enable</code> to recover.</p>
+<h2>Error</h2>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: <code>id</code> is invalid (some existing providers return
+<code>ZX_ERR_OUT_OF_RANGE</code>).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: <code>Disable</code> is not supported for this clock.</li>
+<li><code>ZX_ERR_TIMED_OUT</code>: The operation timed out.</li>
+<li><code>ZX_ERR_INTERNAL</code>: An internal error occurred.</li>
+</ul>
+<p>Other device- or downstream-transport-specific errors may be returned.</p>
 
 
 
@@ -51,7 +74,20 @@ See clock.fidl for documentation for each method.</p>
 
 ### Enable {#ClockImpl.Enable}
 
-<p>Clock Gating Control.</p>
+<p>Enables (ungates) the clock identified by <code>id</code>.</p>
+<p>Providers with an enable count increment it on each successful call. If
+the count is already positive, <code>Enable</code> should still enable hardware
+when a prior failed <code>Disable</code> left hardware state uncertain. Providers
+without one enable hardware immediately and succeed if already enabled.</p>
+<h2>Error</h2>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: <code>id</code> is invalid (some existing providers return
+<code>ZX_ERR_OUT_OF_RANGE</code>).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: <code>Enable</code> is not supported for this clock.</li>
+<li><code>ZX_ERR_TIMED_OUT</code>: The operation timed out (for example, PLL lock).</li>
+<li><code>ZX_ERR_INTERNAL</code>: An internal error occurred.</li>
+</ul>
+<p>Other device- or downstream-transport-specific errors may be returned.</p>
 
 
 
@@ -195,6 +231,16 @@ See clock.fidl for documentation for each method.</p>
 
 ### IsEnabled {#ClockImpl.IsEnabled}
 
+<p>Reports whether the clock identified by <code>id</code> is enabled.</p>
+<p>Providers may read hardware or return cached enable-count state, which
+may diverge from hardware after a failed <code>Disable</code>. This method does not
+alter clock state.</p>
+<h2>Error</h2>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: <code>id</code> is invalid (some existing providers return
+<code>ZX_ERR_OUT_OF_RANGE</code>).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: <code>IsEnabled</code> is not supported for this clock.</li>
+</ul>
 
 
 
@@ -337,17 +383,17 @@ See clock.fidl for documentation for each method.</p>
 ## **STRUCTS**
 
 ### ClockImpl_Disable_Response  {#ClockImpl_Disable_Response data-text="ClockImpl_Disable_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=56)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
 ### ClockImpl_Enable_Response  {#ClockImpl_Enable_Response data-text="ClockImpl_Enable_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=53)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=74)*
 
 &lt;EMPTY&gt;
 
 ### ClockImpl_GetClockProperties_Response  {#ClockImpl_GetClockProperties_Response data-text="ClockImpl_GetClockProperties_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=97)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=153)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -362,7 +408,7 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_GetInput_Response  {#ClockImpl_GetInput_Response data-text="ClockImpl_GetInput_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=92)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=148)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -377,7 +423,7 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_GetNumInputs_Response  {#ClockImpl_GetNumInputs_Response data-text="ClockImpl_GetNumInputs_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=87)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=143)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -392,7 +438,7 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_GetRate_Response  {#ClockImpl_GetRate_Response data-text="ClockImpl_GetRate_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=76)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=132)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -407,7 +453,7 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_IsEnabled_Response  {#ClockImpl_IsEnabled_Response data-text="ClockImpl_IsEnabled_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=59)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=115)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -422,7 +468,7 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_QuerySupportedRate_Response  {#ClockImpl_QuerySupportedRate_Response data-text="ClockImpl_QuerySupportedRate_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=71)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=127)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -437,12 +483,12 @@ See clock.fidl for documentation for each method.</p>
 </table>
 
 ### ClockImpl_SetInput_Response  {#ClockImpl_SetInput_Response data-text="ClockImpl_SetInput_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=84)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=140)*
 
 &lt;EMPTY&gt;
 
 ### ClockImpl_SetRate_Response  {#ClockImpl_SetRate_Response data-text="ClockImpl_SetRate_Response"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=67)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=123)*
 
 &lt;EMPTY&gt;
 
@@ -589,7 +635,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 ## **UNIONS**
 
 ### ClockImpl_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_Disable_Result data-text="ClockImpl_Disable_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=56)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_Disable_Result.response">
@@ -619,7 +665,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_Enable_Result data-text="ClockImpl_Enable_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=53)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=74)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_Enable_Result.response">
@@ -649,7 +695,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_GetClockProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_GetClockProperties_Result data-text="ClockImpl_GetClockProperties_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=97)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=153)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_GetClockProperties_Result.response">
@@ -679,7 +725,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_GetInput_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_GetInput_Result data-text="ClockImpl_GetInput_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=92)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=148)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_GetInput_Result.response">
@@ -709,7 +755,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_GetNumInputs_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_GetNumInputs_Result data-text="ClockImpl_GetNumInputs_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=87)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=143)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_GetNumInputs_Result.response">
@@ -739,7 +785,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_GetRate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_GetRate_Result data-text="ClockImpl_GetRate_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=76)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_GetRate_Result.response">
@@ -769,7 +815,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_IsEnabled_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_IsEnabled_Result data-text="ClockImpl_IsEnabled_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=59)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=115)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_IsEnabled_Result.response">
@@ -799,7 +845,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_QuerySupportedRate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_QuerySupportedRate_Result data-text="ClockImpl_QuerySupportedRate_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=71)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=127)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_QuerySupportedRate_Result.response">
@@ -829,7 +875,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_SetInput_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_SetInput_Result data-text="ClockImpl_SetInput_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=84)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=140)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_SetInput_Result.response">
@@ -859,7 +905,7 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 </table>
 
 ### ClockImpl_SetRate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ClockImpl_SetRate_Result data-text="ClockImpl_SetRate_Result"}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=67)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=123)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ClockImpl_SetRate_Result.response">
@@ -970,11 +1016,11 @@ This must be unset if <code>call</code> is of type <code>InitCall::delay</code> 
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=102)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=158)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="device">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=103">device</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clockimpl/clock-impl.fidl;l=159">device</a></td>
             <td>
                 <code>fuchsia.hardware.clockimpl/ClockImpl</code>
             </td>
