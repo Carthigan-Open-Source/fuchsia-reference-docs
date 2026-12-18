@@ -588,7 +588,7 @@ this method does nothing.</p>
 
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=30)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=29)*
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
 

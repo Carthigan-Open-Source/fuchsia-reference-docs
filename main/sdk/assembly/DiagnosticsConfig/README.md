@@ -29,6 +29,14 @@ This is a privacy and security sensitive setting that is rarely used and always
 set to false on user builds.</td>
             <td></td>
         </tr>
+        <tr id="persist_logs">
+            <td><code>persist_logs</code></td>
+            <td><code>bool</code></td>
+            <td>Whether to persist rotated system logs to reclaimable cache storage.
+Only supported on the `standard` feature set level.
+Defaults to 'false'.</td>
+            <td></td>
+        </tr>
         <tr id="no_console">
             <td><code>no_console</code></td>
             <td><code>bool</code></td>

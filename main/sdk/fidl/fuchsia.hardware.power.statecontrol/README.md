@@ -725,7 +725,7 @@ Type: <code>uint32</code>
 ### ShutdownReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShutdownReason data-text="ShutdownReason"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.statecontrol/shutdown_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/shutdown_reason.fidl;l=9)*
+*Defined in [fuchsia.hardware.power.statecontrol/shutdown_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/shutdown_reason.fidl;l=10)*
 <p>Why the system is shutting down.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 29</span></div>
 
