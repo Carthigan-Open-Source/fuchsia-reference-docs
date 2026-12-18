@@ -742,18 +742,20 @@ for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ConnectionRole.LEADER">
-<td><h3 id="ConnectionRole.LEADER" class="add-link hide-from-toc">LEADER</h3></td>
+        <tr id="ConnectionRole.CENTRAL">
+<td><h3 id="ConnectionRole.CENTRAL" class="add-link hide-from-toc">CENTRAL</h3></td>
             <td><code>1</code></td>
             <td><p>The role of the device that defines the piconet physical channel in BR/EDR or the
 "initiating" device in LE.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
-        <tr id="ConnectionRole.FOLLOWER">
-<td><h3 id="ConnectionRole.FOLLOWER" class="add-link hide-from-toc">FOLLOWER</h3></td>
+        <tr id="ConnectionRole.PERIPHERAL">
+<td><h3 id="ConnectionRole.PERIPHERAL" class="add-link hide-from-toc">PERIPHERAL</h3></td>
             <td><code>2</code></td>
             <td><p>The role of a device that synchronizes to the piconet physical channel in BR/EDR or the
 "advertising" device in LE.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: NEXT</span></div>
 </td>
         </tr>
 </table>
