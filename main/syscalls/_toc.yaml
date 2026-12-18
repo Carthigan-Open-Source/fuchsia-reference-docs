@@ -189,8 +189,6 @@ toc:
     path: /reference/syscalls/system_get_event.md
 - title: "Ports"
   section:
-  - title: "zx_port_cancel"
-    path: /reference/syscalls/port_cancel.md
   - title: "zx_port_cancel_key"
     path: /reference/syscalls/port_cancel_key.md
   - title: "zx_port_create"
