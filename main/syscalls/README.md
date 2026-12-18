@@ -134,6 +134,7 @@
 * [futex_get_owner](futex_get_owner.md) - Fetch the koid current owner of a futex, if any.
 * [futex_requeue](futex_requeue.md) - Wake some number of threads waiting on a futex, and move more waiters to another wait queue.
 * [futex_requeue_single_owner](futex_requeue_single_owner.md) - Wake one thread waiting on a futex, and requeue more waiters to another futex wait queue.
+* [futex_swap](futex_swap.md) - Wake one thread waiting on a futex and atomically wait on another futex.
 * [futex_wait](futex_wait.md) - Wait on a futex.
 * [futex_wake](futex_wake.md) - Wake some number of threads waiting on a futex, and set the ownership of the futex to nothing.
 * [futex_wake_handle_close_thread_exit](futex_wake_handle_close_thread_exit.md) - Write to futex, wake futex, close handle, exit.

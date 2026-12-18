@@ -205,6 +205,8 @@ toc:
     path: /reference/syscalls/futex_requeue.md
   - title: "zx_futex_requeue_single_owner"
     path: /reference/syscalls/futex_requeue_single_owner.md
+  - title: "zx_futex_swap"
+    path: /reference/syscalls/futex_swap.md
   - title: "zx_futex_wait"
     path: /reference/syscalls/futex_wait.md
   - title: "zx_futex_wake"
