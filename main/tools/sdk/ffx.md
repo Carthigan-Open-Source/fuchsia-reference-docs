@@ -22431,8 +22431,8 @@ __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
 | <nobr>--ordinal</nobr> | FIDL ordinal to be symbolized.
-| <nobr>--fxt</nobr> | trace file to be symbolized.
-| <nobr>--outfile</nobr> | symbolized file path. Defaults to overwriting the input file.
+| <nobr>--fxt</nobr> | trace file to be symbolized (may be raw .fxt, or zstd- or gzip-compressed, detected by magic bytes).
+| <nobr>--outfile</nobr> | symbolized file path. Defaults to overwriting the input file, preserving the input's compression format regardless of filename extension.
 | <nobr>--ir-path</nobr> | additional IR files to use for symbolization. Path provided must be absolute or relative to $FUCHSIA_BUILD_DIR. If not provided, only the files listed in $FUCHSIA_BUILD_DIR/all_fidl_json.txt will be checked.
 | <nobr>--retain-raw-fidl</nobr> | retain raw FIDL-related trace arguments after symbolization. Defaults to false.
 

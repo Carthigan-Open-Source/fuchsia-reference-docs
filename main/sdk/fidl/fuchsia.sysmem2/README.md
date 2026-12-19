@@ -343,7 +343,7 @@ token(s) to other participants.</li>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=746)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=886)*
 <p><a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> is a connection directly from a
 participant to sysmem re. a buffer collection; often the buffer collection
 is shared with other participants which have their own <code>BufferCollection</code>
@@ -362,6 +362,46 @@ initiator can tell when enough buffers of the buffer collection have been
 fully deallocated prior to the initiator allocating a new buffer collection.</p>
 <p>Epitaphs are not used in this protocol.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 19</span></div>
+
+
+### AttachCachedSubtree {#BufferCollection.AttachCachedSubtree}
+
+<p>Attaches a previously established cached constraints subtree to this
+<code>BufferCollection</code> in place of duplicating and sending a live
+<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a> downstream.</p>
+<p>Must be called before <code>SetConstraints()</code> and <code>Release()</code> on this
+<code>BufferCollection</code>, before initial allocation starts, and is not
+permitted on subtrees created via <code>AttachToken()</code>. Callable multiple
+times across a logical buffer collection up to
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#MAX_COUNT_DUPLICATES'>MAX_COUNT_DUPLICATES</a> total attached subtrees and
+freely composable with live <code>Duplicate()</code> tokens on the same collection;
+attached subtrees are appended in call order after existing live
+children. Violating these preconditions or exceeding the cap fails the
+node's failure domain and closes its channel.</p>
+<p>Cached subtree nodes contribute constraints only (for constraints
+aggregation and late <code>AttachToken</code>/<code>GetVmoInfo</code> checks); VMO handles,
+rights attenuation, and strong/weak lifetime tracking apply only to
+live nodes on this collection.</p>
+<p>If any attached oplock was revoked, evicted, not found, not yet
+established, or learned on a different collection kind (raw buffer vs.
+image collection; this check inspects all branches of any
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>), <code>WaitForAllBuffersAllocated()</code> and
+<code>CheckAllBuffersAllocated()</code> fail with <code>Error.OPLOCK_INVALIDATED</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#BufferCollection.AttachCachedSubtree_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionAttachCachedSubtreeRequest'>BufferCollectionAttachCachedSubtreeRequest</a></code>
+            </td>
+        </tr>
+</table>
 
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
@@ -821,6 +861,69 @@ sensible default handling for any failing status code.</li>
         </tr>
 </table>
 
+### OptInToConstraintsOplock {#BufferCollection.OptInToConstraintsOplock}
+
+<p>Opts this node into any speculative constraints oplock active on this
+node (self-opt-in) or an ancestor <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>. Must be
+sent prior to <code>SetConstraints()</code> (for a <code>BufferCollection</code>), prior to
+<code>AllChildrenPresent()</code> (for a <a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>), or prior
+to <code>Release()</code> (for any node type); calling after <code>Release()</code> or after
+the node is ready for allocation fails the node's failure domain and
+closes its channel.</p>
+<p>Every node in the speculative subtree (including
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> nodes and unconstrained fallback
+children) must opt in for the oplock to activate. Repeated calls on the
+same node are accepted as a harmless no-op (closing the extra
+<code>server_end</code>) once the node has already opted in to the active
+speculative oplocks; if no speculative oplock is active on this node or
+its ancestors, sysmem harmlessly closes <code>server_end</code>.</p>
+<p>Closing all handles to the client peer of <code>server_end</code> revokes every
+oplock that accepted it (consistent with participant crash/<code>abort()</code>).
+Because <code>EVENTPAIR</code> handles are duplicable, a participant may hold a
+single revocation eventpair and send duplicated <code>server_end</code> peers
+across multiple collections; sysmem deduplicates participant koids per
+oplock.</p>
+<p>Requirements on opting-in participants:</p>
+<ul>
+<li>Must not set the <code>must_match_vmo</code> field of
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'>BufferCollection.SetConstraints</a>.</li>
+<li>Must not drive overall bulk buffer size in extent-dependent ways
+within the oplock's valid range. Specifically, sysmem rejects opt-in
+activation when:
+<ul>
+<li><code>BufferMemoryConstraints.min_size_bytes &gt; 1</code> on an image collection
+(even if this node omits local <code>image_format_constraints</code>) or when
+this node sets non-empty <code>image_format_constraints</code>, or</li>
+<li>any <code>ImageFormatConstraints</code> entry sets <code>min_size</code> with width or
+height &gt; 1, <code>min_bytes_per_row &gt; 0</code>, <code>required_min_size</code> other than
+<code>{UINT32_MAX, UINT32_MAX}</code>, <code>required_max_size</code> with width or
+height &gt; 1, or a non-empty <code>required_max_size_list</code>.
+Express hardware alignment/padding via size-independent fields such
+as <code>size_alignment</code>, <code>bytes_per_row_divisor</code>, or <code>pad_for_block_size</code>.</li>
+</ul>
+</li>
+<li>Typically only appropriate when the participant would otherwise call
+<code>SetConstraints()</code> followed by <code>Release()</code> (since on cache hits,
+cached subtrees do not receive live VMOs or lifetime tracking unless
+paired with a separate late-attach mechanism).</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#BufferCollection.OptInToConstraintsOplock_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeOptInToConstraintsOplockRequest'>NodeOptInToConstraintsOplockRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### Release {#BufferCollection.Release}
 
 <h6>On a <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> channel:</h6>
@@ -1235,6 +1338,15 @@ error code if there aren't enough buffers in the pre-existing
 collection to satisfy the constraints set on the attached token and
 any sub-tree of tokens derived from the attached token.</li>
 </ul>
+<ul>
+<li>error <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Error.OPLOCK_INVALIDATED'>Error.OPLOCK_INVALIDATED</a> One or more
+<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a> handles attached via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachCachedSubtree'>BufferCollection.AttachCachedSubtree</a> was revoked,
+evicted, unknown, or not yet active. The caller should retry
+allocation via normal <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a> distribution. V2
+<code>BufferCollection</code> channels remain open after this error (and may be
+closed without <code>Release</code>) so callers can reliably observe it.</li>
+</ul>
 
 
 
@@ -1256,7 +1368,7 @@ any sub-tree of tokens derived from the attached token.</li>
 </table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=497)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=608)*
 <p>A <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> is not a buffer collection, but
 rather is a way to identify a specific potential shared buffer collection,
 and a way to distribute that potential shared buffer collection to
@@ -1302,6 +1414,45 @@ appropriate) sub-tree will fail.</p>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#NodeAttachNodeTrackingRequest'>NodeAttachNodeTrackingRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### AttachSpeculativeOplock {#BufferCollectionToken.AttachSpeculativeOplock}
+
+<p>Attaches a speculative constraints oplock to this token before sending
+it downstream. Calling after <code>Release()</code> or omitting <code>oplock_request</code>
+fails the token's failure domain. Otherwise <code>oplock_request</code> is
+harmlessly closed if this token already has children or opted in via
+<a class='link' href='#Node.OptInToConstraintsOplock'>Node.OptInToConstraintsOplock</a>, belongs to an <code>AttachToken()</code>
+subtree, initial allocation has already started or completed, the
+per-node speculative oplock cap is reached, or the subtree contains an
+<code>AttachToken()</code> child or empty <a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>. All
+descendant <code>Duplicate()</code>,
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>, and <code>CreateChild()</code> nodes automatically
+inherit membership in this speculative oplock.</p>
+<p>If every node in the subtree (including this node and any
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> nodes) explicitly opts in via
+<a class='link' href='#Node.OptInToConstraintsOplock'>Node.OptInToConstraintsOplock</a> and initial allocation succeeds with
+this node included in the selected subtree, <code>oplock_request</code> remains
+open and usable via <a class='link' href='#BufferCollection.AttachCachedSubtree'>BufferCollection.AttachCachedSubtree</a>. Otherwise
+sysmem closes it and drops any associated participant eventpair handles.</p>
+<p>Note: nested <a class='link' href='#BufferCollection.AttachCachedSubtree'>BufferCollection.AttachCachedSubtree</a> subtrees spliced
+under a speculative oplock do not satisfy opt-in for an outer
+speculative oplock (the outer speculative oplock will not activate).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#BufferCollectionToken.AttachSpeculativeOplock_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionTokenAttachSpeculativeOplockRequest'>BufferCollectionTokenAttachSpeculativeOplockRequest</a></code>
             </td>
         </tr>
 </table>
@@ -1669,6 +1820,69 @@ sensible default handling for any failing status code.</li>
             </td>
         </tr>
 </table>
+
+### OptInToConstraintsOplock {#BufferCollectionToken.OptInToConstraintsOplock}
+
+<p>Opts this node into any speculative constraints oplock active on this
+node (self-opt-in) or an ancestor <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>. Must be
+sent prior to <code>SetConstraints()</code> (for a <code>BufferCollection</code>), prior to
+<code>AllChildrenPresent()</code> (for a <a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>), or prior
+to <code>Release()</code> (for any node type); calling after <code>Release()</code> or after
+the node is ready for allocation fails the node's failure domain and
+closes its channel.</p>
+<p>Every node in the speculative subtree (including
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> nodes and unconstrained fallback
+children) must opt in for the oplock to activate. Repeated calls on the
+same node are accepted as a harmless no-op (closing the extra
+<code>server_end</code>) once the node has already opted in to the active
+speculative oplocks; if no speculative oplock is active on this node or
+its ancestors, sysmem harmlessly closes <code>server_end</code>.</p>
+<p>Closing all handles to the client peer of <code>server_end</code> revokes every
+oplock that accepted it (consistent with participant crash/<code>abort()</code>).
+Because <code>EVENTPAIR</code> handles are duplicable, a participant may hold a
+single revocation eventpair and send duplicated <code>server_end</code> peers
+across multiple collections; sysmem deduplicates participant koids per
+oplock.</p>
+<p>Requirements on opting-in participants:</p>
+<ul>
+<li>Must not set the <code>must_match_vmo</code> field of
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'>BufferCollection.SetConstraints</a>.</li>
+<li>Must not drive overall bulk buffer size in extent-dependent ways
+within the oplock's valid range. Specifically, sysmem rejects opt-in
+activation when:
+<ul>
+<li><code>BufferMemoryConstraints.min_size_bytes &gt; 1</code> on an image collection
+(even if this node omits local <code>image_format_constraints</code>) or when
+this node sets non-empty <code>image_format_constraints</code>, or</li>
+<li>any <code>ImageFormatConstraints</code> entry sets <code>min_size</code> with width or
+height &gt; 1, <code>min_bytes_per_row &gt; 0</code>, <code>required_min_size</code> other than
+<code>{UINT32_MAX, UINT32_MAX}</code>, <code>required_max_size</code> with width or
+height &gt; 1, or a non-empty <code>required_max_size_list</code>.
+Express hardware alignment/padding via size-independent fields such
+as <code>size_alignment</code>, <code>bytes_per_row_divisor</code>, or <code>pad_for_block_size</code>.</li>
+</ul>
+</li>
+<li>Typically only appropriate when the participant would otherwise call
+<code>SetConstraints()</code> followed by <code>Release()</code> (since on cache hits,
+cached subtrees do not receive live VMOs or lifetime tracking unless
+paired with a separate late-attach mechanism).</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#BufferCollectionToken.OptInToConstraintsOplock_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeOptInToConstraintsOplockRequest'>NodeOptInToConstraintsOplockRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### Release {#BufferCollectionToken.Release}
 
@@ -2100,7 +2314,7 @@ the sync step and can create multiple tokens at once.</p>
 </table>
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1158)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1336)*
 <p>The sysmem implementation is consistent with a logical / conceptual model of
 allocation / logical allocation as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -2518,6 +2732,69 @@ sensible default handling for any failing status code.</li>
         </tr>
 </table>
 
+### OptInToConstraintsOplock {#BufferCollectionTokenGroup.OptInToConstraintsOplock}
+
+<p>Opts this node into any speculative constraints oplock active on this
+node (self-opt-in) or an ancestor <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>. Must be
+sent prior to <code>SetConstraints()</code> (for a <code>BufferCollection</code>), prior to
+<code>AllChildrenPresent()</code> (for a <a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>), or prior
+to <code>Release()</code> (for any node type); calling after <code>Release()</code> or after
+the node is ready for allocation fails the node's failure domain and
+closes its channel.</p>
+<p>Every node in the speculative subtree (including
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> nodes and unconstrained fallback
+children) must opt in for the oplock to activate. Repeated calls on the
+same node are accepted as a harmless no-op (closing the extra
+<code>server_end</code>) once the node has already opted in to the active
+speculative oplocks; if no speculative oplock is active on this node or
+its ancestors, sysmem harmlessly closes <code>server_end</code>.</p>
+<p>Closing all handles to the client peer of <code>server_end</code> revokes every
+oplock that accepted it (consistent with participant crash/<code>abort()</code>).
+Because <code>EVENTPAIR</code> handles are duplicable, a participant may hold a
+single revocation eventpair and send duplicated <code>server_end</code> peers
+across multiple collections; sysmem deduplicates participant koids per
+oplock.</p>
+<p>Requirements on opting-in participants:</p>
+<ul>
+<li>Must not set the <code>must_match_vmo</code> field of
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'>BufferCollection.SetConstraints</a>.</li>
+<li>Must not drive overall bulk buffer size in extent-dependent ways
+within the oplock's valid range. Specifically, sysmem rejects opt-in
+activation when:
+<ul>
+<li><code>BufferMemoryConstraints.min_size_bytes &gt; 1</code> on an image collection
+(even if this node omits local <code>image_format_constraints</code>) or when
+this node sets non-empty <code>image_format_constraints</code>, or</li>
+<li>any <code>ImageFormatConstraints</code> entry sets <code>min_size</code> with width or
+height &gt; 1, <code>min_bytes_per_row &gt; 0</code>, <code>required_min_size</code> other than
+<code>{UINT32_MAX, UINT32_MAX}</code>, <code>required_max_size</code> with width or
+height &gt; 1, or a non-empty <code>required_max_size_list</code>.
+Express hardware alignment/padding via size-independent fields such
+as <code>size_alignment</code>, <code>bytes_per_row_divisor</code>, or <code>pad_for_block_size</code>.</li>
+</ul>
+</li>
+<li>Typically only appropriate when the participant would otherwise call
+<code>SetConstraints()</code> followed by <code>Release()</code> (since on cache hits,
+cached subtrees do not receive live VMOs or lifetime tracking unless
+paired with a separate late-attach mechanism).</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#BufferCollectionTokenGroup.OptInToConstraintsOplock_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeOptInToConstraintsOplockRequest'>NodeOptInToConstraintsOplockRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### Release {#BufferCollectionTokenGroup.Release}
 
 <h6>On a <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> channel:</h6>
@@ -2870,8 +3147,94 @@ the sync step and can create multiple tokens at once.</p>
         </tr>
 </table>
 
+## ConstraintsOplock {#ConstraintsOplock}
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=56)*
+<p>A handle held by an upstream caller (initiator) to reference a cached
+constraints subtree rooted at a previously negotiated
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a>.</p>
+<p>Epitaphs are not used in this protocol.</p>
+<p>Closing all client ends for an oplock destroys the server-side cached
+subtree and drops all associated participant eventpair handles.</p>
+<p>Server-enforced limits &amp; eviction: sysmem enforces bounded per-<code>Allocator</code>
+(billed to the <code>Allocator</code> connection that created the collection) and
+global caps on both speculative and active oplocks (evicting oldest
+speculative or least recently used active oplocks under cap pressure,
+including an estimated retained byte cap on active subtrees), a global cap
+on deduplicated participant revocation watchers, and per-oplock
+initiator-channel and subtree depth/node-count caps. Callers must always be
+prepared to handle <code>ZX_CHANNEL_PEER_CLOSED</code> or
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#Error.OPLOCK_INVALIDATED'>Error.OPLOCK_INVALIDATED</a> by falling back to normal
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> distribution.</p>
+<p>Causal ordering: before aggregating constraints for an allocation with
+attached cached subtrees, sysmem synchronously polls all participant
+revocation eventpairs for <code>ZX_EVENTPAIR_PEER_CLOSED</code>, guaranteeing that any
+participant revocation causally preceding <code>AttachCachedSubtree()</code> is
+observed before allocation can succeed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Duplicate {#ConstraintsOplock.Duplicate}
+
+<p>Creates a duplicate handle referencing the same cached subtree.</p>
+<p>Zero-<code>Sync()</code> reuse pattern for serialized callers:
+Call one-way <code>O_0.Duplicate(S_1)</code>, pass the <em>original</em> <code>O_0</code> to
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachCachedSubtree'>BufferCollection.AttachCachedSubtree</a>, and retain <code>O_1</code> for future
+allocations. Because <code>AttachCachedSubtree(O_0)</code> drains <code>S_0</code>
+(processing <code>Duplicate(S_1)</code> via Zircon channel FIFO) before
+<code>WaitForAllBuffersAllocated()</code> replies, <code>S_1</code> is guaranteed to be
+registered in sysmem before the next serialized allocation begins.</p>
+<p>CAVEAT for concurrent async pipelining: if an async initiator pipelines
+a second allocation (<code>AttachCachedSubtree(O_1)</code>) <em>before</em> the first
+allocation's <code>WaitForAllBuffersAllocated()</code> returns,
+<code>AttachCachedSubtree(O_1)</code> can race ahead of <code>S_0</code> draining
+<code>Duplicate(S_1)</code>. Concurrent-pipelining callers must call <code>O_1.Sync()</code>
+or wait for the prior allocation to complete before reusing <code>O_1</code>.</p>
+<p>Exceeding the per-oplock initiator-channel cap closes only the new
+<code>oplock_request</code> (leaving the calling channel valid). Omitting
+<code>oplock_request</code> closes the calling channel and fails any pending
+<code>AttachCachedSubtree</code> on it with <code>Error.OPLOCK_INVALIDATED</code>.</p>
+
+
+
+#### Request {#ConstraintsOplock.Duplicate_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConstraintsOplockDuplicateRequest'>ConstraintsOplockDuplicateRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### Sync {#ConstraintsOplock.Sync}
+
+<p>Ensures all prior <code>Duplicate()</code> calls on this channel have been
+processed by sysmem.</p>
+
+
+
+#### Request {#ConstraintsOplock.Sync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#ConstraintsOplock.Sync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ConstraintsOplock_Sync_Result'>ConstraintsOplock_Sync_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Node {#Node}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=39)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=98)*
 <p>This protocol is the parent protocol for all nodes in the tree established
 by <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionToken'>BufferCollectionToken</a> creation and
 <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> creation, including
@@ -3096,6 +3459,69 @@ sensible default handling for any failing status code.</li>
             </td>
         </tr>
 </table>
+
+### OptInToConstraintsOplock {#Node.OptInToConstraintsOplock}
+
+<p>Opts this node into any speculative constraints oplock active on this
+node (self-opt-in) or an ancestor <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>. Must be
+sent prior to <code>SetConstraints()</code> (for a <code>BufferCollection</code>), prior to
+<code>AllChildrenPresent()</code> (for a <a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>), or prior
+to <code>Release()</code> (for any node type); calling after <code>Release()</code> or after
+the node is ready for allocation fails the node's failure domain and
+closes its channel.</p>
+<p>Every node in the speculative subtree (including
+<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a> nodes and unconstrained fallback
+children) must opt in for the oplock to activate. Repeated calls on the
+same node are accepted as a harmless no-op (closing the extra
+<code>server_end</code>) once the node has already opted in to the active
+speculative oplocks; if no speculative oplock is active on this node or
+its ancestors, sysmem harmlessly closes <code>server_end</code>.</p>
+<p>Closing all handles to the client peer of <code>server_end</code> revokes every
+oplock that accepted it (consistent with participant crash/<code>abort()</code>).
+Because <code>EVENTPAIR</code> handles are duplicable, a participant may hold a
+single revocation eventpair and send duplicated <code>server_end</code> peers
+across multiple collections; sysmem deduplicates participant koids per
+oplock.</p>
+<p>Requirements on opting-in participants:</p>
+<ul>
+<li>Must not set the <code>must_match_vmo</code> field of
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.SetConstraints'>BufferCollection.SetConstraints</a>.</li>
+<li>Must not drive overall bulk buffer size in extent-dependent ways
+within the oplock's valid range. Specifically, sysmem rejects opt-in
+activation when:
+<ul>
+<li><code>BufferMemoryConstraints.min_size_bytes &gt; 1</code> on an image collection
+(even if this node omits local <code>image_format_constraints</code>) or when
+this node sets non-empty <code>image_format_constraints</code>, or</li>
+<li>any <code>ImageFormatConstraints</code> entry sets <code>min_size</code> with width or
+height &gt; 1, <code>min_bytes_per_row &gt; 0</code>, <code>required_min_size</code> other than
+<code>{UINT32_MAX, UINT32_MAX}</code>, <code>required_max_size</code> with width or
+height &gt; 1, or a non-empty <code>required_max_size_list</code>.
+Express hardware alignment/padding via size-independent fields such
+as <code>size_alignment</code>, <code>bytes_per_row_divisor</code>, or <code>pad_for_block_size</code>.</li>
+</ul>
+</li>
+<li>Typically only appropriate when the participant would otherwise call
+<code>SetConstraints()</code> followed by <code>Release()</code> (since on cache hits,
+cached subtrees do not receive live VMOs or lifetime tracking unless
+paired with a separate late-attach mechanism).</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+
+#### Request {#Node.OptInToConstraintsOplock_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NodeOptInToConstraintsOplockRequest'>NodeOptInToConstraintsOplockRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### Release {#Node.Release}
 
@@ -3830,12 +4256,17 @@ server propagation of failures.</li>
 ## **STRUCTS**
 
 ### BufferCollection_CheckAllBuffersAllocated_Response  {#BufferCollection_CheckAllBuffersAllocated_Response data-text="BufferCollection_CheckAllBuffersAllocated_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=866)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1013)*
+
+&lt;EMPTY&gt;
+
+### ConstraintsOplock_Sync_Response  {#ConstraintsOplock_Sync_Response data-text="ConstraintsOplock_Sync_Response"}
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=86)*
 
 &lt;EMPTY&gt;
 
 ### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=73)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=132)*
 
 &lt;EMPTY&gt;
 
@@ -4049,6 +4480,23 @@ rather than enumerate the rest.</p>
             <td><p><code>GetVmoInfo</code> can fail with this error if <code>need_weak</code> is set to true and
 no more strong vmo handles remain to the logical buffer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 32</span></div>
+</td>
+        </tr>
+        <tr id="Error.OPLOCK_INVALIDATED">
+<td><h3 id="Error.OPLOCK_INVALIDATED" class="add-link hide-from-toc">OPLOCK_INVALIDATED</h3></td>
+            <td><code>10</code></td>
+            <td><p>One or more <a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#ConstraintsOplock'>ConstraintsOplock</a> handles attached via
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection.AttachCachedSubtree'>BufferCollection.AttachCachedSubtree</a> was revoked,
+evicted, not found, or not yet established. The caller should retry
+allocation via normal <a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a> distribution.</p>
+<p>Unlike other allocation failures, <code>OPLOCK_INVALIDATED</code> keeps V2
+<a class='link' href='../fuchsia.sysmem2/'>fuchsia.sysmem2</a>/<a class='link' href='../fuchsia.sysmem2/#BufferCollection'>BufferCollection</a> channels open so callers can
+reliably observe <code>OPLOCK_INVALIDATED</code> from
+<code>WaitForAllBuffersAllocated</code> or <code>CheckAllBuffersAllocated</code>, and allows
+closing those channels without calling <code>Release</code> without failing sibling
+V2 collections. Calling <code>AttachToken</code> on an <code>OPLOCK_INVALIDATED</code>
+collection fails the node's failure domain and closes the channel.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -4419,10 +4867,29 @@ or similar.</p>
         </tr>
 </table>
 
+### BufferCollectionAttachCachedSubtreeRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachCachedSubtreeRequest data-text="BufferCollectionAttachCachedSubtreeRequest"}
+
+
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1236)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BufferCollectionAttachCachedSubtreeRequest.oplock">
+<td><h3 id="BufferCollectionAttachCachedSubtreeRequest.oplock" class="add-link hide-from-toc">1</h3></td>
+            <td><code>oplock</code></td>
+            <td>
+                <code>client_end:<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a></code>
+            </td>
+            <td><p>This field must be set. Client end of a previously established
+<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a> handle (consumed by this call).</p>
+</td>
+        </tr>
+</table>
+
 ### BufferCollectionAttachLifetimeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachLifetimeTrackingRequest data-text="BufferCollectionAttachLifetimeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1059)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1206)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4447,7 +4914,7 @@ or similar.</p>
 ### BufferCollectionAttachTokenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionAttachTokenRequest data-text="BufferCollectionAttachTokenRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=967)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1114)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4727,7 +5194,7 @@ GetBufferCollectionId (at the cost of a round-trip to sysmem and back).</p>
 ### BufferCollectionSetConstraintsRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionSetConstraintsRequest data-text="BufferCollectionSetConstraintsRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=759)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=899)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4793,10 +5260,29 @@ constraints known to the client, and this field should not be set.</p>
         </tr>
 </table>
 
+### BufferCollectionTokenAttachSpeculativeOplockRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenAttachSpeculativeOplockRequest data-text="BufferCollectionTokenAttachSpeculativeOplockRequest"}
+
+
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=854)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BufferCollectionTokenAttachSpeculativeOplockRequest.oplock_request">
+<td><h3 id="BufferCollectionTokenAttachSpeculativeOplockRequest.oplock_request" class="add-link hide-from-toc">1</h3></td>
+            <td><code>oplock_request</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a></code>
+            </td>
+            <td><p>This field must be set. Server end of the <a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a>
+channel to activate if learning succeeds.</p>
+</td>
+        </tr>
+</table>
+
 ### BufferCollectionTokenCreateBufferCollectionTokenGroupRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenCreateBufferCollectionTokenGroupRequest data-text="BufferCollectionTokenCreateBufferCollectionTokenGroupRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=716)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=827)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4813,7 +5299,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenDuplicateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenDuplicateRequest data-text="BufferCollectionTokenDuplicateRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=598)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=709)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4838,7 +5324,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenDuplicateSyncRequest  {#BufferCollectionTokenDuplicateSyncRequest data-text="BufferCollectionTokenDuplicateSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=542)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=653)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4855,7 +5341,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1186)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1364)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4882,7 +5368,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroupCreateChildrenSyncRequest  {#BufferCollectionTokenGroupCreateChildrenSyncRequest data-text="BufferCollectionTokenGroupCreateChildrenSyncRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1224)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1402)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4899,7 +5385,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionTokenGroup_CreateChildrenSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Response data-text="BufferCollectionTokenGroup_CreateChildrenSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1226)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1404)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4916,7 +5402,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollectionToken_DuplicateSync_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Response data-text="BufferCollectionToken_DuplicateSync_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=544)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=655)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4933,7 +5419,7 @@ constraints known to the client, and this field should not be set.</p>
 ### BufferCollection_WaitForAllBuffersAllocated_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Response data-text="BufferCollection_WaitForAllBuffersAllocated_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=850)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=997)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -5342,6 +5828,25 @@ pixel_format, pixel_format_modifier, and buffer_usage_bits in the Config
 instance loaded from sysmem_config.persistent_fidl by sysmem. If somehow
 two entries do match in those fields, sysmem can ignore all but one of
 the entries chosen arbitrarily.</p>
+</td>
+        </tr>
+</table>
+
+### ConstraintsOplockDuplicateRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConstraintsOplockDuplicateRequest data-text="ConstraintsOplockDuplicateRequest"}
+
+
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=78)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConstraintsOplockDuplicateRequest.oplock_request">
+<td><h3 id="ConstraintsOplockDuplicateRequest.oplock_request" class="add-link hide-from-toc">1</h3></td>
+            <td><code>oplock_request</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a></code>
+            </td>
+            <td><p>This field must be set. Server end of the new duplicate
+<a class='link' href='#ConstraintsOplock'>ConstraintsOplock</a> handle referencing the same cached subtree.</p>
 </td>
         </tr>
 </table>
@@ -6220,7 +6725,7 @@ writing to pixel data is permitted.</p>
 ### NodeAttachNodeTrackingRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeAttachNodeTrackingRequest data-text="NodeAttachNodeTrackingRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=475)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=534)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6240,7 +6745,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeIsAlternateForRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeIsAlternateForRequest data-text="NodeIsAlternateForRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=323)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=382)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6254,10 +6759,32 @@ longer in effect in the logical buffer collection.</p>
         </tr>
 </table>
 
+### NodeOptInToConstraintsOplockRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeOptInToConstraintsOplockRequest data-text="NodeOptInToConstraintsOplockRequest"}
+
+
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=584)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NodeOptInToConstraintsOplockRequest.server_end">
+<td><h3 id="NodeOptInToConstraintsOplockRequest.server_end" class="add-link hide-from-toc">1</h3></td>
+            <td><code>server_end</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>This field must be set. An eventpair peer held by sysmem while the
+associated oplock(s) remain valid; closing all handles to the
+participant's peer signals <code>ZX_EVENTPAIR_PEER_CLOSED</code> to revoke
+those oplocks. Must include <code>ZX_RIGHT_WAIT</code> (the sender also needs
+<code>ZX_RIGHT_TRANSFER</code> to transmit the handle).</p>
+</td>
+        </tr>
+</table>
+
 ### NodeSetDebugClientInfoRequest  {#NodeSetDebugClientInfoRequest data-text="NodeSetDebugClientInfoRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=191)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=250)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6282,7 +6809,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetDebugTimeoutLogDeadlineRequest  {#NodeSetDebugTimeoutLogDeadlineRequest data-text="NodeSetDebugTimeoutLogDeadlineRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=210)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=269)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6299,7 +6826,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetNameRequest  {#NodeSetNameRequest data-text="NodeSetNameRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=157)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=216)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6324,7 +6851,7 @@ longer in effect in the logical buffer collection.</p>
 ### NodeSetWeakOkRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeSetWeakOkRequest data-text="NodeSetWeakOkRequest"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=447)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=506)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6341,7 +6868,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_GetBufferCollectionId_Response  {#Node_GetBufferCollectionId_Response data-text="Node_GetBufferCollectionId_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=358)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=417)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6358,7 +6885,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_GetNodeRef_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetNodeRef_Response data-text="Node_GetNodeRef_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=258)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=317)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6375,7 +6902,7 @@ longer in effect in the logical buffer collection.</p>
 ### Node_IsAlternateFor_Response  {#Node_IsAlternateFor_Response data-text="Node_IsAlternateFor_Response"}
 
 
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=325)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=384)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6888,7 +7415,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollectionTokenGroup_CreateChildrenSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroup_CreateChildrenSync_Result data-text="BufferCollectionTokenGroup_CreateChildrenSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1226)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1404)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionTokenGroup_CreateChildrenSync_Result.response">
@@ -6910,7 +7437,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollectionToken_DuplicateSync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionToken_DuplicateSync_Result data-text="BufferCollectionToken_DuplicateSync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=544)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=655)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollectionToken_DuplicateSync_Result.response">
@@ -6932,7 +7459,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_CheckAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#BufferCollection_CheckAllBuffersAllocated_Result data-text="BufferCollection_CheckAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=866)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=1013)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_CheckAllBuffersAllocated_Result.response">
@@ -6962,7 +7489,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### BufferCollection_WaitForAllBuffersAllocated_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollection_WaitForAllBuffersAllocated_Result data-text="BufferCollection_WaitForAllBuffersAllocated_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=850)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=997)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="BufferCollection_WaitForAllBuffersAllocated_Result.response">
@@ -6991,8 +7518,30 @@ loudly via syslog (currently 5s later).</p>
         </tr>
 </table>
 
+### ConstraintsOplock_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConstraintsOplock_Sync_Result data-text="ConstraintsOplock_Sync_Result"}
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=86)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ConstraintsOplock_Sync_Result.response">
+<td><h3 id="ConstraintsOplock_Sync_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ConstraintsOplock_Sync_Response'>ConstraintsOplock_Sync_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ConstraintsOplock_Sync_Result.framework_err">
+<td><h3 id="ConstraintsOplock_Sync_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Node_GetBufferCollectionId_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetBufferCollectionId_Result data-text="Node_GetBufferCollectionId_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=358)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=417)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetBufferCollectionId_Result.response">
@@ -7014,7 +7563,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_GetNodeRef_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetNodeRef_Result data-text="Node_GetNodeRef_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=258)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=317)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_GetNodeRef_Result.response">
@@ -7036,7 +7585,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_IsAlternateFor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_IsAlternateFor_Result data-text="Node_IsAlternateFor_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=325)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=384)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_IsAlternateFor_Result.response">
@@ -7066,7 +7615,7 @@ loudly via syslog (currently 5s later).</p>
 </table>
 
 ### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
-*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=73)*
+*Defined in [fuchsia.sysmem2/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/collection.fidl;l=132)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node_Sync_Result.response">
