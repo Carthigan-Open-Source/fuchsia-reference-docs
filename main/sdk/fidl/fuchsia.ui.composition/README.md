@@ -1491,8 +1491,9 @@ Transform to "no hit testing": send an empty vector with <a class='link' href='#
 <p>Associates an Image with the Layer.</p>
 <p>The binding is legal in any composition mode, and is sticky: it survives composition
 mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
-<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). The image is displayed only while the layer's
-composition mode is <code>IMAGE</code>.</p>
+<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). Rebinding the same <code>image_id</code> counts as a new
+binding and signals an in-place content update. The image is displayed only while
+the layer's composition mode is <code>IMAGE</code>.</p>
 <p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
 checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
 <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
@@ -1916,7 +1917,7 @@ be set using this function.</p>
 
 
 ## Flatland2 {#Flatland2}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=293)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=327)*
 <p>This protocol is composed into the "classic" <a class='link' href='#Flatland'>Flatland</a> protocol, and
 cleans up some "warts" in the original design.</p>
 <p>All methods defined in this protocol are ONLY available when Flatland2 is enabled
@@ -2275,8 +2276,9 @@ the frame (the same as a newly-created layer switched to <code>IMAGE</code> befo
 <p>Associates an Image with the Layer.</p>
 <p>The binding is legal in any composition mode, and is sticky: it survives composition
 mode changes, and is replaced only by a later <a class='link' href='#SetLayerImage'>SetLayerImage</a> call (or cleared by
-<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). The image is displayed only while the layer's
-composition mode is <code>IMAGE</code>.</p>
+<a class='link' href='#ResetLayer'>ResetLayer</a>/<a class='link' href='#ResetLayerImage'>ResetLayerImage</a>). Rebinding the same <code>image_id</code> counts as a new
+binding and signals an in-place content update. The image is displayed only while
+the layer's composition mode is <code>IMAGE</code>.</p>
 <p>The bound image must be large enough for the layer's stored <code>sample_rect</code>; this is
 checked at <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a>, not here. See
 <a class='link' href='#LayerProperties.sample_rect'>LayerProperties.sample_rect</a>.</p>
@@ -3677,7 +3679,7 @@ is invalid or if the system is unable to create a new Flatland session.</p>
 ### Flatland2NotifyExpectedPresentRequest  {#Flatland2NotifyExpectedPresentRequest data-text="Flatland2NotifyExpectedPresentRequest"}
 
 
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=521)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=556)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3786,14 +3788,15 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 ### LayerProperties  {#LayerProperties data-text="LayerProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=100)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=101)*
 <p>Stateful properties associated with a Layer.</p>
 <p>All fields are sticky: <a class='link' href='#SetLayerProperties'>SetLayerProperties</a> merges the provided table into the
-layer's stored properties, and stored values persist across <a class='link' href='#SetLayerImage'>SetLayerImage</a> calls
-and across composition mode changes. Fields not used by the current composition mode
-keep their values, and take effect again when a mode that uses them is re-entered.
-Nothing is cleared implicitly; <a class='link' href='#ResetLayer'>ResetLayer</a> is the only operation that forgets
-stored properties.</p>
+layer's stored properties, and stored values persist across
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> cycles, <a class='link' href='#SetLayerImage'>SetLayerImage</a> calls,
+<a class='link' href='#ResetLayerImage'>ResetLayerImage</a> calls, and composition mode changes. Fields not used by the
+current composition mode keep their values, and take effect again when a mode that
+uses them is re-entered. Nothing is cleared implicitly; <a class='link' href='#ResetLayer'>ResetLayer</a> is the only
+operation that forgets stored properties.</p>
 <p>&#42;&#42;Hints (Safety and Performance Semantics)&#42;&#42;:
 Hints (such as <a class='link' href='#hint_damage_rects'>hint_damage_rects</a> and <a class='link' href='#hint_visible_rects'>hint_visible_rects</a>) are optional
 optimization details provided by the client.</p>
@@ -3921,8 +3924,44 @@ rects in floating point must clamp to <code>[0, image_size]</code> themselves (o
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectU'>RectU</a>&gt;</code>
             </td>
-            <td><p>A hint describing the region of the source image that has changed since the last frame.
-Specified in the coordinate space of the source image (buffer).</p>
+            <td><p>A hint describing the region of the source image that has changed since the last frame,
+matching Android HWC3 <code>LayerCommand.damage</code> semantics. Specified in the coordinate space
+of the source image (buffer).</p>
+<p>Semantics:</p>
+<ul>
+<li>Empty vector <code>[]</code>: the entire <code>sample_rect</code> is damaged (default).</li>
+<li>Single all-zero rect <code>[{0, 0, 0, 0}]</code>: layer image contents are unchanged since the
+previous frame.</li>
+<li>Non-empty valid rects: only the listed sub-regions changed.</li>
+</ul>
+<p>Persistence and merging:</p>
+<ul>
+<li>Like all other <a class='link' href='#LayerProperties'>LayerProperties</a> fields, <code>hint_damage_rects</code> is sticky across
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.Present'>Flatland.Present</a> cycles, <a class='link' href='#SetLayerImage'>SetLayerImage</a> calls,
+<a class='link' href='#ResetLayerImage'>ResetLayerImage</a> calls, and composition mode changes; only <a class='link' href='#ResetLayer'>ResetLayer</a> resets it
+to its default <code>[]</code>.</li>
+<li>Within a single <code>Present</code> cycle, later <a class='link' href='#SetLayerProperties'>SetLayerProperties</a> calls specifying
+<code>hint_damage_rects</code> overwrite earlier ones, and call order relative to <a class='link' href='#SetLayerImage'>SetLayerImage</a>
+does not matter.</li>
+<li>When <a class='link' href='#SetLayerImage'>SetLayerImage</a> is called without a companion <a class='link' href='#SetLayerProperties'>SetLayerProperties</a> specifying
+<code>hint_damage_rects</code>, Scenic applies the layer's stored sticky <code>hint_damage_rects</code> to the
+new image update (initially <code>[]</code> for full damage). Clients that previously set partial
+damage or <code>[{0, 0, 0, 0}]</code> must explicitly update <code>hint_damage_rects</code> (e.g. to <code>[]</code> for
+full damage) when a subsequent image update damages a different region.</li>
+</ul>
+<p>In-place updates and static layers:</p>
+<ul>
+<li>Specifying any non-sentinel <code>hint_damage_rects</code> (including <code>[]</code>) via
+<a class='link' href='#SetLayerProperties'>SetLayerProperties</a> without <a class='link' href='#SetLayerImage'>SetLayerImage</a> signals an in-place content update on
+the bound image. Rebinding the same <code>image_id</code> via <a class='link' href='#SetLayerImage'>SetLayerImage</a> also signals an
+in-place content update.</li>
+<li>Omitting <code>hint_damage_rects</code> without <a class='link' href='#SetLayerImage'>SetLayerImage</a> leaves the layer's content
+static (the stored sticky <code>hint_damage_rects</code> is not re-applied without a content
+update).</li>
+<li>Combining <a class='link' href='#SetLayerImage'>SetLayerImage</a> with <code>[{0, 0, 0, 0}]</code> (either in the same <code>Present</code> cycle or
+via a sticky stored <code>[{0, 0, 0, 0}]</code>) rebinds the image while hinting that its pixels are
+unchanged.</li>
+</ul>
 <p>Default: Empty vector (interpreted as the entire sample rect being damaged).</p>
 <p>Refer to <a class='link' href='#LayerProperties'>LayerProperties</a> for the general safety and performance semantics of hints.</p>
 </td>
@@ -4711,7 +4750,7 @@ equal to 0.</p>
 </table>
 
 ### SignalFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SignalFence data-text="SignalFence"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=251)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=285)*
 <p>A fence that will be signaled by Scenic when some condition becomes true.
 For more details, refer to the method the fence appears in.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -4739,7 +4778,7 @@ the corresponding event into the counter.</p>
 </table>
 
 ### TransformContent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TransformContent data-text="TransformContent"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=232)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=266)*
 <p>Content that can be attached to a Transform when Flatland2 is enabled.</p>
 <p>This union defines the types of content that can be attached to a Transform
 using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransformContent</a>.</p>
@@ -4787,7 +4826,7 @@ using <a class='link' href='#Flatland.SetTransformContent'>Flatland.SetTransform
 </table>
 
 ### WaitFence [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WaitFence data-text="WaitFence"}
-*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=240)*
+*Defined in [fuchsia.ui.composition/flatland2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland2.fidl;l=274)*
 <p>A fence that will be signaled when the associated resource is ready for Scenic to use.
 For context-specific usage info, refer to the method the fence appears in.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
