@@ -65,6 +65,14 @@ product-provided `fuchsia-pkg://` component URL (for example, a vendor-specific
             <td></td>
             <td></td>
         </tr>
+        <tr id="enable_data_collection">
+            <td><code>enable_data_collection</code></td>
+            <td><code>bool</code></td>
+            <td>Whether `starnix_runner` enables Fuchsia data collection unconditionally on `userdebug`
+builds at startup. Defaults to `false` so products that sync user consent from Android
+preserve persisted opt-out state across reboots.</td>
+            <td></td>
+        </tr>
         <tr id="enable_android_support">
             <td><code>enable_android_support</code></td>
             <td><code>bool</code></td>

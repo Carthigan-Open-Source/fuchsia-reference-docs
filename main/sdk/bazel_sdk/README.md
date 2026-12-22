@@ -85,9 +85,6 @@
     <td><a href="/reference/bazel_sdk/fuchsia_devicetree_toolchain_info.md">fuchsia_devicetree_toolchain_info</a></td>
     <td>Fuchsia devicetree toolchain info rule, to be passed to the native `toolchain`</td>
 </tr><tr>
-    <td><a href="/reference/bazel_sdk/fuchsia_devicetree_visitor.md">fuchsia_devicetree_visitor</a></td>
-    <td>Creates a fuchsia_package_resource for devicetree visitor.</td>
-</tr><tr>
     <td><a href="/reference/bazel_sdk/fuchsia_driver_bind_bytecode.md">fuchsia_driver_bind_bytecode</a></td>
     <td></td>
 </tr><tr>

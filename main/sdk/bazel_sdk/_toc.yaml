@@ -45,8 +45,6 @@ toc:
       path: /reference/bazel_sdk/fuchsia_devicetree_source.md
     - title: fuchsia_devicetree_toolchain_info
       path: /reference/bazel_sdk/fuchsia_devicetree_toolchain_info.md
-    - title: fuchsia_devicetree_visitor
-      path: /reference/bazel_sdk/fuchsia_devicetree_visitor.md
     - title: fuchsia_driver_bind_bytecode
       path: /reference/bazel_sdk/fuchsia_driver_bind_bytecode.md
     - title: fuchsia_driver_bind_bytecode_test
