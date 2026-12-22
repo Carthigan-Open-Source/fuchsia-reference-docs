@@ -127,8 +127,6 @@ optional arguments:
                         "main" assembly for the product will be assumed.
   --main-pb             Build label for the main product bundle to work with.
                         Useful for multi-product builds.
-  --resultstore         Enable ResultStore uploading locally for the newly set up
-                        build directory.
   --no-change-env       Configure the build graph without modifying global .fx-build-dir
                         or out/default symlinks. Keep environment pristine.
   --prewarm[=true|false] Materialize a pre-warmed build directory via the checkout's

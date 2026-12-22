@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=234)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=244)*
 <p>Network interface state inspection and observation.</p>
 
 
@@ -47,7 +47,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=282)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=293)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -134,6 +134,16 @@ is being performed. The address cannot be used when in this state
 is offline.</p>
 </td>
         </tr>
+        <tr id="AddressAssignmentState.OPTIMISTIC">
+<td><h3 id="AddressAssignmentState.OPTIMISTIC" class="add-link hide-from-toc">OPTIMISTIC</h3></td>
+            <td><code>4</code></td>
+            <td><p>The address is optimistically assigned to the interface with DAD still
+ongoing, as described in <a href="https://datatracker.ietf.org/doc/html/rfc4429">RFC 4429</a>. This is an IPv6-only feature; IPv4
+addresses are never assigned optimistically. Applications may use the
+address for communication as soon as they observe this state, and will
+observe <a class='link' href='#ASSIGNED'>ASSIGNED</a> after DAD completes successfully.</p>
+</td>
+        </tr>
 </table>
 
 
@@ -142,7 +152,7 @@ is offline.</p>
 ### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=137)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=147)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -235,7 +245,7 @@ may be present depending on which timeline is used for expiration.</p>
 ### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=126)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=135)*
 <p>Properties of a network interface.</p>
 
 <table>
@@ -259,8 +269,9 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td><p>The addresses currently installed on the interface.</p>
 <p>Addresses are sorted on <a class='link' href='#Address.addr'>Address.addr</a>, and no two addresses can have
 the same <code>Address.addr</code> value.</p>
-<p>Only assigned addresses are included unless the watcher was created with
-<a class='link' href='#WatcherOptions.include_non_assigned_addresses'>WatcherOptions.include_non_assigned_addresses</a> set to <code>true</code>.</p>
+<p>Only assigned or optimistic addresses are included unless the watcher
+was created with <a class='link' href='#WatcherOptions.include_non_assigned_addresses'>WatcherOptions.include_non_assigned_addresses</a> set
+to <code>true</code>.</p>
 </td>
         </tr>
         <tr id="Properties.online">
@@ -329,7 +340,7 @@ interfaces.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=246)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=256)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -351,8 +362,9 @@ interfaces.</p>
                 <code>bool</code>
             </td>
             <td><p>Flag to determine if only assigned addresses are returned (where
-the assignment state is <a class='link' href='#AddressAssignmentState::Assigned'>AddressAssignmentState::Assigned</a>) or
-all addresses are returned.</p>
+the assignment state is <a class='link' href='#AddressAssignmentState.ASSIGNED'>AddressAssignmentState.ASSIGNED</a> or
+<a class='link' href='#AddressAssignmentState.OPTIMISTIC'>AddressAssignmentState.OPTIMISTIC</a>) or all addresses are
+returned.</p>
 <p>Optional; interpreted as false if not present.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
@@ -376,7 +388,7 @@ are yielded.</p>
 ## **UNIONS**
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=305)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=316)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -432,7 +444,7 @@ sent.</p>
 </table>
 
 ### PortClass [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PortClass data-text="PortClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=222)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=232)*
 <p>The port class of an interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 22</span></div>
 <table>
@@ -565,7 +577,7 @@ extended.</p>
 ### AddressPropertiesInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressPropertiesInterest data-text="AddressPropertiesInterest"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=251)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=261)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

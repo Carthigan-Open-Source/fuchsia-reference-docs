@@ -89,8 +89,18 @@ does not support the requested power mode.</li>
 <p>Returns the most recently known VSync timestamp and estimated VSync
 period, regardless of whether <code>OnVsync</code> notifications are currently
 enabled.</p>
-<p>Returns <code>ZX_ERR_UNAVAILABLE</code> if no display is attached or no VSync has
-been observed yet.</p>
+<p>On both fixed-rate and VRR displays, <code>timestamp</code> reflects the most
+recently observed hardware VSync tick or frame-latch edge. On
+fixed-rate displays (continuous hardware VSync ticks), while the
+display is powered on, owned, and not throttled, the age of <code>timestamp</code>
+is bounded by approximately one refresh period (plus delivery latency)
+and <code>vsync_period</code> is continuously smoothed. On VRR displays (on-demand
+hardware VSync ticks), hardware VSync ticks are disabled while no
+<code>VsyncSource</code> client enables them, so <code>timestamp</code> may be stale while
+idle, while <code>vsync_period</code> is updated from both observed VSync ticks
+and hardware frame-latch edges.</p>
+<p>Returns <code>ZX_ERR_UNAVAILABLE</code> if no display is attached or no VSync tick
+or frame-latch edge has been observed yet.</p>
 
 
 
@@ -220,7 +230,7 @@ display after idle periods or cadence transitions.</p>
 </table>
 
 ### VsyncSource_GetLastVsync_Response  {#VsyncSource_GetLastVsync_Response data-text="VsyncSource_GetLastVsync_Response"}
-*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=36)*
+*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=50)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -229,7 +239,8 @@ display after idle periods or cadence transitions.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#InstantMono'>InstantMono</a></code>
             </td>
-            <td><p>The monotonic time when the most recent VSync occurred.</p>
+            <td><p>The monotonic time when the most recent observed hardware VSync
+tick or frame-latch edge occurred.</p>
 <p>Guaranteed to be non-negative (<code>&gt;= 0</code>).</p>
 </td>
             <td>No default</td>
@@ -459,7 +470,7 @@ surfaced on <a class='link' href='#Metrics.vsync_period'>Metrics.vsync_period</a
 </table>
 
 ### VsyncSource_GetLastVsync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VsyncSource_GetLastVsync_Result data-text="VsyncSource_GetLastVsync_Result"}
-*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=36)*
+*Defined in [fuchsia.ui.display.singleton/vsync_source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display.singleton/vsync_source.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="VsyncSource_GetLastVsync_Result.response">
