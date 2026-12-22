@@ -461,8 +461,9 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including "/" in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code> and
-<code>OpenFlags.RIGHT_READABLE</code>, otherwise returns <code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>This method requires <a class='link' href='#RW_STAR_DIR'>RW_STAR_DIR</a> rights on the current connection and
+<a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a> on the connection identified by <code>dst_parent_token</code>, otherwise
+returns <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>This will be atomic with respect to renaming or unlinking the source concurrently e.g. if
 there are two actors operating concurrently, and one actor performs a rename that affects
 the source within this directory, and the other does a link, each will appear to occur
@@ -780,20 +781,13 @@ offset reaches the end, <code>dirents</code> will be empty.</p>
 by <code>dst_parent_token</code>.</p>
 <p><code>src</code> and <code>dst</code> must be valid node names.
 See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
-<p>This method requires the following rights on both the current connection, and the connection
-identified by <code>dst_parent_token</code>:</p>
-<ul>
-<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
-<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
-</ul>
-<p>The following requirements are necessary to avoid rights escalations.</p>
-<p>If the source and destination directory differ, the source directory must also have the
-maximal set of abilities supported for files, which would typically be
-<a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>, <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> and
-<a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>. Some filesystems might also support the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a>
-right.</p>
-<p>If <code>src</code> refers to a directory, and differs from the destination directory, then the source
-directory must have also have the <a class='link' href='#Rights.CONNECT'>Rights.CONNECT</a> and <a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a> rights.</p>
+<p>This method requires the <a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a> right on both the current connection
+and the connection identified by <code>dst_parent_token</code>.</p>
+<p>To avoid rights escalations, if the source and destination directories differ, the source
+directory connection must also have <a class='link' href='#RW_STAR_DIR'>RW_STAR_DIR</a> rights (i.e. <a class='link' href='#Rights.CONNECT'>Rights.CONNECT</a>,
+<a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>, <a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a>, <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a>, <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>,
+<a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a>, <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a>, and <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a>).
+Some filesystems might also require the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> right.</p>
 <ul>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</li>
 <li>error <code>ZX_ERR_ACCESS_DENIED</code> for insufficient rights.</li>
@@ -3797,17 +3791,17 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_CreateSymlink_Response  {#Directory_CreateSymlink_Response data-text="Directory_CreateSymlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=676)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=669)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=630)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=623)*
 
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=598)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=599)*
 
 &lt;EMPTY&gt;
 
@@ -4929,7 +4923,7 @@ target however it chooses.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=591)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=592)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4997,7 +4991,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_CreateSymlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_CreateSymlink_Result data-text="Directory_CreateSymlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=676)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=669)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_CreateSymlink_Result.response">
@@ -5019,7 +5013,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=630)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=623)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Rename_Result.response">
@@ -5041,7 +5035,7 @@ target however it chooses.</p>
 </table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=598)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=599)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory_Unlink_Result.response">
@@ -6503,7 +6497,7 @@ strict isolation is required, consider routing discrete capabilities instead.</p
 ### UnlinkFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags data-text="UnlinkFlags"}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=592)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=593)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
