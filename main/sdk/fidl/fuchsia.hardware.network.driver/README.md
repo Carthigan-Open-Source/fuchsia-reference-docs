@@ -210,6 +210,46 @@ order as long as <a class='link' href='#MAX_PORTS'>MAX_PORTS</a> is not exceeded
         </tr>
 </table>
 
+### AttachInterfaceManagementConnector {#NetworkDeviceIfc.AttachInterfaceManagementConnector}
+
+<p>Attaches a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InterfaceManagementConnector'>InterfaceManagementConnector</a> to the
+port with <code>id</code>.</p>
+<p>Optional. Devices whose control component does not coordinate with the
+network stack never call this. May be called again to replace a
+previously attached connector, which is then closed.</p>
+<h2>Error</h2>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: a required field was omitted.</li>
+<li><code>ZX_ERR_NOT_FOUND</code>: no port with <code>id</code> exists.</li>
+</ul>
+
+
+
+#### Request {#NetworkDeviceIfc.AttachInterfaceManagementConnector_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NetworkDeviceIfcAttachInterfaceManagementConnectorRequest'>NetworkDeviceIfcAttachInterfaceManagementConnectorRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#NetworkDeviceIfc.AttachInterfaceManagementConnector_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#NetworkDeviceIfc_AttachInterfaceManagementConnector_Result'>NetworkDeviceIfc_AttachInterfaceManagementConnector_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### CompleteRx {#NetworkDeviceIfc.CompleteRx}
 
 <p>Notifies interface of incoming rx data, contained in <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
@@ -432,7 +472,7 @@ buffer management.</p>
 </table>
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=622)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=640)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -952,6 +992,11 @@ memory.</p>
         </tr>
 </table>
 
+### NetworkDeviceIfc_AttachInterfaceManagementConnector_Response  {#NetworkDeviceIfc_AttachInterfaceManagementConnector_Response data-text="NetworkDeviceIfc_AttachInterfaceManagementConnector_Response"}
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=537)*
+
+&lt;EMPTY&gt;
+
 ### NetworkDeviceIfc_UpdateRxBufferParams_Response  {#NetworkDeviceIfc_UpdateRxBufferParams_Response data-text="NetworkDeviceIfc_UpdateRxBufferParams_Response"}
 *Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=492)*
 
@@ -1309,7 +1354,7 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### DeviceImplInfo  {#DeviceImplInfo data-text="DeviceImplInfo"}
 
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=524)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=542)*
 <p>Static device information.
 <code>DeviceImplInfo</code> must not change for the entire lifetime of a device.</p>
 
@@ -1503,8 +1548,57 @@ Optional, interpreted as zero if absent.</p>
         </tr>
 </table>
 
+### NetworkDeviceIfcAttachInterfaceManagementConnectorRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NetworkDeviceIfcAttachInterfaceManagementConnectorRequest data-text="NetworkDeviceIfcAttachInterfaceManagementConnectorRequest"}
+
+
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=532)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="NetworkDeviceIfcAttachInterfaceManagementConnectorRequest.id">
+<td><h3 id="NetworkDeviceIfcAttachInterfaceManagementConnectorRequest.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#BasePortId'>BasePortId</a></code>
+            </td>
+            <td><p>Port identifier. Required.</p>
+</td>
+        </tr>
+        <tr id="NetworkDeviceIfcAttachInterfaceManagementConnectorRequest.connector">
+<td><h3 id="NetworkDeviceIfcAttachInterfaceManagementConnectorRequest.connector" class="add-link hide-from-toc">2</h3></td>
+            <td><code>connector</code></td>
+            <td>
+                <code>server_end:<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InterfaceManagementConnector'>InterfaceManagementConnector</a></code>
+            </td>
+            <td><p>Server end of the connector. Required.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
+
+### NetworkDeviceIfc_AttachInterfaceManagementConnector_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NetworkDeviceIfc_AttachInterfaceManagementConnector_Result data-text="NetworkDeviceIfc_AttachInterfaceManagementConnector_Result"}
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=537)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="NetworkDeviceIfc_AttachInterfaceManagementConnector_Result.response">
+<td><h3 id="NetworkDeviceIfc_AttachInterfaceManagementConnector_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NetworkDeviceIfc_AttachInterfaceManagementConnector_Response'>NetworkDeviceIfc_AttachInterfaceManagementConnector_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="NetworkDeviceIfc_AttachInterfaceManagementConnector_Result.err">
+<td><h3 id="NetworkDeviceIfc_AttachInterfaceManagementConnector_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### NetworkDeviceIfc_UpdateRxBufferParams_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#NetworkDeviceIfc_UpdateRxBufferParams_Result data-text="NetworkDeviceIfc_UpdateRxBufferParams_Result"}
 *Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=492)*
@@ -1642,7 +1736,7 @@ header + 16 for the vector), so we selected the maximum N where 32</p>
 </td>
         </tr>
         <tr id="MAX_RX_SPACE_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=618">MAX_RX_SPACE_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=636">MAX_RX_SPACE_BUFFERS</a></td>
                 <td>
                     <code>2047</code>
                 </td>
@@ -1658,7 +1752,7 @@ FIDL message header + 16 for the vector), so we selected the maximum N where
 </td>
         </tr>
         <tr id="MAX_TX_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=607">MAX_TX_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=625">MAX_TX_BUFFERS</a></td>
                 <td>
                     <code>454</code>
                 </td>
@@ -1710,11 +1804,11 @@ between interface and implementation.</p>
 
 ### Service {#Service data-text="Service"}
 
-*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=753)*
+*Defined in [fuchsia.hardware.network.driver/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=771)*
 <table>
     <tr><th>Name</th><th>Type</th><th>Transport</th></tr>
         <tr id="network_device_impl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=754">network_device_impl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network.driver/network-device.fidl;l=772">network_device_impl</a></td>
             <td>
                 <code>fuchsia.hardware.network.driver/NetworkDeviceImpl</code>
             </td>
