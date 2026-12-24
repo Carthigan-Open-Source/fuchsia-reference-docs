@@ -23,4 +23,5 @@ scripts).
 | basename_only | The dir will be removed from srcs attribute, and installed in dest + basename | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 | allow_binary_output_dir | Whether to allow installing non-ELF files (such as shell scripts) into `bin/`. | <a href="https://bazel.build/rules/lib/toplevel/attr#bool">Boolean</a> | optional | `False` |
 | data_deps | Additional resource targets to include in the package when this resource group is included. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
+| validations | Validation targets whose actions run whenever this resource group is built.<br><br>Default outputs (`DefaultInfo.files`) and any `_validation` output group<br>from each listed target are attached to this target's `_validation` output<br>group, so Bazel executes them whenever this resource group or a package<br>containing it is built without packaging their outputs. | <a href="https://bazel.build/rules/lib/toplevel/attr#label_list">Label List</a> | optional | `[]` |
 
