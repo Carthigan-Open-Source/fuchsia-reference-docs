@@ -194,6 +194,118 @@ logs.</p>
 
 &lt;EMPTY&gt;
 
+## InterfaceManagement {#InterfaceManagement}
+*Defined in [fuchsia.hardware.network/management.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/management.fidl;l=14)*
+<p>A control channel between the component that manages a port's device and
+the network stack that has the port installed as an interface.</p>
+<p>Here, "interface" refers to a <a class='link' href='#Port'>Port</a> once installed in the network stack.
+The device's control component holds the client end and the network stack
+serves it. It carries ongoing runtime coordination for the installed
+interface and is separate from the data path.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+## InterfaceManagementConnector {#InterfaceManagementConnector}
+*Defined in [fuchsia.hardware.network/management.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/management.fidl;l=22)*
+<p>Opens <a class='link' href='#InterfaceManagement'>InterfaceManagement</a> connections to a port.</p>
+<p>Held by the component that manages the port's device. The connector stays
+usable for the lifetime of the port, so a new connection can be opened
+whenever a previous one closes.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Connect {#InterfaceManagementConnector.Connect}
+
+<p>Requests a new <a class='link' href='#InterfaceManagement'>InterfaceManagement</a> connection.</p>
+<p>The server end is handed to the client watching the port with
+<a class='link' href='#InterfaceManagementWatcher'>InterfaceManagementWatcher</a>. If no client is watching yet, a single
+request is held until one does. A newer request replaces a held one,
+which is closed with <code>ZX_ERR_CANCELED</code>.</p>
+<ul>
+<li>request <code>management</code> server end of the new connection.</li>
+</ul>
+
+
+
+#### Request {#InterfaceManagementConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>management</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#InterfaceManagement'>InterfaceManagement</a></code>
+            </td>
+        </tr>
+</table>
+
+
+## InterfaceManagementWatcher {#InterfaceManagementWatcher}
+*Defined in [fuchsia.hardware.network/management.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/management.fidl;l=38)*
+<p>Receives <a class='link' href='#InterfaceManagement'>InterfaceManagement</a> connection requests made on a port.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### TryNext {#InterfaceManagementWatcher.TryNext}
+
+<p>Takes the <a class='link' href='#InterfaceManagement'>InterfaceManagement</a> connection request held for this port, if
+any, without waiting.</p>
+<p>Lets a client that will not keep watching the port answer a request that
+is already waiting, for example by closing it with an error. If called
+while a <a class='link' href='#Watch'>Watch</a> call is blocking, the watcher is closed with
+<code>ZX_ERR_BAD_STATE</code>.</p>
+<ul>
+<li>response <code>management</code> absent if no request is held.</li>
+</ul>
+
+
+
+#### Request {#InterfaceManagementWatcher.TryNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#InterfaceManagementWatcher.TryNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>management</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#InterfaceManagement'>InterfaceManagement</a>?</code>
+            </td>
+        </tr>
+</table>
+
+### Watch {#InterfaceManagementWatcher.Watch}
+
+<p>Blocks until a connection is requested through the port's
+<a class='link' href='#InterfaceManagementConnector'>InterfaceManagementConnector</a>.</p>
+<p>If a call is made while a previous call is blocking, the watcher is
+closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+<ul>
+<li>response <code>management</code> server end to serve.</li>
+</ul>
+
+
+
+#### Request {#InterfaceManagementWatcher.Watch_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#InterfaceManagementWatcher.Watch_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>management</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#InterfaceManagement'>InterfaceManagement</a></code>
+            </td>
+        </tr>
+</table>
+
 ## MacAddressing {#MacAddressing}
 *Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=24)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -507,6 +619,36 @@ across different APIs in the system.</p>
             </td>
         </tr>
 </table>
+
+### GetInterfaceManagementWatcher {#Port.GetInterfaceManagementWatcher}
+
+<p>Connects to an <a class='link' href='#InterfaceManagementWatcher'>InterfaceManagementWatcher</a> for this port.</p>
+<p>Only one watcher may be connected at a time.</p>
+<ul>
+<li>request <code>watcher</code> handle to the watcher. Closed with:
+<ul>
+<li><code>ZX_ERR_ALREADY_BOUND</code> if a watcher is already connected.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> if this port does not support interface
+management.</li>
+<li><code>ZX_ERR_CANCELED</code> if the port is removed.</li>
+</ul>
+</li>
+</ul>
+
+
+
+#### Request {#Port.GetInterfaceManagementWatcher_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>watcher</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#InterfaceManagementWatcher'>InterfaceManagementWatcher</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### GetMac {#Port.GetMac}
 
