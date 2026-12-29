@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## RuleWatcherV4 {#RuleWatcherV4}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=140)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=156)*
 <p>An observer protocol for changes in the system's IPv4 rules table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -49,7 +49,7 @@ state and will never again observe an <code>existing</code> event.</p>
 </table>
 
 ## RuleWatcherV6 {#RuleWatcherV6}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=140)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=156)*
 <p>An observer protocol for changes in the system's IPv6 rules table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -230,7 +230,7 @@ be returned. The variant of <code>destination</code> determines variant of
 </table>
 
 ## StateV4 {#StateV4}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=56)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=57)*
 <p>Provides observability to the system's IPv4 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -294,7 +294,7 @@ be returned. The variant of <code>destination</code> determines variant of
 
 
 ## StateV6 {#StateV6}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=56)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=57)*
 <p>Provides observability to the system's IPv6 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -358,7 +358,7 @@ be returned. The variant of <code>destination</code> determines variant of
 
 
 ## WatcherV4 {#WatcherV4}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=84)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=100)*
 <p>An observer protocol for changes in system's IPv4 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -404,7 +404,7 @@ system.</p>
 </table>
 
 ## WatcherV6 {#WatcherV6}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=84)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=100)*
 <p>An observer protocol for changes in system's IPv6 routing state.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -465,7 +465,7 @@ system.</p>
 &lt;EMPTY&gt;
 
 ### InstalledRuleV4  {#InstalledRuleV4 data-text="InstalledRuleV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=122)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=138)*
 <p>An installed IPv4 routing rule.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -514,7 +514,7 @@ matches the packet.</p>
 </table>
 
 ### InstalledRuleV6  {#InstalledRuleV6 data-text="InstalledRuleV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=122)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=138)*
 <p>An installed IPv6 routing rule.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -568,7 +568,7 @@ matches the packet.</p>
 &lt;EMPTY&gt;
 
 ### RouteTargetV4  {#RouteTargetV4 data-text="RouteTargetV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=26)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=27)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -594,7 +594,7 @@ must be a unicast address.</p>
 </table>
 
 ### RouteTargetV6  {#RouteTargetV6 data-text="RouteTargetV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=26)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=27)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -620,7 +620,7 @@ must be a unicast address.</p>
 </table>
 
 ### RouteV4  {#RouteV4 data-text="RouteV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=16)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=17)*
 <p>A <code>RouteV4</code> specifies an IPv4 network route.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -660,7 +660,7 @@ them.</p>
 </table>
 
 ### RouteV6  {#RouteV6 data-text="RouteV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=16)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=17)*
 <p>A <code>RouteV6</code> specifies an IPv6 network route.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
@@ -915,7 +915,7 @@ be the interface's routing metric.</p>
 ### InstalledRouteV4  {#InstalledRouteV4 data-text="InstalledRouteV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=44)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=45)*
 <p>An <code>InstalledRouteV4</code> specifies an IPv4 network route that is installed in
 the system's routing table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -954,7 +954,7 @@ the system's routing table.</p>
 ### InstalledRouteV6  {#InstalledRouteV6 data-text="InstalledRouteV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=44)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=45)*
 <p>An <code>InstalledRouteV6</code> specifies an IPv6 network route that is installed in
 the system's routing table.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
@@ -1015,7 +1015,7 @@ route resolution.</p>
 ### RoutePropertiesV4  {#RoutePropertiesV4 data-text="RoutePropertiesV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=35)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=36)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1033,7 +1033,7 @@ route resolution.</p>
 ### RoutePropertiesV6  {#RoutePropertiesV6 data-text="RoutePropertiesV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=35)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=36)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1051,7 +1051,7 @@ route resolution.</p>
 ### RuleMatcherV4  {#RuleMatcherV4 data-text="RuleMatcherV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=174)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=190)*
 <p>The matcher part of the rule that is used to match packets.</p>
 <p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1083,7 +1083,7 @@ corresponding properties.</p>
 ### RuleMatcherV6  {#RuleMatcherV6 data-text="RuleMatcherV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=174)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=190)*
 <p>The matcher part of the rule that is used to match packets.</p>
 <p>A matcher matches a packet if all of the present fields match the
 corresponding properties.</p>
@@ -1115,7 +1115,7 @@ corresponding properties.</p>
 ### RuleWatcherOptionsV4  {#RuleWatcherOptionsV4 data-text="RuleWatcherOptionsV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=78)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=94)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1124,7 +1124,7 @@ corresponding properties.</p>
 ### RuleWatcherOptionsV6  {#RuleWatcherOptionsV6 data-text="RuleWatcherOptionsV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=78)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=94)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1152,10 +1152,10 @@ specified below.</p>
         </tr>
 </table>
 
-### WatcherOptionsV4  {#WatcherOptionsV4 data-text="WatcherOptionsV4"}
+### WatcherOptionsV4 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WatcherOptionsV4 data-text="WatcherOptionsV4"}
 
 
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=63)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=64)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1170,12 +1170,32 @@ specified below.</p>
 <code>TableInterest</code> contains valid table IDs.</p>
 </td>
         </tr>
+        <tr id="WatcherOptionsV4.wake_group">
+<td><h3 id="WatcherOptionsV4.wake_group" class="add-link hide-from-toc">2</h3></td>
+            <td><code>wake_group</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.resources/'>fuchsia.net.resources</a>/<a class='link' href='../fuchsia.net.resources/#WakeGroupToken'>WakeGroupToken</a></code>
+            </td>
+            <td><p>The wake group to add this watcher to on creation.</p>
+<p>See <a class='link' href='../fuchsia.net.power/'>fuchsia.net.power</a>/<a class='link' href='../fuchsia.net.power/#WakeGroupProvider'>WakeGroupProvider</a> for wake group
+signaling semantics. While attached, the watcher requests wakeup
+whenever events are queued (including the initial <code>existing</code> and
+<code>idle</code> events) and after delivering a batch until the client
+calls <a class='link' href='#WatcherV4.Watch'>WatcherV4.Watch</a> again. Because the netstack may keep the
+system awake until the client re-parks its watcher, clients
+should handle events and call <a class='link' href='#WatcherV4.Watch'>WatcherV4.Watch</a> again in a
+timely manner.</p>
+<p>Optional; if absent, the watcher is not added to any wake group.
+If the token does not correspond to an existing wake group,
+<code>watcher</code> is closed with <code>ZX_ERR_NOT_FOUND</code>.</p>
+</td>
+        </tr>
 </table>
 
-### WatcherOptionsV6  {#WatcherOptionsV6 data-text="WatcherOptionsV6"}
+### WatcherOptionsV6 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WatcherOptionsV6 data-text="WatcherOptionsV6"}
 
 
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=63)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=64)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1190,13 +1210,33 @@ specified below.</p>
 <code>TableInterest</code> contains valid table IDs.</p>
 </td>
         </tr>
+        <tr id="WatcherOptionsV6.wake_group">
+<td><h3 id="WatcherOptionsV6.wake_group" class="add-link hide-from-toc">2</h3></td>
+            <td><code>wake_group</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.resources/'>fuchsia.net.resources</a>/<a class='link' href='../fuchsia.net.resources/#WakeGroupToken'>WakeGroupToken</a></code>
+            </td>
+            <td><p>The wake group to add this watcher to on creation.</p>
+<p>See <a class='link' href='../fuchsia.net.power/'>fuchsia.net.power</a>/<a class='link' href='../fuchsia.net.power/#WakeGroupProvider'>WakeGroupProvider</a> for wake group
+signaling semantics. While attached, the watcher requests wakeup
+whenever events are queued (including the initial <code>existing</code> and
+<code>idle</code> events) and after delivering a batch until the client
+calls <a class='link' href='#WatcherV6.Watch'>WatcherV6.Watch</a> again. Because the netstack may keep the
+system awake until the client re-parks its watcher, clients
+should handle events and call <a class='link' href='#WatcherV6.Watch'>WatcherV6.Watch</a> again in a
+timely manner.</p>
+<p>Optional; if absent, the watcher is not added to any wake group.
+If the token does not correspond to an existing wake group,
+<code>watcher</code> is closed with <code>ZX_ERR_NOT_FOUND</code>.</p>
+</td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### EventV4 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventV4 data-text="EventV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=106)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EventV4.existing">
@@ -1239,7 +1279,7 @@ received.</p>
 </table>
 
 ### EventV6 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventV6 data-text="EventV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=106)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="EventV6.existing">
@@ -1332,7 +1372,7 @@ the next hop is the gateway.</p>
 </table>
 
 ### RouteActionV4 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RouteActionV4 data-text="RouteActionV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=24)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RouteActionV4.forward">
@@ -1347,7 +1387,7 @@ the next hop is the gateway.</p>
 </table>
 
 ### RouteActionV6 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RouteActionV6 data-text="RouteActionV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=24)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RouteActionV6.forward">
@@ -1392,7 +1432,7 @@ the lookup process from continuing.</p>
 </table>
 
 ### RuleEventV4 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleEventV4 data-text="RuleEventV4"}
-*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=155)*
+*Defined in [fuchsia.net.routes/ipv4.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv4.fidl;l=171)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RuleEventV4.existing">
@@ -1435,7 +1475,7 @@ received.</p>
 </table>
 
 ### RuleEventV6 [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RuleEventV6 data-text="RuleEventV6"}
-*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=155)*
+*Defined in [fuchsia.net.routes/ipv6.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/ipv6.fidl;l=171)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RuleEventV6.existing">
