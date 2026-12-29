@@ -317,9 +317,9 @@ Deprecated: use ServiceInstancePublisher.</p>
 The service is published until the <code>publication_responder</code> channel closes. In
 addition to announcements and queries for the service type, all queries
 for subtypes are answered subject to filtering through the responder.
-<code>perform_probe</code> indicates whether a probe for a conflicting instance
-should be performed before publishing the instance. This value should
-be <code>true</code> unless the instance name is known to be unique.</p>
+<code>perform_probe</code> is ignored; a probe for a conflicting instance is
+always performed before publishing the instance, even when <code>false</code>, to
+enforce RFC 6762 conflict resolution.</p>
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
@@ -431,7 +431,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
 </table>
 
 ## ServiceInstancePublicationResponder {#ServiceInstancePublicationResponder}
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=76)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=84)*
 <p>Client-supplied publication responder interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1126,7 +1126,7 @@ channel being closed.</p>
 &lt;EMPTY&gt;
 
 ### ServiceInstancePublicationResponder_OnPublication_Response  {#ServiceInstancePublicationResponder_OnPublication_Response data-text="ServiceInstancePublicationResponder_OnPublication_Response"}
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=94)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=102)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1187,7 +1187,7 @@ a conflicting instance.</p>
 ### OnPublicationError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnPublicationError data-text="OnPublicationError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=115)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=123)*
 <p>Error values for <code>ServiceInstancePublicationResponder.OnPublication</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1259,7 +1259,7 @@ This result occurs when an initial probe discovers a conflicting host name.</p>
 ### PublishServiceInstanceError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishServiceInstanceError data-text="PublishServiceInstanceError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=65)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=73)*
 <p>Error values for <code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1305,7 +1305,7 @@ Type: <code>uint32</code>
 ### ServiceInstancePublicationCause [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ServiceInstancePublicationCause data-text="ServiceInstancePublicationCause"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=123)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=131)*
 <p>Describes the cause of a publication.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1583,7 +1583,7 @@ host name, even if this field is set to <code>false</code>, to enforce RFC 6762 
 ### ServiceInstancePublication  {#ServiceInstancePublication data-text="ServiceInstancePublication"}
 
 
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=142)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=150)*
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
 values are rounded down to the nearest second. TTL values less than one
@@ -1707,8 +1707,13 @@ default value is both IPv4 and IPv6.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether a probe for conflicting instances should be performed prior to publishing the
-instance. If this value is not supplied, probing is performed.</p>
+            <td><p>Ignored. Probing for conflicting instances is always performed prior to
+publishing the instance, even if this field is set to <code>false</code>, to
+enforce RFC 6762 conflict resolution.</p>
+<h1>Deprecation</h1>
+<p>Omit this field. Probing is always performed, and this field will be
+removed in a future API level.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: NEXT</span></div>
 </td>
         </tr>
 </table>
@@ -1856,7 +1861,7 @@ is both IPv4 and IPv6.</p>
 </table>
 
 ### ServiceInstancePublicationResponder_OnPublication_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ServiceInstancePublicationResponder_OnPublication_Result data-text="ServiceInstancePublicationResponder_OnPublication_Result"}
-*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=94)*
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=102)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ServiceInstancePublicationResponder_OnPublication_Result.response">
