@@ -153,15 +153,19 @@ calling another method.</p>
 for publishing service instances on behalf of that host.</p>
 <ul>
 <li>request <code>host</code> host name to publish.</li>
-<li>request <code>addresses</code> addresses to publish for the host name.</li>
+<li>request <code>addresses</code> addresses to publish for the host name. Each address must be a
+routable, non-link-local unicast address. Unspecified, loopback, link-local, multicast,
+reserved, broadcast, discard-only, deprecated site-local, and embedded-IPv4 (IPv4-mapped,
+IPv4-translated, and deprecated IPv4-compatible) addresses are rejected by closing the
+channel with <code>ZX_ERR_INVALID_ARGS</code>. An empty vector is permitted.</li>
 <li>request <code>options</code> options to be applied to the publication.</li>
 <li>request <code>service_instance_publisher</code> server end of the <code>ServiceInstancePublisher</code> for
 the proxied host.</li>
 </ul>
 <p>This method causes the service to publish the host name at the specified addresses. The
-actual host must not be present on any relevant links or there will be a conflict. If
-the <code>perform_probe</code> option is true or not supplied (true by default), a probe will occur
-to verify that the host name isn't otherwise published.</p>
+actual host must not be present on any relevant links or there will be a conflict. A probe
+is always performed to verify that the host name isn't otherwise published, even if the
+<code>perform_probe</code> option is set to <code>false</code>.</p>
 <p>The proxy host created by this method persists until the <code>ServiceInstancePublisher</code>
 channel is closed.</p>
 
@@ -1034,7 +1038,7 @@ proxy hosts, this value will be 2 minutes, the default A/AAAA TTL.</p>
 </table>
 
 ### ProxyHostPublisher_PublishProxyHost_Response  {#ProxyHostPublisher_PublishProxyHost_Response data-text="ProxyHostPublisher_PublishProxyHost_Response"}
-*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=34)*
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=38)*
 
 &lt;EMPTY&gt;
 
@@ -1231,7 +1235,7 @@ unicast response.</p>
 ### PublishProxyHostError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishProxyHostError data-text="PublishProxyHostError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=57)*
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=61)*
 <p>Error values for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1429,7 +1433,7 @@ value is both IPv4 and IPv6.</p>
 ### ProxyHostPublicationOptions  {#ProxyHostPublicationOptions data-text="ProxyHostPublicationOptions"}
 
 
-*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=39)*
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=43)*
 <p>Options for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
@@ -1463,8 +1467,8 @@ versions.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether a probe for conflicting host names should be performed prior to publishing the
-host name. If this value is not supplied, probing is performed.</p>
+            <td><p>Ignored. Probing for conflicting host names is always performed prior to publishing the
+host name, even if this field is set to <code>false</code>, to enforce RFC 6762 conflict resolution.</p>
 </td>
         </tr>
 </table>
@@ -1808,7 +1812,7 @@ is both IPv4 and IPv6.</p>
 ## **UNIONS**
 
 ### ProxyHostPublisher_PublishProxyHost_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProxyHostPublisher_PublishProxyHost_Result data-text="ProxyHostPublisher_PublishProxyHost_Result"}
-*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=34)*
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=38)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="ProxyHostPublisher_PublishProxyHost_Result.response">
