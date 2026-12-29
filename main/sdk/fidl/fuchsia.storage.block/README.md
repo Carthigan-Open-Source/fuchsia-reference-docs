@@ -521,7 +521,8 @@ status.</p>
 
 ### CloseVmo {#MapperSession.CloseVmo}
 
-<p>Closes the pager-backed VMO associated with <code>key</code>.</p>
+<p>Closes or unregisters the VMO associated with <code>key</code> (created via <code>CreateVmo</code> or
+registered via <code>RegisterVmo</code>).</p>
 
 
 
@@ -640,8 +641,62 @@ On error, <code>session</code> is closed with an epitaph.</p>
         </tr>
 </table>
 
+### RegisterVmo {#MapperSession.RegisterVmo}
+
+<p>Registers a read-only handle to an externally paged VMO for <code>key</code> on this session so
+child sessions backed by <code>key</code> can read verified metadata (such as EROFS zmaps)
+directly from <code>vmo</code>. Only supported on root sessions with an external pager (returns
+<code>ZX_ERR_NOT_SUPPORTED</code> on direct-pager or child sessions).</p>
+<p>Constraints on <code>vmo</code>:</p>
+<ul>
+<li>Must have <code>ZX_RIGHT_READ</code> (otherwise returns <code>ZX_ERR_ACCESS_DENIED</code>). Callers should
+pass a read-only handle (e.g., <code>ZX_RIGHT_READ | ZX_RIGHT_BASIC</code>).</li>
+<li>Must not be backed by a child session's pager (typically it is backed by this root
+session's external pager), so reading evicted metadata pages from <code>vmo</code> on a child
+pager thread cannot deadlock against itself.</li>
+<li>When <code>vmo</code> is externally paged, the caller must detach it (<code>zx_pager_detach_vmo</code>)
+before tearing down its pager or retiring the VMO so any in-flight reads fail
+synchronously with <code>ZX_ERR_BAD_STATE</code> rather than blocking indefinitely.</li>
+</ul>
+<p>Calling <code>RegisterVmo</code> again for an existing <code>key</code> replaces the previously registered
+handle. The handle is released automatically when <code>key</code> is closed (<code>CloseBlob</code>) or when
+this session closes, or explicitly via <code>CloseVmo</code>.</p>
+
+
+
+#### Request {#MapperSession.RegisterVmo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#MapperSession.RegisterVmo_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_RegisterVmo_Result'>MapperSession_RegisterVmo_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Recording {#Recording}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=629)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=653)*
 <p>Represents an active profile recording on a <code>MapperSession</code>.</p>
 
 
@@ -1211,7 +1266,12 @@ a partition.</p>
 </table>
 
 ### MapperSession_RecordProfile_Response  {#MapperSession_RecordProfile_Response data-text="MapperSession_RecordProfile_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=625)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=649)*
+
+&lt;EMPTY&gt;
+
+### MapperSession_RegisterVmo_Response  {#MapperSession_RegisterVmo_Response data-text="MapperSession_RegisterVmo_Response"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=628)*
 
 &lt;EMPTY&gt;
 
@@ -1221,7 +1281,7 @@ a partition.</p>
 &lt;EMPTY&gt;
 
 ### Recording_Stop_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Response data-text="Recording_Stop_Response"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=632)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=656)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1674,7 +1734,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### MapperSession_RecordProfile_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_RecordProfile_Result data-text="MapperSession_RecordProfile_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=625)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=649)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MapperSession_RecordProfile_Result.response">
@@ -1695,6 +1755,36 @@ field will be absent for composite partitions.</p>
         </tr>
         <tr id="MapperSession_RecordProfile_Result.framework_err">
 <td><h3 id="MapperSession_RecordProfile_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### MapperSession_RegisterVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MapperSession_RegisterVmo_Result data-text="MapperSession_RegisterVmo_Result"}
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=628)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="MapperSession_RegisterVmo_Result.response">
+<td><h3 id="MapperSession_RegisterVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#MapperSession_RegisterVmo_Response'>MapperSession_RegisterVmo_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_RegisterVmo_Result.err">
+<td><h3 id="MapperSession_RegisterVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Status'>Status</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="MapperSession_RegisterVmo_Result.framework_err">
+<td><h3 id="MapperSession_RegisterVmo_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
             <td><code>framework_err</code></td>
             <td>
                 <code>internal</code>
@@ -1734,7 +1824,7 @@ field will be absent for composite partitions.</p>
 </table>
 
 ### Recording_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Recording_Stop_Result data-text="Recording_Stop_Result"}
-*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=632)*
+*Defined in [fuchsia.storage.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.block/block.fidl;l=656)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Recording_Stop_Result.response">
