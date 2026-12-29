@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=130)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=131)*
 <p>An HTTP and HTTPS loader.</p>
 <p>The loader can service many HTTP or HTTPS requests concurrently. The loader tracks
 all the outstanding requests and will cancel them all if the client closes
@@ -81,7 +81,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=158)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=159)*
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
@@ -113,11 +113,62 @@ underlying channel.</p>
 
 &lt;EMPTY&gt;
 
+## LoaderConnector {#LoaderConnector}
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=193)*
+<p>Protocol to obtain a <a class='link' href='#Loader'>Loader</a> instance configured with
+<a class='link' href='#LoaderOptions'>LoaderOptions</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### Connect {#LoaderConnector.Connect}
+
+<p>Connects <code>loader</code> configured with <code>options</code>.</p>
+<p>Each <code>loader</code> channel maintains an isolated HTTP connection pool while
+active (cleared when the channel or component becomes idle). Established
+keep-alive connections retain their creation-time socket marks across
+unbound default-network switches and dynamic socket-mark updates; new
+connections pick up the updated policy.</p>
+<p>Epitaphs on <code>loader</code>:</p>
+<ul>
+<li><code>ZX_ERR_NOT_FOUND</code>: <code>options</code> refer to an invalid or unknown resource
+(e.g. <code>options.network_token</code> is invalid, unknown, or out of date).</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code>: the system does not support the requested
+<code>options</code> (e.g. <code>options.network_token</code> is not supported).</li>
+<li><code>ZX_ERR_CANCELED</code>: an option's backing resource became invalid after
+<code>Connect</code> (e.g. the bound network was removed, a <code>WatchDefault</code> token
+ceased to be default, or the backing socket provider closed). The
+caller must obtain fresh options and reconnect.</li>
+<li><code>ZX_ERR_INTERNAL</code> or other statuses may be sent on unexpected
+failures, including statuses forwarded from the network policy
+service.</li>
+</ul>
+
+
+
+#### Request {#LoaderConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LoaderOptions'>LoaderOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>loader</code></td>
+            <td>
+                <code>server_end:<a class='link' href='#Loader'>Loader</a></code>
+            </td>
+        </tr>
+</table>
+
+
 
 ## **STRUCTS**
 
 ### Header  {#Header data-text="Header"}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=40)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=41)*
 <p>An HTTP header field.</p>
 
 <table>
@@ -148,7 +199,7 @@ underlying channel.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=15)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=16)*
 <p>An error occurred during the HTTP transaction.</p>
 
 <table>
@@ -189,10 +240,35 @@ more specific statuses. Retry is optional.</p>
 
 ## **TABLES**
 
+### LoaderOptions [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LoaderOptions data-text="LoaderOptions"}
+
+
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=173)*
+<p>Options for requesting a <a class='link' href='#Loader'>Loader</a> from <a class='link' href='#LoaderConnector'>LoaderConnector</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LoaderOptions.network_token">
+<td><h3 id="LoaderOptions.network_token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>network_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.resources/'>fuchsia.net.resources</a>/<a class='link' href='../fuchsia.net.resources/#NetworkToken'>NetworkToken</a></code>
+            </td>
+            <td><p>The network over which requests issued by the <a class='link' href='#Loader'>Loader</a> are routed.
+When absent, requests follow the default network.</p>
+<p>A token obtained from <code>fuchsia.net.policy.properties/Networks.WatchDefault</code>
+is invalidated if the default network changes or is unset, closing the
+<a class='link' href='#Loader'>Loader</a> with <code>ZX_ERR_CANCELED</code>. A token obtained from a network lookup
+remains valid until that network is removed.</p>
+</td>
+        </tr>
+</table>
+
 ### RedirectTarget  {#RedirectTarget data-text="RedirectTarget"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=88)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=89)*
 <p>A description of the redirect the server requested.</p>
 <p>The semantics of an HTTP redirect vary according to the status code use to
 generate the redirect. This structure ensures that the loader and its client
@@ -232,7 +308,7 @@ agree on the interpretation of the redirect response from the server.</p>
 ### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=59)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=60)*
 <p>An HTTP request.</p>
 
 <table>
@@ -292,7 +368,7 @@ provided, the implementation will provide a reasonable default.</p>
 ### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=100)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=101)*
 <p>A response to an HTTP request.</p>
 
 <table>
@@ -367,7 +443,7 @@ set.</p>
 ## **UNIONS**
 
 ### Body [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Body data-text="Body"}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=50)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=51)*
 <p>The body of an HTTP request.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -399,21 +475,21 @@ set.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="HeaderName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=34">HeaderName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=35">HeaderName</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>Friendly alias for a vector of bytes containing a header name.</p>
 </td>
         </tr>
         <tr id="HeaderValue">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=37">HeaderValue</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=38">HeaderValue</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>Friendly alias for a vector of bytes containing a header value.</p>
 </td>
         </tr>
         <tr id="Method">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=11">Method</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=12">Method</a></td>
             <td>
                 <code>string</code>[<code>1024</code>]</td>
             <td></td>
