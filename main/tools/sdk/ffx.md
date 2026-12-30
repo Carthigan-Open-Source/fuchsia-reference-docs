@@ -20883,13 +20883,14 @@ Replace the registry with the targets that match the queries
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage:  ffx target registry set [queries...]
+Usage:  ffx target registry set [--all] [queries...]
 
 ```
 
 __Options__ | &nbsp;
 ----------- | ------
 | <nobr>--help</nobr> | display usage information
+| <nobr>--all</nobr> | register all currently reachable targets instead of explicit queries
 
 
 __Positional Arguments__ | &nbsp;
