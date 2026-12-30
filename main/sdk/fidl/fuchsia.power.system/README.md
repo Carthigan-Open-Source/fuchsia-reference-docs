@@ -573,6 +573,159 @@ does <em>not</em> block in this way and is safe to call.)</p>
         </tr>
 </table>
 
+## SuspendController {#SuspendController}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=592)*
+<p>A service for a component that applies its own suspend policy on top of
+SAG's, such as the runner or kernel of a Starnix container.</p>
+<p>Connecting to this protocol makes the client a controller: SAG implicitly
+holds an uncounted Application Activity lease (the <em>controller lease</em>) on
+behalf of the connection from connect until disconnect, except while a
+<code>Suspend</code> call on that connection is in progress (or after <code>Suspend</code> fails
+to re-acquire it and closes the connection). The controller uses the
+lease counters to learn when another component needs Application Activity
+(and thus when a <code>Suspend</code> call will abort), and calls <code>Suspend</code> to give up
+the controller lease.</p>
+<p>Requests on one connection (both <code>GetLeaseCounters</code> and <code>Suspend</code>) are
+queued until SAG has registered its power elements and this connection's
+implicit controller lease is in effect: no hardware suspend is in
+flight, the hardware platform will not suspend while the lease is held,
+and Application Activity has been requested so it rises as soon as its
+dependencies allow (it need not be active yet). After that, requests are
+handled in order: a request sent while a <code>Suspend</code> call is in progress
+is handled after that call has been answered.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
+### GetLeaseCounters {#SuspendController.GetLeaseCounters}
+
+<p>Gets the lease counters. The returned handles can be read and waited
+on, but not written.</p>
+<p>This method also serves as a start-up barrier: because requests on the
+connection are queued until SAG's power elements exist and the implicit
+controller lease is in effect, the response confirms both.</p>
+<h2>Error</h2>
+<p>&#42; <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendControllerError.INTERNAL'>SuspendControllerError.INTERNAL</a>: Failed to
+duplicate the counter handles. Does not release the controller lease
+or close the connection. Does not return
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendControllerError.SHUTTING_DOWN'>SuspendControllerError.SHUTTING_DOWN</a>.</p>
+
+
+
+#### Request {#SuspendController.GetLeaseCounters_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#SuspendController.GetLeaseCounters_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SuspendController_GetLeaseCounters_Result'>SuspendController_GetLeaseCounters_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Suspend {#SuspendController.Suspend}
+
+<p>Gives up the connection's implicit controller lease so that the system
+can suspend, and replies once another component needs Application
+Activity.</p>
+<p>As with <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController.GetLeaseCounters'>SuspendController.GetLeaseCounters</a>, a
+call made before SAG's power elements exist and the connection's initial
+controller lease is in effect is queued until both are ready.</p>
+<p>If any counted Application Activity lease is active when SAG begins
+handling the dequeued request (including a lease whose acquisition has
+begun, matching <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#LeaseCounters.active'>LeaseCounters.active</a>), the call
+returns at once with <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendOutcome.aborted'>SuspendOutcome.aborted</a>,
+which names the leases. The controller lease is not released in that
+case.</p>
+<p>Otherwise SAG drops the controller lease. If nothing else keeps
+Application Activity active, it falls to its inactive level and the
+hardware platform suspends as usual. The call does not return merely
+because the hardware platform resumed. It returns once a client begins
+acquiring a counted Application Activity lease: SAG then requests the
+controller lease again and replies with
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendOutcome.completed'>SuspendOutcome.completed</a>, which names the
+counted leases whose acquisition began during the call.</p>
+<p>SAG replies once the re-acquired controller lease is in effect. It does
+<em>not</em> wait for the lease to be satisfied. When the reply arrives:</p>
+<p>&#42; The hardware platform is not suspended, and it will not suspend
+again before the next <code>Suspend</code> call on this connection, even if
+the leases that ended the call have been dropped.
+&#42; Application Activity has been requested on behalf of the
+controller, and rises to its active level as soon as its
+dependencies allow. It may not be active yet: drivers and other
+dependencies of Application Activity may still be resuming.</p>
+<p>A controller that needs Application Activity to be active has to wait
+for it in some other way, for example by calling
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor.TakeApplicationActivityLease'>ActivityGovernor.TakeApplicationActivityLease</a>,
+awaiting its reply, and dropping the returned token before calling
+<code>Suspend</code> again. Because closing that token delivers
+<code>ZX_EVENTPAIR_PEER_CLOSED</code> out-of-band with <code>SuspendController</code>
+requests, <code>LeaseCounters.active</code> stays positive until SAG observes it;
+wait for <code>ZX_COUNTER_NON_POSITIVE</code> on <code>LeaseCounters.active</code> (or handle
+<code>SuspendOutcome.aborted</code> naming that lease) before calling <code>Suspend</code>.
+A controller whose subsystem is itself a dependency of Application
+Activity, such as a Starnix kernel, is told to resume through its power
+element and does not need to.</p>
+<p>A controller may call <code>Suspend</code> again while the controller lease is
+still waiting to be satisfied. SAG then drops the lease as it would a
+satisfied one, and the system suspends again without Application
+Activity having become active in between.</p>
+<p>Leases that are not counted do not abort the call and do not end it:
+wake leases and the implicit controller leases of other connections.
+While one of them is held the hardware platform does not suspend, and
+the call keeps waiting.</p>
+<p>If shutdown has already begun when <code>Suspend</code> is handled, SAG returns
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendControllerError.SHUTTING_DOWN'>SuspendControllerError.SHUTTING_DOWN</a> (taking
+precedence over <code>SuspendOutcome.aborted</code>) without releasing the
+controller lease. If shutdown begins while a <code>Suspend</code> call is already
+waiting with the controller lease released, the call does not return
+unless a client requests a counted Application Activity lease; the
+controller's subsystem remains suspended until shutdown terminates it.</p>
+<h2>Error</h2>
+<ul>
+<li><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendControllerError.SHUTTING_DOWN'>SuspendControllerError.SHUTTING_DOWN</a>: The
+system has begun to shut down when this request is handled. The
+controller lease is not released.</li>
+<li><a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendControllerError.INTERNAL'>SuspendControllerError.INTERNAL</a>: An internal
+error occurred while handling the request (for example, failing to
+re-acquire the controller lease). If re-acquiring the controller lease
+fails after it was dropped, no controller lease is held anymore (though
+other active leases continue to block hardware suspension) and SAG
+closes the connection after sending this error.</li>
+</ul>
+
+
+
+#### Request {#SuspendController.Suspend_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SuspendOptions'>SuspendOptions</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SuspendController.Suspend_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#SuspendController_Suspend_Result'>SuspendController_Suspend_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -870,8 +1023,60 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### SuspendControllerError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuspendControllerError data-text="SuspendControllerError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=468)*
+<p>Error codes for responses from <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController'>SuspendController</a>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SuspendControllerError.INTERNAL">
+<td><h3 id="SuspendControllerError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+            <td><code>1</code></td>
+            <td><p>The service encountered an error while handling the request.</p>
+</td>
+        </tr>
+        <tr id="SuspendControllerError.SHUTTING_DOWN">
+<td><h3 id="SuspendControllerError.SHUTTING_DOWN" class="add-link hide-from-toc">SHUTTING_DOWN</h3></td>
+            <td><code>2</code></td>
+            <td><p>The system is shutting down and will not suspend.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
+
+### AbortedSuspendOutcome  {#AbortedSuspendOutcome data-text="AbortedSuspendOutcome"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=547)*
+<p>Information returned when a suspend request was not attempted.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AbortedSuspendOutcome.reasons">
+<td><h3 id="AbortedSuspendOutcome.reasons" class="add-link hide-from-toc">1</h3></td>
+            <td><code>reasons</code></td>
+            <td>
+                <code>vector&lt;string:64&gt;:32</code>
+            </td>
+            <td><p>Names of the counted Application Activity leases that aborted
+suspension, oldest first. Each reason is an Application Activity lease
+name (bounded by <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#MAX_ELEMENT_NAME_LEN'>MAX_ELEMENT_NAME_LEN</a>). These
+are the counted leases whose acquisition had begun and whose tokens had
+not yet closed when SAG began handling the dequeued request (matching
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#LeaseCounters.active'>LeaseCounters.active</a>). Repeated names are
+listed once. If more than <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#MAX_SUSPEND_REASONS'>MAX_SUSPEND_REASONS</a>
+distinct names occur, only the oldest <code>MAX_SUSPEND_REASONS</code> are included
+and the rest are omitted.</p>
+<p>Always set and non-empty.</p>
+</td>
+        </tr>
+</table>
 
 ### ActivityGovernorAcquireWakeLease2Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ActivityGovernorAcquireWakeLease2Request data-text="ActivityGovernorAcquireWakeLease2Request"}
 
@@ -958,6 +1163,50 @@ Defaults to false if absent.</p>
             <td><p>The name of the suspend blocker.</p>
 <p>Required.</p>
 <p>The name cannot be empty but is not required to be globally unique.</p>
+</td>
+        </tr>
+</table>
+
+### CompletedSuspendOutcome  {#CompletedSuspendOutcome data-text="CompletedSuspendOutcome"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=521)*
+<p>Information returned when a suspend request ran to completion.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CompletedSuspendOutcome.suspend_duration">
+<td><h3 id="CompletedSuspendOutcome.suspend_duration" class="add-link hide-from-toc">1</h3></td>
+            <td><code>suspend_duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#Duration'>Duration</a></code>
+            </td>
+            <td><p>The amount of time the hardware platform spent suspended during the
+call, summed over every time it suspended. This is zero if Application
+Activity was requested again before the hardware platform suspended, or
+if something else, such as a wake lease, kept it from suspending. The
+hardware platform is never suspended when the reply is sent, so the
+value is complete.</p>
+<p>Always set.</p>
+</td>
+        </tr>
+        <tr id="CompletedSuspendOutcome.wake_reasons">
+<td><h3 id="CompletedSuspendOutcome.wake_reasons" class="add-link hide-from-toc">2</h3></td>
+            <td><code>wake_reasons</code></td>
+            <td>
+                <code>vector&lt;string:64&gt;:32</code>
+            </td>
+            <td><p>Names of the counted Application Activity leases that ended the
+suspension, oldest first. Each reason is an Application Activity lease
+name (bounded by <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#MAX_ELEMENT_NAME_LEN'>MAX_ELEMENT_NAME_LEN</a>). These
+are the counted leases whose acquisition began between when SAG began
+handling the dequeued request and when it replies. A lease is listed
+even if it has already been dropped. Repeated names are listed once. If
+more than <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#MAX_SUSPEND_REASONS'>MAX_SUSPEND_REASONS</a> distinct names
+occur, only the oldest <code>MAX_SUSPEND_REASONS</code> are included and the rest
+are omitted.</p>
+<p>Always set and non-empty.</p>
 </td>
         </tr>
 </table>
@@ -1060,6 +1309,53 @@ Required.</p>
         </tr>
 </table>
 
+### LeaseCounters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LeaseCounters data-text="LeaseCounters"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=487)*
+<p>Counters that describe the Application Activity leases held by clients of
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor'>ActivityGovernor</a>.</p>
+<p>The implicit controller lease held by SAG for each
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController'>SuspendController</a> connection is not counted.</p>
+<p>When a lease ends (either because every handle to its token was closed or
+because acquisition failed), <code>completed</code> is incremented before <code>active</code> is
+decremented. Readers must check <code>active</code> before reading <code>completed</code>, so
+that observing <code>active</code> non-positive guarantees a subsequent read of
+<code>completed</code> will not miss a transient lease.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="LeaseCounters.active">
+<td><h3 id="LeaseCounters.active" class="add-link hide-from-toc">1</h3></td>
+            <td><code>active</code></td>
+            <td>
+                <code>handle&lt;counter&gt;</code>
+            </td>
+            <td><p>The number of Application Activity leases that are currently held.</p>
+<p>A lease is counted from the moment SAG begins acquiring it, before the
+request is answered, until every handle to its token is closed (or
+acquisition fails). Wait for <code>ZX_COUNTER_POSITIVE</code> to learn that a
+client needs Application Activity, and for <code>ZX_COUNTER_NON_POSITIVE</code> to
+learn that no client does.
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController.Suspend'>SuspendController.Suspend</a> aborts while this is
+positive.</p>
+<p>Always set.</p>
+</td>
+        </tr>
+        <tr id="LeaseCounters.completed">
+<td><h3 id="LeaseCounters.completed" class="add-link hide-from-toc">2</h3></td>
+            <td><code>completed</code></td>
+            <td>
+                <code>handle&lt;counter&gt;</code>
+            </td>
+            <td><p>The number of Application Activity leases that have ended (dropped or
+failed during acquisition). This value only increases.</p>
+<p>Always set.</p>
+</td>
+        </tr>
+</table>
+
 ### PowerElements [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PowerElements data-text="PowerElements"}
 
 
@@ -1073,6 +1369,18 @@ element can only be raised with a lease taken from
 <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#ActivityGovernor'>ActivityGovernor</a>, which lets SAG account for
 every holder.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### SuspendOptions  {#SuspendOptions data-text="SuspendOptions"}
+
+
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=517)*
+<p>Configuration options for system suspension. Provided for future
+extensibility.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1445,6 +1753,91 @@ every holder.</p>
         </tr>
 </table>
 
+### SuspendController_GetLeaseCounters_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuspendController_GetLeaseCounters_Result data-text="SuspendController_GetLeaseCounters_Result"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=606)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SuspendController_GetLeaseCounters_Result.response">
+<td><h3 id="SuspendController_GetLeaseCounters_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LeaseCounters'>LeaseCounters</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SuspendController_GetLeaseCounters_Result.err">
+<td><h3 id="SuspendController_GetLeaseCounters_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#SuspendControllerError'>SuspendControllerError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SuspendController_GetLeaseCounters_Result.framework_err">
+<td><h3 id="SuspendController_GetLeaseCounters_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SuspendController_Suspend_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SuspendController_Suspend_Result data-text="SuspendController_Suspend_Result"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=685)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SuspendController_Suspend_Result.response">
+<td><h3 id="SuspendController_Suspend_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SuspendOutcome'>SuspendOutcome</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SuspendController_Suspend_Result.err">
+<td><h3 id="SuspendController_Suspend_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#SuspendControllerError'>SuspendControllerError</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SuspendController_Suspend_Result.framework_err">
+<td><h3 id="SuspendController_Suspend_Result.framework_err" class="add-link hide-from-toc">3</h3></td>
+            <td><code>framework_err</code></td>
+            <td>
+                <code>internal</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SuspendOutcome [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SuspendOutcome data-text="SuspendOutcome"}
+*Defined in [fuchsia.power.system/system.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=565)*
+<p>The outcome of a <a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController.Suspend'>SuspendController.Suspend</a>
+call.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SuspendOutcome.completed">
+<td><h3 id="SuspendOutcome.completed" class="add-link hide-from-toc">1</h3></td>
+            <td><code>completed</code></td>
+            <td>
+                <code><a class='link' href='#CompletedSuspendOutcome'>CompletedSuspendOutcome</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SuspendOutcome.aborted">
+<td><h3 id="SuspendOutcome.aborted" class="add-link hide-from-toc">2</h3></td>
+            <td><code>aborted</code></td>
+            <td>
+                <code><a class='link' href='#AbortedSuspendOutcome'>AbortedSuspendOutcome</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 
 ## **CONSTANTS**
@@ -1458,6 +1851,19 @@ every holder.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 26</span></div>
+</td>
+        </tr>
+        <tr id="MAX_SUSPEND_REASONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.system/system.fidl;l=512">MAX_SUSPEND_REASONS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of reasons reported by one
+<a class='link' href='../fuchsia.power.system/'>fuchsia.power.system</a>/<a class='link' href='../fuchsia.power.system/#SuspendController.Suspend'>SuspendController.Suspend</a> call. If more than
+<code>MAX_SUSPEND_REASONS</code> distinct lease names occur, only the oldest
+<code>MAX_SUSPEND_REASONS</code> are reported and any further names are omitted.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
