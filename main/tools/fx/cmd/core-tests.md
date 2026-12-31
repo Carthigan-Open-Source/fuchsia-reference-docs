@@ -11,7 +11,7 @@ Options:
   --kernel=<TYPE>            The "type" of kernel image to run the core tests against. Kernel
                              image names are enumerated under //zircon/kernel/image as directory
                              names, and valid values for this type are the images enumerated in
-                             the value of `[eng] + extra_kernel_test_images`, per
+                             `default_kernel_test_images`, per
                              //build/testing/boot_tests/kernel_zbi_test.gni. [default: eng]
 
 
