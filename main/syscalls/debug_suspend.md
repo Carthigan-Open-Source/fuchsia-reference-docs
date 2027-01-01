@@ -43,9 +43,17 @@ While the debug serial port is suspended:
 
  - Log messages continue to be recorded in the kernel debuglog.
    They will be emitted to the debug serial port after it has been
-   resumed, subject to the capacity of the debuglog.
+   resumed, subject to the capacity of the debuglog.  If the serial
+   policy is `ZX_DEBUG_SUSPEND_POLICY_DISCARD` (see
+   [`zx_debug_set_suspend_policy()`]), messages which have not been
+   emitted to the debug serial port by the time it is suspended, or which
+   are recorded while it is suspended, may never be emitted to it (they
+   remain available in the debuglog).
  - Calls to [`zx_debug_write()`] block until the port is resumed.  Threads
-   blocked in [`zx_debug_write()`] may be suspended or killed.
+   blocked in [`zx_debug_write()`] may be suspended or killed.  If the
+   suspend policy is `ZX_DEBUG_SUSPEND_POLICY_DISCARD`, calls to
+   [`zx_debug_write()`] instead return `ZX_OK` immediately without
+   writing to the debug serial port.
  - Calls to [`zx_debug_read()`] return any data which was received prior
    to suspension, and otherwise block until data is available.
  - If the system panics, no output is written to the debug serial port.
@@ -86,8 +94,10 @@ another call to `zx_debug_suspend()` is in progress.
 
  - [`zx_debug_read()`]
  - [`zx_debug_resume()`]
+ - [`zx_debug_set_suspend_policy()`]
  - [`zx_debug_write()`]
 
 [`zx_debug_read()`]: debug_read.md
 [`zx_debug_resume()`]: debug_resume.md
+[`zx_debug_set_suspend_policy()`]: debug_set_suspend_policy.md
 [`zx_debug_write()`]: debug_write.md
