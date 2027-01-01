@@ -32,7 +32,9 @@ port hardware has been powered and clocked before calling
 `zx_debug_resume()`.
 
 Once resumed, any blocked calls to [`zx_debug_write()`] will proceed, and
-any log messages recorded while the port was suspended will be emitted.
+any log messages recorded while the port was suspended will be emitted
+(except as described in [`zx_debug_set_suspend_policy()`]).  Resuming the
+port does not change the suspend policy.
 
 ## Rights
 
@@ -60,8 +62,10 @@ when a call to [`zx_debug_suspend()`] is still in progress).
 
 ## See also
 
+ - [`zx_debug_set_suspend_policy()`]
  - [`zx_debug_suspend()`]
  - [`zx_debug_write()`]
 
+[`zx_debug_set_suspend_policy()`]: debug_set_suspend_policy.md
 [`zx_debug_suspend()`]: debug_suspend.md
 [`zx_debug_write()`]: debug_write.md

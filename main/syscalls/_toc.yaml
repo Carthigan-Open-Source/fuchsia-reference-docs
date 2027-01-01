@@ -369,6 +369,8 @@ toc:
     path: /reference/syscalls/debug_resume.md
   - title: "zx_debug_send_command"
     path: /reference/syscalls/debug_send_command.md
+  - title: "zx_debug_set_suspend_policy"
+    path: /reference/syscalls/debug_set_suspend_policy.md
   - title: "zx_debug_suspend"
     path: /reference/syscalls/debug_suspend.md
   - title: "zx_debug_write"

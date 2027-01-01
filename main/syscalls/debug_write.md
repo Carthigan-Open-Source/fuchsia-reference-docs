@@ -39,7 +39,9 @@ interleaved or reordered.
 If access to the debug serial port has been suspended (see
 [`zx_debug_suspend()`]), `zx_debug_write()` blocks until it has been
 resumed.  A thread blocked in `zx_debug_write()` may be suspended or
-killed.
+killed.  If the suspend policy (see [`zx_debug_set_suspend_policy()`]) is
+`ZX_DEBUG_SUSPEND_POLICY_DISCARD`, `zx_debug_write()` instead discards
+the data and returns `ZX_OK` without blocking.
 
 ## Rights
 
@@ -61,6 +63,7 @@ or `output-only` on the kernel command line.
  - [kernel command line]
  - [`zx_debug_read()`]
  - [`zx_debug_resume()`]
+ - [`zx_debug_set_suspend_policy()`]
  - [`zx_debug_suspend()`]
  - [`zx_debuglog_read()`]
  - [`zx_debuglog_write()`]
@@ -68,6 +71,7 @@ or `output-only` on the kernel command line.
 [kernel command line]: /docs/reference/kernel/kernel_cmdline.md
 [`zx_debug_read()`]: debug_read.md
 [`zx_debug_resume()`]: debug_resume.md
+[`zx_debug_set_suspend_policy()`]: debug_set_suspend_policy.md
 [`zx_debug_suspend()`]: debug_suspend.md
 [`zx_debuglog_read()`]: debuglog_read.md
 [`zx_debuglog_write()`]: debuglog_write.md
